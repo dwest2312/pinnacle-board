@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 10, 05:41 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 10, 05:49 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -9,21 +9,21 @@ Aaron Jones Rush Attempts 9.5 | O +104 / U -126 | NV over 46.8% | open 9.5 | mov
 Aaron Jones Rushing Yards 35.5 | O -111 / U -109 | NV over 50.2% | open 35.5 | move 0
 Aaron Jones Touchdowns 0.5 | O +152 / U -186 | NV over 37.9% | open 0.5 | move 0
 Andy Borregales Field Goals 1.5 | O +105 / U -127 | NV over 46.6% | open 1.5 | move 0
-Corey Kiner Rush Attempts 5.5 | O -121 / U -109 | NV over 51.2% | open 5.5 | move 0
-Corey Kiner Rushing Yards 19.5 | O -117 / U -104 | NV over 51.4% | open 19.5 | move 0
+Corey Kiner Rush Attempts 5.5 | O -120 / U -110 | NV over 51.0% | open 5.5 | move 0
+Corey Kiner Rushing Yards 19.5 | O -114 / U -106 | NV over 50.9% | open 19.5 | move 0
 Corey Kiner Touchdowns 0.5 | O +761 / U -1578 | NV over 11.0% | open 0.5 | move 0
 DeMario Douglas Receiving Yards 24.5 | O -114 / U -106 | NV over 50.9% | open 24.5 | move 0
 DeMario Douglas Receptions 2.5 | O -131 / U +108 | NV over 54.1% | open 2.5 | move 0
-DeMario Douglas Touchdowns 0.5 | O +605 / U -1073 | NV over 13.4% | open 0.5 | move 0
+DeMario Douglas Touchdowns 0.5 | O +605 / U -1072 | NV over 13.4% | open 0.5 | move 0
 Eli Raridon Receiving Yards 18.5 | O -111 / U -109 | NV over 50.2% | open 18.5 | move 0
-Eli Raridon Receptions 1.5 | O -153 / U +125 | NV over 57.6% | open 1.5 | move 0
+Eli Raridon Receptions 1.5 | O -151 / U +124 | NV over 57.4% | open 1.5 | move 0
 Eli Raridon Touchdowns 0.5 | O +486 / U -778 | NV over 16.1% | open 0.5 | move 0
 Hunter Henry Receiving Yards 20.5 | O -116 / U -104 | NV over 51.3% | open 20.5 | move 0
 Hunter Henry Receptions 2.5 | O -118 / U -102 | NV over 51.7% | open 2.5 | move 0
 Hunter Henry Touchdowns 0.5 | O +436 / U -619 | NV over 17.8% | open 0.5 | move 0
 Jordan Addison Receiving Yards 40.5 | O -106 / U -114 | NV over 49.1% | open 40.5 | move 0
 Jordan Addison Receptions 3.5 | O +127 / U -154 | NV over 42.1% | open 3.5 | move 0
-Jordan Addison Touchdowns 0.5 | O +308 / U -406 | NV over 23.4% | open 0.5 | move 0
+Jordan Addison Touchdowns 0.5 | O +306 / U -404 | NV over 23.5% | open 0.5 | move 0
 Jordan Mason Receiving Yards 1.5 | O -100 / U -121 | NV over 47.7% | open 1.5 | move 0
 Jordan Mason Rush Attempts 12.5 | O +104 / U -126 | NV over 46.8% | open 12.5 | move 0
 Jordan Mason Rushing Yards 50.5 | O -110 / U -110 | NV over 50.0% | open 50.5 | move 0
@@ -33,10 +33,10 @@ Justin Jefferson Receptions 7.5 | O +105 / U -127 | NV over 46.6% | open 7.5 | m
 Justin Jefferson Touchdowns 0.5 | O +123 / U -149 | NV over 42.8% | open 0.5 | move 0
 Kirk Cousins Interceptions 0.5 | O -129 / U +106 | NV over 53.7% | open 0.5 | move 0
 Kirk Cousins Pass Attempts 32.5 | O -116 / U -104 | NV over 51.3% | open 32.5 | move 0
-Kirk Cousins Pass Completions 21.5 | O +102 / U -124 | NV over 47.2% | open 21.5 | move 0
+Kirk Cousins Pass Completions 21.5 | O +102 / U -123 | NV over 47.3% | open 21.5 | move 0
 Kirk Cousins Passing Yards 240.5 | O -106 / U -114 | NV over 49.1% | open 240.5 | move 0
 Kirk Cousins Rushing Yards 0.5 | O -118 / U -103 | NV over 51.6% | open 0.5 | move 0
-Kirk Cousins Touchdown Passes 1.5 | O +100 / U -121 | NV over 47.7% | open 1.5 | move 0
+Kirk Cousins Touchdown Passes 1.5 | O -100 / U -121 | NV over 47.7% | open 1.5 | move 0
 Kirk Cousins Touchdowns 0.5 | O +1150 / U -4174 | NV over 7.6% | open 0.5 | move 0
 Mack Hollins Receiving Yards 29.5 | O -111 / U -109 | NV over 50.2% | open 29.5 | move 0
 Mack Hollins Receptions 2.5 | O -155 / U +128 | NV over 58.1% | open 2.5 | move 0
@@ -221,7 +221,7 @@ Cam Ward Passing Yards 236.5 | O -134 / U +101 | NV over 53.5% | open 236.5 | mo
 Cam Ward Rush Attempts 3.5 | O -155 / U +116 | NV over 56.8% | open 3.5 | move 0
 Cam Ward Rushing Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
 Cam Ward Touchdown Passes 1.5 | O -106 / U -125 | NV over 48.1% | open 1.5 | move 0
-Carnell Tate Receiving Yards 77.5 | O -114 / U -116 | NV over 49.8% | open 77.5 | move 0
+Carnell Tate Receiving Yards 77.5 | O -128 / U -104 | NV over 52.4% | open 77.5 | move 0
 Carnell Tate Receptions 5.5 | O -153 / U +115 | NV over 56.5% | open 5.5 | move 0
 Daniel Bellinger Receiving Yards 9.5 | O -128 / U -102 | NV over 52.6% | open 9.5 | move 0
 Daniel Bellinger Receptions 1.5 | O -130 / U -102 | NV over 52.8% | open 1.5 | move 0
@@ -460,7 +460,7 @@ Cam Skattebo Rush Attempts 11.5 | O -130 / U -102 | NV over 52.8% | open 11.5 | 
 Cam Skattebo Rushing Yards 35.5 | O +117 / U -156 | NV over 43.1% | open 35.5 | move 0
 Cooper Kupp Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
 Cooper Kupp Receptions 2.5 | O +154 / U -210 | NV over 36.8% | open 2.5 | move 0
-Isaiah Likely Receiving Yards 50.5 | O -104 / U -128 | NV over 47.6% | open 50.5 | move 0
+Isaiah Likely Receiving Yards 50.5 | O -101 / U -131 | NV over 47.0% | open 50.5 | move 0
 Isaiah Likely Receptions 4.5 | O -130 / U -102 | NV over 52.8% | open 4.5 | move 0
 J.J. McCarthy Pass Attempts 32.5 | O -110 / U -120 | NV over 49.0% | open 33.5 | move -1 (last 05:41 PM)
 J.J. McCarthy Pass Completions 17.5 | O -100 / U -132 | NV over 46.8% | open 17.5 | move 0
