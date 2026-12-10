@@ -32,6 +32,40 @@ state = json.load(open(STATE)) if os.path.exists(STATE) else {"games": {}}
 games = state["games"]
 errors = []
 
+import re
+props = state.setdefault("props", {})
+
+def do_props(lg, mus, mks):
+    sp = {m["id"]: m for m in mus if m.get("type") == "special"
+          and (m.get("special") or {}).get("category") == "Player Props" and m.get("parent")}
+    for k in mks:
+        m = sp.get(k["matchupId"])
+        if not m or k.get("type") != "total" or k.get("period") != 0 or k.get("status", "open") != "open":
+            continue
+        side = {p["id"]: p["name"] for p in m["participants"]}
+        pr = {side.get(p["participantId"]): p for p in k["prices"]}
+        if "Over" not in pr or "Under" not in pr:
+            continue
+        desc = m["special"]["description"]; units = m.get("units") or ""
+        player = re.sub(r"\s*\(.*\)\s*$", "", desc)
+        player = re.sub(r"\s+Total\s+.*$", "", player).strip()
+        par = {p["alignment"]: p["name"] for p in m["parent"]["participants"]}
+        cur = {"line": pr["Over"]["points"], "a": pr["Over"]["price"], "b": pr["Under"]["price"]}
+        pid = str(m["id"])
+        p = props.setdefault(pid, {"league": lg, "player": player, "stat": units, "desc": desc,
+                                   "away": par.get("away"), "home": par.get("home"), "game_id": str(m["parentId"]),
+                                   "start": m["parent"].get("startTime") or m["startTime"],
+                                   "open": dict(cur, ts=now_iso), "moves": []})
+        p["start"] = m["parent"].get("startTime") or m["startTime"]; p["seen"] = now_iso
+        lim = [l["amount"] for l in k.get("limits", []) if l.get("type") == "maxRiskStake"]
+        p["limit"] = lim[0] if lim else None
+        last = p.get("cur")
+        if last and (last["line"], last["a"], last["b"]) != (cur["line"], cur["a"], cur["b"]):
+            p["moves"].append(dict(cur, ts=now_iso)); p["moves"] = p["moves"][-30:]
+            if last["line"] != cur["line"]:
+                p["last_line_move"] = now_iso
+        p["cur"] = dict(cur, ts=now_iso)
+
 for lg, lid in LEAGUES:
     try:
         mus = get(f"/leagues/{lid}/matchups")
@@ -39,6 +73,8 @@ for lg, lid in LEAGUES:
     except Exception as e:
         errors.append(f"{lg}: {e}")
         continue
+    if lg in ("NFL", "NBA"):
+        do_props(lg, mus, mks)
     mus = {m["id"]: m for m in mus if m.get("type") == "matchup" and not m.get("parentId")
            and len(m.get("participants", [])) == 2}
     def imp(p):
@@ -84,6 +120,9 @@ cut = now - timedelta(hours=12)
 for gid in [g for g, v in games.items() if datetime.fromisoformat(v["start"].replace("Z", "+00:00")) < cut]:
     del games[gid]
 
+for pid in [k for k, v in props.items() if datetime.fromisoformat(v["start"].replace("Z", "+00:00")) < cut
+            or v.get("seen", "") < (now - timedelta(hours=3)).isoformat()]:
+    del props[pid]
 state["updated"] = now_iso
 state["errors"] = errors
 json.dump(state, open(STATE, "w"), indent=1)
@@ -211,3 +250,75 @@ def page(fname, title, lgs, txt):
 page("index.html", "Pinnacle Board", ALL, "board.txt")
 for lg in ALL: page(f"{lg.lower()}.html", f"Pinnacle {NAMES[lg]}", [lg], f"{lg.lower()}.txt")
 print(f"{len(R)} games, errors={errors}")
+
+# ---------- player props ----------
+def imp(p): return 100 / (p + 100) if p > 0 else -p / (-p + 100)
+PR = []
+for pid, p in props.items():
+    c, o = p["cur"], p["open"]
+    io, iu = imp(c["a"]), imp(c["b"])
+    PR.append({"id": pid, "league": p["league"], "player": p["player"], "stat": p["stat"], "away": p["away"], "home": p["home"],
+               "start": p["start"], "start_ct": ct(p["start"]).strftime("%a %m/%d %I:%M %p"),
+               "line": c["line"], "over_price": c["a"], "under_price": c["b"],
+               "nv_over_pct": round(100 * io / (io + iu), 1),
+               "open_line": o["line"], "open_over_price": o["a"], "open_under_price": o["b"],
+               "line_move": round(c["line"] - o["line"], 1), "changes": len(p["moves"]),
+               "last_line_move_ct": ct(p["last_line_move"]).strftime("%I:%M %p") if p.get("last_line_move") else None,
+               "max_risk": p.get("limit")})
+PR.sort(key=lambda r: (r["start"], r["home"] or "", r["player"], r["stat"]))
+PROP_LGS = ["NFL", "NBA"]
+for lg in PROP_LGS:
+    lr = [r for r in PR if r["league"] == lg]
+    json.dump({"updated_ct": upd_ct, "league": lg, "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
+               "props": lr}, open(f"docs/data/{lg.lower()}_props.json", "w"), indent=1)
+    L = [f"PINNACLE {lg} PLAYER PROPS - updated {upd_ct}",
+         "Format: player stat line | O price / U price | no-vig over % | open line | move", ""]
+    games_seen = []
+    for r in lr:
+        gk = (r["start_ct"], r["away"], r["home"])
+        if gk not in games_seen:
+            games_seen.append(gk); L.append(f"\n== {r['start_ct']} | {r['away']} @ {r['home']} ==")
+        L.append(f"{r['player']} {r['stat']} {num(r['line'])} | O {fmt_price(r['over_price'])} / U {fmt_price(r['under_price'])} | NV over {r['nv_over_pct']}% | open {num(r['open_line'])} | move {fmt_line(r['line_move']) if r['line_move'] else '0'}"
+                 + (f" (last {r['last_line_move_ct']})" if r['last_line_move_ct'] else ""))
+    if not lr: L.append("No props posted.")
+    open(f"docs/{lg.lower()}-props.txt", "w").write("\n".join(L))
+
+TABS = [("index.html", "All")] + [(f"{lg.lower()}.html", NAMES[lg]) for lg in ALL] + [(f"{lg.lower()}-props.html", f"{lg} Props") for lg in PROP_LGS]
+
+def props_page(lg):
+    lr = [r for r in PR if r["league"] == lg]
+    stats = sorted({r["stat"] for r in lr})
+    blocks, cur_g, rows = [], None, []
+    def flush():
+        if cur_g and rows:
+            blocks.append(f"<h2>{e(cur_g[1])} @ {e(cur_g[2])} <small>{e(cur_g[0])} CT</small></h2><table class=main><thead><tr><th>Player</th><th>Stat</th><th>Line</th><th>Over</th><th>Under</th><th>NV Over %</th><th>Open</th><th>Move</th></tr></thead><tbody>{''.join(rows)}</tbody></table>")
+    for r in lr:
+        gk = (r["start_ct"], r["away"], r["home"])
+        if gk != cur_g:
+            flush(); cur_g, rows = gk, []
+        big = abs(r["line_move"]) >= 1
+        rows.append(f'<tr class="{"big" if big else ""}" data-stat="{e(r["stat"])}" data-player="{e(r["player"].lower())}"><td>{e(r["player"])}</td><td>{e(r["stat"])}</td><td>{num(r["line"])}</td>'
+                    f'<td>{fmt_price(r["over_price"])}</td><td>{fmt_price(r["under_price"])}</td><td>{r["nv_over_pct"]}%</td>'
+                    f'<td>{num(r["open_line"])} <small>{fmt_price(r["open_over_price"])}/{fmt_price(r["open_under_price"])}</small></td>'
+                    f'<td>{mv(r["line_move"])} <small>{e(r["last_line_move_ct"] or "")}</small></td></tr>')
+    flush()
+    opts = "".join(f'<option value="{e(s)}">{e(s)}</option>' for s in stats)
+    filt = (f'<div class=filt><input id=q placeholder="Search player" oninput="f()"> <select id=st onchange="f()"><option value="">All stats</option>{opts}</select></div>'
+            '<script>function f(){const q=document.getElementById("q").value.toLowerCase(),s=document.getElementById("st").value;'
+            'document.querySelectorAll("tr[data-stat]").forEach(r=>{r.style.display=((!s||r.dataset.stat===s)&&(!q||r.dataset.player.includes(q)))?"":"none"});'
+            'document.querySelectorAll("main h2").forEach(h=>{const t=h.nextElementSibling;h.style.display=t.querySelectorAll("tr[data-stat]:not([style*=none])").length?"":"none";t.style.display=h.style.display})}</script>')
+    return f"<p class=meta>{len(lr)} props · highlighted: line moved ≥1</p>{filt}" + ("".join(blocks) or "<p>No props posted.</p>")
+
+def page(fname, title, body, txt):
+    tabs = "".join(f'<a class="{"on" if fname == f else ""}" href="{f}">{n}</a>' for f, n in TABS)
+    open("docs/" + fname, "w").write(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="300">
+<title>{title}</title><style>{CSS} .filt{{margin:8px 0}} .filt input,.filt select{{padding:5px 8px;font-size:14px}}</style></head><body>
+<header><h1>Pinnacle Board</h1><div class="meta">Updated {e(upd_ct)} · main = most evenly priced number · Open = first number this board recorded · highlighted: spread moved ≥1 or total ≥1.5 · alt lines within 3 points
+· <a href="{txt}">plain text</a> · <a href="data/latest.json">JSON</a>{(' · errors: '+e('; '.join(errors))) if errors else ''}</div>
+<nav class="tabs">{tabs}</nav></header><main>{body}</main></body></html>""")
+
+page("index.html", "Pinnacle Board", "".join(table(lg) for lg in ALL), "board.txt")
+for lg in ALL: page(f"{lg.lower()}.html", f"Pinnacle {NAMES[lg]}", table(lg), f"{lg.lower()}.txt")
+for lg in PROP_LGS: page(f"{lg.lower()}-props.html", f"Pinnacle {lg} Props", props_page(lg), f"{lg.lower()}-props.txt")
+print(f"{len(PR)} props")
