@@ -212,7 +212,7 @@ def table(lg):
     for r in lr:
         hs = "home_spread" in r; ht = "total" in r
         big = (hs and abs(r["spread_move"]) >= 1) or (ht and abs(r["total_move"]) >= 1.5)
-        trs.append(f"""<tr class="{'big' if big else ''}"><td>{e(r['start_ct'])}{' <b class=live>LIVE</b>' if r['live'] else ''}</td>
+        trs.append(f"""<tr class="{'big' if big else ''}" data-team="{e((r['away'] or '')+' '+(r['home'] or '')).lower()}"><td>{e(r['start_ct'])}{' <b class=live>LIVE</b>' if r['live'] else ''}</td>
 <td>{e(r['away'])}<br>{e(r['home'])}{alt_html(r)}</td>
 <td>{(fmt_line(r['away_spread'])+' '+fmt_price(r['away_spread_price'])+'<br>'+fmt_line(r['home_spread'])+' '+fmt_price(r['home_spread_price'])) if hs else '—'}</td>
 <td>{(fmt_line(-r['open_home_spread'])+' '+fmt_price(r['open_away_spread_price'])+'<br>'+fmt_line(r['open_home_spread'])+' '+fmt_price(r['open_home_spread_price'])) if hs else ''}</td>
@@ -221,7 +221,7 @@ def table(lg):
 <td>{('O '+num(r['open_total'])+' '+fmt_price(r['open_over_price'])+'<br>U '+num(r['open_total'])+' '+fmt_price(r['open_under_price'])) if ht else ''}</td>
 <td>{mv(r['total_move']) if ht else ''}<br><small>{e(r.get('total_last_line_move_ct') or '')}</small></td></tr>""")
     if not trs: return f"<h2>{NAMES[lg]}</h2><p>No games posted.</p>"
-    return (f'<h2 id="{lg}">{NAMES[lg]} <small>({len(lr)})</small></h2><table class=main><thead><tr><th>Start (CT)</th><th>Matchup</th>'
+    return (f'<h2 id="{lg}">{NAMES[lg]} <small>({len(lr)})</small></h2><table class="main gt"><thead><tr><th>Start (CT)</th><th>Matchup</th>'
             f'<th>Spread now</th><th>Spread open</th><th>Move</th><th>Total now</th><th>Total open</th><th>Move</th></tr></thead><tbody>{"".join(trs)}</tbody></table>')
 
 CSS = """body{font:14px/1.35 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#111;background:#fafafa}
@@ -297,13 +297,13 @@ def props_page(lg):
         if gk != cur_g:
             flush(); cur_g, rows = gk, []
         big = abs(r["line_move"]) >= 1
-        rows.append(f'<tr class="{"big" if big else ""}" data-stat="{e(r["stat"])}" data-player="{e(r["player"].lower())}"><td>{e(r["player"])}</td><td>{e(r["stat"])}</td><td>{num(r["line"])}</td>'
+        rows.append(f'<tr class="{"big" if big else ""}" data-stat="{e(r["stat"])}" data-player="{e((r["player"]+" "+(r["away"] or "")+" "+(r["home"] or "")).lower())}"><td>{e(r["player"])}</td><td>{e(r["stat"])}</td><td>{num(r["line"])}</td>'
                     f'<td>{fmt_price(r["over_price"])}</td><td>{fmt_price(r["under_price"])}</td><td>{r["nv_over_pct"]}%</td>'
                     f'<td>{num(r["open_line"])} <small>{fmt_price(r["open_over_price"])}/{fmt_price(r["open_under_price"])}</small></td>'
                     f'<td>{mv(r["line_move"])} <small>{e(r["last_line_move_ct"] or "")}</small></td></tr>')
     flush()
     opts = "".join(f'<option value="{e(s)}">{e(s)}</option>' for s in stats)
-    filt = (f'<div class=filt><input id=q placeholder="Search player" oninput="f()"> <select id=st onchange="f()"><option value="">All stats</option>{opts}</select></div>'
+    filt = (f'<div class=filt><input id=q placeholder="Search player or team" oninput="f()"> <select id=st onchange="f()"><option value="">All stats</option>{opts}</select></div>'
             '<script>function f(){const q=document.getElementById("q").value.toLowerCase(),s=document.getElementById("st").value;'
             'document.querySelectorAll("tr[data-stat]").forEach(r=>{r.style.display=((!s||r.dataset.stat===s)&&(!q||r.dataset.player.includes(q)))?"":"none"});'
             'document.querySelectorAll("main h2").forEach(h=>{const t=h.nextElementSibling;h.style.display=t.querySelectorAll("tr[data-stat]:not([style*=none])").length?"":"none";t.style.display=h.style.display})}</script>')
@@ -318,7 +318,11 @@ def page(fname, title, body, txt):
 · <a href="{txt}">plain text</a> · <a href="data/latest.json">JSON</a>{(' · errors: '+e('; '.join(errors))) if errors else ''}</div>
 <nav class="tabs">{tabs}</nav></header><main>{body}</main></body></html>""")
 
-page("index.html", "Pinnacle Board", "".join(table(lg) for lg in ALL), "board.txt")
-for lg in ALL: page(f"{lg.lower()}.html", f"Pinnacle {NAMES[lg]}", table(lg), f"{lg.lower()}.txt")
+TEAM_FILTER = ('<div class=filt><input id=tq placeholder="Search team" oninput="tf()"></div>'
+    '<script>function tf(){const q=document.getElementById("tq").value.toLowerCase().trim();'
+    'document.querySelectorAll("tr[data-team]").forEach(r=>{r.style.display=(!q||r.dataset.team.includes(q))?"":"none"});'
+    'document.querySelectorAll("table.gt").forEach(t=>{const h=t.previousElementSibling;const n=t.querySelectorAll("tr[data-team]:not([style*=none])").length;t.style.display=n?"":"none";if(h)h.style.display=n?"":"none"})}</script>')
+page("index.html", "Pinnacle Board", TEAM_FILTER + "".join(table(lg) for lg in ALL), "board.txt")
+for lg in ALL: page(f"{lg.lower()}.html", f"Pinnacle {NAMES[lg]}", TEAM_FILTER + table(lg), f"{lg.lower()}.txt")
 for lg in PROP_LGS: page(f"{lg.lower()}-props.html", f"Pinnacle {lg} Props", props_page(lg), f"{lg.lower()}-props.txt")
 print(f"{len(PR)} props")
