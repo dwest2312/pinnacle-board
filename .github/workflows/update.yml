@@ -1,28 +1,42 @@
 name: Update Pinnacle board
+# One long-running job refreshes the board every ~8 minutes for ~5h45m,
+# then starts the next run itself. The cron is only a backup in case the chain breaks.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: board
   cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python fetch.py
-      - name: Commit
+      - name: Refresh loop
         run: |
           git config user.name "board-bot"
           git config user.email "board-bot@users.noreply.github.com"
-          git add docs
-          git diff --cached --quiet || git commit -m "Update board $(date -u +%H:%M)Z"
-          git pull --rebase -X ours || true
-          git push
+          end=$((SECONDS + 20700))
+          while [ $SECONDS -lt $end ]; do
+            git pull -q --rebase || git rebase --abort || true
+            python fetch.py || echo "fetch failed"
+            git add docs
+            if ! git diff --cached --quiet; then
+              git commit -qm "Update board $(date -u +%H:%M)Z"
+              git push -q || (git pull -q --rebase -X theirs && git push -q) || echo "push failed"
+            fi
+            sleep 480
+          done
+      - name: Start next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml -R ${{ github.repository }}
