@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 08:17 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 08:25 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -16,7 +16,7 @@ Bucky Irving Rushing Yards 88.5 | O -114 / U -116 | NV over 49.8% | open 88.5 | 
 Cade Otton Receiving Yards 28.5 | O +107 / U -141 | NV over 45.2% | open 28.5 | move 0
 Cade Otton Receptions 2.5 | O -141 / U +106 | NV over 54.7% | open 2.5 | move 0
 Chris Godwin Jr. Receiving Yards 23.5 | O +114 / U -151 | NV over 43.7% | open 23.5 | move 0
-Chris Godwin Jr. Receptions 2.5 | O -107 / U -123 | NV over 48.4% | open 2.5 | move 0
+Chris Godwin Jr. Receptions 2.5 | O -109 / U -121 | NV over 48.8% | open 2.5 | move 0
 Derrick Henry Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
 Derrick Henry Receptions 2.5 | O +134 / U -180 | NV over 39.9% | open 2.5 | move 0
 Derrick Henry Rush Attempts 15.5 | O -155 / U +116 | NV over 56.8% | open 15.5 | move 0
@@ -133,7 +133,7 @@ Xavier Worthy Receptions 1.5 | O -127 / U -104 | NV over 52.3% | open 1.5 | move
 Bijan Robinson Receiving Yards 25.5 | O -129 / U -103 | NV over 52.6% | open 25.5 | move 0
 Bijan Robinson Receptions 3.5 | O -134 / U +101 | NV over 53.5% | open 3.5 | move 0
 Bijan Robinson Rush Attempts 20.5 | O -122 / U -108 | NV over 51.4% | open 20.5 | move 0
-Bijan Robinson Rushing Yards 86.5 | O -127 / U -104 | NV over 52.3% | open 86.5 | move 0
+Bijan Robinson Rushing Yards 86.5 | O -121 / U -109 | NV over 51.2% | open 86.5 | move 0
 Denzel Boston Receiving Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
 Denzel Boston Receptions 2.5 | O -114 / U -114 | NV over 50.0% | open 2.5 | move 0
 Harold Fannin Jr. Receiving Yards 42.5 | O -114 / U -114 | NV over 50.0% | open 42.5 | move 0
@@ -345,7 +345,7 @@ Justin Herbert Touchdown Passes 1.5 | O +140 / U -188 | NV over 39.0% | open 1.5
 Keaton Mitchell Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
 Keaton Mitchell Receptions 1.5 | O -205 / U +152 | NV over 62.9% | open 1.5 | move 0
 Keaton Mitchell Rushing Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
-Ladd McConkey Receiving Yards 56.5 | O -114 / U -114 | NV over 50.0% | open 56.5 | move 0
+Ladd McConkey Receiving Yards 56.5 | O -117 / U -113 | NV over 50.4% | open 56.5 | move 0
 Ladd McConkey Receptions 4.5 | O -102 / U -130 | NV over 47.2% | open 4.5 | move 0
 Mike Washington Rush Attempts 8.5 | O -108 / U -122 | NV over 48.6% | open 8.5 | move 0
 Mike Washington Rushing Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
@@ -374,7 +374,7 @@ Konata Mumpfield Receptions 3.5 | O -143 / U +108 | NV over 55.0% | open 3.5 | m
 Kyren Williams Receiving Yards 13.5 | O -129 / U -103 | NV over 52.6% | open 13.5 | move 0
 Kyren Williams Receptions 2.5 | O -114 / U -116 | NV over 49.8% | open 2.5 | move 0
 Kyren Williams Rush Attempts 7.5 | O +109 / U -145 | NV over 44.7% | open 7.5 | move 0
-Kyren Williams Rushing Yards 24.5 | O -113 / U -117 | NV over 49.6% | open 24.5 | move 0
+Kyren Williams Rushing Yards 24.5 | O -108 / U -122 | NV over 48.6% | open 24.5 | move 0
 Matthew Stafford Pass Attempts 32.5 | O -102 / U -129 | NV over 47.3% | open 32.5 | move 0
 Matthew Stafford Pass Completions 19.5 | O -122 / U -108 | NV over 51.4% | open 19.5 | move 0
 Matthew Stafford Passing Yards 202.5 | O -114 / U -114 | NV over 50.0% | open 202.5 | move 0
