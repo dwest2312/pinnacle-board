@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 02:36 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 02:44 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -31,7 +31,7 @@ Jacoby Brissett Touchdown Passes 1.5 | O +128 / U -172 | NV over 41.0% | open 1.
 Jalen McMillan Receiving Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
 Jalen McMillan Receptions 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5 | move 0
 Justice Hill Receiving Yards 16.5 | O -114 / U -116 | NV over 49.8% | open 16.5 | move 0
-Justice Hill Rushing Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
+Justice Hill Rushing Yards 19.5 | O -115 / U -115 | NV over 50.0% | open 19.5 | move 0
 Mark Andrews Receiving Yards 23.5 | O -114 / U -114 | NV over 50.0% | open 23.5 | move 0
 Mark Andrews Receptions 3.5 | O +136 / U -182 | NV over 39.6% | open 3.5 | move 0
 Ted Hurst Receiving Yards 27.5 | O -115 / U -115 | NV over 50.0% | open 27.5 | move 0
@@ -101,7 +101,7 @@ Ja'Marr Chase Receptions 7.5 | O +120 / U -160 | NV over 42.5% | open 6.5 | move
 Joe Burrow Pass Attempts 36.5 | O -112 / U -118 | NV over 49.4% | open 35.5 | move +1 (last 09:37 AM)
 Joe Burrow Pass Completions 24.5 | O -118 / U -112 | NV over 50.6% | open 23.5 | move +1 (last 09:37 AM)
 Joe Burrow Passing Yards 270.5 | O -114 / U -114 | NV over 50.0% | open 267.5 | move +3 (last 09:37 AM)
-Joe Burrow Rush Attempts 2.5 | O -148 / U +111 | NV over 55.7% | open 2.5 | move 0
+Joe Burrow Rush Attempts 2.5 | O -135 / U +102 | NV over 53.7% | open 2.5 | move 0
 Joe Burrow Rushing Yards 7.5 | O -114 / U -114 | NV over 50.0% | open 7.5 | move 0
 Joe Burrow Touchdown Passes 1.5 | O -146 / U +110 | NV over 55.5% | open 1.5 | move 0
 Josh Downs Receiving Yards 48.5 | O -114 / U -114 | NV over 50.0% | open 48.5 | move 0
@@ -120,7 +120,7 @@ Patrick Mahomes Passing Yards 263.5 | O -114 / U -114 | NV over 50.0% | open 260
 Patrick Mahomes Rush Attempts 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
 Patrick Mahomes Rushing Yards 11.5 | O -137 / U +103 | NV over 54.0% | open 11.5 | move 0
 Patrick Mahomes Touchdown Passes 1.5 | O -118 / U -112 | NV over 50.6% | open 1.5 | move 0
-Rashee Rice Receiving Yards 42.5 | O -114 / U -117 | NV over 49.7% | open 42.5 | move 0
+Rashee Rice Receiving Yards 42.5 | O -116 / U -114 | NV over 50.2% | open 42.5 | move 0
 Rashee Rice Receptions 3.5 | O -158 / U +118 | NV over 57.2% | open 3.5 | move 0
 Samaje Perine Receiving Yards 5.5 | O -103 / U -129 | NV over 47.4% | open 5.5 | move 0
 Samaje Perine Receptions 1.5 | O +158 / U -215 | NV over 36.2% | open 1.5 | move 0
@@ -142,7 +142,7 @@ Andy Dalton Touchdown Passes 0.5 | O -185 / U +138 | NV over 60.7% | open 0.5 | 
 Bijan Robinson Receiving Yards 25.5 | O -129 / U -103 | NV over 52.6% | open 25.5 | move 0
 Bijan Robinson Receptions 3.5 | O -130 / U -102 | NV over 52.8% | open 3.5 | move 0
 Bijan Robinson Rush Attempts 20.5 | O -122 / U -108 | NV over 51.4% | open 20.5 | move 0
-Bijan Robinson Rushing Yards 86.5 | O -121 / U -109 | NV over 51.2% | open 86.5 | move 0
+Bijan Robinson Rushing Yards 86.5 | O -123 / U -107 | NV over 51.6% | open 86.5 | move 0
 Denzel Boston Receiving Yards 33.5 | O -115 / U -115 | NV over 50.0% | open 31.5 | move +2 (last 01:15 PM)
 Denzel Boston Receptions 2.5 | O -112 / U -118 | NV over 49.4% | open 2.5 | move 0
 Drake London Receiving Yards 56.5 | O -108 / U -122 | NV over 48.6% | open 56.5 | move 0
@@ -159,12 +159,12 @@ Shedeur Sanders Pass Attempts 28.5 | O -120 / U -110 | NV over 51.0% | open 29.5
 Shedeur Sanders Pass Completions 17.5 | O -122 / U -108 | NV over 51.4% | open 18.5 | move -1 (last 09:37 AM)
 Shedeur Sanders Passing Yards 180.5 | O -114 / U -114 | NV over 50.0% | open 184.5 | move -4 (last 09:37 AM)
 Shedeur Sanders Rush Attempts 5.5 | O -129 / U -102 | NV over 52.7% | open 5.5 | move 0
-Shedeur Sanders Rushing Yards 26.5 | O -120 / U -110 | NV over 51.0% | open 26.5 | move 0
+Shedeur Sanders Rushing Yards 26.5 | O -137 / U +103 | NV over 54.0% | open 26.5 | move 0
 Shedeur Sanders Touchdown Passes 0.5 | O -231 / U +169 | NV over 65.2% | open 1.5 | move -1 (last 09:37 AM)
 
 == Sun 12/13 12:00 PM | Tennessee Titans @ Detroit Lions ==
 Amon-Ra St. Brown Receiving Yards 83.5 | O -114 / U -114 | NV over 50.0% | open 83.5 | move 0
-Amon-Ra St. Brown Receptions 6.5 | O -145 / U +109 | NV over 55.3% | open 6.5 | move 0
+Amon-Ra St. Brown Receptions 6.5 | O -141 / U +106 | NV over 54.7% | open 6.5 | move 0
 Calvin Ridley Receiving Yards 16.5 | O -115 / U -115 | NV over 50.0% | open 16.5 | move 0
 Calvin Ridley Receptions 1.5 | O +105 / U -140 | NV over 45.5% | open 1.5 | move 0
 Cam Ward Pass Attempts 36.5 | O -104 / U -128 | NV over 47.6% | open 36.5 | move 0
@@ -196,8 +196,8 @@ Tony Pollard Receiving Yards 16.5 | O -115 / U -115 | NV over 50.0% | open 16.5 
 Tony Pollard Receptions 3.5 | O +112 / U -148 | NV over 44.1% | open 3.5 | move 0
 Tony Pollard Rush Attempts 17.5 | O -118 / U -112 | NV over 50.6% | open 17.5 | move 0
 Tony Pollard Rushing Yards 67.5 | O -114 / U -114 | NV over 50.0% | open 67.5 | move 0
-Xavier Restrepo Receiving Yards 32.5 | O -114 / U -114 | NV over 50.0% | open 34.5 | move -2 (last 09:37 AM)
-Xavier Restrepo Receptions 3.5 | O -130 / U -102 | NV over 52.8% | open 3.5 | move 0
+Xavier Restrepo Receiving Yards 35.5 | O -115 / U -115 | NV over 50.0% | open 34.5 | move +1 (last 02:44 PM)
+Xavier Restrepo Receptions 3.5 | O -169 / U +126 | NV over 58.7% | open 3.5 | move 0
 
 == Sun 12/13 12:00 PM | Chicago Bears @ Miami Dolphins ==
 Caleb Williams Pass Attempts 30.5 | O -102 / U -130 | NV over 47.2% | open 30.5 | move 0
@@ -247,7 +247,7 @@ Evan Engram Receptions 2.5 | O +130 / U -174 | NV over 40.6% | open 2.5 | move 0
 Garrett Wilson Receiving Yards 53.5 | O -114 / U -114 | NV over 50.0% | open 53.5 | move 0
 Garrett Wilson Receptions 4.5 | O -112 / U -118 | NV over 49.4% | open 4.5 | move 0
 Geno Smith Pass Attempts 30.5 | O -110 / U -120 | NV over 49.0% | open 30.5 | move 0
-Geno Smith Pass Completions 19.5 | O +100 / U -132 | NV over 46.8% | open 19.5 | move 0
+Geno Smith Pass Completions 19.5 | O +115 / U -152 | NV over 43.5% | open 19.5 | move 0
 Geno Smith Passing Yards 199.5 | O -114 / U -114 | NV over 50.0% | open 199.5 | move 0
 Geno Smith Rushing Yards 3.5 | O -114 / U -114 | NV over 50.0% | open 3.5 | move 0
 Geno Smith Touchdown Passes 1.5 | O +154 / U -210 | NV over 36.8% | open 1.5 | move 0
@@ -259,7 +259,7 @@ Jonah Coleman Rush Attempts 17.5 | O +102 / U -136 | NV over 46.2% | open 17.5 |
 Jonah Coleman Rushing Yards 67.5 | O -114 / U -114 | NV over 50.0% | open 69.5 | move -2 (last 09:37 AM)
 Kenyon Sadiq Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 18.5 | move 0
 Kenyon Sadiq Receptions 2.5 | O +144 / U -194 | NV over 38.3% | open 2.5 | move 0
-Mason Taylor Receiving Yards 17.5 | O -114 / U -116 | NV over 49.8% | open 17.5 | move 0
+Mason Taylor Receiving Yards 17.5 | O -124 / U -106 | NV over 51.8% | open 17.5 | move 0
 Mason Taylor Receptions 2.5 | O +125 / U -167 | NV over 41.5% | open 2.5 | move 0
 Omar Cooper Jr. Receiving Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move +1 (last 09:37 AM)
 Omar Cooper Jr. Receptions 2.5 | O -133 / U +101 | NV over 53.4% | open 2.5 | move 0
@@ -518,7 +518,7 @@ Germie Bernard Receptions 2.5 | O +104 / U -138 | NV over 45.8% | open 2.5 | mov
 Jaylen Warren Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Jaylen Warren Receptions 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
 Jaylen Warren Rush Attempts 15.5 | O -108 / U -122 | NV over 48.6% | open 15.5 | move 0
-Jaylen Warren Rushing Yards 59.5 | O +106 / U -141 | NV over 45.3% | open 63.5 | move -4 (last 02:28 PM)
+Jaylen Warren Rushing Yards 56.5 | O -114 / U -116 | NV over 49.8% | open 63.5 | move -7 (last 02:44 PM)
 Mason Rudolph Pass Attempts 30.5 | O -125 / U -106 | NV over 51.9% | open 30.5 | move 0
 Mason Rudolph Pass Completions 17.5 | O -130 / U -102 | NV over 52.8% | open 17.5 | move 0
 Mason Rudolph Passing Yards 182.5 | O -114 / U -114 | NV over 50.0% | open 182.5 | move 0
