@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11T07:27:35+00:00",
- "updated_ct": "Fri Dec 11, 01:27 AM CT",
+ "updated_utc": "2026-12-11T07:35:37+00:00",
+ "updated_ct": "Fri Dec 11, 01:35 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
@@ -3482,58 +3482,64 @@
    "home": "Texas San Antonio",
    "start_ct": "Fri 12/11 11:00 AM",
    "live": false,
-   "home_spread": -1.5,
-   "away_spread": 1.5,
-   "away_spread_price": -106,
-   "home_spread_price": -110,
+   "home_spread": -1.0,
+   "away_spread": 1.0,
+   "away_spread_price": -107,
+   "home_spread_price": -111,
    "open_home_spread": -2.5,
    "open_away_spread_price": -106,
    "open_home_spread_price": -112,
-   "spread_move": 1.0,
-   "spread_changes": 10,
-   "spread_last_line_move_ct": "12:47 AM",
+   "spread_move": 1.5,
+   "spread_changes": 11,
+   "spread_last_line_move_ct": "01:35 AM",
    "alt_spreads": [
     {
      "home": -3.5,
      "away": 3.5,
-     "away_price": -155,
-     "home_price": 129
+     "away_price": -166,
+     "home_price": 137
     },
     {
      "home": -3.0,
      "away": 3.0,
-     "away_price": -143,
-     "home_price": 119
+     "away_price": -153,
+     "home_price": 127
     },
     {
      "home": -2.5,
      "away": 2.5,
-     "away_price": -131,
-     "home_price": 110
+     "away_price": -140,
+     "home_price": 117
     },
     {
      "home": -2.0,
      "away": 2.0,
-     "away_price": -119,
-     "home_price": -100
+     "away_price": -127,
+     "home_price": 107
     },
     {
-     "home": -1.0,
-     "away": 1.0,
-     "away_price": -100,
-     "home_price": -119
+     "home": -1.5,
+     "away": 1.5,
+     "away_price": -113,
+     "home_price": -103
     },
     {
      "home": 1.0,
      "away": -1.0,
-     "away_price": 113,
-     "home_price": -135
+     "away_price": 106,
+     "home_price": -126
     },
     {
      "home": 1.5,
      "away": -1.5,
-     "away_price": 119,
-     "home_price": -142
+     "away_price": 112,
+     "home_price": -133
+    },
+    {
+     "home": 2.0,
+     "away": -2.0,
+     "away_price": 121,
+     "home_price": -145
     }
    ],
    "total": 145.5,
@@ -3569,11 +3575,11 @@
     {
      "total": 146.0,
      "over_price": -107,
-     "under_price": -115
+     "under_price": -116
     },
     {
      "total": 146.5,
-     "over_price": -100,
+     "over_price": 100,
      "under_price": -123
     },
     {
@@ -3584,7 +3590,7 @@
     {
      "total": 147.5,
      "over_price": 111,
-     "under_price": -137
+     "under_price": -138
     }
    ]
   },
@@ -4124,62 +4130,62 @@
    "live": false,
    "home_spread": 2.0,
    "away_spread": -2.0,
-   "away_spread_price": -105,
-   "home_spread_price": -105,
+   "away_spread_price": -106,
+   "home_spread_price": -104,
    "open_home_spread": 2.0,
    "open_away_spread_price": -104,
    "open_home_spread_price": -106,
    "spread_move": 0.0,
-   "spread_changes": 6,
+   "spread_changes": 7,
    "spread_last_line_move_ct": "05:41 PM",
    "alt_spreads": [
     {
      "home": -1.0,
      "away": 1.0,
-     "away_price": -134,
-     "home_price": 119
+     "away_price": -136,
+     "home_price": 120
     },
     {
      "home": 1.0,
      "away": -1.0,
-     "away_price": -121,
-     "home_price": 108
+     "away_price": -123,
+     "home_price": 109
     },
     {
      "home": 1.5,
      "away": -1.5,
-     "away_price": -115,
-     "home_price": 102
+     "away_price": -116,
+     "home_price": 103
     },
     {
      "home": 2.5,
      "away": -2.5,
-     "away_price": 103,
-     "home_price": -116
+     "away_price": 102,
+     "home_price": -115
     },
     {
      "home": 3.0,
      "away": -3.0,
-     "away_price": 112,
-     "home_price": -126
+     "away_price": 110,
+     "home_price": -124
     },
     {
      "home": 3.5,
      "away": -3.5,
-     "away_price": 120,
-     "home_price": -135
+     "away_price": 119,
+     "home_price": -134
     },
     {
      "home": 4.0,
      "away": -4.0,
-     "away_price": 128,
-     "home_price": -145
+     "away_price": 127,
+     "home_price": -143
     },
     {
      "home": 4.5,
      "away": -4.5,
-     "away_price": 138,
-     "home_price": -156
+     "away_price": 136,
+     "home_price": -154
     }
    ],
    "total": 213.0,
@@ -4200,7 +4206,7 @@
     {
      "total": 211.0,
      "over_price": -128,
-     "under_price": 111
+     "under_price": 112
     },
     {
      "total": 211.5,
@@ -4230,7 +4236,7 @@
     {
      "total": 214.5,
      "over_price": 109,
-     "under_price": -125
+     "under_price": -124
     },
     {
      "total": 215.0,
