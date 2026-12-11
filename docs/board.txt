@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 09:05 AM CT
+PINNACLE BOARD - updated Fri Dec 11, 09:13 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -76,10 +76,10 @@ Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars
 
 == College Football (40 games) ==
 Fri 12/11 08:00 PM | Mercer @ Montana State
-  SPREAD: Mercer +17 (-113) / Montana State -17 (-111) | open Montana State -17 | move 0
-  ALT SPREADS (Montana State): -19.5 +113/-143, -19 +110/-139, -18.5 +107/-134, -18 +101/-127, -17.5 -103/-118, -16.5 -118/-106, -16 -122/-103, -15.5 -125/-100
-  TOTAL: 53.5 O -109 / U -111 | open 53.5 | move 0
-  ALT TOTALS (O/U): 51.5 -135/+107, 52 -127/+101, 52.5 -118/-106, 53 -115/-109, 54 -105/-119, 54.5 +100/-126, 55 +110/-139, 55.5 +118/-150
+  SPREAD: Mercer +17.5 (-110) / Montana State -17.5 (-110) | open Montana State -17 | move -0.5 | last line move 09:13 AM
+  ALT SPREADS (Montana State): -19.5 +106/-134, -19 +103/-130, -18.5 -100/-125, -18 -106/-119, -17 -119/-106, -16.5 -126/+100, -16 -130/+103, -15.5 -134/+106
+  TOTAL: 55 O -110 / U -110 | open 53.5 | move +1.5 | last line move 09:13 AM
+  ALT TOTALS (O/U): 53 -143/+113, 53.5 -139/+110, 54 -132/+105, 54.5 -124/-102, 55.5 -102/-123, 56 +103/-129, 56.5 +107/-135, 57 +113/-143
 Sat 12/12 02:00 PM | Navy @ Army
   SPREAD: Navy -3 (-102) / Army +3 (-113) | open Army +3 | move 0
   ALT SPREADS (Army): +1 +119/-142, +1.5 +113/-134, +2 +108/-129, +2.5 +103/-122, +3.5 -135/+113, +4 -147/+123, +4.5 -157/+130, +5 -165/+137
@@ -251,10 +251,10 @@ Thu 12/31 02:45 PM | USC @ Mississippi
   TOTAL: 58.5 O -107 / U -109 | open 58.5 | move 0
   ALT TOTALS (O/U): 56.5 -138/+113, 57 -131/+108, 57.5 -124/+103, 58 -117/-104, 59 -103/-118, 59.5 +103/-125, 60 +107/-130, 60.5 +111/-134
 Thu 12/31 06:30 PM | Baylor @ Missouri
-  SPREAD: Baylor +3.5 (-112) / Missouri -3.5 (-104) | open Missouri -3.5 | move 0
-  ALT SPREADS (Missouri): -5.5 +118/-144, -5 +113/-138, -4.5 +108/-131, -4 +101/-123, -3 -124/+102, -2.5 -142/+117, -2 -149/+122, -1.5 -155/+126
-  TOTAL: 42 O -107 / U -109 | open 42 | move 0
-  ALT TOTALS (O/U): 40 -150/+122, 40.5 -139/+114, 41 -127/+104, 41.5 -114/-106, 42.5 -105/-115, 43 +101/-122, 43.5 +106/-129, 44 +115/-140
+  SPREAD: Baylor +3 (-106) / Missouri -3 (-110) | open Missouri -3.5 | move +0.5 | last line move 09:13 AM
+  ALT SPREADS (Missouri): -5 +124/-152, -4.5 +118/-144, -4 +112/-136, -3.5 +104/-126, -2.5 -130/+107, -2 -137/+112, -1.5 -142/+117, -1 -151/+123
+  TOTAL: 42 O -108 / U -108 | open 42 | move 0
+  ALT TOTALS (O/U): 40 -150/+123, 40.5 -139/+114, 41 -127/+105, 41.5 -114/-106, 42.5 -105/-115, 43 +101/-122, 43.5 +106/-128, 44 +115/-139
 Sat 01/02 11:00 AM | Oklahoma @ Wisconsin
   SPREAD: Oklahoma -3.5 (-114) / Wisconsin +3.5 (-106) | open Wisconsin +3.5 | move 0
   ALT SPREADS (Wisconsin): +2 +135/-166, +2.5 +127/-156, +3 +111/-135, +4 -112/-104, +4.5 -122/+101, +5 -128/+105, +5.5 -132/+109, +6 -141/+116
@@ -276,22 +276,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52 O -107 / U -109 | open 52 | move 0
   ALT TOTALS (O/U): 50 -143/+117, 50.5 -136/+112, 51 -126/+104, 51.5 -116/-105, 52.5 -102/-119, 53 +102/-123, 53.5 +105/-127, 54 +111/-135
 
-== NBA (5 games) ==
-Thu 12/10 09:10 PM | Denver Nuggets @ Golden State Warriors
-  SPREAD: Denver Nuggets -2 (-103) / Golden State Warriors +2 (-109) | open Golden State Warriors +2 | move 0
-  ALT SPREADS (Golden State Warriors): -1 +118/-133, +1 +106/-119, +1.5 +101/-112, +2.5 -118/+105, +3 -127/+113, +3.5 -136/+120, +4 -146/+129
-  TOTAL: 234.5 O -109 / U -105 | open 233 | move +1.5 | last line move 08:46 PM
-  ALT TOTALS (O/U): 231.5 -144/+125, 232 -138/+120, 232.5 -131/+114, 233 -126/+110, 233.5 -120/+105, 234 -113/+101, 235 -104/-110, 235.5 +101/-116, 236 +106/-122, 236.5 +111/-127
-Thu 12/10 09:10 PM | Utah Jazz @ Los Angeles Lakers
-  SPREAD: Utah Jazz +6 (-104) / Los Angeles Lakers -6 (-106) | open Los Angeles Lakers -6.5 | move +0.5 | last line move 08:05 PM
-  ALT SPREADS (Los Angeles Lakers): -8.5 +136/-154, -8 +127/-143, -7.5 +118/-133, -7 +110/-124, -6.5 +102/-114, -5.5 -117/+104, -5 -127/+112, -4.5 -136/+121, -4 -146/+129, -3.5 -157/+138
-  TOTAL: 225 O -108 / U -104 | open 223 | move +2 | last line move 09:02 PM
-  ALT TOTALS (O/U): 222.5 -139/+120, 223 -133/+115, 223.5 -126/+110, 224 -120/+105, 224.5 -115/-100, 225.5 -104/-110, 226 +100/-115, 226.5 +105/-120, 227 +110/-127, 227.5 +115/-132
-Thu 12/10 09:10 PM | Minnesota Timberwolves @ Sacramento Kings
-  SPREAD: Minnesota Timberwolves -10.5 (-101) / Sacramento Kings +10.5 (-110) | open Sacramento Kings +10.5 | move 0
-  ALT SPREADS (Sacramento Kings): +8 +131/-149, +8.5 +123/-138, +9 +115/-129, +9.5 +107/-120, +10 -101/-111, +11 -121/+107, +11.5 -131/+116, +12 -141/+125, +12.5 -151/+133, +13 -162/+143
-  TOTAL: 217 O -107 / U -105 | open 217 | move 0 | last line move 04:56 PM
-  ALT TOTALS (O/U): 214.5 -139/+121, 215 -133/+115, 215.5 -126/+109, 216 -120/+104, 216.5 -113/-101, 217.5 -102/-112, 218 +103/-117, 218.5 +107/-123, 219 +112/-129, 219.5 +117/-134
+== NBA (2 games) ==
 Thu 12/10 09:40 PM | Houston Rockets @ Los Angeles Clippers
   SPREAD: Houston Rockets -9 (-109) / Los Angeles Clippers +9 (-101) | open Los Angeles Clippers +9 | move 0
   ALT SPREADS (Los Angeles Clippers): +6.5 +142/-162, +7 +133/-150, +7.5 +124/-140, +8 +116/-130, +8.5 +107/-120, +9.5 -111/-101, +10 -120/+107, +10.5 -130/+115, +11 -139/+123, +11.5 -149/+132
