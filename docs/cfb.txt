@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Fri Dec 11, 03:08 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 03:16 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == College Football (41 games) ==
 Fri 12/11 08:00 PM | Mercer @ Montana State
   SPREAD: Mercer +18 (-109) / Montana State -18 (-115) | open Montana State -17 | move -1 | last line move 02:28 PM
-  ALT SPREADS (Montana State): -19.5 -102/-123, -19 -105/-119, -18.5 -109/-115, -17.5 -120/-101, -17 -129/+103, -16.5 -136/+108, -16 -141/+112, -15.5 -145/+115
-  TOTAL: 56.5 O -111 / U -109 | open 53.5 | move +3 | last line move 11:14 AM
-  ALT TOTALS (O/U): 54.5 -152/+120, 55 -140/+111, 55.5 -126/+100, 56 -120/-105, 57 -107/-117, 57.5 -102/-123, 58 +108/-135, 58.5 +116/-147
+  ALT SPREADS (Montana State): -19.5 -102/-123, -19 -105/-119, -18.5 -109/-115, -17.5 -120/-101, -17 -130/+103, -16.5 -137/+108, -16 -141/+112, -15.5 -145/+115
+  TOTAL: 57 O -109 / U -115 | open 53.5 | move +3.5 | last line move 03:16 PM
+  ALT TOTALS (O/U): 54.5 -154/+121, 55 -142/+112, 55.5 -128/+102, 56 -122/-103, 56.5 -113/-107, 57.5 -104/-121, 58 +106/-133, 58.5 +115/-145
 Sat 12/12 02:00 PM | Navy @ Army
   SPREAD: Navy -3 (-103) / Army +3 (-112) | open Army +3 | move 0
   ALT SPREADS (Army): +1 +120/-143, +1.5 +114/-136, +2 +109/-130, +2.5 +104/-124, +3.5 -134/+112, +4 -146/+122, +4.5 -155/+129, +5 -164/+136
@@ -208,5 +208,3 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   ALT SPREADS (LSU): -8.5 +128/-157, -8 +122/-149, -7.5 +115/-140, -7 +103/-125, -6 -117/-103, -5.5 -124/+103, -5 -130/+107, -4.5 -135/+111
   TOTAL: 52 O -107 / U -109 | open 52 | move 0
   ALT TOTALS (O/U): 50 -143/+117, 50.5 -136/+112, 51 -126/+104, 51.5 -116/-105, 52.5 -102/-119, 53 +102/-123, 53.5 +105/-127, 54 +111/-135
-
-ERRORS: NFL: HTTP Error 403: Forbidden

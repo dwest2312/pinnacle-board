@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 03:08 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 03:16 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -21,8 +21,8 @@ Sun 12/13 12:00 PM | Kansas City Chiefs @ Cincinnati Bengals
 Sun 12/13 12:00 PM | Atlanta Falcons @ Cleveland Browns
   SPREAD: Atlanta Falcons +3 (-103) / Cleveland Browns -3 (-110) | open Cleveland Browns -3 | move 0
   ALT SPREADS (Cleveland Browns): -6 +150/-176, -5.5 +138/-161, -5 +134/-156, -4.5 +127/-147, -4 +119/-135, -3.5 +108/-122, -2.5 -131/+114, -2 -138/+119, -1.5 -145/+125, -1 -161/+138
-  TOTAL: 36 O -110 / U -108 | open 36 | move 0
-  ALT TOTALS (O/U): 34 -144/+121, 34.5 -135/+113, 35 -126/+106, 35.5 -118/-101, 36.5 -101/-116, 37 +106/-127, 37.5 +114/-136, 38 +122/-146, 38.5 +130/-157, 39 +139/-168
+  TOTAL: 36 O -108 / U -110 | open 36 | move 0
+  ALT TOTALS (O/U): 34 -142/+119, 34.5 -133/+111, 35 -124/+104, 35.5 -116/-103, 36.5 +101/-118, 37 +108/-129, 37.5 +116/-139, 38 +124/-148, 38.5 +133/-160, 39 +141/-171
 Sun 12/13 12:00 PM | Tennessee Titans @ Detroit Lions
   SPREAD: Tennessee Titans +10 (-109) / Detroit Lions -10 (-104) | open Detroit Lions -9.5 | move -0.5 | last line move 07:53 AM
   ALT SPREADS (Detroit Lions): -13 +137/-160, -12.5 +124/-144, -12 +119/-139, -11.5 +116/-133, -11 +109/-124, -10.5 +104/-117, -9.5 -117/+102, -9 -123/+107, -8.5 -128/+110, -8 -136/+117
@@ -73,5 +73,3 @@ Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars
   ALT SPREADS (Jacksonville Jaguars): -9 +131/-153, -8.5 +127/-148, -8 +120/-140, -7.5 +114/-131, -7 +102/-116, -6 -122/+107, -5.5 -133/+116, -5 -140/+121, -4.5 -148/+127, -4 -159/+136
   TOTAL: 38.5 O -106 / U -112 | open 38.5 | move 0
   ALT TOTALS (O/U): 35.5 -163/+136, 36 -153/+127, 36.5 -142/+119, 37 -133/+111, 37.5 -123/+104, 38 -113/-103, 39 +101/-121, 39.5 +108/-129, 40 +116/-138, 40.5 +124/-148
-
-ERRORS: NFL: HTTP Error 403: Forbidden
