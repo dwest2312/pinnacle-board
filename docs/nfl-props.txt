@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 02:52 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 03:00 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -44,7 +44,7 @@ Alvin Kamara Receiving Yards 5.5 | O -103 / U -129 | NV over 47.4% | open 5.5 | 
 Audric Estime Rushing Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 37.5 | move 0
 Bryce Young Pass Attempts 33.5 | O -115 / U -115 | NV over 50.0% | open 33.5 | move 0
 Bryce Young Pass Completions 21.5 | O -118 / U -112 | NV over 50.6% | open 21.5 | move 0
-Bryce Young Passing Yards 252.5 | O -114 / U -114 | NV over 50.0% | open 258.5 | move -6 (last 09:37 AM)
+Bryce Young Passing Yards 252.5 | O -116 / U -114 | NV over 50.2% | open 258.5 | move -6 (last 09:37 AM)
 Bryce Young Rushing Yards 1.5 | O -125 / U -106 | NV over 51.9% | open 1.5 | move 0
 Bryce Young Touchdown Passes 1.5 | O -154 / U +116 | NV over 56.7% | open 1.5 | move 0
 Chris Olave Receiving Yards 58.5 | O -114 / U -114 | NV over 50.0% | open 58.5 | move 0
@@ -70,7 +70,7 @@ Mitchell Evans Receiving Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 13.
 Mitchell Evans Receptions 1.5 | O -138 / U +104 | NV over 54.2% | open 1.5 | move 0
 Noah Fant Receiving Yards 11.5 | O -120 / U -108 | NV over 51.2% | open 11.5 | move 0
 Noah Fant Receptions 1.5 | O -108 / U -122 | NV over 48.6% | open 1.5 | move 0
-Spencer Rattler Pass Attempts 30.5 | O -118 / U -112 | NV over 50.6% | open 32.5 | move -2 (last 09:37 AM)
+Spencer Rattler Pass Attempts 30.5 | O -120 / U -110 | NV over 51.0% | open 32.5 | move -2 (last 09:37 AM)
 Spencer Rattler Pass Completions 18.5 | O -125 / U -106 | NV over 51.9% | open 18.5 | move 0
 Spencer Rattler Passing Yards 187.5 | O -114 / U -114 | NV over 50.0% | open 187.5 | move 0
 Spencer Rattler Rushing Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
@@ -197,7 +197,7 @@ Tony Pollard Receptions 3.5 | O +112 / U -148 | NV over 44.1% | open 3.5 | move 
 Tony Pollard Rush Attempts 17.5 | O -118 / U -112 | NV over 50.6% | open 17.5 | move 0
 Tony Pollard Rushing Yards 67.5 | O -114 / U -114 | NV over 50.0% | open 67.5 | move 0
 Xavier Restrepo Receiving Yards 35.5 | O -115 / U -115 | NV over 50.0% | open 34.5 | move +1 (last 02:44 PM)
-Xavier Restrepo Receptions 3.5 | O -169 / U +126 | NV over 58.7% | open 3.5 | move 0
+Xavier Restrepo Receptions 3.5 | O -163 / U +122 | NV over 57.9% | open 3.5 | move 0
 
 == Sun 12/13 12:00 PM | Chicago Bears @ Miami Dolphins ==
 Caleb Williams Pass Attempts 30.5 | O -102 / U -130 | NV over 47.2% | open 30.5 | move 0
@@ -325,7 +325,7 @@ Dyami Brown Receptions 1.5 | O +124 / U -166 | NV over 41.7% | open 1.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
 Jacory Croskey-Merritt Receptions 1.5 | O -107 / U -124 | NV over 48.3% | open 1.5 | move 0
 Jacory Croskey-Merritt Rush Attempts 14.5 | O -100 / U -132 | NV over 46.8% | open 14.5 | move 0
-Jacory Croskey-Merritt Rushing Yards 47.5 | O -114 / U -114 | NV over 50.0% | open 47.5 | move 0
+Jacory Croskey-Merritt Rushing Yards 47.5 | O -112 / U -118 | NV over 49.4% | open 47.5 | move 0
 Jayden Daniels Pass Attempts 32.5 | O -125 / U -106 | NV over 51.9% | open 33.5 | move -1 (last 09:37 AM)
 Jayden Daniels Pass Completions 20.5 | O -125 / U -106 | NV over 51.9% | open 20.5 | move 0
 Jayden Daniels Passing Yards 234.5 | O +101 / U -133 | NV over 46.6% | open 234.5 | move 0
@@ -503,13 +503,13 @@ Savion Williams Receiving Yards 13.5 | O -114 / U -116 | NV over 49.8% | open 12
 Savion Williams Receptions 1.5 | O -118 / U -112 | NV over 50.6% | open 1.5 | move 0
 Savion Williams Rushing Yards 4.5 | O -102 / U -128 | NV over 47.4% | open 4.5 | move 0
 Tucker Kraft Receiving Yards 32.5 | O -116 / U -114 | NV over 50.2% | open 34.5 | move -2 (last 09:37 AM)
-Tucker Kraft Receptions 3.5 | O -104 / U -128 | NV over 47.6% | open 3.5 | move 0
+Tucker Kraft Receptions 3.5 | O -102 / U -130 | NV over 47.2% | open 3.5 | move 0
 Ty Johnson Receiving Yards 15.5 | O -116 / U -114 | NV over 50.2% | open 15.5 | move 0
 Ty Johnson Receptions 2.5 | O +133 / U -178 | NV over 40.1% | open 2.5 | move 0
 Ty Johnson Rushing Yards 2.5 | O -102 / U -128 | NV over 47.4% | open 2.5 | move 0
 
 == Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars ==
-DK Metcalf Receiving Yards 39.5 | O -114 / U -114 | NV over 50.0% | open 39.5 | move 0
+DK Metcalf Receiving Yards 39.5 | O -137 / U +103 | NV over 54.0% | open 39.5 | move 0
 DK Metcalf Receptions 3.5 | O +112 / U -148 | NV over 44.1% | open 3.5 | move 0
 Darnell Washington Receiving Yards 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move 0
 Darnell Washington Receptions 1.5 | O +111 / U -148 | NV over 44.3% | open 1.5 | move 0
@@ -518,7 +518,7 @@ Germie Bernard Receptions 2.5 | O +104 / U -138 | NV over 45.8% | open 2.5 | mov
 Jaylen Warren Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Jaylen Warren Receptions 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
 Jaylen Warren Rush Attempts 15.5 | O -108 / U -122 | NV over 48.6% | open 15.5 | move 0
-Jaylen Warren Rushing Yards 56.5 | O -114 / U -116 | NV over 49.8% | open 63.5 | move -7 (last 02:44 PM)
+Jaylen Warren Rushing Yards 55.5 | O -114 / U -116 | NV over 49.8% | open 63.5 | move -8 (last 03:00 PM)
 Mason Rudolph Pass Attempts 30.5 | O -125 / U -106 | NV over 51.9% | open 30.5 | move 0
 Mason Rudolph Pass Completions 17.5 | O -130 / U -102 | NV over 52.8% | open 17.5 | move 0
 Mason Rudolph Passing Yards 182.5 | O -114 / U -114 | NV over 50.0% | open 182.5 | move 0
