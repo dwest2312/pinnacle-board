@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 01:07 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 01:15 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -15,9 +15,9 @@ Sun 12/13 12:00 PM | New Orleans Saints @ Carolina Panthers
   ALT TOTALS (O/U): 43 -153/+128, 43.5 -143/+120, 44 -133/+112, 44.5 -125/+105, 45 -116/-102, 46 +100/-119, 46.5 +108/-128, 47 +115/-137, 47.5 +123/-148, 48 +131/-158
 Sun 12/13 12:00 PM | Kansas City Chiefs @ Cincinnati Bengals
   SPREAD: Kansas City Chiefs -2.5 (-115) / Cincinnati Bengals +2.5 (+102) | open Cincinnati Bengals +2.5 | move 0
-  ALT SPREADS (Cincinnati Bengals): +1 +118/-137, +1.5 +112/-128, +2 +108/-123, +3 -118/+104, +3.5 -144/+125, +4 -160/+137, +4.5 -168/+144, +5 -179/+152
-  TOTAL: 48 O -108 / U -110 | open 48 | move 0
-  ALT TOTALS (O/U): 46 -142/+119, 46.5 -133/+112, 47 -124/+104, 47.5 -116/-103, 48.5 +101/-118, 49 +108/-129, 49.5 +116/-138, 50 +124/-148, 50.5 +132/-159, 51 +141/-171
+  ALT SPREADS (Cincinnati Bengals): +1 +118/-138, +1.5 +112/-129, +2 +108/-123, +3 -118/+104, +3.5 -145/+126, +4 -160/+137, +4.5 -169/+144, +5 -179/+152
+  TOTAL: 48 O -112 / U -106 | open 48 | move 0
+  ALT TOTALS (O/U): 46 -148/+123, 46.5 -138/+116, 47 -129/+108, 47.5 -121/+101, 48.5 -103/-113, 49 +104/-123, 49.5 +111/-133, 50 +119/-142, 50.5 +127/-153, 51 +136/-163
 Sun 12/13 12:00 PM | Atlanta Falcons @ Cleveland Browns
   SPREAD: Atlanta Falcons +3 (-103) / Cleveland Browns -3 (-110) | open Cleveland Browns -3 | move 0
   ALT SPREADS (Cleveland Browns): -6 +150/-176, -5.5 +138/-161, -5 +134/-156, -4.5 +127/-147, -4 +119/-135, -3.5 +108/-122, -2.5 -131/+114, -2 -138/+119, -1.5 -145/+125, -1 -161/+138
@@ -247,9 +247,9 @@ Thu 12/31 01:00 PM | SMU @ UCLA
   ALT TOTALS (O/U): 47 -143/+117, 47.5 -133/+109, 48 -124/+103, 48.5 -116/-105, 49.5 -105/-115, 50 -101/-120, 50.5 +103/-125, 51 +113/-137
 Thu 12/31 02:45 PM | USC @ Mississippi
   SPREAD: USC +1 (-116) / Mississippi -1 (-104) | open Mississippi -1 | move 0
-  ALT SPREADS (Mississippi): -2.5 +112/-136, -2 +107/-130, -1.5 +101/-123, +1 -115/-101, +1.5 -124/+102, +2 -131/+108
-  TOTAL: 61 O -110 / U -106 | open 58.5 | move +2.5 | last line move 12:11 PM
-  ALT TOTALS (O/U): 59 -140/+115, 59.5 -129/+106, 60 -124/+103, 60.5 -119/-101, 61.5 -105/-116, 62 +102/-123, 62.5 +108/-131, 63 +115/-139
+  ALT SPREADS (Mississippi): -2.5 +111/-135, -2 +107/-129, -1.5 +101/-123, +1 -115/-101, +1.5 -124/+102, +2 -131/+108
+  TOTAL: 59.5 O -108 / U -108 | open 58.5 | move +1 | last line move 01:15 PM
+  ALT TOTALS (O/U): 57.5 -144/+118, 58 -137/+112, 58.5 -128/+106, 59 -119/-102, 60 -106/-114, 60.5 -102/-118, 61 +104/-126, 61.5 +110/-134
 Thu 12/31 06:30 PM | Baylor @ Missouri
   SPREAD: Baylor +3 (-103) / Missouri -3 (-114) | open Missouri -3.5 | move +0.5 | last line move 09:13 AM
   ALT SPREADS (Missouri): -5 +120/-146, -4.5 +114/-139, -4 +108/-131, -3.5 +101/-122, -2.5 -134/+110, -2 -141/+116, -1.5 -146/+120, -1 -155/+127
