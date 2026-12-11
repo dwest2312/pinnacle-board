@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 05:09 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 05:17 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -281,12 +281,27 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52 O -107 / U -109 | open 52 | move 0
   ALT TOTALS (O/U): 50 -143/+117, 50.5 -136/+112, 51 -126/+104, 51.5 -116/-105, 52.5 -102/-119, 53 +102/-123, 53.5 +105/-127, 54 +111/-135
 
-== NBA (1 games) ==
+== NBA (4 games) ==
 Fri 12/11 07:10 PM | San Antonio Spurs @ Boston Celtics
   SPREAD: San Antonio Spurs -2 (-103) / Boston Celtics +2 (-107) | open Boston Celtics +2 | move 0 | last line move 02:11 PM
   ALT SPREADS (Boston Celtics): -1 +117/-132, +1 +106/-120, +1.5 +101/-113, +2.5 -118/+105, +3 -128/+113, +3.5 -138/+122, +4 -147/+130, +4.5 -159/+140
   TOTAL: 214 O -105 / U -109 | open 212 | move +2 | last line move 04:45 PM
   ALT TOTALS (O/U): 211 -140/+122, 211.5 -133/+116, 212 -128/+111, 212.5 -122/+106, 213 -116/+102, 213.5 -110/-102, 214.5 -101/-114, 215 +104/-120, 215.5 +109/-125, 216 +115/-132
+Sat 12/12 04:10 PM | Milwaukee Bucks @ Memphis Grizzlies
+  SPREAD: Milwaukee Bucks +8.5 (-103) / Memphis Grizzlies -8.5 (-109) | open Memphis Grizzlies -8.5 | move 0
+  ALT SPREADS (Memphis Grizzlies): -11 +132/-152, -10.5 +123/-141, -10 +115/-132, -9.5 +107/-123, -9 -101/-113, -8 -120/+105, -7.5 -130/+114, -7 -140/+122, -6.5 -151/+130, -6 -162/+140
+  TOTAL: 226 O -108 / U -108 | open 226 | move 0
+  ALT TOTALS (O/U): 223.5 -137/+115, 224 -132/+111, 224.5 -125/+105, 225 -120/+101, 225.5 -114/-104, 226.5 -104/-114, 227 +101/-120, 227.5 +105/-126, 228 +111/-132, 228.5 +115/-138
+Sat 12/12 06:10 PM | Charlotte Hornets @ Washington Wizards
+  SPREAD: Charlotte Hornets +1 (-109) / Washington Wizards -1 (-103) | open Washington Wizards -1 | move 0
+  ALT SPREADS (Washington Wizards): -3.5 +137/-159, -3 +128/-147, -2.5 +119/-137, -2 +111/-127, -1.5 +102/-117, +1 -116/+101, +1.5 -122/+107, +2 -132/+115
+  TOTAL: 217.5 O -108 / U -108 | open 217.5 | move 0
+  ALT TOTALS (O/U): 215 -138/+116, 215.5 -131/+110, 216 -126/+106, 216.5 -119/+100, 217 -114/-104, 218 -104/-114, 218.5 +101/-120, 219 +106/-126, 219.5 +110/-131, 220 +116/-139
+Sat 12/12 06:40 PM | Orlando Magic @ Philadelphia 76ers
+  SPREAD: Orlando Magic +3.5 (-106) / Philadelphia 76ers -3.5 (-106) | open Philadelphia 76ers -3.5 | move 0
+  ALT SPREADS (Philadelphia 76ers): -6 +136/-158, -5.5 +127/-147, -5 +119/-137, -4.5 +111/-127, -4 +102/-117, -3 -116/+101, -2.5 -126/+110, -2 -136/+118, -1.5 -145/+126, -1 -152/+131
+  TOTAL: 216 O -107 / U -112 | open 216 | move 0
+  ALT TOTALS (O/U): 214 -129/+108, 214.5 -122/+103, 215 -117/-102, 215.5 -112/-106, 216.5 -101/-116, 217 +103/-122, 217.5 +107/-128, 218 +113/-135, 218.5 +117/-140, 219 +124/-148
 
 == College Basketball (14 games) ==
 Fri 12/11 11:00 AM | Denver @ Texas San Antonio
