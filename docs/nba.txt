@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Fri Dec 11, 05:25 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 05:33 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (4 games) ==
+== NBA (6 games) ==
 Fri 12/11 07:10 PM | San Antonio Spurs @ Boston Celtics
   SPREAD: San Antonio Spurs -2 (-103) / Boston Celtics +2 (-107) | open Boston Celtics +2 | move 0 | last line move 02:11 PM
   ALT SPREADS (Boston Celtics): -1 +117/-132, +1 +106/-120, +1.5 +101/-113, +2.5 -118/+105, +3 -128/+113, +3.5 -137/+122, +4 -147/+130, +4.5 -158/+140
@@ -23,3 +23,13 @@ Sat 12/12 06:40 PM | Orlando Magic @ Philadelphia 76ers
   ALT SPREADS (Philadelphia 76ers): -6 +145/-169, -5.5 +136/-157, -5 +127/-146, -4.5 +118/-136, -4 +109/-125, -3.5 +101/-114, -2.5 -118/+103, -2 -127/+111, -1.5 -136/+118, -1 -142/+123
   TOTAL: 215 O -110 / U -106 | open 216 | move -1 | last line move 05:25 PM
   ALT TOTALS (O/U): 212.5 -141/+118, 213 -135/+113, 213.5 -128/+108, 214 -122/+103, 214.5 -116/-102, 215.5 -106/-112, 216 -101/-118, 216.5 +104/-123, 217 +109/-129, 217.5 +113/-135
+Sat 12/12 07:40 PM | New York Knicks @ Miami Heat
+  SPREAD: New York Knicks +2 (-105) / Miami Heat -2 (-109) | open Miami Heat -2 | move 0
+  ALT SPREADS (Miami Heat): -5 +145/-168, -4.5 +135/-156, -4 +126/-146, -3.5 +118/-135, -3 +109/-125, -2.5 +101/-113, -1.5 -118/+103, -1 -124/+108, +1 -136/+119
+  TOTAL: 225 O -107 / U -109 | open 225 | move 0
+  ALT TOTALS (O/U): 222.5 -136/+114, 223 -130/+109, 223.5 -124/+104, 224 -118/-101, 224.5 -113/-105, 225.5 -103/-115, 226 +102/-121, 226.5 +106/-127, 227 +112/-133, 227.5 +116/-139
+Sat 12/12 08:00 PM | Minnesota Timberwolves @ Phoenix Suns
+  SPREAD: Minnesota Timberwolves -3 (-104) / Phoenix Suns +3 (-108) | open Phoenix Suns +3 | move 0
+  ALT SPREADS (Phoenix Suns): +1 +121/-140, +1.5 +116/-133, +2 +108/-124, +2.5 -100/-114, +3.5 -119/+104, +4 -129/+112, +4.5 -139/+121, +5 -149/+129, +5.5 -160/+138
+  TOTAL: 220.5 O -108 / U -108 | open 220.5 | move 0
+  ALT TOTALS (O/U): 218 -138/+116, 218.5 -131/+110, 219 -126/+105, 219.5 -119/+101, 220 -114/-104, 221 -104/-114, 221.5 +101/-120, 222 +106/-126, 222.5 +110/-131, 223 +116/-138
