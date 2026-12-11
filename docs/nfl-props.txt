@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 07:45 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 07:53 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -28,7 +28,7 @@ Ja'Kobi Lane Receptions 1.5 | O +106 / U -141 | NV over 45.3% | open 1.5 | move 
 Jacoby Brissett Pass Attempts 33.5 | O -121 / U -109 | NV over 51.2% | open 33.5 | move 0
 Jacoby Brissett Pass Completions 21.5 | O -130 / U -102 | NV over 52.8% | open 21.5 | move 0
 Jacoby Brissett Passing Yards 242.5 | O -114 / U -114 | NV over 50.0% | open 242.5 | move 0
-Jacoby Brissett Rushing Yards 3.5 | O -160 / U +120 | NV over 57.5% | open 3.5 | move 0
+Jacoby Brissett Rushing Yards 3.5 | O -154 / U +116 | NV over 56.7% | open 3.5 | move 0
 Jacoby Brissett Touchdown Passes 1.5 | O +128 / U -172 | NV over 41.0% | open 1.5 | move 0
 Justice Hill Receiving Yards 16.5 | O -114 / U -116 | NV over 49.8% | open 16.5 | move 0
 Justice Hill Rushing Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
@@ -218,7 +218,7 @@ Bo Nix Touchdown Passes 1.5 | O +120 / U -160 | NV over 42.5% | open 1.5 | move 
 Braelon Allen Rush Attempts 10.5 | O -130 / U -102 | NV over 52.8% | open 10.5 | move 0
 Braelon Allen Rushing Yards 41.5 | O -114 / U -114 | NV over 50.0% | open 41.5 | move 0
 Breece Hall Receiving Yards 17.5 | O +107 / U -141 | NV over 45.2% | open 17.5 | move 0
-Breece Hall Receptions 2.5 | O -109 / U -121 | NV over 48.8% | open 2.5 | move 0
+Breece Hall Receptions 2.5 | O -110 / U -120 | NV over 49.0% | open 2.5 | move 0
 Breece Hall Rush Attempts 11.5 | O -108 / U -122 | NV over 48.6% | open 11.5 | move 0
 Breece Hall Rushing Yards 48.5 | O -104 / U -127 | NV over 47.7% | open 48.5 | move 0
 Courtland Sutton Receiving Yards 22.5 | O +101 / U -133 | NV over 46.6% | open 22.5 | move 0
@@ -312,7 +312,7 @@ Stefon Diggs Receiving Yards 49.5 | O -114 / U -114 | NV over 50.0% | open 49.5 
 Stefon Diggs Receptions 4.5 | O -150 / U +113 | NV over 56.1% | open 4.5 | move 0
 Tank Dell Receiving Yards 33.5 | O -114 / U -114 | NV over 50.0% | open 33.5 | move 0
 Tank Dell Receptions 2.5 | O -160 / U +120 | NV over 57.5% | open 2.5 | move 0
-Treylon Burks Receiving Yards 32.5 | O -114 / U -114 | NV over 50.0% | open 32.5 | move 0
+Treylon Burks Receiving Yards 32.5 | O -115 / U -115 | NV over 50.0% | open 32.5 | move 0
 Treylon Burks Receptions 2.5 | O +124 / U -166 | NV over 41.7% | open 2.5 | move 0
 Woody Marks Receiving Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 15.5 | move 0
 Woody Marks Receptions 2.5 | O +106 / U -140 | NV over 45.4% | open 2.5 | move 0
@@ -448,7 +448,7 @@ Josh Allen Rushing Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | mo
 Josh Allen Touchdown Passes 1.5 | O +140 / U -188 | NV over 39.0% | open 1.5 | move 0
 Josh Jacobs Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Josh Jacobs Receptions 3.5 | O +135 / U -181 | NV over 39.8% | open 3.5 | move 0
-Josh Jacobs Rush Attempts 16.5 | O -105 / U -126 | NV over 47.9% | open 16.5 | move 0
+Josh Jacobs Rush Attempts 16.5 | O -104 / U -127 | NV over 47.7% | open 16.5 | move 0
 Josh Jacobs Rushing Yards 57.5 | O -106 / U -124 | NV over 48.2% | open 57.5 | move 0
 Kaleb Johnson Rushing Yards 6.5 | O -115 / U -115 | NV over 50.0% | open 6.5 | move 0
 Keon Coleman Receiving Yards 14.5 | O -114 / U -116 | NV over 49.8% | open 14.5 | move 0
