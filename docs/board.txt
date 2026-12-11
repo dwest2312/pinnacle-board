@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 11:46 AM CT
+PINNACLE BOARD - updated Fri Dec 11, 11:54 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -59,10 +59,10 @@ Sun 12/13 03:25 PM | Los Angeles Rams @ San Francisco 49ers
   TOTAL: 46.5 O -109 / U -107 | open 46.5 | move 0
   ALT TOTALS (O/U): 44 -157/+131, 44.5 -147/+123, 45 -137/+115, 45.5 -128/+108, 46 -119/+100, 47 -102/-116, 47.5 +105/-125, 48 +112/-134, 48.5 +120/-144, 49 +128/-154
 Sun 12/13 03:25 PM | New York Giants @ Seattle Seahawks
-  SPREAD: New York Giants +8.5 (-106) / Seattle Seahawks -8.5 (-107) | open Seattle Seahawks -7.5 | move -1 | last line move 07:49 PM
-  ALT SPREADS (Seattle Seahawks): -10.5 +122/-142, -10 +112/-129, -9.5 -100/-115, -9 -104/-111, -8 -114/+101, -7.5 -121/+107, -7 -140/+122, -6.5 -158/+135, -6 -170/+145, -5.5 -181/+154
-  TOTAL: 40 O -105 / U -113 | open 40.5 | move -0.5 | last line move 07:49 PM
-  ALT TOTALS (O/U): 37 -162/+135, 37.5 -151/+126, 38 -141/+118, 38.5 -132/+110, 39 -122/+103, 39.5 -112/-104, 40.5 +102/-122, 41 +109/-130, 41.5 +117/-140, 42 +124/-149
+  SPREAD: New York Giants +8 (-103) / Seattle Seahawks -8 (-109) | open Seattle Seahawks -7.5 | move -0.5 | last line move 11:54 AM
+  ALT SPREADS (Seattle Seahawks): -10.5 +127/-148, -10 +116/-135, -9.5 +104/-120, -9 +101/-116, -8.5 -103/-111, -7.5 -116/+102, -7 -134/+117, -6.5 -152/+130, -6 -163/+140, -5.5 -174/+148
+  TOTAL: 39.5 O -112 / U -104 | open 40.5 | move -1 | last line move 11:54 AM
+  ALT TOTALS (O/U): 37 -161/+134, 37.5 -151/+126, 38 -140/+117, 38.5 -131/+110, 39 -122/+102, 40 -104/-114, 40.5 +103/-122, 41 +110/-131, 41.5 +117/-140, 42 +125/-150
 Sun 12/13 07:20 PM | Buffalo Bills @ Green Bay Packers
   SPREAD: Buffalo Bills -2.5 (-111) / Green Bay Packers +2.5 (-101) | open Green Bay Packers +2.5 | move 0
   ALT SPREADS (Green Bay Packers): +1 +115/-133, +1.5 +110/-126, +2 +104/-118, +3 -124/+110, +3.5 -149/+129, +4 -160/+137, +4.5 -170/+145, +5 -179/+152
@@ -278,10 +278,10 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
 
 == NBA (1 games) ==
 Fri 12/11 07:10 PM | San Antonio Spurs @ Boston Celtics
-  SPREAD: San Antonio Spurs -2 (-107) / Boston Celtics +2 (-103) | open Boston Celtics +2 | move 0 | last line move 09:37 AM
-  ALT SPREADS (Boston Celtics): -1 +122/-138, +1 +111/-125, +1.5 +105/-118, +2.5 -113/+101, +3 -123/+109, +3.5 -132/+117, +4 -141/+125, +4.5 -152/+134
-  TOTAL: 214 O -106 / U -108 | open 212 | move +2 | last line move 10:42 AM
-  ALT TOTALS (O/U): 212 -128/+112, 212.5 -122/+107, 213 -117/+102, 213.5 -112/-103, 214.5 -101/-112, 215 +103/-118, 215.5 +108/-124, 216 +114/-131, 216.5 +119/-136, 217 +125/-144
+  SPREAD: San Antonio Spurs -2 (-108) / Boston Celtics +2 (-102) | open Boston Celtics +2 | move 0 | last line move 09:37 AM
+  ALT SPREADS (Boston Celtics): -1 +123/-138, +1 +111/-125, +1.5 +105/-119, +2.5 -113/+100, +3 -122/+108, +3.5 -131/+117, +4 -141/+125, +4.5 -151/+133
+  TOTAL: 214 O -105 / U -109 | open 212 | move +2 | last line move 10:42 AM
+  ALT TOTALS (O/U): 212 -127/+110, 212.5 -120/+105, 213 -115/+101, 213.5 -110/-104, 214.5 +101/-113, 215 +105/-120, 215.5 +109/-125, 216 +115/-132, 216.5 +120/-138, 217 +127/-146
 
 == College Basketball (14 games) ==
 Fri 12/11 11:00 AM | Denver @ Texas San Antonio
