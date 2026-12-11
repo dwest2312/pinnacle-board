@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 01:15 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 01:23 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -41,7 +41,7 @@ Rashod Bateman Receptions 1.5 | O -148 / U +112 | NV over 55.9% | open 1.5 | mov
 Ted Hurst Receiving Yards 27.5 | O -115 / U -115 | NV over 50.0% | open 27.5 | move 0
 Ted Hurst Receptions 1.5 | O -183 / U +136 | NV over 60.4% | open 1.5 | move 0
 Zay Flowers Receiving Yards 78.5 | O -114 / U -114 | NV over 50.0% | open 78.5 | move 0
-Zay Flowers Receptions 5.5 | O -130 / U -102 | NV over 52.8% | open 5.5 | move 0
+Zay Flowers Receptions 5.5 | O -147 / U +111 | NV over 55.7% | open 5.5 | move 0
 
 == Sun 12/13 12:00 PM | New Orleans Saints @ Carolina Panthers ==
 Alvin Kamara Receiving Yards 5.5 | O -103 / U -129 | NV over 47.4% | open 5.5 | move 0
@@ -122,7 +122,7 @@ Patrick Mahomes Pass Attempts 33.5 | O -120 / U -110 | NV over 51.0% | open 33.5
 Patrick Mahomes Pass Completions 22.5 | O -102 / U -130 | NV over 47.2% | open 22.5 | move 0
 Patrick Mahomes Passing Yards 263.5 | O -114 / U -114 | NV over 50.0% | open 260.5 | move +3 (last 09:37 AM)
 Patrick Mahomes Rush Attempts 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
-Patrick Mahomes Rushing Yards 11.5 | O -115 / U -115 | NV over 50.0% | open 11.5 | move 0
+Patrick Mahomes Rushing Yards 11.5 | O -116 / U -114 | NV over 50.2% | open 11.5 | move 0
 Patrick Mahomes Touchdown Passes 1.5 | O -118 / U -112 | NV over 50.6% | open 1.5 | move 0
 Rashee Rice Receiving Yards 42.5 | O -114 / U -117 | NV over 49.7% | open 42.5 | move 0
 Rashee Rice Receptions 3.5 | O -158 / U +118 | NV over 57.2% | open 3.5 | move 0
@@ -241,7 +241,7 @@ Bo Nix Touchdown Passes 1.5 | O +120 / U -160 | NV over 42.5% | open 1.5 | move 
 Braelon Allen Rush Attempts 10.5 | O -130 / U -102 | NV over 52.8% | open 10.5 | move 0
 Braelon Allen Rushing Yards 41.5 | O -114 / U -114 | NV over 50.0% | open 41.5 | move 0
 Breece Hall Receiving Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move -2 (last 09:37 AM)
-Breece Hall Receptions 2.5 | O +111 / U -148 | NV over 44.3% | open 2.5 | move 0
+Breece Hall Receptions 2.5 | O +107 / U -142 | NV over 45.2% | open 2.5 | move 0
 Breece Hall Rush Attempts 11.5 | O -108 / U -122 | NV over 48.6% | open 11.5 | move 0
 Breece Hall Rushing Yards 48.5 | O -100 / U -132 | NV over 46.8% | open 48.5 | move 0
 Courtland Sutton Receiving Yards 22.5 | O +101 / U -133 | NV over 46.6% | open 22.5 | move 0
@@ -434,7 +434,7 @@ Xavier Smith Receiving Yards 5.5 | O -115 / U -115 | NV over 50.0% | open 5.5 | 
 Xavier Smith Receptions 0.5 | O -171 / U +128 | NV over 59.0% | open 0.5 | move 0
 
 == Sun 12/13 03:25 PM | New York Giants @ Seattle Seahawks ==
-AJ Barner Receiving Yards 23.5 | O -114 / U -114 | NV over 50.0% | open 23.5 | move 0
+AJ Barner Receiving Yards 23.5 | O -116 / U -114 | NV over 50.2% | open 23.5 | move 0
 AJ Barner Receptions 2.5 | O -139 / U +105 | NV over 54.4% | open 2.5 | move 0
 Cam Skattebo Receiving Yards 9.5 | O -114 / U -114 | NV over 50.0% | open 9.5 | move 0
 Cam Skattebo Receptions 1.5 | O +107 / U -142 | NV over 45.2% | open 1.5 | move 0
@@ -444,17 +444,17 @@ Cooper Kupp Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 |
 Cooper Kupp Receptions 2.5 | O +151 / U -204 | NV over 37.3% | open 2.5 | move 0
 Isaiah Likely Receiving Yards 50.5 | O +103 / U -136 | NV over 46.1% | open 50.5 | move 0
 Isaiah Likely Receptions 4.5 | O -130 / U -102 | NV over 52.8% | open 4.5 | move 0
-J.J. McCarthy Pass Attempts 31.5 | O -104 / U -128 | NV over 47.6% | open 33.5 | move -2 (last 09:37 AM)
+J.J. McCarthy Pass Attempts 31.5 | O -104 / U -127 | NV over 47.7% | open 33.5 | move -2 (last 09:37 AM)
 J.J. McCarthy Pass Completions 17.5 | O -116 / U -114 | NV over 50.2% | open 17.5 | move 0
 J.J. McCarthy Passing Yards 195.5 | O -106 / U -125 | NV over 48.1% | open 211.5 | move -16 (last 11:54 AM)
 J.J. McCarthy Rushing Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 13.5 | move 0
 J.J. McCarthy Touchdown Passes 0.5 | O -163 / U +122 | NV over 57.9% | open 0.5 | move 0
-Jaxon Smith-Njigba Receiving Yards 99.5 | O -114 / U -114 | NV over 50.0% | open 99.5 | move 0
+Jaxon Smith-Njigba Receiving Yards 99.5 | O -114 / U -116 | NV over 49.8% | open 99.5 | move 0
 Jaxon Smith-Njigba Receptions 6.5 | O -136 / U +102 | NV over 53.8% | open 6.5 | move 0
 Malachi Fields Receiving Yards 33.5 | O +105 / U -139 | NV over 45.6% | open 33.5 | move 0
 Malachi Fields Receptions 2.5 | O -109 / U -122 | NV over 48.7% | open 2.5 | move 0
 Malik Nabers Receiving Yards 62.5 | O -114 / U -114 | NV over 50.0% | open 56.5 | move +6 (last 09:37 AM)
-Malik Nabers Receptions 5.5 | O -114 / U -116 | NV over 49.8% | open 5.5 | move 0
+Malik Nabers Receptions 5.5 | O -115 / U -115 | NV over 50.0% | open 5.5 | move 0
 Rashid Shaheed Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 18.5 | move 0
 Rashid Shaheed Receptions 1.5 | O -160 / U +120 | NV over 57.5% | open 1.5 | move 0
 Sam Darnold Pass Attempts 29.5 | O -120 / U -110 | NV over 51.0% | open 30.5 | move -1 (last 09:37 AM)
@@ -463,7 +463,7 @@ Sam Darnold Passing Yards 217.5 | O -114 / U -114 | NV over 50.0% | open 217.5 |
 Sam Darnold Rushing Yards 7.5 | O -114 / U -114 | NV over 50.0% | open 7.5 | move 0
 Sam Darnold Touchdown Passes 1.5 | O +118 / U -158 | NV over 42.8% | open 1.5 | move 0
 Zach Charbonnet Receiving Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
-Zach Charbonnet Receptions 2.5 | O +142 / U -191 | NV over 38.6% | open 2.5 | move 0
+Zach Charbonnet Receptions 2.5 | O +140 / U -189 | NV over 38.9% | open 2.5 | move 0
 Zach Charbonnet Rush Attempts 17.5 | O -108 / U -122 | NV over 48.6% | open 17.5 | move 0
 Zach Charbonnet Rushing Yards 72.5 | O -114 / U -114 | NV over 50.0% | open 72.5 | move 0
 
@@ -495,7 +495,7 @@ Josh Jacobs Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 17.5 |
 Josh Jacobs Receptions 3.5 | O +135 / U -181 | NV over 39.8% | open 3.5 | move 0
 Josh Jacobs Rush Attempts 15.5 | O -130 / U -102 | NV over 52.8% | open 16.5 | move -1 (last 09:37 AM)
 Josh Jacobs Rushing Yards 54.5 | O -114 / U -114 | NV over 50.0% | open 57.5 | move -3 (last 09:37 AM)
-Kaleb Johnson Rushing Yards 6.5 | O -115 / U -115 | NV over 50.0% | open 6.5 | move 0
+Kaleb Johnson Rushing Yards 6.5 | O -113 / U -117 | NV over 49.6% | open 6.5 | move 0
 Keon Coleman Receiving Yards 14.5 | O -114 / U -116 | NV over 49.8% | open 14.5 | move 0
 Keon Coleman Receptions 1.5 | O -106 / U -125 | NV over 48.1% | open 1.5 | move 0
 Khalil Shakir Receiving Yards 40.5 | O -114 / U -114 | NV over 50.0% | open 40.5 | move 0
@@ -503,10 +503,10 @@ Khalil Shakir Receptions 3.5 | O -130 / U -102 | NV over 52.8% | open 3.5 | move
 Matthew Golden Receiving Yards 70.5 | O -114 / U -114 | NV over 50.0% | open 70.5 | move 0
 Matthew Golden Receptions 5.5 | O +124 / U -166 | NV over 41.7% | open 5.5 | move 0
 Ray Davis Rushing Yards 4.5 | O -114 / U -114 | NV over 50.0% | open 4.5 | move 0
-Savion Williams Receiving Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move +1 (last 09:37 AM)
+Savion Williams Receiving Yards 13.5 | O -114 / U -116 | NV over 49.8% | open 12.5 | move +1 (last 09:37 AM)
 Savion Williams Receptions 1.5 | O -118 / U -112 | NV over 50.6% | open 1.5 | move 0
 Savion Williams Rushing Yards 4.5 | O -102 / U -128 | NV over 47.4% | open 4.5 | move 0
-Tucker Kraft Receiving Yards 32.5 | O -114 / U -114 | NV over 50.0% | open 34.5 | move -2 (last 09:37 AM)
+Tucker Kraft Receiving Yards 32.5 | O -116 / U -114 | NV over 50.2% | open 34.5 | move -2 (last 09:37 AM)
 Tucker Kraft Receptions 3.5 | O -104 / U -128 | NV over 47.6% | open 3.5 | move 0
 Ty Johnson Receiving Yards 15.5 | O -116 / U -114 | NV over 50.2% | open 15.5 | move 0
 Ty Johnson Receptions 2.5 | O +133 / U -178 | NV over 40.1% | open 2.5 | move 0
