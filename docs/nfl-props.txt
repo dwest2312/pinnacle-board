@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 12:31 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 12:39 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -271,7 +271,7 @@ Joe Milton III Rushing Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 
 Joe Milton III Touchdown Passes 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5 | move 0
 Jonathan Taylor Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Jonathan Taylor Receptions 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | move 0
-Jonathan Taylor Rush Attempts 18.5 | O -101 / U -131 | NV over 47.0% | open 18.5 | move 0
+Jonathan Taylor Rush Attempts 18.5 | O +101 / U -134 | NV over 46.5% | open 18.5 | move 0
 Jonathan Taylor Rushing Yards 72.5 | O -131 / U -101 | NV over 53.0% | open 72.5 | move 0
 Laquon Treadwell Receiving Yards 21.5 | O +105 / U -140 | NV over 45.5% | open 21.5 | move 0
 Laquon Treadwell Receptions 2.5 | O +159 / U -216 | NV over 36.1% | open 2.5 | move 0
@@ -401,7 +401,7 @@ Isaiah Likely Receiving Yards 50.5 | O -101 / U -131 | NV over 47.0% | open 50.5
 Isaiah Likely Receptions 4.5 | O -130 / U -102 | NV over 52.8% | open 4.5 | move 0
 J.J. McCarthy Pass Attempts 32.5 | O -110 / U -120 | NV over 49.0% | open 33.5 | move -1 (last 05:41 PM)
 J.J. McCarthy Pass Completions 17.5 | O -100 / U -132 | NV over 46.8% | open 17.5 | move 0
-J.J. McCarthy Passing Yards 200.5 | O -115 / U -115 | NV over 50.0% | open 211.5 | move -11 (last 05:41 PM)
+J.J. McCarthy Passing Yards 200.5 | O -114 / U -116 | NV over 49.8% | open 211.5 | move -11 (last 05:41 PM)
 J.J. McCarthy Rushing Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 13.5 | move 0
 J.J. McCarthy Touchdown Passes 0.5 | O -163 / U +122 | NV over 57.9% | open 0.5 | move 0
 Jaxon Smith-Njigba Receiving Yards 99.5 | O -114 / U -114 | NV over 50.0% | open 99.5 | move 0
@@ -461,7 +461,7 @@ Ray Davis Rushing Yards 4.5 | O -114 / U -114 | NV over 50.0% | open 4.5 | move 
 Savion Williams Receiving Yards 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move 0
 Savion Williams Receptions 1.5 | O -118 / U -112 | NV over 50.6% | open 1.5 | move 0
 Tucker Kraft Receiving Yards 34.5 | O +106 / U -140 | NV over 45.4% | open 34.5 | move 0
-Tucker Kraft Receptions 3.5 | O -108 / U -122 | NV over 48.6% | open 3.5 | move 0
+Tucker Kraft Receptions 3.5 | O -104 / U -128 | NV over 47.6% | open 3.5 | move 0
 Ty Johnson Receiving Yards 15.5 | O -116 / U -114 | NV over 50.2% | open 15.5 | move 0
 Ty Johnson Receptions 2.5 | O +133 / U -178 | NV over 40.1% | open 2.5 | move 0
 Ty Johnson Rushing Yards 2.5 | O -102 / U -128 | NV over 47.4% | open 2.5 | move 0
