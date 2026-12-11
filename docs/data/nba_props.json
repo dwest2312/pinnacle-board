@@ -1,5 +1,5 @@
 {
- "updated_ct": "Thu Dec 10, 07:49 PM CT",
+ "updated_ct": "Thu Dec 10, 07:57 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -6367,27 +6367,6 @@
    "max_risk": 500
   },
   {
-   "id": "1642026102",
-   "league": "NBA",
-   "player": "RJ Barrett",
-   "stat": "Assists",
-   "away": "Toronto Raptors",
-   "home": "Milwaukee Bucks",
-   "start": "2026-12-11T01:10:00Z",
-   "start_ct": "Thu 12/10 07:10 PM",
-   "line": 3.5,
-   "over_price": 132,
-   "under_price": -178,
-   "nv_over_pct": 40.2,
-   "open_line": 3.5,
-   "open_over_price": 132,
-   "open_under_price": -178,
-   "line_move": 0.0,
-   "changes": 0,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
    "id": "1642026105",
    "league": "NBA",
    "player": "RJ Barrett",
@@ -6407,27 +6386,6 @@
    "changes": 1,
    "last_line_move_ct": null,
    "max_risk": 500
-  },
-  {
-   "id": "1642026108",
-   "league": "NBA",
-   "player": "RJ Barrett",
-   "stat": "Pts & Rebs & Asts",
-   "away": "Toronto Raptors",
-   "home": "Milwaukee Bucks",
-   "start": "2026-12-11T01:10:00Z",
-   "start_ct": "Thu 12/10 07:10 PM",
-   "line": 24.5,
-   "over_price": -110,
-   "under_price": -120,
-   "nv_over_pct": 49.0,
-   "open_line": 24.5,
-   "open_over_price": -110,
-   "open_under_price": -120,
-   "line_move": 0.0,
-   "changes": 0,
-   "last_line_move_ct": null,
-   "max_risk": 250
   },
   {
    "id": "1642026111",
