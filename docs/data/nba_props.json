@@ -1,5 +1,5 @@
 {
- "updated_ct": "Thu Dec 10, 07:33 PM CT",
+ "updated_ct": "Thu Dec 10, 07:41 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -1513,27 +1513,6 @@
    "line_move": -2.0,
    "changes": 3,
    "last_line_move_ct": "04:56 PM",
-   "max_risk": 500
-  },
-  {
-   "id": "1642000049",
-   "league": "NBA",
-   "player": "Norman Powell",
-   "stat": "Rebounds",
-   "away": "Chicago Bulls",
-   "home": "Orlando Magic",
-   "start": "2026-12-11T00:10:00Z",
-   "start_ct": "Thu 12/10 06:10 PM",
-   "line": 2.5,
-   "over_price": 120,
-   "under_price": -160,
-   "nv_over_pct": 42.5,
-   "open_line": 2.5,
-   "open_over_price": 120,
-   "open_under_price": -160,
-   "line_move": 0.0,
-   "changes": 0,
-   "last_line_move_ct": null,
    "max_risk": 500
   },
   {
@@ -4620,27 +4599,6 @@
    "open_under_price": -104,
    "line_move": 0.0,
    "changes": 3,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642025931",
-   "league": "NBA",
-   "player": "Evan Mobley",
-   "stat": "Pts & Rebs & Asts",
-   "away": "Cleveland Cavaliers",
-   "home": "Miami Heat",
-   "start": "2026-12-11T00:40:00Z",
-   "start_ct": "Thu 12/10 06:40 PM",
-   "line": 22.5,
-   "over_price": -118,
-   "under_price": -112,
-   "nv_over_pct": 50.6,
-   "open_line": 22.5,
-   "open_over_price": -118,
-   "open_under_price": -112,
-   "line_move": 0.0,
-   "changes": 0,
    "last_line_move_ct": null,
    "max_risk": 250
   },
