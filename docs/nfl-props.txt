@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 08:33 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 08:41 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -103,7 +103,7 @@ Joe Burrow Touchdown Passes 1.5 | O -146 / U +110 | NV over 55.5% | open 1.5 | m
 Josh Downs Receiving Yards 48.5 | O -114 / U -114 | NV over 50.0% | open 48.5 | move 0
 Josh Downs Receptions 4.5 | O +130 / U -174 | NV over 40.6% | open 4.5 | move 0
 Kenneth Walker III Receiving Yards 18.5 | O +106 / U -140 | NV over 45.4% | open 18.5 | move 0
-Kenneth Walker III Receptions 2.5 | O -121 / U -109 | NV over 51.2% | open 2.5 | move 0
+Kenneth Walker III Receptions 2.5 | O -116 / U -114 | NV over 50.2% | open 2.5 | move 0
 Kenneth Walker III Rush Attempts 19.5 | O -108 / U -123 | NV over 48.5% | open 19.5 | move 0
 Kenneth Walker III Rushing Yards 83.5 | O -104 / U -128 | NV over 47.6% | open 83.5 | move 0
 Mike Gesicki Receiving Yards 20.5 | O -113 / U -117 | NV over 49.6% | open 20.5 | move 0
@@ -191,7 +191,7 @@ Caleb Williams Touchdown Passes 1.5 | O -143 / U +108 | NV over 55.0% | open 1.5
 D'Andre Swift Receiving Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 13.5 | move 0
 D'Andre Swift Receptions 2.5 | O +116 / U -154 | NV over 43.3% | open 2.5 | move 0
 D'Andre Swift Rush Attempts 13.5 | O -128 / U -104 | NV over 52.4% | open 13.5 | move 0
-D'Andre Swift Rushing Yards 56.5 | O -114 / U -114 | NV over 50.0% | open 56.5 | move 0
+D'Andre Swift Rushing Yards 56.5 | O -111 / U -119 | NV over 49.2% | open 56.5 | move 0
 Kalif Raymond Receiving Yards 21.5 | O +105 / U -139 | NV over 45.6% | open 21.5 | move 0
 Kalif Raymond Receptions 2.5 | O +120 / U -160 | NV over 42.5% | open 2.5 | move 0
 Kyle Monangai Rush Attempts 11.5 | O -102 / U -130 | NV over 47.2% | open 11.5 | move 0
@@ -220,7 +220,7 @@ Braelon Allen Rushing Yards 41.5 | O -114 / U -114 | NV over 50.0% | open 41.5 |
 Breece Hall Receiving Yards 17.5 | O +107 / U -141 | NV over 45.2% | open 17.5 | move 0
 Breece Hall Receptions 2.5 | O -110 / U -120 | NV over 49.0% | open 2.5 | move 0
 Breece Hall Rush Attempts 11.5 | O -108 / U -122 | NV over 48.6% | open 11.5 | move 0
-Breece Hall Rushing Yards 48.5 | O -104 / U -127 | NV over 47.7% | open 48.5 | move 0
+Breece Hall Rushing Yards 48.5 | O -100 / U -132 | NV over 46.8% | open 48.5 | move 0
 Courtland Sutton Receiving Yards 22.5 | O +101 / U -133 | NV over 46.6% | open 22.5 | move 0
 Courtland Sutton Receptions 2.5 | O +127 / U -170 | NV over 41.2% | open 2.5 | move 0
 Evan Engram Receiving Yards 19.5 | O -108 / U -122 | NV over 48.6% | open 19.5 | move 0
@@ -246,7 +246,7 @@ Omar Cooper Jr. Receiving Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30
 Omar Cooper Jr. Receptions 2.5 | O -133 / U +101 | NV over 53.4% | open 2.5 | move 0
 Pat Bryant Receiving Yards 33.5 | O -115 / U -115 | NV over 50.0% | open 33.5 | move 0
 Pat Bryant Receptions 2.5 | O -166 / U +124 | NV over 58.3% | open 2.5 | move 0
-RJ Harvey Receiving Yards 22.5 | O -132 / U -100 | NV over 53.2% | open 22.5 | move 0
+RJ Harvey Receiving Yards 22.5 | O -137 / U +103 | NV over 54.0% | open 22.5 | move 0
 RJ Harvey Receptions 3.5 | O +102 / U -135 | NV over 46.3% | open 3.5 | move 0
 RJ Harvey Rushing Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
 
@@ -412,7 +412,7 @@ Malik Nabers Receiving Yards 56.5 | O -164 / U +123 | NV over 58.1% | open 56.5 
 Malik Nabers Receptions 5.5 | O -114 / U -116 | NV over 49.8% | open 5.5 | move 0
 Rashid Shaheed Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 18.5 | move 0
 Rashid Shaheed Receptions 1.5 | O -160 / U +120 | NV over 57.5% | open 1.5 | move 0
-Sam Darnold Pass Attempts 30.5 | O -112 / U -118 | NV over 49.4% | open 30.5 | move 0
+Sam Darnold Pass Attempts 30.5 | O -106 / U -125 | NV over 48.1% | open 30.5 | move 0
 Sam Darnold Pass Completions 18.5 | O -112 / U -118 | NV over 49.4% | open 18.5 | move 0
 Sam Darnold Passing Yards 217.5 | O -114 / U -114 | NV over 50.0% | open 217.5 | move 0
 Sam Darnold Rushing Yards 7.5 | O -114 / U -114 | NV over 50.0% | open 7.5 | move 0
