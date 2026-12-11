@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 09:37 AM CT
+PINNACLE BOARD - updated Fri Dec 11, 09:46 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -156,10 +156,10 @@ Tue 12/22 07:30 PM | Arizona State @ Washington
   TOTAL: 50 O -108 / U -108 | open 50 | move 0
   ALT TOTALS (O/U): 48 -137/+113, 48.5 -127/+105, 49 -121/-100, 49.5 -115/-105, 50.5 -106/-114, 51 +103/-125, 51.5 +111/-135, 52 +119/-145
 Wed 12/23 01:00 PM | UL Lafayette @ Jacksonville State
-  SPREAD: UL Lafayette -2.5 (-112) / Jacksonville State +2.5 (-104) | open Jacksonville State -1 | move +3.5 | last line move 06:05 PM
-  ALT SPREADS (Jacksonville State): +1 +111/-135, +1.5 +105/-127, +2 -100/-121, +3 -125/+104, +3.5 -146/+120, +4 -158/+129, +4.5 -167/+136
-  TOTAL: 51 O -114 / U -106 | open 51.5 | move -0.5 | last line move 06:05 PM
-  ALT TOTALS (O/U): 49.5 -136/+112, 50 -131/+108, 50.5 -125/+103, 51.5 -102/-114, 52 +103/-124, 52.5 +109/-132, 53 +113/-137, 53.5 +116/-141
+  SPREAD: UL Lafayette -2.5 (-111) / Jacksonville State +2.5 (-105) | open Jacksonville State -1 | move +3.5 | last line move 06:05 PM
+  ALT SPREADS (Jacksonville State): +1 +110/-134, +1.5 +104/-126, +2 -101/-120, +3 -127/+104, +3.5 -147/+121, +4 -159/+130, +4.5 -168/+137
+  TOTAL: 51 O -112 / U -108 | open 51.5 | move -0.5 | last line move 06:05 PM
+  ALT TOTALS (O/U): 49.5 -134/+111, 50 -129/+106, 50.5 -123/+101, 51.5 -101/-116, 52 +104/-126, 52.5 +110/-133, 53 +114/-138, 53.5 +117/-142
 Wed 12/23 04:30 PM | UTSA @ Air Force
   SPREAD: UTSA +8 (-111) / Air Force -8 (-109) | open Air Force -8 | move 0
   ALT SPREADS (Air Force): -9.5 +102/-123, -9 -101/-120, -8.5 -103/-117, -7.5 -114/-102, -7 -132/+109, -6.5 -148/+121, -6 -158/+129, -5.5 -165/+134
@@ -226,10 +226,10 @@ Tue 12/29 08:00 PM | Houston @ Oregon
   TOTAL: 56 O -108 / U -112 | open 56 | move 0
   ALT TOTALS (O/U): 53.5 -145/+119, 54 -138/+114, 54.5 -130/+107, 55 -121/+100, 55.5 -110/-106, 56.5 -104/-116, 57 +101/-122, 57.5 +106/-128
 Wed 12/30 10:30 AM | Louisville @ Auburn
-  SPREAD: Louisville +7 (-104) / Auburn -7 (-112) | open Auburn -7 | move 0
-  ALT SPREADS (Auburn): -9 +114/-139, -8.5 +111/-135, -8 +105/-127, -7.5 -102/-119, -6.5 -129/+106, -6 -137/+113, -5.5 -144/+118, -5 -151/+123
+  SPREAD: Louisville +7 (-103) / Auburn -7 (-114) | open Auburn -7 | move 0
+  ALT SPREADS (Auburn): -9 +113/-138, -8.5 +110/-134, -8 +104/-126, -7.5 -103/-118, -6.5 -130/+107, -6 -138/+114, -5.5 -145/+119, -5 -152/+125
   TOTAL: 50 O -109 / U -107 | open 50 | move 0
-  ALT TOTALS (O/U): 48 -140/+115, 48.5 -129/+106, 49 -123/+101, 49.5 -116/-104, 50.5 -107/-113, 51 +102/-123, 51.5 +109/-133, 52 +117/-143
+  ALT TOTALS (O/U): 48 -140/+115, 48.5 -129/+106, 49 -122/+101, 49.5 -116/-104, 50.5 -107/-113, 51 +102/-123, 51.5 +109/-133, 52 +117/-143
 Wed 12/30 02:00 PM | Penn State @ Kentucky
   SPREAD: Penn State +3 (-113) / Kentucky -3 (-103) | open Kentucky -3 | move 0
   ALT SPREADS (Kentucky): -5 +128/-157, -4.5 +122/-150, -4 +117/-142, -3.5 +110/-134, -2.5 -122/+101, -2 -130/+107, -1.5 -136/+112, -1 -147/+120
@@ -276,12 +276,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52 O -107 / U -109 | open 52 | move 0
   ALT TOTALS (O/U): 50 -143/+117, 50.5 -136/+112, 51 -126/+104, 51.5 -116/-105, 52.5 -102/-119, 53 +102/-123, 53.5 +105/-127, 54 +111/-135
 
-== NBA (2 games) ==
-Thu 12/10 09:40 PM | Houston Rockets @ Los Angeles Clippers
-  SPREAD: Houston Rockets -9 (-109) / Los Angeles Clippers +9 (-101) | open Los Angeles Clippers +9 | move 0
-  ALT SPREADS (Los Angeles Clippers): +6.5 +142/-162, +7 +133/-150, +7.5 +124/-140, +8 +116/-130, +8.5 +107/-120, +9.5 -111/-101, +10 -120/+107, +10.5 -130/+115, +11 -139/+123, +11.5 -149/+132
-  TOTAL: 220.5 O -108 / U -106 | open 221 | move -0.5 | last line move 04:29 PM
-  ALT TOTALS (O/U): 218.5 -131/+114, 219 -125/+109, 219.5 -119/+104, 220 -114/-101, 221 -103/-109, 221.5 +101/-115, 222 +105/-121, 222.5 +110/-126, 223 +116/-133, 223.5 +120/-138
+== NBA (1 games) ==
 Fri 12/11 07:10 PM | San Antonio Spurs @ Boston Celtics
   SPREAD: San Antonio Spurs -2 (-107) / Boston Celtics +2 (-103) | open Boston Celtics +2 | move 0 | last line move 09:37 AM
   ALT SPREADS (Boston Celtics): -1 +122/-138, +1 +111/-124, +1.5 +105/-118, +2.5 -113/+101, +3 -123/+109, +3.5 -132/+117, +4 -142/+125, +4.5 -152/+134
