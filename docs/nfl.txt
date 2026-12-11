@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 03:00 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 03:08 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -73,3 +73,5 @@ Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars
   ALT SPREADS (Jacksonville Jaguars): -9 +131/-153, -8.5 +127/-148, -8 +120/-140, -7.5 +114/-131, -7 +102/-116, -6 -122/+107, -5.5 -133/+116, -5 -140/+121, -4.5 -148/+127, -4 -159/+136
   TOTAL: 38.5 O -106 / U -112 | open 38.5 | move 0
   ALT TOTALS (O/U): 35.5 -163/+136, 36 -153/+127, 36.5 -142/+119, 37 -133/+111, 37.5 -123/+104, 38 -113/-103, 39 +101/-121, 39.5 +108/-129, 40 +116/-138, 40.5 +124/-148
+
+ERRORS: NFL: HTTP Error 403: Forbidden
