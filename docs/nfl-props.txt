@@ -1,9 +1,9 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 10, 06:45 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 10, 06:53 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Thu 12/10 07:15 PM | Minnesota Vikings @ New England Patriots ==
-Aaron Jones Receiving Yards 11.5 | O +103 / U -124 | NV over 47.1% | open 11.5 | move 0
+Aaron Jones Receiving Yards 11.5 | O +103 / U -125 | NV over 47.0% | open 11.5 | move 0
 Aaron Jones Receptions 2.5 | O +163 / U -200 | NV over 36.3% | open 2.5 | move 0
 Aaron Jones Rush Attempts 9.5 | O +104 / U -126 | NV over 46.8% | open 9.5 | move 0
 Aaron Jones Rushing Yards 35.5 | O -110 / U -110 | NV over 50.0% | open 35.5 | move 0
@@ -13,12 +13,12 @@ Corey Kiner Rush Attempts 5.5 | O -120 / U -110 | NV over 51.0% | open 5.5 | mov
 Corey Kiner Rushing Yards 19.5 | O -106 / U -114 | NV over 49.1% | open 19.5 | move 0
 Corey Kiner Touchdowns 0.5 | O +761 / U -1578 | NV over 11.0% | open 0.5 | move 0
 DeMario Douglas Receiving Yards 24.5 | O -114 / U -106 | NV over 50.9% | open 24.5 | move 0
-DeMario Douglas Receptions 2.5 | O -131 / U +108 | NV over 54.1% | open 2.5 | move 0
+DeMario Douglas Receptions 2.5 | O -130 / U +107 | NV over 53.9% | open 2.5 | move 0
 DeMario Douglas Touchdowns 0.5 | O +586 / U -1021 | NV over 13.8% | open 0.5 | move 0
 Eli Raridon Receiving Yards 18.5 | O -111 / U -109 | NV over 50.2% | open 18.5 | move 0
 Eli Raridon Receptions 1.5 | O -151 / U +124 | NV over 57.4% | open 1.5 | move 0
 Eli Raridon Touchdowns 0.5 | O +486 / U -778 | NV over 16.1% | open 0.5 | move 0
-Hunter Henry Receiving Yards 20.5 | O -117 / U -103 | NV over 51.5% | open 20.5 | move 0
+Hunter Henry Receiving Yards 21.5 | O -114 / U -106 | NV over 50.9% | open 20.5 | move +1 (last 06:53 PM)
 Hunter Henry Receptions 2.5 | O -118 / U -102 | NV over 51.7% | open 2.5 | move 0
 Hunter Henry Touchdowns 0.5 | O +436 / U -620 | NV over 17.8% | open 0.5 | move 0
 Jordan Addison Receiving Yards 40.5 | O -106 / U -114 | NV over 49.1% | open 40.5 | move 0
@@ -39,12 +39,12 @@ Kirk Cousins Rushing Yards 0.5 | O -118 / U -103 | NV over 51.6% | open 0.5 | mo
 Kirk Cousins Touchdown Passes 1.5 | O +105 / U -127 | NV over 46.6% | open 1.5 | move 0
 Kirk Cousins Touchdowns 0.5 | O +1130 / U -3950 | NV over 7.7% | open 0.5 | move 0
 Mack Hollins Receiving Yards 29.5 | O -112 / U -108 | NV over 50.4% | open 29.5 | move 0
-Mack Hollins Receptions 2.5 | O -155 / U +128 | NV over 58.1% | open 2.5 | move 0
+Mack Hollins Receptions 2.5 | O -155 / U +127 | NV over 58.0% | open 2.5 | move 0
 Mack Hollins Touchdowns 0.5 | O +490 / U -785 | NV over 16.0% | open 0.5 | move 0
 Rhamondre Stevenson Receiving Yards 19.5 | O -100 / U -121 | NV over 47.7% | open 19.5 | move 0
 Rhamondre Stevenson Receptions 3.5 | O +139 / U -170 | NV over 39.9% | open 3.5 | move 0
-Rhamondre Stevenson Rush Attempts 14.5 | O -117 / U -104 | NV over 51.4% | open 14.5 | move 0
-Rhamondre Stevenson Rushing Yards 55.5 | O +107 / U -129 | NV over 46.2% | open 55.5 | move 0
+Rhamondre Stevenson Rush Attempts 14.5 | O -117 / U -103 | NV over 51.5% | open 14.5 | move 0
+Rhamondre Stevenson Rushing Yards 55.5 | O +102 / U -123 | NV over 47.3% | open 55.5 | move 0
 Rhamondre Stevenson Touchdowns 0.5 | O +108 / U -131 | NV over 45.9% | open 0.5 | move 0
 Romeo Doubs Receiving Yards 24.5 | O -109 / U -111 | NV over 49.8% | open 21.5 | move +3 (last 06:05 PM)
 Romeo Doubs Receptions 2.5 | O +138 / U -168 | NV over 40.1% | open 1.5 | move +1 (last 06:05 PM)
@@ -63,7 +63,7 @@ Tommy DeVito Rush Attempts 3.5 | O -121 / U -100 | NV over 52.3% | open 3.5 | mo
 Tommy DeVito Rushing Yards 15.5 | O -110 / U -110 | NV over 50.0% | open 15.5 | move 0
 Tommy DeVito Touchdown Passes 0.5 | O -215 / U +174 | NV over 65.2% | open 0.5 | move 0
 Tommy DeVito Touchdowns 0.5 | O +717 / U -1237 | NV over 11.7% | open 0.5 | move 0
-Will Reichard Field Goals 1.5 | O -142 / U +117 | NV over 56.0% | open 1.5 | move 0
+Will Reichard Field Goals 1.5 | O -143 / U +118 | NV over 56.2% | open 1.5 | move 0
 
 == Sun 12/13 12:00 PM | Tampa Bay Buccaneers @ Baltimore Ravens ==
 Baker Mayfield Pass Attempts 30.5 | O -106 / U -125 | NV over 48.1% | open 30.5 | move 0
@@ -333,7 +333,7 @@ Joe Milton III Rush Attempts 4.5 | O -122 / U -108 | NV over 51.4% | open 4.5 | 
 Joe Milton III Rushing Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
 Joe Milton III Touchdown Passes 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5 | move 0
 Jonathan Taylor Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
-Jonathan Taylor Receptions 2.5 | O -120 / U -110 | NV over 51.0% | open 2.5 | move 0
+Jonathan Taylor Receptions 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | move 0
 Jonathan Taylor Rush Attempts 18.5 | O -101 / U -131 | NV over 47.0% | open 18.5 | move 0
 Jonathan Taylor Rushing Yards 72.5 | O -128 / U -103 | NV over 52.5% | open 72.5 | move 0
 Laquon Treadwell Receiving Yards 21.5 | O +105 / U -140 | NV over 45.5% | open 21.5 | move 0
