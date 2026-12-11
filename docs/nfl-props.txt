@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 02:19 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 02:28 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -41,7 +41,7 @@ Rashod Bateman Receptions 1.5 | O -148 / U +112 | NV over 55.9% | open 1.5 | mov
 Ted Hurst Receiving Yards 27.5 | O -115 / U -115 | NV over 50.0% | open 27.5 | move 0
 Ted Hurst Receptions 1.5 | O -183 / U +136 | NV over 60.4% | open 1.5 | move 0
 Zay Flowers Receiving Yards 78.5 | O -114 / U -114 | NV over 50.0% | open 78.5 | move 0
-Zay Flowers Receptions 5.5 | O -147 / U +111 | NV over 55.7% | open 5.5 | move 0
+Zay Flowers Receptions 5.5 | O -164 / U +123 | NV over 58.1% | open 5.5 | move 0
 
 == Sun 12/13 12:00 PM | New Orleans Saints @ Carolina Panthers ==
 Alvin Kamara Receiving Yards 5.5 | O -103 / U -129 | NV over 47.4% | open 5.5 | move 0
@@ -173,7 +173,7 @@ Calvin Ridley Receiving Yards 16.5 | O -115 / U -115 | NV over 50.0% | open 16.5
 Calvin Ridley Receptions 1.5 | O +105 / U -140 | NV over 45.5% | open 1.5 | move 0
 Cam Ward Pass Attempts 36.5 | O -104 / U -128 | NV over 47.6% | open 36.5 | move 0
 Cam Ward Pass Completions 23.5 | O -115 / U -115 | NV over 50.0% | open 23.5 | move 0
-Cam Ward Passing Yards 236.5 | O -136 / U +103 | NV over 53.9% | open 236.5 | move 0
+Cam Ward Passing Yards 236.5 | O -143 / U +108 | NV over 55.0% | open 236.5 | move 0
 Cam Ward Rush Attempts 3.5 | O -155 / U +116 | NV over 56.8% | open 3.5 | move 0
 Cam Ward Rushing Yards 16.5 | O -128 / U -103 | NV over 52.5% | open 16.5 | move 0
 Cam Ward Touchdown Passes 1.5 | O -106 / U -125 | NV over 48.1% | open 1.5 | move 0
@@ -397,7 +397,7 @@ Blake Corum Receptions 2.5 | O -118 / U -112 | NV over 50.6% | open 2.5 | move 0
 Blake Corum Rush Attempts 17.5 | O -137 / U +103 | NV over 54.0% | open 17.5 | move 0
 Blake Corum Rushing Yards 76.5 | O -101 / U -131 | NV over 47.0% | open 76.5 | move 0
 Brock Purdy Pass Attempts 31.5 | O -122 / U -108 | NV over 51.4% | open 31.5 | move 0
-Brock Purdy Pass Completions 20.5 | O -106 / U -125 | NV over 48.1% | open 20.5 | move 0
+Brock Purdy Pass Completions 20.5 | O -130 / U -102 | NV over 52.8% | open 20.5 | move 0
 Brock Purdy Passing Yards 253.5 | O -114 / U -114 | NV over 50.0% | open 253.5 | move 0
 Brock Purdy Rush Attempts 3.5 | O -158 / U +118 | NV over 57.2% | open 3.5 | move 0
 Brock Purdy Rushing Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 15.5 | move 0
@@ -444,7 +444,7 @@ Cooper Kupp Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 |
 Cooper Kupp Receptions 2.5 | O +151 / U -204 | NV over 37.3% | open 2.5 | move 0
 Isaiah Likely Receiving Yards 50.5 | O +105 / U -139 | NV over 45.6% | open 50.5 | move 0
 Isaiah Likely Receptions 4.5 | O +103 / U -136 | NV over 46.1% | open 4.5 | move 0
-J.J. McCarthy Pass Attempts 31.5 | O -104 / U -127 | NV over 47.7% | open 33.5 | move -2 (last 09:37 AM)
+J.J. McCarthy Pass Attempts 31.5 | O -128 / U -104 | NV over 52.4% | open 33.5 | move -2 (last 09:37 AM)
 J.J. McCarthy Pass Completions 17.5 | O -116 / U -114 | NV over 50.2% | open 17.5 | move 0
 J.J. McCarthy Passing Yards 195.5 | O -106 / U -125 | NV over 48.1% | open 211.5 | move -16 (last 11:54 AM)
 J.J. McCarthy Rushing Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 13.5 | move 0
@@ -521,8 +521,8 @@ Germie Bernard Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 18.
 Germie Bernard Receptions 2.5 | O +104 / U -138 | NV over 45.8% | open 2.5 | move 0
 Jaylen Warren Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Jaylen Warren Receptions 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
-Jaylen Warren Rush Attempts 15.5 | O -132 / U +100 | NV over 53.2% | open 15.5 | move 0
-Jaylen Warren Rushing Yards 63.5 | O +113 / U -150 | NV over 43.9% | open 63.5 | move 0
+Jaylen Warren Rush Attempts 15.5 | O -108 / U -122 | NV over 48.6% | open 15.5 | move 0
+Jaylen Warren Rushing Yards 59.5 | O +106 / U -141 | NV over 45.3% | open 63.5 | move -4 (last 02:28 PM)
 Mason Rudolph Pass Attempts 30.5 | O -125 / U -106 | NV over 51.9% | open 30.5 | move 0
 Mason Rudolph Pass Completions 17.5 | O -130 / U -102 | NV over 52.8% | open 17.5 | move 0
 Mason Rudolph Passing Yards 182.5 | O -114 / U -114 | NV over 50.0% | open 182.5 | move 0
