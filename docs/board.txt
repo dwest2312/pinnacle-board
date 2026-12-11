@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 02:44 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 02:52 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -295,10 +295,10 @@ Fri 12/11 11:00 AM | Denver @ Texas San Antonio
   TOTAL: 145.5 O -115 / U -107 | open 146.5 | move -1 | last line move 10:18 AM
   ALT TOTALS (O/U): 144 -135/+109, 144.5 -128/+104, 145 -121/-102, 146 -106/-114, 146.5 -100/-123, 147 +106/-131, 147.5 +111/-137, 148 +117/-145
 Fri 12/11 06:00 PM | Army @ Columbia
-  SPREAD: Army +10.5 (-103) / Columbia -10.5 (-113) | open Columbia -10.5 | move 0 | last line move 12:35 PM
-  ALT SPREADS (Columbia): -11.5 +106/-127, -11 -103/-115, -10 -127/+107, -9.5 -140/+117
-  TOTAL: 138 O -110 / U -110 | open 138 | move 0 | last line move 11:38 AM
-  ALT TOTALS (O/U): 137 -125/+101, 137.5 -118/-105, 138.5 -105/-118, 139 +101/-124
+  SPREAD: Army +10.5 (-107) / Columbia -10.5 (-109) | open Columbia -10.5 | move 0 | last line move 12:35 PM
+  ALT SPREADS (Columbia): -11.5 +111/-132, -11 +101/-120, -10 -122/+103, -9.5 -134/+113
+  TOTAL: 138 O -109 / U -111 | open 138 | move 0 | last line move 11:38 AM
+  ALT TOTALS (O/U): 137 -124/+101, 137.5 -117/-105, 138.5 -104/-118, 139 +101/-125
 Fri 12/11 06:00 PM | NC Greensboro @ NC State
   SPREAD: NC Greensboro +23.5 (-105) / NC State -23.5 (-111) | open NC State -25 | move +1.5 | last line move 08:01 AM
   ALT SPREADS (NC State): -24.5 +107/-128, -24 -101/-117, -23 -123/+103, -22.5 -134/+112
@@ -311,9 +311,9 @@ Fri 12/11 06:00 PM | South Carolina State @ Northern Kentucky
   ALT TOTALS (O/U): 144.5 -123/-101, 145 -117/-106, 146 -105/-118, 146.5 +101/-124
 Fri 12/11 06:00 PM | Tennessee State @ Western Illinois
   SPREAD: Tennessee State -11 (-112) / Western Illinois +11 (-104) | open Western Illinois +12 | move -1 | last line move 11:06 AM
-  ALT SPREADS (Western Illinois): +9 +136/-164, +9.5 +126/-151, +10 +116/-138, +10.5 +105/-126, +11.5 -117/-102, +12 -128/+108, +12.5 -140/+117, +13 -152/+127
-  TOTAL: 146 O -111 / U -111 | open 144.5 | move +1.5 | last line move 08:33 AM
-  ALT TOTALS (O/U): 143.5 -144/+116, 144 -137/+111, 144.5 -129/+105, 145 -123/-100, 145.5 -115/-105, 146.5 -106/-117, 147 -100/-123, 147.5 +105/-129
+  ALT SPREADS (Western Illinois): +9 +136/-165, +9.5 +126/-152, +10 +116/-139, +10.5 +106/-126, +11.5 -116/-102, +12 -128/+107, +12.5 -139/+117, +13 -151/+126
+  TOTAL: 146 O -112 / U -110 | open 144.5 | move +1.5 | last line move 08:33 AM
+  ALT TOTALS (O/U): 143.5 -146/+117, 144 -139/+112, 144.5 -131/+106, 145 -125/+101, 145.5 -117/-104, 146.5 -107/-115, 147 -101/-122, 147.5 +103/-128
 Fri 12/11 06:30 PM | North Carolina Central @ Drake
   SPREAD: North Carolina Central +17.5 (-110) / Drake -17.5 (-108) | open Drake -17.5 | move 0 | last line move 01:07 PM
   ALT SPREADS (Drake): -18 +102/-121, -17 -119/+102, -16.5 -133/+112, -16 -147/+122
@@ -355,7 +355,7 @@ Fri 12/11 09:00 PM | Northern Iowa @ Cal Irvine
   TOTAL: 146.5 O -111 / U -111 | open 146 | move +0.5 | last line move 01:47 PM
   ALT TOTALS (O/U): 144 -146/+118, 144.5 -138/+112, 145 -132/+107, 145.5 -125/+101, 146 -117/-104, 147 -103/-119, 147.5 +103/-127, 148 +109/-135
 Fri 12/11 09:00 PM | Montana State @ San Diego State
-  SPREAD: Montana State +14 (-109) / San Diego State -14 (-107) | open San Diego State -14 | move 0 | last line move 01:39 PM
-  ALT SPREADS (San Diego State): -16 +133/-160, -15.5 +123/-147, -15 +113/-135, -14.5 +103/-123, -13.5 -119/+100, -13 -131/+110, -12.5 -143/+120, -12 -156/+129
-  TOTAL: 146 O -111 / U -109 | open 146 | move 0
-  ALT TOTALS (O/U): 144 -140/+113, 144.5 -133/+107, 145 -126/+102, 145.5 -119/-103, 146.5 -106/-116, 147 -100/-123, 147.5 +105/-130, 148 +111/-137
+  SPREAD: Montana State +13.5 (-107) / San Diego State -13.5 (-111) | open San Diego State -14 | move +0.5 | last line move 02:52 PM
+  ALT SPREADS (San Diego State): -16 +143/-173, -15.5 +132/-159, -15 +121/-145, -14.5 +111/-132, -14 +101/-118, -13 -122/+103, -12.5 -133/+112, -12 -144/+121
+  TOTAL: 146 O -110 / U -110 | open 146 | move 0
+  ALT TOTALS (O/U): 144 -139/+112, 144.5 -131/+106, 145 -125/+101, 145.5 -118/-104, 146.5 -105/-117, 147 +101/-124, 147.5 +106/-131, 148 +112/-138
