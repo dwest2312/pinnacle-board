@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Fri Dec 11, 05:33 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 05:41 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (6 games) ==
+== NBA (8 games) ==
 Fri 12/11 07:10 PM | San Antonio Spurs @ Boston Celtics
-  SPREAD: San Antonio Spurs -2 (-103) / Boston Celtics +2 (-107) | open Boston Celtics +2 | move 0 | last line move 02:11 PM
-  ALT SPREADS (Boston Celtics): -1 +117/-132, +1 +106/-120, +1.5 +101/-113, +2.5 -118/+105, +3 -128/+113, +3.5 -137/+122, +4 -147/+130, +4.5 -158/+140
-  TOTAL: 214 O -106 / U -108 | open 212 | move +2 | last line move 04:45 PM
-  ALT TOTALS (O/U): 211 -140/+122, 211.5 -133/+116, 212 -128/+112, 212.5 -122/+106, 213 -116/+102, 213.5 -110/-102, 214.5 -101/-114, 215 +104/-120, 215.5 +109/-125, 216 +115/-132
+  SPREAD: San Antonio Spurs -2 (-105) / Boston Celtics +2 (-105) | open Boston Celtics +2 | move 0 | last line move 02:11 PM
+  ALT SPREADS (Boston Celtics): -1 +120/-135, +1 +108/-122, +1.5 +103/-116, +2.5 -116/+103, +3 -125/+111, +3.5 -135/+120, +4 -144/+128, +4.5 -155/+137
+  TOTAL: 213.5 O -108 / U -104 | open 212 | move +1.5 | last line move 05:41 PM
+  ALT TOTALS (O/U): 211 -138/+120, 211.5 -132/+115, 212 -126/+110, 212.5 -120/+105, 213 -115/+100, 214 -104/-110, 214.5 +101/-116, 215 +106/-121, 215.5 +111/-127, 216 +117/-134
 Sat 12/12 04:10 PM | Milwaukee Bucks @ Memphis Grizzlies
   SPREAD: Milwaukee Bucks +8.5 (-103) / Memphis Grizzlies -8.5 (-109) | open Memphis Grizzlies -8.5 | move 0
   ALT SPREADS (Memphis Grizzlies): -11 +132/-152, -10.5 +123/-141, -10 +115/-132, -9.5 +107/-123, -9 -101/-113, -8 -120/+105, -7.5 -130/+114, -7 -140/+122, -6.5 -151/+130, -6 -162/+140
@@ -33,3 +33,13 @@ Sat 12/12 08:00 PM | Minnesota Timberwolves @ Phoenix Suns
   ALT SPREADS (Phoenix Suns): +1 +121/-140, +1.5 +116/-133, +2 +108/-124, +2.5 -100/-114, +3.5 -119/+104, +4 -129/+112, +4.5 -139/+121, +5 -149/+129, +5.5 -160/+138
   TOTAL: 220.5 O -108 / U -108 | open 220.5 | move 0
   ALT TOTALS (O/U): 218 -138/+116, 218.5 -131/+110, 219 -126/+105, 219.5 -119/+101, 220 -114/-104, 221 -104/-114, 221.5 +101/-120, 222 +106/-126, 222.5 +110/-131, 223 +116/-138
+Sat 12/12 08:30 PM | Denver Nuggets @ Utah Jazz
+  SPREAD: Denver Nuggets -6 (-102) / Utah Jazz +6 (-110) | open Utah Jazz +6 | move 0
+  ALT SPREADS (Utah Jazz): +3.5 +131/-151, +4 +122/-141, +4.5 +114/-131, +5 +107/-122, +5.5 -102/-113, +6.5 -121/+105, +7 -131/+114, +7.5 -141/+122, +8 -151/+131, +8.5 -163/+140
+  TOTAL: 232 O -108 / U -108 | open 232 | move 0
+  ALT TOTALS (O/U): 229.5 -137/+115, 230 -132/+110, 230.5 -125/+105, 231 -120/+101, 231.5 -114/-104, 232.5 -104/-114, 233 +101/-120, 233.5 +105/-125, 234 +110/-132, 234.5 +115/-137
+Sat 12/12 09:00 PM | Atlanta Hawks @ Portland Trail Blazers
+  SPREAD: Atlanta Hawks +2.5 (-108) / Portland Trail Blazers -2.5 (-104) | open Portland Trail Blazers -2.5 | move 0
+  ALT SPREADS (Portland Trail Blazers): -5 +138/-160, -4.5 +129/-149, -4 +121/-139, -3.5 +112/-129, -3 +104/-119, -2 -114/-100, -1.5 -124/+108, -1 -130/+113
+  TOTAL: 225.5 O -107 / U -111 | open 225.5 | move 0
+  ALT TOTALS (O/U): 223.5 -129/+108, 224 -123/+103, 224.5 -117/-102, 225 -112/-106, 226 -101/-116, 226.5 +103/-122, 227 +108/-128, 227.5 +112/-134, 228 +118/-141, 228.5 +123/-147
