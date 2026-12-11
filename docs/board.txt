@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 11, 04:36 PM CT
+PINNACLE BOARD - updated Fri Dec 11, 04:45 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -196,10 +196,10 @@ Sat 12/26 01:00 PM | James Madison @ Pittsburgh
   TOTAL: 51.5 O -108 / U -108 | open 51.5 | move 0
   ALT TOTALS (O/U): 49.5 -142/+116, 50 -136/+112, 50.5 -129/+106, 51 -119/-102, 52 -103/-118, 52.5 +103/-125, 53 +107/-129, 53.5 +110/-133
 Sat 12/26 02:30 PM | Illinois @ North Carolina
-  SPREAD: Illinois +6.5 (-109) / North Carolina -6.5 (-111) | open North Carolina -6.5 | move 0
-  ALT SPREADS (North Carolina): -8 +121/-148, -7.5 +113/-138, -7 +102/-123, -6 -116/-101, -5.5 -125/+103, -5 -131/+108, -4.5 -136/+112, -4 -145/+119
+  SPREAD: Illinois +6.5 (-102) / North Carolina -6.5 (-114) | open North Carolina -6.5 | move 0
+  ALT SPREADS (North Carolina): -8.5 +122/-149, -8 +116/-141, -7.5 +109/-132, -7 -103/-118, -6 -124/+102, -5.5 -131/+108, -5 -137/+113, -4.5 -142/+117
   TOTAL: 48 O -108 / U -108 | open 48 | move 0
-  ALT TOTALS (O/U): 46 -139/+115, 46.5 -135/+111, 47 -127/+105, 47.5 -118/-102, 48.5 -103/-118, 49 +102/-124, 49.5 +107/-130, 50 +112/-136
+  ALT TOTALS (O/U): 46 -139/+115, 46.5 -134/+111, 47 -127/+104, 47.5 -118/-102, 48.5 -103/-118, 49 +102/-124, 49.5 +107/-130, 50 +112/-136
 Sat 12/26 04:30 PM | Marshall @ Central Michigan
   SPREAD: Marshall -2 (-110) / Central Michigan +2 (-106) | open Central Michigan +2 | move 0
   ALT SPREADS (Central Michigan): -1 +114/-139, +1 +102/-124, +1.5 -103/-117, +2.5 -114/-106, +3 -133/+109, +3.5 -152/+124, +4 -163/+133
@@ -283,10 +283,10 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
 
 == NBA (1 games) ==
 Fri 12/11 07:10 PM | San Antonio Spurs @ Boston Celtics
-  SPREAD: San Antonio Spurs -2 (-104) / Boston Celtics +2 (-106) | open Boston Celtics +2 | move 0 | last line move 02:11 PM
-  ALT SPREADS (Boston Celtics): -1 +118/-133, +1 +107/-121, +1.5 +102/-114, +2.5 -117/+104, +3 -126/+112, +3.5 -136/+121, +4 -146/+129, +4.5 -157/+138
-  TOTAL: 213 O -108 / U -106 | open 212 | move +1 | last line move 03:24 PM
-  ALT TOTALS (O/U): 211 -130/+113, 211.5 -124/+108, 212 -118/+103, 212.5 -113/-101, 213.5 -102/-110, 214 +102/-117, 214.5 +107/-123, 215 +112/-129, 215.5 +117/-134, 216 +124/-142
+  SPREAD: San Antonio Spurs -2 (-107) / Boston Celtics +2 (-103) | open Boston Celtics +2 | move 0 | last line move 02:11 PM
+  ALT SPREADS (Boston Celtics): -1 +122/-137, +1 +110/-124, +1.5 +105/-118, +2.5 -114/+101, +3 -123/+109, +3.5 -132/+118, +4 -142/+126, +4.5 -153/+135
+  TOTAL: 214 O -105 / U -109 | open 212 | move +2 | last line move 04:45 PM
+  ALT TOTALS (O/U): 211 -139/+121, 211.5 -133/+115, 212 -127/+111, 212.5 -121/+105, 213 -116/+101, 213.5 -109/-103, 214.5 +100/-115, 215 +105/-120, 215.5 +110/-126, 216 +116/-133
 
 == College Basketball (14 games) ==
 Fri 12/11 11:00 AM | Denver @ Texas San Antonio

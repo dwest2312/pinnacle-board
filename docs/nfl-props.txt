@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 04:36 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 04:45 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -128,7 +128,7 @@ Samaje Perine Rush Attempts 9.5 | O -114 / U -116 | NV over 49.8% | open 9.5 | m
 Samaje Perine Rushing Yards 32.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move +1 (last 09:37 AM)
 Tee Higgins Receiving Yards 59.5 | O -114 / U -114 | NV over 50.0% | open 58.5 | move +1 (last 09:37 AM)
 Tee Higgins Receptions 4.5 | O +104 / U -138 | NV over 45.8% | open 4.5 | move 0
-Travis Kelce Receiving Yards 47.5 | O -114 / U -114 | NV over 50.0% | open 43.5 | move +4 (last 09:37 AM)
+Travis Kelce Receiving Yards 47.5 | O -115 / U -115 | NV over 50.0% | open 43.5 | move +4 (last 09:37 AM)
 Travis Kelce Receptions 3.5 | O -155 / U +117 | NV over 56.9% | open 3.5 | move 0
 Xavier Worthy Receiving Yards 20.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move +1 (last 09:37 AM)
 Xavier Worthy Receptions 1.5 | O -127 / U -104 | NV over 52.3% | open 1.5 | move 0
@@ -139,7 +139,7 @@ Andy Dalton Pass Completions 16.5 | O -102 / U -130 | NV over 47.2% | open 16.5 
 Andy Dalton Passing Yards 167.5 | O -114 / U -114 | NV over 50.0% | open 167.5 | move 0
 Andy Dalton Rushing Yards 0.5 | O -139 / U +105 | NV over 54.4% | open 0.5 | move 0
 Andy Dalton Touchdown Passes 0.5 | O -185 / U +138 | NV over 60.7% | open 0.5 | move 0
-Bijan Robinson Receiving Yards 25.5 | O -129 / U -103 | NV over 52.6% | open 25.5 | move 0
+Bijan Robinson Receiving Yards 25.5 | O -136 / U +103 | NV over 53.9% | open 25.5 | move 0
 Bijan Robinson Receptions 3.5 | O -130 / U -102 | NV over 52.8% | open 3.5 | move 0
 Bijan Robinson Rush Attempts 20.5 | O -122 / U -108 | NV over 51.4% | open 20.5 | move 0
 Bijan Robinson Rushing Yards 86.5 | O -123 / U -107 | NV over 51.6% | open 86.5 | move 0
@@ -230,7 +230,7 @@ Braelon Allen Rush Attempts 10.5 | O -130 / U -102 | NV over 52.8% | open 10.5 |
 Braelon Allen Rushing Yards 41.5 | O -114 / U -114 | NV over 50.0% | open 41.5 | move 0
 Breece Hall Receiving Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move -2 (last 09:37 AM)
 Breece Hall Receptions 2.5 | O +107 / U -142 | NV over 45.2% | open 2.5 | move 0
-Breece Hall Rush Attempts 11.5 | O -108 / U -122 | NV over 48.6% | open 11.5 | move 0
+Breece Hall Rush Attempts 11.5 | O -107 / U -123 | NV over 48.4% | open 11.5 | move 0
 Breece Hall Rushing Yards 48.5 | O -102 / U -130 | NV over 47.2% | open 48.5 | move 0
 Courtland Sutton Receiving Yards 22.5 | O +101 / U -133 | NV over 46.6% | open 22.5 | move 0
 Courtland Sutton Receptions 2.5 | O +126 / U -168 | NV over 41.4% | open 2.5 | move 0
@@ -382,9 +382,9 @@ Tre' Harris Receptions 2.5 | O -153 / U +115 | NV over 56.5% | open 2.5 | move 0
 == Sun 12/13 03:25 PM | Los Angeles Rams @ San Francisco 49ers ==
 Blake Corum Receiving Yards 15.5 | O -104 / U -128 | NV over 47.6% | open 15.5 | move 0
 Blake Corum Receptions 2.5 | O -118 / U -112 | NV over 50.6% | open 2.5 | move 0
-Blake Corum Rush Attempts 17.5 | O -137 / U +103 | NV over 54.0% | open 17.5 | move 0
+Blake Corum Rush Attempts 17.5 | O -136 / U +103 | NV over 53.9% | open 17.5 | move 0
 Blake Corum Rushing Yards 76.5 | O -101 / U -131 | NV over 47.0% | open 76.5 | move 0
-Brock Purdy Pass Attempts 31.5 | O -119 / U -111 | NV over 50.8% | open 31.5 | move 0
+Brock Purdy Pass Attempts 31.5 | O -111 / U -119 | NV over 49.2% | open 31.5 | move 0
 Brock Purdy Pass Completions 20.5 | O -130 / U -102 | NV over 52.8% | open 20.5 | move 0
 Brock Purdy Passing Yards 253.5 | O -114 / U -114 | NV over 50.0% | open 253.5 | move 0
 Brock Purdy Rush Attempts 3.5 | O -158 / U +118 | NV over 57.2% | open 3.5 | move 0
@@ -467,7 +467,7 @@ Dawson Knox Receptions 1.5 | O +109 / U -145 | NV over 44.7% | open 1.5 | move 0
 James Cook Receiving Yards 6.5 | O -114 / U -114 | NV over 50.0% | open 6.5 | move 0
 James Cook Receptions 1.5 | O +120 / U -160 | NV over 42.5% | open 1.5 | move 0
 James Cook Rush Attempts 19.5 | O -141 / U +106 | NV over 54.7% | open 19.5 | move 0
-James Cook Rushing Yards 93.5 | O -122 / U -109 | NV over 51.3% | open 92.5 | move +1 (last 09:37 AM)
+James Cook Rushing Yards 93.5 | O -128 / U -103 | NV over 52.5% | open 92.5 | move +1 (last 09:37 AM)
 Jordan Love Pass Attempts 34.5 | O -118 / U -112 | NV over 50.6% | open 34.5 | move 0
 Jordan Love Pass Completions 21.5 | O -138 / U +104 | NV over 54.2% | open 21.5 | move 0
 Jordan Love Passing Yards 263.5 | O -114 / U -114 | NV over 50.0% | open 256.5 | move +7 (last 09:37 AM)
