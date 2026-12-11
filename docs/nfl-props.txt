@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 06:49 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 06:57 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -49,7 +49,7 @@ Bryce Young Passing Yards 258.5 | O +107 / U -142 | NV over 45.2% | open 258.5 |
 Bryce Young Touchdown Passes 1.5 | O -154 / U +116 | NV over 56.7% | open 1.5 | move 0
 Chris Olave Receiving Yards 58.5 | O -114 / U -114 | NV over 50.0% | open 58.5 | move 0
 Chris Olave Receptions 5.5 | O +109 / U -144 | NV over 44.8% | open 5.5 | move 0
-Chuba Hubbard Receiving Yards 20.5 | O -109 / U -121 | NV over 48.8% | open 20.5 | move 0
+Chuba Hubbard Receiving Yards 20.5 | O -125 / U -106 | NV over 51.9% | open 20.5 | move 0
 Chuba Hubbard Receptions 3.5 | O +132 / U -178 | NV over 40.2% | open 3.5 | move 0
 Chuba Hubbard Rush Attempts 20.5 | O +102 / U -136 | NV over 46.2% | open 20.5 | move 0
 Chuba Hubbard Rushing Yards 86.5 | O -114 / U -114 | NV over 50.0% | open 86.5 | move 0
@@ -114,7 +114,7 @@ Patrick Mahomes Pass Attempts 33.5 | O -120 / U -110 | NV over 51.0% | open 33.5
 Patrick Mahomes Pass Completions 22.5 | O -102 / U -130 | NV over 47.2% | open 22.5 | move 0
 Patrick Mahomes Passing Yards 260.5 | O -114 / U -114 | NV over 50.0% | open 260.5 | move 0
 Patrick Mahomes Rush Attempts 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
-Patrick Mahomes Rushing Yards 11.5 | O -101 / U -131 | NV over 47.0% | open 11.5 | move 0
+Patrick Mahomes Rushing Yards 11.5 | O -115 / U -115 | NV over 50.0% | open 11.5 | move 0
 Patrick Mahomes Touchdown Passes 1.5 | O -118 / U -112 | NV over 50.6% | open 1.5 | move 0
 Rashee Rice Receiving Yards 42.5 | O -114 / U -117 | NV over 49.7% | open 42.5 | move 0
 Rashee Rice Receptions 3.5 | O -158 / U +118 | NV over 57.2% | open 3.5 | move 0
@@ -125,7 +125,7 @@ Samaje Perine Rushing Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 |
 Tee Higgins Receiving Yards 58.5 | O -116 / U -114 | NV over 50.2% | open 58.5 | move 0
 Tee Higgins Receptions 4.5 | O +104 / U -138 | NV over 45.8% | open 4.5 | move 0
 Travis Kelce Receiving Yards 43.5 | O -116 / U -114 | NV over 50.2% | open 43.5 | move 0
-Travis Kelce Receptions 3.5 | O -141 / U +106 | NV over 54.7% | open 3.5 | move 0
+Travis Kelce Receptions 3.5 | O -155 / U +117 | NV over 56.9% | open 3.5 | move 0
 Xavier Worthy Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
 Xavier Worthy Receptions 1.5 | O -127 / U -104 | NV over 52.3% | open 1.5 | move 0
 
@@ -272,7 +272,7 @@ Joe Milton III Touchdown Passes 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5
 Jonathan Taylor Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Jonathan Taylor Receptions 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | move 0
 Jonathan Taylor Rush Attempts 18.5 | O +100 / U -132 | NV over 46.8% | open 18.5 | move 0
-Jonathan Taylor Rushing Yards 72.5 | O -132 / U -100 | NV over 53.2% | open 72.5 | move 0
+Jonathan Taylor Rushing Yards 72.5 | O -135 / U +102 | NV over 53.7% | open 72.5 | move 0
 Laquon Treadwell Receiving Yards 21.5 | O +105 / U -140 | NV over 45.5% | open 21.5 | move 0
 Laquon Treadwell Receptions 2.5 | O +159 / U -216 | NV over 36.1% | open 2.5 | move 0
 Makai Lemon Receiving Yards 35.5 | O -114 / U -114 | NV over 50.0% | open 35.5 | move 0
@@ -292,7 +292,7 @@ C.J. Stroud Pass Attempts 35.5 | O -114 / U -114 | NV over 50.0% | open 35.5 | m
 C.J. Stroud Pass Completions 22.5 | O -120 / U -110 | NV over 51.0% | open 22.5 | move 0
 C.J. Stroud Passing Yards 262.5 | O -114 / U -114 | NV over 50.0% | open 262.5 | move 0
 C.J. Stroud Rushing Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
-C.J. Stroud Touchdown Passes 1.5 | O -140 / U +106 | NV over 54.6% | open 1.5 | move 0
+C.J. Stroud Touchdown Passes 1.5 | O -151 / U +114 | NV over 56.3% | open 1.5 | move 0
 Chig Okonkwo Receiving Yards 41.5 | O -105 / U -126 | NV over 47.9% | open 41.5 | move 0
 Chig Okonkwo Receptions 4.5 | O +112 / U -148 | NV over 44.1% | open 4.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
@@ -322,11 +322,11 @@ Xavier Hutchinson Receiving Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 
 Xavier Hutchinson Receptions 2.5 | O -152 / U +114 | NV over 56.3% | open 2.5 | move 0
 
 == Sun 12/13 03:05 PM | Los Angeles Chargers @ Las Vegas Raiders ==
-Ashton Jeanty Receiving Yards 26.5 | O -114 / U -114 | NV over 50.0% | open 26.5 | move 0
+Ashton Jeanty Receiving Yards 26.5 | O -114 / U -116 | NV over 49.8% | open 26.5 | move 0
 Ashton Jeanty Receptions 3.5 | O -102 / U -130 | NV over 47.2% | open 3.5 | move 0
 Ashton Jeanty Rush Attempts 12.5 | O -120 / U -110 | NV over 51.0% | open 12.5 | move 0
 Ashton Jeanty Rushing Yards 42.5 | O -114 / U -114 | NV over 50.0% | open 42.5 | move 0
-Brock Bowers Receiving Yards 63.5 | O -117 / U -113 | NV over 50.4% | open 63.5 | move 0
+Brock Bowers Receiving Yards 63.5 | O -118 / U -112 | NV over 50.6% | open 63.5 | move 0
 Brock Bowers Receptions 5.5 | O +106 / U -140 | NV over 45.4% | open 5.5 | move 0
 David Njoku Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
 David Njoku Receptions 2.5 | O +110 / U -146 | NV over 44.5% | open 2.5 | move 0
