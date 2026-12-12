@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 12, 04:16 AM CT
+PINNACLE BOARD - updated Sat Dec 12, 04:24 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -744,3 +744,5 @@ Sat 12/12 09:00 PM | Gonzaga @ Creighton
   ALT SPREADS (Creighton): -2 +116/-139, -1.5 +107/-128, -1 +101/-121, +1.5 -118/+101, +2 -133/+111, +2.5 -146/+122, +3 -160/+133, +3.5 -174/+143
   TOTAL: 159.5 O -113 / U -109 | open 159 | move +0.5 | last line move 11:51 PM
   ALT TOTALS (O/U): 157 -148/+119, 157.5 -140/+113, 158 -134/+108, 158.5 -127/+103, 159 -119/-102, 160 -107/-116, 160.5 -101/-122, 161 +105/-129
+
+ERRORS: CBB: HTTP Error 403: Forbidden

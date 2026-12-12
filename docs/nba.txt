@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 12, 04:16 AM CT
+PINNACLE BOARD - updated Sat Dec 12, 04:24 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -48,3 +48,5 @@ Sat 12/12 09:10 PM | Atlanta Hawks @ Portland Trail Blazers
   ALT SPREADS (Portland Trail Blazers): -4 +139/-161, -3.5 +130/-149, -3 +121/-139, -2.5 +113/-129, -2 +104/-119, -1 -111/-103, +1 -123/+108, +1.5 -130/+113
   TOTAL: 228 O -110 / U -106 | open 225.5 | move +2.5 | last line move 01:59 AM
   ALT TOTALS (O/U): 225.5 -141/+118, 226 -135/+113, 226.5 -128/+107, 227 -122/+103, 227.5 -116/-102, 228.5 -106/-112, 229 -101/-118, 229.5 +104/-124, 230 +109/-130, 230.5 +114/-136
+
+ERRORS: CBB: HTTP Error 403: Forbidden
