@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 11:39 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 11:47 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -13,7 +13,7 @@ Baker Mayfield Touchdown Passes 1.5 | O +185 / U -240 | NV over 33.2% | open 1.5
 Bucky Irving Receiving Yards 19.5 | O -113 / U -111 | NV over 50.2% | open 19.5 | move 0
 Bucky Irving Receptions 3.5 | O +127 / U -160 | NV over 41.7% | open 3.5 | move 0
 Bucky Irving Rush Attempts 20.5 | O -119 / U -105 | NV over 51.5% | open 20.5 | move 0
-Bucky Irving Rushing Yards 85.5 | O -127 / U +101 | NV over 52.9% | open 88.5 | move -3 (last 09:37 AM)
+Bucky Irving Rushing Yards 85.5 | O -126 / U -100 | NV over 52.7% | open 88.5 | move -3 (last 09:37 AM)
 Bucky Irving Touchdowns 0.5 | O -155 / U +123 | NV over 57.5% | open 0.5 | move 0
 Cade Otton Receiving Yards 24.5 | O -123 / U -102 | NV over 52.2% | open 28.5 | move -4 (last 09:37 AM)
 Cade Otton Receptions 2.5 | O -142 / U +113 | NV over 55.6% | open 2.5 | move 0
@@ -71,7 +71,7 @@ Charlie Smyth Field Goals 1.5 | O -106 / U -118 | NV over 48.7% | open 1.5 | mov
 Chris Olave Receiving Yards 62.5 | O -112 / U -112 | NV over 50.0% | open 58.5 | move +4 (last 09:14 AM)
 Chris Olave Receptions 5.5 | O +114 / U -143 | NV over 44.3% | open 5.5 | move 0
 Chris Olave Touchdowns 0.5 | O +219 / U -289 | NV over 29.7% | open 0.5 | move 0
-Chuba Hubbard Receiving Yards 20.5 | O -124 / U -102 | NV over 52.3% | open 20.5 | move 0
+Chuba Hubbard Receiving Yards 20.5 | O -124 / U -101 | NV over 52.4% | open 20.5 | move 0
 Chuba Hubbard Receptions 3.5 | O +135 / U -171 | NV over 40.3% | open 3.5 | move 0
 Chuba Hubbard Rush Attempts 20.5 | O +104 / U -130 | NV over 46.4% | open 20.5 | move 0
 Chuba Hubbard Rushing Yards 84.5 | O -112 / U -112 | NV over 50.0% | open 86.5 | move -2 (last 09:14 AM)
@@ -167,7 +167,7 @@ Rashee Rice Receiving Yards 44.5 | O -112 / U -112 | NV over 50.0% | open 42.5 |
 Rashee Rice Receptions 3.5 | O -153 / U +121 | NV over 57.2% | open 3.5 | move 0
 Rashee Rice Touchdowns 0.5 | O +229 / U -304 | NV over 28.8% | open 0.5 | move 0
 Samaje Perine Receiving Yards 5.5 | O -100 / U -125 | NV over 47.4% | open 5.5 | move 0
-Samaje Perine Receptions 1.5 | O +161 / U -207 | NV over 36.2% | open 1.5 | move 0
+Samaje Perine Receptions 1.5 | O +154 / U -196 | NV over 37.3% | open 1.5 | move 0
 Samaje Perine Rush Attempts 9.5 | O -111 / U -113 | NV over 49.8% | open 9.5 | move 0
 Samaje Perine Rushing Yards 32.5 | O -112 / U -112 | NV over 50.0% | open 31.5 | move +1 (last 09:37 AM)
 Samaje Perine Touchdowns 0.5 | O +265 / U -359 | NV over 25.9% | open 0.5 | move 0
@@ -189,7 +189,7 @@ Andy Dalton Pass Completions 16.5 | O +101 / U -126 | NV over 47.2% | open 16.5 
 Andy Dalton Passing Yards 167.5 | O -108 / U -116 | NV over 49.2% | open 167.5 | move 0
 Andy Dalton Rushing Yards 0.5 | O -138 / U +110 | NV over 54.9% | open 0.5 | move 0
 Andy Dalton Touchdown Passes 0.5 | O -173 / U +137 | NV over 60.0% | open 0.5 | move 0
-Bijan Robinson Receiving Yards 28.5 | O -112 / U -112 | NV over 50.0% | open 25.5 | move +3 (last 09:14 AM)
+Bijan Robinson Receiving Yards 28.5 | O -114 / U -110 | NV over 50.4% | open 25.5 | move +3 (last 09:14 AM)
 Bijan Robinson Receptions 3.5 | O -138 / U +110 | NV over 54.9% | open 3.5 | move 0
 Bijan Robinson Rush Attempts 20.5 | O -119 / U -105 | NV over 51.5% | open 20.5 | move 0
 Bijan Robinson Rushing Yards 89.5 | O -112 / U -112 | NV over 50.0% | open 86.5 | move +3 (last 09:14 AM)
@@ -221,7 +221,7 @@ Raheim Sanders Rushing Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 29.5 
 Shedeur Sanders Interceptions 0.5 | O -115 / U -109 | NV over 50.6% | open 0.5 | move 0
 Shedeur Sanders Pass Attempts 28.5 | O -117 / U -107 | NV over 51.1% | open 29.5 | move -1 (last 09:37 AM)
 Shedeur Sanders Pass Completions 17.5 | O -119 / U -105 | NV over 51.5% | open 18.5 | move -1 (last 09:37 AM)
-Shedeur Sanders Passing Yards 180.5 | O -112 / U -112 | NV over 50.0% | open 184.5 | move -4 (last 09:37 AM)
+Shedeur Sanders Passing Yards 180.5 | O -127 / U +101 | NV over 52.9% | open 184.5 | move -4 (last 09:37 AM)
 Shedeur Sanders Rush Attempts 5.5 | O -126 / U +101 | NV over 52.8% | open 5.5 | move 0
 Shedeur Sanders Rushing Yards 29.5 | O -109 / U -116 | NV over 49.3% | open 26.5 | move +3 (last 09:14 AM)
 Shedeur Sanders Touchdown Passes 0.5 | O -222 / U +172 | NV over 65.2% | open 1.5 | move -1 (last 09:37 AM)
@@ -522,7 +522,7 @@ Tre' Harris Receptions 2.5 | O -148 / U +117 | NV over 56.4% | open 2.5 | move 0
 Blake Corum Receiving Yards 15.5 | O -101 / U -124 | NV over 47.6% | open 15.5 | move 0
 Blake Corum Receptions 2.5 | O -115 / U -109 | NV over 50.6% | open 2.5 | move 0
 Blake Corum Rush Attempts 17.5 | O -132 / U +105 | NV over 53.8% | open 17.5 | move 0
-Blake Corum Rushing Yards 76.5 | O +101 / U -127 | NV over 47.1% | open 76.5 | move 0
+Blake Corum Rushing Yards 76.5 | O -123 / U -102 | NV over 52.2% | open 76.5 | move 0
 Blake Corum Touchdowns 0.5 | O -112 / U -112 | NV over 50.0% | open 0.5 | move 0
 Brandon McManus Field Goals 1.5 | O +109 / U -137 | NV over 45.3% | open 1.5 | move 0
 Brock Purdy Interceptions 0.5 | O +101 / U -127 | NV over 47.1% | open 0.5 | move 0
