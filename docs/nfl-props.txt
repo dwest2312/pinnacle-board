@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 05:17 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 05:25 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -213,9 +213,9 @@ KC Concepcion Receptions 3.5 | O -117 / U -107 | NV over 51.1% | open 3.5 | move
 KC Concepcion Touchdowns 0.5 | O +325 / U -460 | NV over 22.3% | open 0.5 | move 0
 Kyle Pitts Receiving Yards 21.5 | O -121 / U -104 | NV over 51.8% | open 21.5 | move 0
 Kyle Pitts Receptions 2.5 | O -127 / U +101 | NV over 52.9% | open 2.5 | move 0
-Kyle Pitts Touchdowns 0.5 | O +530 / U -880 | NV over 15.0% | open 0.5 | move 0
+Kyle Pitts Touchdowns 0.5 | O +525 / U -867 | NV over 15.1% | open 0.5 | move 0
 Raheim Sanders Rush Attempts 8.5 | O +108 / U -136 | NV over 45.5% | open 8.5 | move 0
-Raheim Sanders Rushing Yards 29.5 | O -134 / U +107 | NV over 54.2% | open 29.5 | move 0
+Raheim Sanders Rushing Yards 29.5 | O -122 / U -102 | NV over 52.1% | open 29.5 | move 0
 Shedeur Sanders Interceptions 0.5 | O -115 / U -109 | NV over 50.6% | open 0.5 | move 0
 Shedeur Sanders Pass Attempts 28.5 | O -117 / U -107 | NV over 51.1% | open 29.5 | move -1 (last 09:37 AM)
 Shedeur Sanders Pass Completions 17.5 | O -119 / U -105 | NV over 51.5% | open 18.5 | move -1 (last 09:37 AM)
@@ -231,7 +231,7 @@ Amon-Ra St. Brown Touchdowns 0.5 | O -126 / U +101 | NV over 52.8% | open 0.5 | 
 Calvin Ridley Receiving Yards 15.5 | O +109 / U -137 | NV over 45.3% | open 16.5 | move -1 (last 09:14 AM)
 Calvin Ridley Receptions 1.5 | O +123 / U -155 | NV over 42.5% | open 1.5 | move 0
 Cam Ward Interceptions 0.5 | O -114 / U -110 | NV over 50.4% | open 0.5 | move 0
-Cam Ward Pass Attempts 35.5 | O -122 / U -103 | NV over 52.0% | open 36.5 | move -1 (last 09:14 AM)
+Cam Ward Pass Attempts 35.5 | O +101 / U -127 | NV over 47.1% | open 36.5 | move -1 (last 09:14 AM)
 Cam Ward Pass Completions 23.5 | O -108 / U -116 | NV over 49.2% | open 23.5 | move 0
 Cam Ward Passing Yards 242.5 | O -112 / U -112 | NV over 50.0% | open 236.5 | move +6 (last 09:14 AM)
 Cam Ward Rush Attempts 3.5 | O -142 / U +113 | NV over 55.6% | open 3.5 | move 0
@@ -283,12 +283,12 @@ Caleb Williams Touchdown Passes 1.5 | O -139 / U +110 | NV over 55.0% | open 1.5
 D'Andre Swift Receiving Yards 13.5 | O -112 / U -112 | NV over 50.0% | open 13.5 | move 0
 D'Andre Swift Receptions 2.5 | O +129 / U -164 | NV over 41.3% | open 2.5 | move 0
 D'Andre Swift Rush Attempts 13.5 | O +117 / U -147 | NV over 43.6% | open 13.5 | move 0
-D'Andre Swift Rushing Yards 50.5 | O +104 / U -131 | NV over 46.4% | open 50.5 | move 0
+D'Andre Swift Rushing Yards 50.5 | O +104 / U -130 | NV over 46.4% | open 50.5 | move 0
 Jaylen Wright Receiving Yards 5.5 | O -148 / U +118 | NV over 56.5% | open 5.5 | move 0
-Jaylen Wright Receptions 1.5 | O -184 / U +144 | NV over 61.3% | open 1.5 | move 0
+Jaylen Wright Receptions 1.5 | O -150 / U +119 | NV over 56.8% | open 1.5 | move 0
 Jaylen Wright Rush Attempts 8.5 | O -138 / U +109 | NV over 54.8% | open 8.5 | move 0
 Jaylen Wright Rushing Yards 26.5 | O -141 / U +112 | NV over 55.4% | open 26.5 | move 0
-Kalif Raymond Receiving Yards 19.5 | O -113 / U -111 | NV over 50.2% | open 21.5 | move -2 (last 09:37 AM)
+Kalif Raymond Receiving Yards 19.5 | O -114 / U -110 | NV over 50.4% | open 21.5 | move -2 (last 09:37 AM)
 Kalif Raymond Receptions 2.5 | O +123 / U -155 | NV over 42.5% | open 2.5 | move 0
 Kaytron Allen Rush Attempts 8.5 | O +114 / U -144 | NV over 44.2% | open 8.5 | move 0
 Kaytron Allen Rushing Yards 26.5 | O -132 / U +105 | NV over 53.8% | open 26.5 | move 0
@@ -322,7 +322,7 @@ Braelon Allen Rush Attempts 10.5 | O -127 / U +101 | NV over 52.9% | open 10.5 |
 Braelon Allen Rushing Yards 41.5 | O -112 / U -112 | NV over 50.0% | open 41.5 | move 0
 Braelon Allen Touchdowns 0.5 | O +214 / U -282 | NV over 30.1% | open 0.5 | move 0
 Breece Hall Receiving Yards 14.5 | O -112 / U -112 | NV over 50.0% | open 17.5 | move -3 (last 09:14 AM)
-Breece Hall Receptions 2.5 | O +129 / U -163 | NV over 41.3% | open 2.5 | move 0
+Breece Hall Receptions 2.5 | O +127 / U -161 | NV over 41.7% | open 2.5 | move 0
 Breece Hall Rush Attempts 11.5 | O -105 / U -120 | NV over 48.4% | open 11.5 | move 0
 Breece Hall Rushing Yards 48.5 | O +101 / U -126 | NV over 47.2% | open 48.5 | move 0
 Breece Hall Touchdowns 0.5 | O +143 / U -182 | NV over 38.9% | open 0.5 | move 0
@@ -367,7 +367,7 @@ Wil Lutz Field Goals 1.5 | O -148 / U +118 | NV over 56.5% | open 1.5 | move 0
 Anthony Gould Receiving Yards 17.5 | O -118 / U -106 | NV over 51.3% | open 17.5 | move 0
 Anthony Gould Receptions 2.5 | O +134 / U -170 | NV over 40.4% | open 2.5 | move 0
 Anthony Richardson Interceptions 0.5 | O -160 / U +127 | NV over 58.3% | open 0.5 | move 0
-Anthony Richardson Pass Attempts 26.5 | O -109 / U -115 | NV over 49.4% | open 25.5 | move +1 (last 09:14 AM)
+Anthony Richardson Pass Attempts 26.5 | O +102 / U -127 | NV over 46.9% | open 25.5 | move +1 (last 09:14 AM)
 Anthony Richardson Pass Completions 15.5 | O +102 / U -129 | NV over 46.8% | open 14.5 | move +1 (last 09:14 AM)
 Anthony Richardson Passing Yards 171.5 | O -108 / U -116 | NV over 49.2% | open 171.5 | move 0
 Anthony Richardson Rush Attempts 8.5 | O -120 / U -104 | NV over 51.7% | open 8.5 | move 0
@@ -410,7 +410,7 @@ Spencer Shrader Field Goals 1.5 | O -133 / U +106 | NV over 54.0% | open 1.5 | m
 Tyler Warren Receiving Yards 38.5 | O -116 / U -108 | NV over 50.8% | open 38.5 | move 0
 Tyler Warren Receptions 4.5 | O +108 / U -136 | NV over 45.5% | open 4.5 | move 0
 Tyler Warren Touchdowns 0.5 | O +315 / U -443 | NV over 22.8% | open 0.5 | move 0
-Will Shipley Rushing Yards 12.5 | O +103 / U -130 | NV over 46.6% | open 12.5 | move 0
+Will Shipley Rushing Yards 12.5 | O +122 / U -154 | NV over 42.6% | open 12.5 | move 0
 
 == Sun 12/13 12:00 PM | Houston Texans @ Washington Commanders ==
 Austin Ekeler Receiving Yards 12.5 | O -112 / U -112 | NV over 50.0% | open 13.5 | move -1 (last 09:37 AM)
@@ -423,7 +423,7 @@ C.J. Stroud Passing Yards 262.5 | O -109 / U -116 | NV over 49.3% | open 262.5 |
 C.J. Stroud Rushing Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 C.J. Stroud Touchdown Passes 1.5 | O -154 / U +122 | NV over 57.4% | open 1.5 | move 0
 Chig Okonkwo Receiving Yards 41.5 | O -102 / U -123 | NV over 47.8% | open 41.5 | move 0
-Chig Okonkwo Receptions 4.5 | O -105 / U -120 | NV over 48.4% | open 4.5 | move 0
+Chig Okonkwo Receptions 4.5 | O +107 / U -135 | NV over 45.7% | open 4.5 | move 0
 Dalton Schultz Receiving Yards 20.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move +1 (last 09:14 AM)
 Dalton Schultz Receptions 2.5 | O +124 / U -156 | NV over 42.3% | open 2.5 | move 0
 Drew Stevens Field Goals 1.5 | O -162 / U +128 | NV over 58.5% | open 1.5 | move 0
