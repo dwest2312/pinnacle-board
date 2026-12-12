@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 12, 12:11 PM CT
+PINNACLE BOARD - updated Sat Dec 12, 12:19 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -10,9 +10,9 @@ Sat 12/12 04:10 PM | Milwaukee Bucks @ Memphis Grizzlies
   ALT TOTALS (O/U): 223.5 -144/+125, 224 -138/+120, 224.5 -131/+114, 225 -126/+110, 225.5 -120/+105, 226 -114/+101, 227 -104/-110, 227.5 +101/-116, 228 +106/-122, 228.5 +111/-127
 Sat 12/12 06:10 PM | Charlotte Hornets @ Washington Wizards
   SPREAD: Charlotte Hornets -1 (-104) / Washington Wizards +1 (-106) | open Washington Wizards -1 | move +2 | last line move 08:50 AM
-  ALT SPREADS (Washington Wizards): -2 +118/-133, -1.5 +110/-124, -1 +105/-118, +1.5 -114/+101, +2 -123/+110, +2.5 -133/+118, +3 -143/+126, +3.5 -154/+136
-  TOTAL: 215 O -107 / U -107 | open 217.5 | move -2.5 | last line move 09:46 AM
-  ALT TOTALS (O/U): 213 -131/+114, 213.5 -124/+108, 214 -118/+103, 214.5 -112/-102, 215.5 -101/-111, 216 +103/-118, 216.5 +108/-124, 217 +113/-130, 217.5 +118/-136, 218 +124/-143
+  ALT SPREADS (Washington Wizards): -2 +118/-133, -1.5 +110/-124, -1 +104/-117, +1.5 -114/+101, +2 -123/+110, +2.5 -133/+118, +3 -143/+127, +3.5 -154/+136
+  TOTAL: 214 O -107 / U -105 | open 217.5 | move -3.5 | last line move 12:19 PM
+  ALT TOTALS (O/U): 211.5 -138/+120, 212 -132/+115, 212.5 -125/+109, 213 -120/+104, 213.5 -114/-101, 214.5 -103/-111, 215 +102/-117, 215.5 +107/-123, 216 +113/-129, 216.5 +118/-135
 Sat 12/12 06:40 PM | Orlando Magic @ Philadelphia 76ers
   SPREAD: Orlando Magic +2.5 (-106) / Philadelphia 76ers -2.5 (-104) | open Philadelphia 76ers -3.5 | move +1 | last line move 09:30 AM
   ALT SPREADS (Philadelphia 76ers): -5 +139/-157, -4.5 +129/-146, -4 +121/-136, -3.5 +112/-127, -3 +104/-117, -2 -114/+102, -1.5 -124/+110, -1 -130/+116
@@ -24,10 +24,10 @@ Sat 12/12 07:10 PM | Golden State Warriors @ Cleveland Cavaliers
   TOTAL: 234 O -107 / U -107 | open 234 | move 0 | last line move 11:47 AM
   ALT TOTALS (O/U): 232 -129/+113, 232.5 -123/+107, 233 -118/+103, 233.5 -112/-102, 234.5 -101/-111, 235 +103/-118, 235.5 +107/-123, 236 +112/-129, 236.5 +117/-135, 237 +123/-142
 Sat 12/12 07:40 PM | New York Knicks @ Miami Heat
-  SPREAD: New York Knicks +2.5 (-105) / Miami Heat -2.5 (-105) | open Miami Heat -2 | move -0.5 | last line move 10:35 AM
-  ALT SPREADS (Miami Heat): -5 +137/-155, -4.5 +128/-145, -4 +120/-135, -3.5 +111/-125, -3 +103/-116, -2 -116/+103, -1.5 -125/+111, -1 -132/+117
-  TOTAL: 221.5 O -110 / U -104 | open 225 | move -3.5 | last line move 11:47 AM
-  ALT TOTALS (O/U): 220 -127/+111, 220.5 -121/+105, 221 -115/+101, 222 -104/-110, 222.5 +102/-114, 223 +106/-121, 223.5 +110/-127, 224 +116/-133, 224.5 +121/-139
+  SPREAD: New York Knicks +2.5 (-106) / Miami Heat -2.5 (-104) | open Miami Heat -2 | move -0.5 | last line move 10:35 AM
+  ALT SPREADS (Miami Heat): -5 +138/-156, -4.5 +129/-145, -4 +120/-136, -3.5 +112/-126, -3 +103/-116, -2 -115/+102, -1.5 -125/+111, -1 -131/+116
+  TOTAL: 222.5 O -106 / U -108 | open 225 | move -2.5 | last line move 12:19 PM
+  ALT TOTALS (O/U): 219.5 -143/+124, 220 -137/+119, 220.5 -130/+113, 221 -124/+108, 221.5 -118/+103, 222 -111/-101, 223 -101/-113, 223.5 +103/-118, 224 +108/-124, 224.5 +113/-130
 Sat 12/12 08:10 PM | Minnesota Timberwolves @ Phoenix Suns
   SPREAD: Minnesota Timberwolves -1.5 (-108) / Phoenix Suns +1.5 (-102) | open Phoenix Suns +3 | move -1.5 | last line move 08:50 AM
   ALT SPREADS (Phoenix Suns): -1.5 +120/-135, -1 +114/-129, +1 +103/-115, +2 -112/+100, +2.5 -122/+108, +3 -131/+116, +3.5 -141/+124, +4 -151/+133
@@ -41,5 +41,5 @@ Sat 12/12 08:40 PM | Denver Nuggets @ Utah Jazz
 Sat 12/12 09:10 PM | Atlanta Hawks @ Portland Trail Blazers
   SPREAD: Atlanta Hawks +1.5 (-105) / Portland Trail Blazers -1.5 (-105) | open Portland Trail Blazers -2.5 | move +1 | last line move 09:30 AM
   ALT SPREADS (Portland Trail Blazers): -4 +137/-155, -3.5 +128/-144, -3 +119/-135, -2.5 +111/-125, -2 +103/-115, -1 -112/+100, +1 -125/+111, +1.5 -132/+117
-  TOTAL: 226.5 O -106 / U -106 | open 225.5 | move +1 | last line move 11:47 AM
-  ALT TOTALS (O/U): 224 -137/+119, 224.5 -130/+113, 225 -124/+108, 225.5 -118/+103, 226 -112/-102, 227 -102/-113, 227.5 +103/-118, 228 +109/-125, 228.5 +114/-131, 229 +120/-138
+  TOTAL: 227.5 O -106 / U -108 | open 225.5 | move +2 | last line move 12:19 PM
+  ALT TOTALS (O/U): 224.5 -141/+123, 225 -135/+118, 225.5 -128/+112, 226 -123/+107, 226.5 -115/+103, 227 -111/-103, 228 -100/-114, 228.5 +105/-120, 229 +110/-127
