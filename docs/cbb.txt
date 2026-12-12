@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 12, 08:02 AM CT
+PINNACLE BOARD - updated Sat Dec 12, 08:10 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -24,10 +24,10 @@ Fri 12/11 09:00 PM | Montana State @ San Diego State
   TOTAL: 146 O -114 / U -108 | open 146 | move 0 | last line move 08:22 PM
   ALT TOTALS (O/U): 145 -129/+104, 145.5 -122/-101, 146.5 -108/-115, 147 -101/-120, 147.5 +104/-128, 148 +110/-136, 148.5 +115/-142, 149 +120/-150
 Sat 12/12 11:00 AM | George Washington @ Boston College
-  SPREAD: George Washington +3 (-103) / Boston College -3 (-113) | open Boston College -2.5 | move -0.5 | last line move 07:45 AM
-  ALT SPREADS (Boston College): -5 +126/-151, -4.5 +116/-139, -4 +107/-127, -3.5 -103/-116, -2.5 -126/+106, -2 -139/+117, -1.5 -152/+127, -1 -160/+133
+  SPREAD: George Washington +3.5 (-106) / Boston College -3.5 (-110) | open Boston College -2.5 | move -1 | last line move 08:10 AM
+  ALT SPREADS (Boston College): -5.5 +129/-155, -5 +119/-143, -4.5 +110/-131, -4 -100/-119, -3 -123/+104, -2.5 -136/+114, -2 -148/+124, -1.5 -161/+134
   TOTAL: 136.5 O -110 / U -110 | open 136.5 | move 0 | last line move 01:43 AM
-  ALT TOTALS (O/U): 134.5 -138/+112, 135 -132/+107, 135.5 -125/+101, 136 -118/-104, 137 -104/-118, 137.5 +102/-125, 138 +107/-132, 138.5 +112/-139
+  ALT TOTALS (O/U): 134.5 -139/+112, 135 -132/+107, 135.5 -125/+101, 136 -118/-104, 137 -105/-118, 137.5 +101/-125, 138 +107/-132, 138.5 +112/-139
 Sat 12/12 11:00 AM | Georgia Tech @ Florida
   SPREAD: Georgia Tech +23.5 (-104) / Florida -23.5 (-112) | open Florida -23.5 | move 0
   ALT SPREADS (Florida): -24.5 +106/-126, -24 -103/-115, -23 -125/+105, -22.5 -136/+114
@@ -39,13 +39,13 @@ Sat 12/12 11:00 AM | North Carolina @ Georgetown
   TOTAL: 159 O -109 / U -111 | open 158 | move +1 | last line move 10:38 PM
   ALT TOTALS (O/U): 157 -139/+112, 157.5 -131/+106, 158 -124/+101, 158.5 -117/-106, 159.5 -104/-118, 160 +101/-125, 160.5 +106/-131, 161 +111/-138
 Sat 12/12 11:00 AM | Central Florida @ Indiana
-  SPREAD: Central Florida +12.5 (-103) / Indiana -12.5 (-114) | open Indiana -13 | move +0.5 | last line move 05:29 AM
-  ALT SPREADS (Indiana): -14.5 +125/-150, -14 +116/-138, -13.5 +106/-127, -13 -103/-115, -12 -127/+107, -11.5 -140/+117, -11 -153/+128, -10.5 -166/+138
-  TOTAL: 157.5 O -108 / U -114 | open 157 | move +0.5 | last line move 11:27 PM
-  ALT TOTALS (O/U): 155 -143/+115, 155.5 -135/+109, 156 -129/+104, 156.5 -122/-101, 157 -114/-106, 158 -102/-121, 158.5 +103/-127, 159 +108/-134
+  SPREAD: Central Florida +13.5 (-112) / Indiana -13.5 (-104) | open Indiana -13 | move -0.5 | last line move 08:10 AM
+  ALT SPREADS (Indiana): -15.5 +136/-164, -15 +126/-151, -14.5 +116/-138, -14 +105/-125, -13 -117/-102, -12.5 -129/+108, -12 -140/+117, -11.5 -152/+127
+  TOTAL: 157 O -107 / U -113 | open 157 | move 0 | last line move 08:10 AM
+  ALT TOTALS (O/U): 155 -135/+109, 155.5 -128/+104, 156 -121/-102, 156.5 -115/-107, 157.5 -102/-121, 158 +104/-128, 158.5 +109/-135, 159 +115/-142
 Sat 12/12 11:00 AM | Wisconsin @ Villanova
-  SPREAD: Wisconsin +4.5 (-111) / Villanova -4.5 (-105) | open Villanova -4 | move -0.5 | last line move 11:43 PM
-  ALT SPREADS (Villanova): -6.5 +135/-162, -6 +125/-150, -5.5 +115/-137, -5 +105/-124, -4 -118/-101, -3.5 -129/+109, -3 -141/+118, -2.5 -153/+128
+  SPREAD: Wisconsin +4.5 (-108) / Villanova -4.5 (-108) | open Villanova -4 | move -0.5 | last line move 11:43 PM
+  ALT SPREADS (Villanova): -6.5 +131/-157, -6 +122/-146, -5.5 +112/-133, -5 +101/-121, -4 -121/+102, -3.5 -134/+112, -3 -145/+121, -2.5 -158/+132
   TOTAL: 144.5 O -111 / U -109 | open 144.5 | move 0
   ALT TOTALS (O/U): 142.5 -139/+112, 143 -132/+107, 143.5 -125/+102, 144 -118/-104, 145 -105/-117, 145.5 +100/-124, 146 +106/-131, 146.5 +111/-137
 Sat 12/12 11:30 AM | Old Dominion @ George Mason
@@ -70,9 +70,9 @@ Sat 12/12 01:00 PM | Central Michigan @ Eastern Michigan
   ALT TOTALS (O/U): 141 -139/+112, 141.5 -132/+107, 142 -126/+102, 142.5 -120/-103, 143.5 -108/-115, 144 -101/-122, 144.5 +105/-130, 145 +111/-138
 Sat 12/12 01:00 PM | Penn State @ Illinois
   SPREAD: Penn State +30 (-112) / Illinois -30 (-104) | open Illinois -30 | move 0 | last line move 07:29 AM
-  ALT SPREADS (Illinois): -31 +114/-136, -30.5 +104/-124, -29.5 -116/-103, -29 -126/+106
-  TOTAL: 176 O -109 / U -111 | open 174 | move +2 | last line move 07:29 AM
-  ALT TOTALS (O/U): 175 -123/-100, 175.5 -116/-106, 176.5 -104/-118, 177 +101/-124
+  ALT SPREADS (Illinois): -31 +114/-136, -30.5 +105/-125, -29.5 -115/-103, -29 -126/+106
+  TOTAL: 175.5 O -113 / U -109 | open 174 | move +1.5 | last line move 08:10 AM
+  ALT TOTALS (O/U): 175 -120/-102, 176 -106/-114, 176.5 -102/-121, 177 +103/-127
 Sat 12/12 01:00 PM | Northern Illinois @ Lindenwood
   SPREAD: Northern Illinois -5 (-114) / Lindenwood +5 (-105) | open Lindenwood +5.5 | move -0.5 | last line move 12:55 AM
   ALT SPREADS (Lindenwood): +3.5 +123/-148, +4 +114/-136, +4.5 +105/-125, +5.5 -115/-102, +6 -129/+108, +6.5 -142/+119, +7 -155/+129, +7.5 -169/+140
@@ -214,10 +214,10 @@ Sat 12/12 03:30 PM | Northwestern @ Michigan
   TOTAL: 151 O -112 / U -110 | open 150.5 | move +0.5 | last line move 09:42 PM
   ALT TOTALS (O/U): 148.5 -147/+119, 149 -141/+113, 149.5 -133/+107, 150 -126/+102, 150.5 -117/-103, 151.5 -106/-117, 152 -100/-123, 152.5 +105/-129
 Sat 12/12 03:30 PM | Seton Hall @ Rutgers
-  SPREAD: Seton Hall +3 (-115) / Rutgers -3 (-104) | open Rutgers -2.5 | move -0.5 | last line move 08:02 AM
-  ALT SPREADS (Rutgers): -4.5 +124/-149, -4 +115/-137, -3.5 +106/-126, -2.5 -114/-102, -2 -128/+107, -1.5 -141/+118, -1 -149/+124
-  TOTAL: 140.5 O -108 / U -112 | open 140 | move +0.5 | last line move 10:38 PM
-  ALT TOTALS (O/U): 138.5 -136/+110, 139 -130/+105, 139.5 -123/-101, 140 -116/-106, 141 -103/-120, 141.5 +102/-126, 142 +108/-133, 142.5 +113/-140
+  SPREAD: Seton Hall +2.5 (-103) / Rutgers -2.5 (-114) | open Rutgers -2.5 | move 0 | last line move 08:10 AM
+  ALT SPREADS (Rutgers): -4.5 +125/-150, -4 +116/-138, -3.5 +106/-127, -3 -103/-115, -2 -127/+107, -1.5 -140/+117, -1 -148/+124
+  TOTAL: 139 O -110 / U -110 | open 140 | move -1 | last line move 08:10 AM
+  ALT TOTALS (O/U): 137 -137/+111, 137.5 -130/+105, 138 -124/+100, 138.5 -118/-105, 139.5 -105/-117, 140 +102/-125, 140.5 +108/-133, 141 +114/-141
 Sat 12/12 03:30 PM | UMKC @ SE Missouri State
   SPREAD: UMKC +1.5 (-105) / SE Missouri State -1.5 (-113) | open SE Missouri State -2 | move +0.5 | last line move 08:02 AM
   ALT SPREADS (SE Missouri State): -4 +140/-169, -3.5 +130/-156, -3 +119/-142, -2.5 +109/-129, -2 -101/-115, -1 -121/+101, +1 -135/+113, +1.5 -142/+119
@@ -239,10 +239,10 @@ Sat 12/12 04:00 PM | East Tenn State @ Jacksonville State
   TOTAL: 135 O -108 / U -114 | open 134.5 | move +0.5 | last line move 02:32 AM
   ALT TOTALS (O/U): 132.5 -142/+114, 133 -135/+109, 133.5 -128/+103, 134 -121/-102, 134.5 -113/-107, 135.5 -102/-121, 136 +104/-128, 136.5 +109/-134
 Sat 12/12 04:00 PM | Utah Valley @ Pacific
-  SPREAD: Utah Valley +3 (-106) / Pacific -3 (-110) | open Pacific -3 | move 0
-  ALT SPREADS (Pacific): -5 +129/-154, -4.5 +119/-142, -4 +110/-131, -3.5 -100/-119, -2.5 -123/+104, -2 -136/+114, -1.5 -148/+124, -1 -156/+130
+  SPREAD: Utah Valley +3.5 (-105) / Pacific -3.5 (-111) | open Pacific -3 | move -0.5 | last line move 08:10 AM
+  ALT SPREADS (Pacific): -5.5 +128/-153, -5 +118/-142, -4.5 +109/-130, -4 -101/-118, -3 -124/+104, -2.5 -137/+115, -2 -149/+125, -1.5 -162/+135
   TOTAL: 140 O -109 / U -111 | open 140 | move 0
-  ALT TOTALS (O/U): 138 -137/+111, 138.5 -130/+105, 139 -123/+100, 139.5 -117/-106, 140.5 -104/-119, 141 +102/-126, 141.5 +107/-132, 142 +113/-140
+  ALT TOTALS (O/U): 138 -138/+111, 138.5 -131/+106, 139 -124/+100, 139.5 -117/-105, 140.5 -104/-118, 141 +101/-125, 141.5 +107/-132, 142 +112/-139
 Sat 12/12 04:00 PM | Missouri State @ Tarleton St
   SPREAD: Missouri State +7.5 (-110) / Tarleton St -7.5 (-106) | open Tarleton St -8 | move +0.5 | last line move 10:22 PM
   ALT SPREADS (Tarleton St): -9.5 +134/-161, -9 +124/-149, -8.5 +114/-136, -8 +104/-124, -7 -119/-100, -6.5 -130/+109, -6 -142/+119, -5.5 -154/+129
@@ -280,9 +280,9 @@ Sat 12/12 05:30 PM | Mississippi State @ Marquette
   ALT TOTALS (O/U): 141 -139/+112, 141.5 -131/+106, 142 -125/+101, 142.5 -118/-104, 143.5 -105/-118, 144 +101/-124, 144.5 +106/-131, 145 +112/-138
 Sat 12/12 05:30 PM | Saint Marys CA @ New Mexico
   SPREAD: Saint Marys CA +5.5 (-110) / New Mexico -5.5 (-106) | open New Mexico -5 | move -0.5 | last line move 07:45 AM
-  ALT SPREADS (New Mexico): -7.5 +134/-161, -7 +124/-148, -6.5 +114/-136, -6 +104/-123, -5 -119/-100, -4.5 -131/+110, -4 -143/+119, -3.5 -155/+129
-  TOTAL: 153 O -112 / U -110 | open 158 | move -5 | last line move 08:02 AM
-  ALT TOTALS (O/U): 151.5 -127/+103, 152 -122/-101, 152.5 -117/-105, 153.5 -106/-115, 154 -101/-122, 154.5 +104/-128, 155 +110/-136, 155.5 +115/-143
+  ALT SPREADS (New Mexico): -7.5 +133/-161, -7 +124/-148, -6.5 +114/-136, -6 +104/-123, -5 -119/+100, -4.5 -131/+110, -4 -143/+119, -3.5 -155/+129
+  TOTAL: 153.5 O -109 / U -111 | open 158 | move -4.5 | last line move 08:10 AM
+  ALT TOTALS (O/U): 151.5 -132/+107, 152 -127/+103, 152.5 -121/-102, 153 -115/-107, 154 -104/-119, 154.5 +101/-125, 155 +107/-132, 155.5 +112/-139
 Sat 12/12 05:30 PM | DePaul @ Saint Louis
   SPREAD: DePaul +2.5 (-113) / Saint Louis -2.5 (-103) | open Saint Louis -2.5 | move 0
   ALT SPREADS (Saint Louis): -4.5 +138/-166, -4 +127/-153, -3.5 +117/-140, -3 +107/-127, -2 -115/-103, -1.5 -127/+107, -1 -134/+113
@@ -354,8 +354,8 @@ Sat 12/12 09:00 PM | North Dakota @ Cal State Northridge
   TOTAL: 165.5 O -110 / U -110 | open 165.5 | move 0
   ALT TOTALS (O/U): 163.5 -138/+111, 164 -131/+106, 164.5 -124/+101, 165 -118/-105, 166 -105/-118, 166.5 +101/-124, 167 +106/-132, 167.5 +111/-138
 Sat 12/12 09:00 PM | Gonzaga @ Creighton
-  SPREAD: Gonzaga +1.5 (-111) / Creighton -1.5 (-107) | open Creighton +1.5 | move -3 | last line move 08:02 AM
-  ALT SPREADS (Creighton): -3 +121/-145, -2.5 +112/-133, -2 +103/-122, -1 -114/-102, +1 -131/+110, +1.5 -139/+117
+  SPREAD: Gonzaga +1.5 (-108) / Creighton -1.5 (-110) | open Creighton +1.5 | move -3 | last line move 08:02 AM
+  ALT SPREADS (Creighton): -3 +119/-142, -2.5 +110/-131, -2 +100/-119, -1 -116/-100, +1 -134/+112, +1.5 -143/+119
   TOTAL: 159.5 O -113 / U -109 | open 159 | move +0.5 | last line move 11:51 PM
   ALT TOTALS (O/U): 157 -148/+119, 157.5 -140/+113, 158 -134/+108, 158.5 -126/+102, 159 -119/-102, 160 -107/-116, 160.5 -101/-122, 161 +105/-129
 Sat 12/12 09:00 PM | Sam Houston State @ Nevada
