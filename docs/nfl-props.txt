@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 09:38 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 09:46 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -279,7 +279,7 @@ Cairo Santos Field Goals 1.5 | O -183 / U +142 | NV over 61.0% | open 1.5 | move
 Caleb Williams Interceptions 0.5 | O +129 / U -165 | NV over 41.2% | open 0.5 | move 0
 Caleb Williams Pass Attempts 29.5 | O -118 / U -112 | NV over 50.6% | open 30.5 | move -1 (last 09:14 AM)
 Caleb Williams Pass Completions 19.5 | O -132 / U +100 | NV over 53.2% | open 20.5 | move -1 (last 09:14 AM)
-Caleb Williams Passing Yards 231.5 | O -114 / U -117 | NV over 49.7% | open 231.5 | move 0
+Caleb Williams Passing Yards 231.5 | O -111 / U -120 | NV over 49.1% | open 231.5 | move 0
 Caleb Williams Rushing Yards 11.5 | O -116 / U -114 | NV over 50.2% | open 11.5 | move 0
 Caleb Williams Touchdown Passes 1.5 | O -143 / U +108 | NV over 55.0% | open 1.5 | move 0
 D'Andre Swift Receiving Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 13.5 | move 0
@@ -340,7 +340,7 @@ Garrett Wilson Touchdowns 0.5 | O +215 / U -304 | NV over 29.7% | open 0.5 | mov
 Geno Smith Interceptions 0.5 | O -107 / U -119 | NV over 48.8% | open 0.5 | move 0
 Geno Smith Pass Attempts 30.5 | O -110 / U -120 | NV over 49.0% | open 30.5 | move 0
 Geno Smith Pass Completions 18.5 | O -120 / U -110 | NV over 51.0% | open 19.5 | move -1 (last 09:14 AM)
-Geno Smith Passing Yards 199.5 | O -114 / U -114 | NV over 50.0% | open 199.5 | move 0
+Geno Smith Passing Yards 199.5 | O -115 / U -115 | NV over 50.0% | open 199.5 | move 0
 Geno Smith Rushing Yards 3.5 | O -114 / U -114 | NV over 50.0% | open 3.5 | move 0
 Geno Smith Touchdown Passes 1.5 | O +154 / U -210 | NV over 36.8% | open 1.5 | move 0
 Jason Sanders Field Goals 1.5 | O -121 / U -105 | NV over 51.7% | open 1.5 | move 0
@@ -392,7 +392,7 @@ Joe Milton III Passing Yards 210.5 | O -114 / U -114 | NV over 50.0% | open 210.
 Joe Milton III Rush Attempts 4.5 | O -122 / U -108 | NV over 51.4% | open 4.5 | move 0
 Joe Milton III Rushing Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
 Joe Milton III Touchdown Passes 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5 | move 0
-Joe Milton III Touchdowns 0.5 | O +280 / U -417 | NV over 24.6% | open 0.5 | move 0
+Joe Milton III Touchdowns 0.5 | O +279 / U -415 | NV over 24.7% | open 0.5 | move 0
 Jonathan Taylor Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Jonathan Taylor Receptions 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | move 0
 Jonathan Taylor Rush Attempts 18.5 | O -124 / U -107 | NV over 51.7% | open 18.5 | move 0
@@ -431,8 +431,8 @@ Chig Okonkwo Receptions 4.5 | O +112 / U -148 | NV over 44.1% | open 4.5 | move 
 Dalton Schultz Receiving Yards 20.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move +1 (last 09:14 AM)
 Dalton Schultz Receptions 2.5 | O +121 / U -161 | NV over 42.3% | open 2.5 | move 0
 Drew Stevens Field Goals 1.5 | O -163 / U +127 | NV over 58.5% | open 1.5 | move 0
-Dyami Brown Receiving Yards 13.5 | O -130 / U -102 | NV over 52.8% | open 13.5 | move 0
-Dyami Brown Receptions 1.5 | O +109 / U -144 | NV over 44.8% | open 1.5 | move 0
+Dyami Brown Receiving Yards 13.5 | O -160 / U +120 | NV over 57.5% | open 13.5 | move 0
+Dyami Brown Receptions 1.5 | O -109 / U -121 | NV over 48.8% | open 1.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
 Jacory Croskey-Merritt Receptions 1.5 | O -107 / U -124 | NV over 48.3% | open 1.5 | move 0
 Jacory Croskey-Merritt Rush Attempts 14.5 | O -100 / U -132 | NV over 46.8% | open 14.5 | move 0
