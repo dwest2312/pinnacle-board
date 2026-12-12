@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 03:40 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 03:49 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -229,7 +229,7 @@ Amon-Ra St. Brown Receiving Yards 83.5 | O -111 / U -113 | NV over 49.8% | open 
 Amon-Ra St. Brown Receptions 6.5 | O -148 / U +118 | NV over 56.5% | open 6.5 | move 0
 Amon-Ra St. Brown Touchdowns 0.5 | O -126 / U +101 | NV over 52.8% | open 0.5 | move 0
 Calvin Ridley Receiving Yards 15.5 | O +109 / U -137 | NV over 45.3% | open 16.5 | move -1 (last 09:14 AM)
-Calvin Ridley Receptions 1.5 | O +120 / U -151 | NV over 43.0% | open 1.5 | move 0
+Calvin Ridley Receptions 1.5 | O +149 / U -190 | NV over 38.0% | open 1.5 | move 0
 Cam Ward Interceptions 0.5 | O -114 / U -110 | NV over 50.4% | open 0.5 | move 0
 Cam Ward Pass Attempts 35.5 | O -122 / U -103 | NV over 52.0% | open 36.5 | move -1 (last 09:14 AM)
 Cam Ward Pass Completions 23.5 | O -108 / U -116 | NV over 49.2% | open 23.5 | move 0
@@ -284,10 +284,10 @@ D'Andre Swift Receiving Yards 13.5 | O -112 / U -112 | NV over 50.0% | open 13.5
 D'Andre Swift Receptions 2.5 | O +129 / U -164 | NV over 41.3% | open 2.5 | move 0
 D'Andre Swift Rush Attempts 13.5 | O -106 / U -118 | NV over 48.7% | open 13.5 | move 0
 D'Andre Swift Rushing Yards 50.5 | O -112 / U -112 | NV over 50.0% | open 50.5 | move 0
-Jaylen Wright Receiving Yards 5.5 | O -119 / U -106 | NV over 51.4% | open 5.5 | move 0
-Jaylen Wright Receptions 1.5 | O -122 / U -103 | NV over 52.0% | open 1.5 | move 0
+Jaylen Wright Receiving Yards 5.5 | O -148 / U +118 | NV over 56.5% | open 5.5 | move 0
+Jaylen Wright Receptions 1.5 | O -152 / U +121 | NV over 57.1% | open 1.5 | move 0
 Jaylen Wright Rush Attempts 8.5 | O -138 / U +109 | NV over 54.8% | open 8.5 | move 0
-Jaylen Wright Rushing Yards 26.5 | O -114 / U -110 | NV over 50.4% | open 26.5 | move 0
+Jaylen Wright Rushing Yards 26.5 | O -141 / U +112 | NV over 55.4% | open 26.5 | move 0
 Kalif Raymond Receiving Yards 19.5 | O -113 / U -111 | NV over 50.2% | open 21.5 | move -2 (last 09:37 AM)
 Kalif Raymond Receptions 2.5 | O +123 / U -155 | NV over 42.5% | open 2.5 | move 0
 Kaytron Allen Rush Attempts 8.5 | O +114 / U -144 | NV over 44.2% | open 8.5 | move 0
@@ -327,7 +327,7 @@ Breece Hall Rush Attempts 11.5 | O -105 / U -120 | NV over 48.4% | open 11.5 | m
 Breece Hall Rushing Yards 48.5 | O +101 / U -126 | NV over 47.2% | open 48.5 | move 0
 Breece Hall Touchdowns 0.5 | O +143 / U -182 | NV over 38.9% | open 0.5 | move 0
 Courtland Sutton Receiving Yards 22.5 | O +108 / U -135 | NV over 45.6% | open 22.5 | move 0
-Courtland Sutton Receptions 2.5 | O +133 / U -169 | NV over 40.6% | open 2.5 | move 0
+Courtland Sutton Receptions 2.5 | O +167 / U -214 | NV over 35.5% | open 2.5 | move 0
 Courtland Sutton Touchdowns 0.5 | O +386 / U -570 | NV over 19.5% | open 0.5 | move 0
 Evan Engram Receiving Yards 18.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move -1 (last 09:37 AM)
 Evan Engram Receptions 2.5 | O +133 / U -168 | NV over 40.6% | open 2.5 | move 0
@@ -342,7 +342,7 @@ Geno Smith Passing Yards 199.5 | O -112 / U -112 | NV over 50.0% | open 199.5 | 
 Geno Smith Rushing Yards 3.5 | O -114 / U -110 | NV over 50.4% | open 3.5 | move 0
 Geno Smith Touchdown Passes 1.5 | O +157 / U -201 | NV over 36.8% | open 1.5 | move 0
 Jason Sanders Field Goals 1.5 | O -120 / U -104 | NV over 51.7% | open 1.5 | move 0
-Jaylen Waddle Receiving Yards 40.5 | O +113 / U -142 | NV over 44.4% | open 40.5 | move 0
+Jaylen Waddle Receiving Yards 40.5 | O +114 / U -144 | NV over 44.2% | open 40.5 | move 0
 Jaylen Waddle Receptions 3.5 | O +110 / U -138 | NV over 45.1% | open 3.5 | move 0
 Jaylen Waddle Touchdowns 0.5 | O +295 / U -409 | NV over 24.0% | open 0.5 | move 0
 Jonah Coleman Receiving Yards 13.5 | O -112 / U -112 | NV over 50.0% | open 13.5 | move 0
@@ -401,8 +401,8 @@ Laquon Treadwell Receptions 2.5 | O +166 / U -213 | NV over 35.6% | open 2.5 | m
 Makai Lemon Receiving Yards 35.5 | O -109 / U -115 | NV over 49.4% | open 35.5 | move 0
 Makai Lemon Receptions 3.5 | O +101 / U -126 | NV over 47.2% | open 3.5 | move 0
 Makai Lemon Touchdowns 0.5 | O +300 / U -417 | NV over 23.7% | open 0.5 | move 0
-Saquon Barkley Receiving Yards 6.5 | O -112 / U -112 | NV over 50.0% | open 6.5 | move 0
-Saquon Barkley Receptions 1.5 | O +203 / U -266 | NV over 31.2% | open 1.5 | move 0
+Saquon Barkley Receiving Yards 6.5 | O +111 / U -139 | NV over 44.9% | open 6.5 | move 0
+Saquon Barkley Receptions 1.5 | O +227 / U -301 | NV over 28.9% | open 1.5 | move 0
 Saquon Barkley Rush Attempts 13.5 | O -125 / U -101 | NV over 52.5% | open 14.5 | move -1 (last 09:37 AM)
 Saquon Barkley Rushing Yards 56.5 | O +107 / U -134 | NV over 45.8% | open 57.5 | move -1 (last 09:37 AM)
 Saquon Barkley Touchdowns 0.5 | O -100 / U -125 | NV over 47.4% | open 0.5 | move 0
@@ -428,7 +428,7 @@ Dalton Schultz Receiving Yards 20.5 | O -112 / U -112 | NV over 50.0% | open 19.
 Dalton Schultz Receptions 2.5 | O +124 / U -156 | NV over 42.3% | open 2.5 | move 0
 Drew Stevens Field Goals 1.5 | O -162 / U +128 | NV over 58.5% | open 1.5 | move 0
 Dyami Brown Receiving Yards 13.5 | O -196 / U +153 | NV over 62.6% | open 13.5 | move 0
-Dyami Brown Receptions 1.5 | O -119 / U -105 | NV over 51.5% | open 1.5 | move 0
+Dyami Brown Receptions 1.5 | O -133 / U +106 | NV over 54.0% | open 1.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
 Jacory Croskey-Merritt Receptions 1.5 | O -104 / U -120 | NV over 48.3% | open 1.5 | move 0
 Jacory Croskey-Merritt Rush Attempts 14.5 | O +103 / U -129 | NV over 46.7% | open 14.5 | move 0
@@ -458,7 +458,7 @@ Treylon Burks Receptions 2.5 | O +107 / U -135 | NV over 45.7% | open 2.5 | move
 Woody Marks Receiving Yards 15.5 | O -118 / U -106 | NV over 51.3% | open 15.5 | move 0
 Woody Marks Receptions 2.5 | O +110 / U -139 | NV over 45.0% | open 2.5 | move 0
 Woody Marks Rush Attempts 15.5 | O +120 / U -151 | NV over 43.0% | open 15.5 | move 0
-Woody Marks Rushing Yards 53.5 | O +121 / U -153 | NV over 42.8% | open 54.5 | move -1 (last 09:14 AM)
+Woody Marks Rushing Yards 53.5 | O +121 / U -152 | NV over 42.9% | open 54.5 | move -1 (last 09:14 AM)
 Woody Marks Touchdowns 0.5 | O +113 / U -142 | NV over 44.4% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 32.5 | O -112 / U -112 | NV over 50.0% | open 30.5 | move +2 (last 09:14 AM)
 Xavier Hutchinson Receptions 2.5 | O -147 / U +117 | NV over 56.4% | open 2.5 | move 0
@@ -656,7 +656,7 @@ Josh Jacobs Rush Attempts 15.5 | O -126 / U +100 | NV over 52.7% | open 16.5 | m
 Josh Jacobs Rushing Yards 54.5 | O -112 / U -112 | NV over 50.0% | open 57.5 | move -3 (last 09:37 AM)
 Josh Jacobs Touchdowns 0.5 | O -136 / U +108 | NV over 54.5% | open 0.5 | move 0
 Kaleb Johnson Rushing Yards 6.5 | O -109 / U -115 | NV over 49.4% | open 6.5 | move 0
-Keon Coleman Receiving Yards 14.5 | O +106 / U -133 | NV over 46.0% | open 14.5 | move 0
+Keon Coleman Receiving Yards 14.5 | O -111 / U -113 | NV over 49.8% | open 14.5 | move 0
 Keon Coleman Receptions 1.5 | O +116 / U -146 | NV over 43.8% | open 1.5 | move 0
 Khalil Shakir Receiving Yards 40.5 | O -117 / U -107 | NV over 51.1% | open 40.5 | move 0
 Khalil Shakir Receptions 3.5 | O -126 / U +101 | NV over 52.8% | open 3.5 | move 0
