@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 08:06 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 11, 08:14 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -263,7 +263,7 @@ RJ Harvey Rushing Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | mov
 
 == Sun 12/13 12:00 PM | Indianapolis Colts @ Philadelphia Eagles ==
 Anthony Gould Receiving Yards 17.5 | O -121 / U -109 | NV over 51.2% | open 17.5 | move 0
-Anthony Gould Receptions 2.5 | O +112 / U -148 | NV over 44.1% | open 2.5 | move 0
+Anthony Gould Receptions 2.5 | O +114 / U -152 | NV over 43.7% | open 2.5 | move 0
 Anthony Richardson Pass Attempts 25.5 | O -128 / U -103 | NV over 52.5% | open 25.5 | move 0
 Anthony Richardson Pass Completions 14.5 | O -132 / U +100 | NV over 53.2% | open 14.5 | move 0
 Anthony Richardson Passing Yards 171.5 | O -114 / U -114 | NV over 50.0% | open 171.5 | move 0
@@ -271,7 +271,7 @@ Anthony Richardson Rush Attempts 8.5 | O -124 / U -107 | NV over 51.7% | open 8.
 Anthony Richardson Rushing Yards 40.5 | O -128 / U -103 | NV over 52.5% | open 40.5 | move 0
 Anthony Richardson Touchdown Passes 0.5 | O -232 / U +170 | NV over 65.4% | open 0.5 | move 0
 Darius Cooper Receiving Yards 28.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move -2 (last 09:37 AM)
-Darius Cooper Receptions 2.5 | O +104 / U -138 | NV over 45.8% | open 2.5 | move 0
+Darius Cooper Receptions 2.5 | O +107 / U -141 | NV over 45.2% | open 2.5 | move 0
 DeVonta Smith Receiving Yards 70.5 | O -114 / U -114 | NV over 50.0% | open 70.5 | move 0
 DeVonta Smith Receptions 5.5 | O -128 / U -104 | NV over 52.4% | open 5.5 | move 0
 Deion Burks Receiving Yards 12.5 | O -125 / U -106 | NV over 51.9% | open 12.5 | move 0
@@ -287,7 +287,7 @@ Jonathan Taylor Receptions 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | mo
 Jonathan Taylor Rush Attempts 18.5 | O -124 / U -107 | NV over 51.7% | open 18.5 | move 0
 Jonathan Taylor Rushing Yards 77.5 | O -129 / U -103 | NV over 52.6% | open 72.5 | move +5 (last 09:37 AM)
 Laquon Treadwell Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 21.5 | move -3 (last 09:37 AM)
-Laquon Treadwell Receptions 2.5 | O +159 / U -216 | NV over 36.1% | open 2.5 | move 0
+Laquon Treadwell Receptions 2.5 | O +163 / U -222 | NV over 35.5% | open 2.5 | move 0
 Makai Lemon Receiving Yards 35.5 | O -116 / U -114 | NV over 50.2% | open 35.5 | move 0
 Makai Lemon Receptions 3.5 | O -102 / U -130 | NV over 47.2% | open 3.5 | move 0
 Saquon Barkley Receiving Yards 6.5 | O -114 / U -114 | NV over 50.0% | open 6.5 | move 0
@@ -425,13 +425,13 @@ Xavier Smith Receptions 0.5 | O -171 / U +128 | NV over 59.0% | open 0.5 | move 
 AJ Barner Receiving Yards 23.5 | O -116 / U -114 | NV over 50.2% | open 23.5 | move 0
 AJ Barner Receptions 2.5 | O -139 / U +105 | NV over 54.4% | open 2.5 | move 0
 Cam Skattebo Receiving Yards 9.5 | O -114 / U -114 | NV over 50.0% | open 9.5 | move 0
-Cam Skattebo Receptions 1.5 | O +107 / U -142 | NV over 45.2% | open 1.5 | move 0
+Cam Skattebo Receptions 1.5 | O +104 / U -139 | NV over 45.7% | open 1.5 | move 0
 Cam Skattebo Rush Attempts 11.5 | O -125 / U -106 | NV over 51.9% | open 11.5 | move 0
 Cam Skattebo Rushing Yards 32.5 | O -120 / U -110 | NV over 51.0% | open 35.5 | move -3 (last 09:37 AM)
 Cooper Kupp Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
 Cooper Kupp Receptions 2.5 | O +151 / U -204 | NV over 37.3% | open 2.5 | move 0
 Isaiah Likely Receiving Yards 50.5 | O +107 / U -142 | NV over 45.2% | open 50.5 | move 0
-Isaiah Likely Receptions 4.5 | O +103 / U -136 | NV over 46.1% | open 4.5 | move 0
+Isaiah Likely Receptions 4.5 | O +105 / U -139 | NV over 45.6% | open 4.5 | move 0
 J.J. McCarthy Pass Attempts 31.5 | O -128 / U -104 | NV over 52.4% | open 33.5 | move -2 (last 09:37 AM)
 J.J. McCarthy Pass Completions 17.5 | O -116 / U -114 | NV over 50.2% | open 17.5 | move 0
 J.J. McCarthy Passing Yards 195.5 | O +102 / U -135 | NV over 46.3% | open 211.5 | move -16 (last 11:54 AM)
