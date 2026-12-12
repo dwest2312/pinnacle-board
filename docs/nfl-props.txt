@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 02:12 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 02:20 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -61,13 +61,13 @@ Zay Flowers Touchdowns 0.5 | O +183 / U -238 | NV over 33.4% | open 0.5 | move 0
 Audric Estime Rush Attempts 10.5 | O +107 / U -135 | NV over 45.7% | open 10.5 | move 0
 Audric Estime Rushing Yards 37.5 | O -112 / U -112 | NV over 50.0% | open 37.5 | move 0
 Bryce Young Interceptions 0.5 | O +103 / U -129 | NV over 46.7% | open 0.5 | move 0
-Bryce Young Pass Attempts 33.5 | O -112 / U -112 | NV over 50.0% | open 33.5 | move 0
+Bryce Young Pass Attempts 33.5 | O +115 / U -145 | NV over 44.0% | open 33.5 | move 0
 Bryce Young Pass Completions 21.5 | O -115 / U -109 | NV over 50.6% | open 21.5 | move 0
 Bryce Young Passing Yards 252.5 | O -113 / U -111 | NV over 50.2% | open 258.5 | move -6 (last 09:37 AM)
 Bryce Young Rushing Yards 1.5 | O -123 / U -102 | NV over 52.2% | open 1.5 | move 0
 Bryce Young Touchdown Passes 1.5 | O -149 / U +119 | NV over 56.7% | open 1.5 | move 0
 Charlie Smyth Field Goals 1.5 | O -106 / U -118 | NV over 48.7% | open 1.5 | move 0
-Chris Olave Receiving Yards 62.5 | O +105 / U -132 | NV over 46.2% | open 58.5 | move +4 (last 09:14 AM)
+Chris Olave Receiving Yards 62.5 | O +104 / U -131 | NV over 46.4% | open 58.5 | move +4 (last 09:14 AM)
 Chris Olave Receptions 5.5 | O +114 / U -143 | NV over 44.3% | open 5.5 | move 0
 Chris Olave Touchdowns 0.5 | O +219 / U -289 | NV over 29.7% | open 0.5 | move 0
 Chuba Hubbard Receiving Yards 20.5 | O -123 / U -102 | NV over 52.2% | open 20.5 | move 0
@@ -84,7 +84,7 @@ Jalen Coker Receptions 3.5 | O -134 / U +107 | NV over 54.2% | open 3.5 | move 0
 Jalen Coker Touchdowns 0.5 | O +199 / U -259 | NV over 31.7% | open 0.5 | move 0
 John Metchie III Receiving Yards 9.5 | O +103 / U -130 | NV over 46.6% | open 9.5 | move 0
 John Metchie III Receptions 1.5 | O +127 / U -160 | NV over 41.7% | open 1.5 | move 0
-Jonathon Brooks Rushing Yards 12.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move +1 (last 09:37 AM)
+Jonathon Brooks Rushing Yards 12.5 | O -114 / U -110 | NV over 50.4% | open 11.5 | move +1 (last 09:37 AM)
 Jordyn Tyson Receiving Yards 33.5 | O -112 / U -112 | NV over 50.0% | open 33.5 | move 0
 Jordyn Tyson Receptions 3.5 | O -103 / U -122 | NV over 48.0% | open 3.5 | move 0
 Jordyn Tyson Touchdowns 0.5 | O +315 / U -443 | NV over 22.8% | open 0.5 | move 0
@@ -216,7 +216,7 @@ Kyle Pitts Receiving Yards 21.5 | O -120 / U -104 | NV over 51.7% | open 21.5 | 
 Kyle Pitts Receptions 2.5 | O -126 / U +101 | NV over 52.8% | open 2.5 | move 0
 Kyle Pitts Touchdowns 0.5 | O +530 / U -880 | NV over 15.0% | open 0.5 | move 0
 Raheim Sanders Rush Attempts 8.5 | O +108 / U -136 | NV over 45.5% | open 8.5 | move 0
-Raheim Sanders Rushing Yards 29.5 | O -114 / U -110 | NV over 50.4% | open 29.5 | move 0
+Raheim Sanders Rushing Yards 29.5 | O -133 / U +106 | NV over 54.0% | open 29.5 | move 0
 Shedeur Sanders Interceptions 0.5 | O -115 / U -109 | NV over 50.6% | open 0.5 | move 0
 Shedeur Sanders Pass Attempts 28.5 | O -117 / U -107 | NV over 51.1% | open 29.5 | move -1 (last 09:37 AM)
 Shedeur Sanders Pass Completions 17.5 | O -119 / U -105 | NV over 51.5% | open 18.5 | move -1 (last 09:37 AM)
@@ -318,7 +318,7 @@ Bo Nix Pass Attempts 31.5 | O -105 / U -120 | NV over 48.4% | open 31.5 | move 0
 Bo Nix Pass Completions 19.5 | O -115 / U -109 | NV over 50.6% | open 19.5 | move 0
 Bo Nix Passing Yards 202.5 | O -113 / U -111 | NV over 50.2% | open 202.5 | move 0
 Bo Nix Rushing Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
-Bo Nix Touchdown Passes 1.5 | O +123 / U -155 | NV over 42.5% | open 1.5 | move 0
+Bo Nix Touchdown Passes 1.5 | O +125 / U -157 | NV over 42.1% | open 1.5 | move 0
 Braelon Allen Rush Attempts 10.5 | O -126 / U +101 | NV over 52.8% | open 10.5 | move 0
 Braelon Allen Rushing Yards 41.5 | O -112 / U -112 | NV over 50.0% | open 41.5 | move 0
 Braelon Allen Touchdowns 0.5 | O +214 / U -282 | NV over 30.1% | open 0.5 | move 0
@@ -458,7 +458,7 @@ Treylon Burks Receiving Yards 33.5 | O -112 / U -112 | NV over 50.0% | open 32.5
 Treylon Burks Receptions 2.5 | O +107 / U -135 | NV over 45.7% | open 2.5 | move 0
 Woody Marks Receiving Yards 15.5 | O -118 / U -106 | NV over 51.3% | open 15.5 | move 0
 Woody Marks Receptions 2.5 | O +110 / U -139 | NV over 45.0% | open 2.5 | move 0
-Woody Marks Rush Attempts 15.5 | O +110 / U -138 | NV over 45.1% | open 15.5 | move 0
+Woody Marks Rush Attempts 15.5 | O +114 / U -143 | NV over 44.3% | open 15.5 | move 0
 Woody Marks Rushing Yards 53.5 | O +105 / U -132 | NV over 46.2% | open 54.5 | move -1 (last 09:14 AM)
 Woody Marks Touchdowns 0.5 | O +112 / U -141 | NV over 44.6% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 32.5 | O -112 / U -112 | NV over 50.0% | open 30.5 | move +2 (last 09:14 AM)
