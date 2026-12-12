@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Sat Dec 12, 04:45 PM CT
+PINNACLE NBA PLAYER PROPS - updated Sat Dec 12, 04:53 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -45,7 +45,7 @@ Zach Edey Rebounds 7.5 | O -103 / U -128 | NV over 47.5% | open 7.5 | move 0
 AJ Dybantsa Assists 2.5 | O -175 / U +131 | NV over 59.5% | open 2.5 | move 0
 AJ Dybantsa Points 17.5 | O -112 / U -118 | NV over 49.4% | open 17.5 | move 0
 AJ Dybantsa Pts & Rebs & Asts 27.5 | O -122 / U -108 | NV over 51.4% | open 27.5 | move 0
-AJ Dybantsa Rebounds 6.5 | O -140 / U +106 | NV over 54.6% | open 7.5 | move -1 (last 08:50 AM)
+AJ Dybantsa Rebounds 6.5 | O -115 / U -115 | NV over 50.0% | open 7.5 | move -1 (last 08:50 AM)
 AJ Dybantsa Threes Made 1.5 | O +154 / U -209 | NV over 36.8% | open 1.5 | move 0
 Alex Sarr Points 8.5 | O +103 / U -137 | NV over 46.0% | open 8.5 | move 0
 Alex Sarr Rebounds 5.5 | O +103 / U -137 | NV over 46.0% | open 5.5 | move 0
@@ -76,7 +76,7 @@ Kyshawn George Threes Made 2.5 | O +136 / U -182 | NV over 39.6% | open 2.5 | mo
 Moussa Diabaté Points 9.5 | O -124 / U -106 | NV over 51.8% | open 9.5 | move 0
 Moussa Diabaté Rebounds 10.5 | O -117 / U -113 | NV over 50.4% | open 10.5 | move 0
 Naz Reid Points 17.5 | O -128 / U -104 | NV over 52.4% | open 17.5 | move 0
-Naz Reid Rebounds 8.5 | O -100 / U -132 | NV over 46.8% | open 8.5 | move 0
+Naz Reid Rebounds 8.5 | O +120 / U -161 | NV over 42.4% | open 8.5 | move 0
 Naz Reid Threes Made 2.5 | O +142 / U -191 | NV over 38.6% | open 2.5 | move 0
 Trae Young Assists 8.5 | O -116 / U -114 | NV over 50.2% | open 8.5 | move 0
 Trae Young Points 17.5 | O +110 / U -146 | NV over 44.5% | open 16.5 | move +1 (last 08:50 AM)
@@ -106,7 +106,7 @@ Goga Bitadze Points 7.5 | O -104 / U -127 | NV over 47.7% | open 7.5 | move 0
 Goga Bitadze Rebounds 7.5 | O +117 / U -156 | NV over 43.1% | open 7.5 | move 0
 Jalen Suggs Assists 3.5 | O -143 / U +108 | NV over 55.0% | open 3.5 | move 0
 Jalen Suggs Points 9.5 | O -133 / U +100 | NV over 53.3% | open 9.5 | move 0
-Jalen Suggs Rebounds 4.5 | O +132 / U -177 | NV over 40.3% | open 4.5 | move 0
+Jalen Suggs Rebounds 4.5 | O +129 / U -173 | NV over 40.8% | open 4.5 | move 0
 Jalen Suggs Threes Made 1.5 | O +108 / U -144 | NV over 44.9% | open 1.5 | move 0
 Joel Embiid Assists 4.5 | O -147 / U +111 | NV over 55.7% | open 4.5 | move 0
 Joel Embiid Points 22.5 | O +112 / U -148 | NV over 44.1% | open 22.5 | move 0
@@ -134,9 +134,9 @@ Wendell Carter Jr. Points 11.5 | O -108 / U -122 | NV over 48.6% | open 11.5 | m
 Wendell Carter Jr. Rebounds 8.5 | O +110 / U -146 | NV over 44.5% | open 8.5 | move 0
 
 == Sat 12/12 07:10 PM | Golden State Warriors @ Cleveland Cavaliers ==
-Brandin Podziemski Assists 3.5 | O -160 / U +120 | NV over 57.5% | open 3.5 | move 0
-Brandin Podziemski Points 14.5 | O -131 / U -101 | NV over 53.0% | open 14.5 | move 0
-Brandin Podziemski Rebounds 5.5 | O +124 / U -166 | NV over 41.7% | open 5.5 | move 0
+Brandin Podziemski Assists 3.5 | O -167 / U +125 | NV over 58.5% | open 3.5 | move 0
+Brandin Podziemski Points 14.5 | O -133 / U +100 | NV over 53.3% | open 14.5 | move 0
+Brandin Podziemski Rebounds 5.5 | O +122 / U -162 | NV over 42.1% | open 5.5 | move 0
 Brandin Podziemski Threes Made 2.5 | O +107 / U -142 | NV over 45.2% | open 2.5 | move 0
 Donovan Mitchell Assists 4.5 | O -158 / U +119 | NV over 57.3% | open 4.5 | move 0
 Donovan Mitchell Points 24.5 | O +102 / U -135 | NV over 46.3% | open 24.5 | move 0
@@ -157,7 +157,7 @@ James Harden Threes Made 2.5 | O -128 / U -103 | NV over 52.5% | open 2.5 | move
 Jarrett Allen Points 12.5 | O -138 / U +104 | NV over 54.2% | open 12.5 | move 0
 Jarrett Allen Rebounds 8.5 | O -112 / U -118 | NV over 49.4% | open 8.5 | move 0
 Jaylon Tyson Points 8.5 | O -108 / U -123 | NV over 48.5% | open 8.5 | move 0
-Jaylon Tyson Threes Made 1.5 | O +104 / U -138 | NV over 45.8% | open 1.5 | move 0
+Jaylon Tyson Threes Made 1.5 | O +103 / U -137 | NV over 46.0% | open 1.5 | move 0
 Peyton Watson Points 11.5 | O -130 / U -102 | NV over 52.8% | open 11.5 | move 0
 Peyton Watson Rebounds 4.5 | O +105 / U -139 | NV over 45.6% | open 4.5 | move 0
 Peyton Watson Threes Made 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | move 0
@@ -192,14 +192,14 @@ Giannis Antetokounmpo Points 27.5 | O -112 / U -118 | NV over 49.4% | open 27.5 
 Giannis Antetokounmpo Pts & Rebs & Asts 45.5 | O -121 / U -109 | NV over 51.2% | open 45.5 | move 0
 Giannis Antetokounmpo Rebounds 12.5 | O +100 / U -133 | NV over 46.7% | open 11.5 | move +1 (last 08:50 AM)
 Jalen Brunson Assists 6.5 | O -111 / U -119 | NV over 49.2% | open 6.5 | move 0
-Jalen Brunson Points 26.5 | O -109 / U -121 | NV over 48.8% | open 26.5 | move 0
+Jalen Brunson Points 26.5 | O -111 / U -120 | NV over 49.1% | open 26.5 | move 0
 Jalen Brunson Pts & Rebs & Asts 36.5 | O -118 / U -112 | NV over 50.6% | open 36.5 | move 0
 Jalen Brunson Rebounds 2.5 | O -154 / U +116 | NV over 56.7% | open 2.5 | move 0
 Jalen Brunson Threes Made 2.5 | O -112 / U -118 | NV over 49.4% | open 2.5 | move 0
 Josh Hart Assists 4.5 | O -132 / U -100 | NV over 53.2% | open 4.5 | move 0
 Josh Hart Points 9.5 | O -118 / U -112 | NV over 50.6% | open 9.5 | move 0
 Josh Hart Rebounds 6.5 | O -149 / U +112 | NV over 55.9% | open 6.5 | move 0
-Josh Hart Threes Made 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
+Josh Hart Threes Made 1.5 | O +115 / U -153 | NV over 43.5% | open 1.5 | move 0
 Karl-Anthony Towns Assists 3.5 | O -151 / U +114 | NV over 56.3% | open 3.5 | move 0
 Karl-Anthony Towns Points 20.5 | O -119 / U -111 | NV over 50.8% | open 20.5 | move 0
 Karl-Anthony Towns Pts & Rebs & Asts 37.5 | O -110 / U -120 | NV over 49.0% | open 37.5 | move 0
@@ -218,7 +218,7 @@ OG Anunoby Threes Made 1.5 | O -178 / U +133 | NV over 59.9% | open 1.5 | move 0
 
 == Sat 12/12 08:10 PM | Minnesota Timberwolves @ Phoenix Suns ==
 Ayo Dosunmu Assists 3.5 | O -152 / U +114 | NV over 56.3% | open 3.5 | move 0
-Ayo Dosunmu Points 18.5 | O -141 / U +106 | NV over 54.7% | open 18.5 | move 0
+Ayo Dosunmu Points 18.5 | O -140 / U +106 | NV over 54.6% | open 18.5 | move 0
 Ayo Dosunmu Pts & Rebs & Asts 27.5 | O -104 / U -128 | NV over 47.6% | open 27.5 | move 0
 Ayo Dosunmu Rebounds 4.5 | O +120 / U -160 | NV over 42.5% | open 4.5 | move 0
 Ayo Dosunmu Threes Made 2.5 | O +140 / U -188 | NV over 39.0% | open 2.5 | move 0
@@ -253,7 +253,7 @@ Miles Bridges Points 13.5 | O -100 / U -132 | NV over 46.8% | open 13.5 | move 0
 Miles Bridges Rebounds 6.5 | O +113 / U -150 | NV over 43.9% | open 6.5 | move 0
 Miles Bridges Threes Made 1.5 | O -110 / U -120 | NV over 49.0% | open 1.5 | move 0
 Rudy Gobert Points 10.5 | O +115 / U -152 | NV over 43.5% | open 10.5 | move 0
-Rudy Gobert Rebounds 10.5 | O -154 / U +116 | NV over 56.7% | open 10.5 | move 0
+Rudy Gobert Rebounds 10.5 | O -155 / U +117 | NV over 56.9% | open 10.5 | move 0
 Terrence Shannon Jr. Points 14.5 | O -112 / U -118 | NV over 49.4% | open 14.5 | move 0
 Terrence Shannon Jr. Threes Made 1.5 | O -104 / U -127 | NV over 47.7% | open 1.5 | move 0
 
@@ -286,7 +286,7 @@ Jusuf Nurkic Assists 6.5 | O +140 / U -188 | NV over 39.0% | open 6.5 | move 0
 Jusuf Nurkic Points 6.5 | O -130 / U -102 | NV over 52.8% | open 6.5 | move 0
 Jusuf Nurkic Rebounds 8.5 | O +118 / U -157 | NV over 42.9% | open 8.5 | move 0
 Keyonte George Assists 7.5 | O +123 / U -164 | NV over 41.9% | open 7.5 | move 0
-Keyonte George Points 19.5 | O +114 / U -151 | NV over 43.7% | open 19.5 | move 0
+Keyonte George Points 19.5 | O +116 / U -154 | NV over 43.3% | open 19.5 | move 0
 Keyonte George Pts & Rebs & Asts 30.5 | O -106 / U -125 | NV over 48.1% | open 30.5 | move 0
 Keyonte George Rebounds 3.5 | O -125 / U -106 | NV over 51.9% | open 3.5 | move 0
 Keyonte George Threes Made 2.5 | O +110 / U -146 | NV over 44.5% | open 2.5 | move 0
@@ -312,7 +312,7 @@ Donovan Clingan Rebounds 11.5 | O -117 / U -113 | NV over 50.4% | open 11.5 | mo
 Dyson Daniels Assists 5.5 | O -125 / U -106 | NV over 51.9% | open 5.5 | move 0
 Dyson Daniels Points 10.5 | O -131 / U -101 | NV over 53.0% | open 10.5 | move 0
 Dyson Daniels Rebounds 8.5 | O +117 / U -156 | NV over 43.1% | open 8.5 | move 0
-Ja Morant Assists 6.5 | O +114 / U -152 | NV over 43.7% | open 6.5 | move 0
+Ja Morant Assists 6.5 | O +123 / U -164 | NV over 41.9% | open 6.5 | move 0
 Ja Morant Points 18.5 | O -127 / U -104 | NV over 52.3% | open 18.5 | move 0
 Ja Morant Pts & Rebs & Asts 28.5 | O -125 / U -106 | NV over 51.9% | open 28.5 | move 0
 Ja Morant Rebounds 3.5 | O +116 / U -154 | NV over 43.3% | open 3.5 | move 0
@@ -327,7 +327,7 @@ Kingston Flemings Points 7.5 | O -130 / U -101 | NV over 52.9% | open 7.5 | move
 Nickeil Alexander-Walker Points 20.5 | O -117 / U -113 | NV over 50.4% | open 20.5 | move 0
 Nickeil Alexander-Walker Threes Made 2.5 | O -151 / U +114 | NV over 56.3% | open 2.5 | move 0
 Onyeka Okongwu Points 13.5 | O -131 / U -101 | NV over 53.0% | open 13.5 | move 0
-Onyeka Okongwu Rebounds 7.5 | O -116 / U -114 | NV over 50.2% | open 7.5 | move 0
+Onyeka Okongwu Rebounds 7.5 | O -121 / U -110 | NV over 51.1% | open 7.5 | move 0
 Onyeka Okongwu Threes Made 1.5 | O -155 / U +117 | NV over 56.9% | open 1.5 | move 0
 Scoot Henderson Points 14.5 | O -111 / U -119 | NV over 49.2% | open 14.5 | move 0
 Scoot Henderson Threes Made 1.5 | O -168 / U +126 | NV over 58.6% | open 1.5 | move 0
