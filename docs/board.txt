@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 12, 04:13 PM CT
+PINNACLE BOARD - updated Sat Dec 12, 04:21 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -15,9 +15,9 @@ Sun 12/13 12:00 PM | New Orleans Saints @ Carolina Panthers
   ALT TOTALS (O/U): 43 -153/+128, 43.5 -143/+120, 44 -133/+112, 44.5 -125/+105, 45 -116/-102, 46 +100/-119, 46.5 +108/-128, 47 +115/-137, 47.5 +123/-148, 48 +131/-158
 Sun 12/13 12:00 PM | Kansas City Chiefs @ Cincinnati Bengals
   SPREAD: Kansas City Chiefs -2.5 (-110) / Cincinnati Bengals +2.5 (-102) | open Cincinnati Bengals +2.5 | move 0
-  ALT SPREADS (Cincinnati Bengals): +1 +113/-131, +1.5 +107/-123, +2 +103/-117, +3 -124/+109, +3.5 -151/+131, +4 -167/+142, +4.5 -175/+149, +5 -186/+158
-  TOTAL: 48.5 O -106 / U -110 | open 48 | move +0.5 | last line move 06:29 PM
-  ALT TOTALS (O/U): 46 -152/+127, 46.5 -142/+119, 47 -132/+111, 47.5 -124/+104, 48 -115/-103, 49 +101/-120, 49.5 +109/-129, 50 +116/-139, 50.5 +124/-149, 51 +132/-159
+  ALT SPREADS (Cincinnati Bengals): +1 +114/-132, +1.5 +107/-123, +2 +103/-117, +3 -124/+109, +3.5 -151/+130, +4 -167/+142, +4.5 -175/+149, +5 -186/+157
+  TOTAL: 48.5 O -111 / U -105 | open 48 | move +0.5 | last line move 06:29 PM
+  ALT TOTALS (O/U): 46 -161/+133, 46.5 -150/+125, 47 -140/+117, 47.5 -131/+110, 48 -122/+102, 49 -104/-114, 49.5 +103/-123, 50 +110/-131, 50.5 +118/-141, 51 +125/-150
 Sun 12/13 12:00 PM | Atlanta Falcons @ Cleveland Browns
   SPREAD: Atlanta Falcons +3 (-103) / Cleveland Browns -3 (-110) | open Cleveland Browns -3 | move 0
   ALT SPREADS (Cleveland Browns): -6 +150/-176, -5.5 +138/-161, -5 +134/-156, -4.5 +127/-147, -4 +119/-135, -3.5 +108/-122, -2.5 -132/+115, -2 -139/+120, -1.5 -147/+126, -1 -163/+140
@@ -29,10 +29,10 @@ Sun 12/13 12:00 PM | Tennessee Titans @ Detroit Lions
   TOTAL: 53.5 O -112 / U -106 | open 53.5 | move 0
   ALT TOTALS (O/U): 50.5 -173/+143, 51 -162/+134, 51.5 -150/+125, 52 -140/+117, 52.5 -130/+109, 53 -119/+102, 54 -104/-114, 54.5 +103/-122, 55 +110/-131, 55.5 +117/-140
 Sun 12/13 12:00 PM | Chicago Bears @ Miami Dolphins
-  SPREAD: Chicago Bears -16.5 (-110) / Miami Dolphins +16.5 (-102) | open Miami Dolphins +15 | move +1.5 | last line move 03:49 PM
-  ALT SPREADS (Miami Dolphins): +14 +127/-148, +14.5 +115/-133, +15 +110/-127, +15.5 +105/-120, +16 +102/-115, +17 -113/-100, +17.5 -123/+108, +18 -130/+112, +18.5 -137/+118, +19 -142/+122
+  SPREAD: Chicago Bears -16.5 (-110) / Miami Dolphins +16.5 (-103) | open Miami Dolphins +15 | move +1.5 | last line move 03:49 PM
+  ALT SPREADS (Miami Dolphins): +14.5 +114/-132, +15 +109/-126, +15.5 +104/-120, +16 +101/-115, +17 -113/+101, +17.5 -124/+109, +18 -130/+114, +18.5 -138/+119, +19 -143/+123, +19.5 -153/+131
   TOTAL: 40.5 O -110 / U -108 | open 41 | move -0.5 | last line move 03:08 PM
-  ALT TOTALS (O/U): 38.5 -145/+121, 39 -136/+114, 39.5 -127/+106, 40 -118/-100, 41 -101/-115, 41.5 +106/-126, 42 +113/-135, 42.5 +121/-145, 43 +130/-156, 43.5 +138/-167
+  ALT TOTALS (O/U): 38.5 -145/+121, 39 -136/+114, 39.5 -126/+106, 40 -118/-100, 41 -101/-115, 41.5 +106/-126, 42 +114/-135, 42.5 +121/-145, 43 +130/-156, 43.5 +138/-167
 Sun 12/13 12:00 PM | Denver Broncos @ New York Jets
   SPREAD: Denver Broncos -3 (-101) / New York Jets +3 (-112) | open New York Jets +3 | move 0
   ALT SPREADS (New York Jets): +1 +128/-149, +1.5 +121/-139, +2 +116/-132, +2.5 +110/-124, +3.5 -138/+120, +4 -150/+129, +4.5 -160/+137, +5 -168/+143
@@ -116,10 +116,10 @@ Wed 12/16 06:30 PM | Fresno State @ South Alabama
   TOTAL: 56 O -108 / U -112 | open 56 | move 0
   ALT TOTALS (O/U): 53.5 -144/+119, 54 -138/+113, 54.5 -130/+107, 55 -121/+100, 55.5 -110/-106, 56.5 -104/-116, 57 +101/-122, 57.5 +106/-128
 Fri 12/18 10:00 AM | Connecticut @ Florida Atlantic
-  SPREAD: Connecticut -3 (-101) / Florida Atlantic +3 (-116) | open Florida Atlantic +3 | move 0
-  ALT SPREADS (Florida Atlantic): +1 +118/-144, +1.5 +110/-134, +2 +105/-127, +2.5 -101/-120, +3.5 -137/+113, +4 -145/+119, +4.5 -151/+124, +5 -158/+129
+  SPREAD: Connecticut -2.5 (-112) / Florida Atlantic +2.5 (-104) | open Florida Atlantic +3 | move -0.5 | last line move 04:21 PM
+  ALT SPREADS (Florida Atlantic): +1 +112/-137, +1.5 +105/-127, +2 -100/-121, +3 -125/+103, +3.5 -144/+119, +4 -153/+125, +4.5 -159/+130
   TOTAL: 65.5 O -105 / U -111 | open 65 | move +0.5 | last line move 05:01 PM
-  ALT TOTALS (O/U): 63.5 -135/+111, 64 -130/+107, 64.5 -124/+103, 65 -116/-105, 66 -102/-119, 66.5 +103/-125, 67 +108/-130, 67.5 +111/-135
+  ALT TOTALS (O/U): 63.5 -135/+111, 64 -130/+107, 64.5 -125/+103, 65 -116/-104, 66 -102/-119, 66.5 +103/-125, 67 +107/-130, 67.5 +111/-135
 Fri 12/18 01:30 PM | Cincinnati @ Alabama
   SPREAD: Cincinnati +13.5 (-106) / Alabama -13.5 (-115) | open Alabama -13.5 | move 0
   ALT SPREADS (Alabama): -16 +112/-137, -15.5 +109/-132, -15 +106/-128, -14.5 +103/-125, -14 -103/-113, -13 -118/-102, -12.5 -122/+101, -12 -125/+103
@@ -303,10 +303,10 @@ Sat 12/12 04:10 PM | Milwaukee Bucks @ Memphis Grizzlies
   TOTAL: 226.5 O -109 / U -105 | open 226 | move +0.5 | last line move 03:49 PM
   ALT TOTALS (O/U): 224.5 -131/+114, 225 -126/+110, 225.5 -119/+104, 226 -114/-100, 227 -103/-109, 227.5 +101/-115, 228 +106/-121, 228.5 +110/-126, 229 +116/-133, 229.5 +121/-139
 Sat 12/12 06:10 PM | Charlotte Hornets @ Washington Wizards
-  SPREAD: Charlotte Hornets -1.5 (-104) / Washington Wizards +1.5 (-109) | open Washington Wizards -1 | move +2.5 | last line move 04:05 PM
-  ALT SPREADS (Washington Wizards): -1.5 +115/-130, -1 +109/-123, +1 -101/-109, +2 -118/+105, +2.5 -127/+113, +3 -136/+121, +3.5 -147/+130
-  TOTAL: 215.5 O -109 / U -105 | open 217.5 | move -2 | last line move 02:20 PM
-  ALT TOTALS (O/U): 213.5 -133/+116, 214 -127/+111, 214.5 -120/+105, 215 -115/+100, 216 -103/-109, 216.5 +101/-116, 217 +106/-122, 217.5 +111/-127, 218 +117/-134, 218.5 +121/-140
+  SPREAD: Charlotte Hornets -1 (-107) / Washington Wizards +1 (-103) | open Washington Wizards -1 | move +2 | last line move 04:21 PM
+  ALT SPREADS (Washington Wizards): -2 +122/-137, -1.5 +113/-128, -1 +108/-121, +1.5 -110/-102, +2 -120/+106, +2.5 -129/+115, +3 -139/+123, +3.5 -149/+132
+  TOTAL: 215.5 O -108 / U -106 | open 217.5 | move -2 | last line move 02:20 PM
+  ALT TOTALS (O/U): 213.5 -132/+115, 214 -126/+110, 214.5 -119/+104, 215 -113/-101, 216 -102/-111, 216.5 +102/-117, 217 +108/-123, 217.5 +112/-129, 218 +118/-136, 218.5 +123/-141
 Sat 12/12 06:40 PM | Orlando Magic @ Philadelphia 76ers
   SPREAD: Orlando Magic +2 (-107) / Philadelphia 76ers -2 (-103) | open Philadelphia 76ers -3.5 | move +1.5 | last line move 03:32 PM
   ALT SPREADS (Philadelphia 76ers): -4.5 +139/-158, -4 +130/-147, -3.5 +121/-137, -3 +113/-127, -2.5 +104/-117, -1.5 -114/+101, -1 -120/+107, +1 -133/+118
