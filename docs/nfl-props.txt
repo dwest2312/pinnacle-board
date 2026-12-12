@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 05:41 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 05:49 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -28,7 +28,7 @@ Derrick Henry Rushing Yards 60.5 | O -111 / U -113 | NV over 49.8% | open 60.5 |
 Derrick Henry Touchdowns 0.5 | O -160 / U +127 | NV over 58.3% | open 0.5 | move 0
 Devontez Walker Receiving Yards 12.5 | O -116 / U -108 | NV over 50.8% | open 12.5 | move 0
 Devontez Walker Receptions 0.5 | O -193 / U +151 | NV over 62.3% | open 0.5 | move 0
-Emeka Egbuka Receiving Yards 43.5 | O -112 / U -112 | NV over 50.0% | open 40.5 | move +3 (last 09:37 AM)
+Emeka Egbuka Receiving Yards 43.5 | O -113 / U -111 | NV over 50.2% | open 40.5 | move +3 (last 09:37 AM)
 Emeka Egbuka Receptions 3.5 | O -124 / U -101 | NV over 52.4% | open 3.5 | move 0
 Emeka Egbuka Touchdowns 0.5 | O +265 / U -359 | NV over 25.9% | open 0.5 | move 0
 Ja'Kobi Lane Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 24.5 | move 0
@@ -36,7 +36,7 @@ Ja'Kobi Lane Receptions 2.5 | O +134 / U -170 | NV over 40.4% | open 2.5 | move 
 Jacoby Brissett Interceptions 0.5 | O -104 / U -121 | NV over 48.2% | open 0.5 | move 0
 Jacoby Brissett Pass Attempts 33.5 | O -118 / U -106 | NV over 51.3% | open 33.5 | move 0
 Jacoby Brissett Pass Completions 21.5 | O -126 / U +101 | NV over 52.8% | open 21.5 | move 0
-Jacoby Brissett Passing Yards 242.5 | O -107 / U -118 | NV over 48.8% | open 242.5 | move 0
+Jacoby Brissett Passing Yards 242.5 | O -104 / U -121 | NV over 48.2% | open 242.5 | move 0
 Jacoby Brissett Rushing Yards 3.5 | O -144 / U +114 | NV over 55.8% | open 3.5 | move 0
 Jacoby Brissett Touchdown Passes 1.5 | O +131 / U -166 | NV over 41.0% | open 1.5 | move 0
 Jalen McMillan Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
@@ -91,7 +91,7 @@ Jordyn Tyson Touchdowns 0.5 | O +315 / U -443 | NV over 22.8% | open 0.5 | move 
 Juwan Johnson Receiving Yards 14.5 | O -112 / U -112 | NV over 50.0% | open 14.5 | move 0
 Juwan Johnson Receptions 1.5 | O -148 / U +118 | NV over 56.5% | open 1.5 | move 0
 Mitchell Evans Receiving Yards 13.5 | O -136 / U +108 | NV over 54.5% | open 13.5 | move 0
-Mitchell Evans Receptions 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
+Mitchell Evans Receptions 1.5 | O -135 / U +107 | NV over 54.3% | open 1.5 | move 0
 Noah Fant Receiving Yards 11.5 | O -118 / U -106 | NV over 51.3% | open 11.5 | move 0
 Noah Fant Receptions 1.5 | O -106 / U -118 | NV over 48.7% | open 1.5 | move 0
 Ryan Fitzgerald Field Goals 1.5 | O -159 / U +126 | NV over 58.1% | open 1.5 | move 0
@@ -104,8 +104,8 @@ Spencer Rattler Touchdown Passes 1.5 | O +155 / U -198 | NV over 37.1% | open 1.
 Tetairoa McMillan Receiving Yards 68.5 | O -123 / U -102 | NV over 52.2% | open 68.5 | move 0
 Tetairoa McMillan Receptions 5.5 | O +136 / U -173 | NV over 40.1% | open 5.5 | move 0
 Tetairoa McMillan Touchdowns 0.5 | O +138 / U -175 | NV over 39.8% | open 0.5 | move 0
-Tommy Tremble Receiving Yards 19.5 | O -136 / U +108 | NV over 54.5% | open 17.5 | move +2 (last 09:14 AM)
-Tommy Tremble Receptions 2.5 | O +101 / U -127 | NV over 47.1% | open 1.5 | move +1 (last 09:14 AM)
+Tommy Tremble Receiving Yards 19.5 | O -134 / U +107 | NV over 54.2% | open 17.5 | move +2 (last 09:14 AM)
+Tommy Tremble Receptions 2.5 | O +102 / U -128 | NV over 46.9% | open 1.5 | move +1 (last 09:14 AM)
 Travis Etienne Jr. Receiving Yards 9.5 | O -111 / U -113 | NV over 49.8% | open 9.5 | move 0
 Travis Etienne Jr. Receptions 1.5 | O -144 / U +114 | NV over 55.8% | open 1.5 | move 0
 Travis Etienne Jr. Rush Attempts 12.5 | O -107 / U -117 | NV over 48.9% | open 11.5 | move +1 (last 09:37 AM)
@@ -387,7 +387,7 @@ Joe Milton III Interceptions 0.5 | O -140 / U +111 | NV over 55.2% | open 0.5 | 
 Joe Milton III Pass Attempts 29.5 | O -113 / U -111 | NV over 50.2% | open 29.5 | move 0
 Joe Milton III Pass Completions 18.5 | O +121 / U -153 | NV over 42.8% | open 18.5 | move 0
 Joe Milton III Passing Yards 210.5 | O -112 / U -112 | NV over 50.0% | open 210.5 | move 0
-Joe Milton III Rush Attempts 4.5 | O -122 / U -103 | NV over 52.0% | open 4.5 | move 0
+Joe Milton III Rush Attempts 4.5 | O -124 / U -101 | NV over 52.4% | open 4.5 | move 0
 Joe Milton III Rushing Yards 19.5 | O -118 / U -106 | NV over 51.3% | open 19.5 | move 0
 Joe Milton III Touchdown Passes 1.5 | O +133 / U -168 | NV over 40.6% | open 1.5 | move 0
 Joe Milton III Touchdowns 0.5 | O +270 / U -368 | NV over 25.6% | open 0.5 | move 0
@@ -423,7 +423,7 @@ C.J. Stroud Passing Yards 262.5 | O -109 / U -116 | NV over 49.3% | open 262.5 |
 C.J. Stroud Rushing Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 C.J. Stroud Touchdown Passes 1.5 | O -154 / U +122 | NV over 57.4% | open 1.5 | move 0
 Chig Okonkwo Receiving Yards 41.5 | O -102 / U -123 | NV over 47.8% | open 41.5 | move 0
-Chig Okonkwo Receptions 4.5 | O +107 / U -135 | NV over 45.7% | open 4.5 | move 0
+Chig Okonkwo Receptions 4.5 | O +109 / U -137 | NV over 45.3% | open 4.5 | move 0
 Dalton Schultz Receiving Yards 20.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move +1 (last 09:14 AM)
 Dalton Schultz Receptions 2.5 | O +124 / U -156 | NV over 42.3% | open 2.5 | move 0
 Drew Stevens Field Goals 1.5 | O -162 / U +128 | NV over 58.5% | open 1.5 | move 0
@@ -442,7 +442,7 @@ Jayden Daniels Rushing Yards 28.5 | O -111 / U -113 | NV over 49.8% | open 27.5 
 Jayden Daniels Touchdown Passes 1.5 | O +170 / U -219 | NV over 35.0% | open 1.5 | move 0
 Jayden Daniels Touchdowns 0.5 | O +295 / U -409 | NV over 24.0% | open 0.5 | move 0
 Ka'imi Fairbairn Field Goals 1.5 | O -160 / U +127 | NV over 58.3% | open 1.5 | move 0
-Marvin Harrison Jr. Receiving Yards 28.5 | O -112 / U -112 | NV over 50.0% | open 30.5 | move -2 (last 09:14 AM)
+Marvin Harrison Jr. Receiving Yards 28.5 | O -113 / U -111 | NV over 50.2% | open 30.5 | move -2 (last 09:14 AM)
 Marvin Harrison Jr. Receptions 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
 Nico Collins Receiving Yards 62.5 | O -112 / U -112 | NV over 50.0% | open 62.5 | move 0
 Nico Collins Receptions 4.5 | O -136 / U +108 | NV over 54.5% | open 4.5 | move 0
@@ -512,7 +512,7 @@ Quentin Johnston Receptions 1.5 | O -145 / U +116 | NV over 56.1% | open 1.5 | m
 Tre Tucker Receiving Yards 29.5 | O -114 / U -110 | NV over 50.4% | open 29.5 | move 0
 Tre Tucker Receptions 2.5 | O -103 / U -122 | NV over 48.0% | open 2.5 | move 0
 Tre' Harris Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 29.5 | move 0
-Tre' Harris Receptions 2.5 | O -148 / U +117 | NV over 56.4% | open 2.5 | move 0
+Tre' Harris Receptions 2.5 | O -146 / U +116 | NV over 56.2% | open 2.5 | move 0
 
 == Sun 12/13 03:25 PM | Los Angeles Rams @ San Francisco 49ers ==
 Blake Corum Receiving Yards 15.5 | O -101 / U -124 | NV over 47.6% | open 15.5 | move 0
@@ -660,8 +660,8 @@ Keon Coleman Receptions 1.5 | O +116 / U -146 | NV over 43.8% | open 1.5 | move 
 Khalil Shakir Receiving Yards 40.5 | O -117 / U -107 | NV over 51.1% | open 40.5 | move 0
 Khalil Shakir Receptions 3.5 | O -126 / U +101 | NV over 52.8% | open 3.5 | move 0
 Khalil Shakir Touchdowns 0.5 | O +305 / U -425 | NV over 23.4% | open 0.5 | move 0
-Matthew Golden Receiving Yards 70.5 | O -137 / U +109 | NV over 54.7% | open 70.5 | move 0
-Matthew Golden Receptions 5.5 | O +104 / U -130 | NV over 46.4% | open 5.5 | move 0
+Matthew Golden Receiving Yards 70.5 | O -135 / U +108 | NV over 54.4% | open 70.5 | move 0
+Matthew Golden Receptions 5.5 | O +105 / U -132 | NV over 46.2% | open 5.5 | move 0
 Matthew Golden Touchdowns 0.5 | O +113 / U -142 | NV over 44.4% | open 0.5 | move 0
 Ray Davis Rushing Yards 4.5 | O -112 / U -112 | NV over 50.0% | open 4.5 | move 0
 Savion Williams Receiving Yards 13.5 | O -136 / U +108 | NV over 54.5% | open 12.5 | move +1 (last 09:37 AM)
