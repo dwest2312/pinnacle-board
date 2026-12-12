@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sat Dec 12, 04:21 PM CT",
+ "updated_ct": "Sat Dec 12, 04:29 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -11214,27 +11214,6 @@
    "open_under_price": -114,
    "line_move": 0.0,
    "changes": 1,
-   "last_line_move_ct": null,
-   "max_risk": 500
-  },
-  {
-   "id": "1642028794",
-   "league": "NFL",
-   "player": "Matthew Stafford",
-   "stat": "Rush Attempts",
-   "away": "Los Angeles Rams",
-   "home": "San Francisco 49ers",
-   "start": "2026-12-13T21:25:00Z",
-   "start_ct": "Sun 12/13 03:25 PM",
-   "line": 1.5,
-   "over_price": 123,
-   "under_price": -155,
-   "nv_over_pct": 42.5,
-   "open_line": 1.5,
-   "open_over_price": -122,
-   "open_under_price": -109,
-   "line_move": 0.0,
-   "changes": 5,
    "last_line_move_ct": null,
    "max_risk": 500
   },
