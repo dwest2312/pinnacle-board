@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Sat Dec 12, 01:03 AM CT
+PINNACLE NBA PLAYER PROPS - updated Sat Dec 12, 01:11 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -12,7 +12,7 @@ Cedric Coward Points 17.5 | O -130 / U -102 | NV over 52.8% | open 17.5 | move 0
 Cedric Coward Rebounds 7.5 | O -124 / U -107 | NV over 51.7% | open 7.5 | move 0
 Cedric Coward Threes Made 2.5 | O +114 / U -152 | NV over 43.7% | open 2.5 | move 0
 Isaiah Stewart Points 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
-Isaiah Stewart Rebounds 4.5 | O -136 / U +103 | NV over 53.9% | open 4.5 | move 0
+Isaiah Stewart Rebounds 4.5 | O -111 / U -119 | NV over 49.2% | open 4.5 | move 0
 Jaime Jaquez Points 13.5 | O -112 / U -118 | NV over 49.4% | open 13.5 | move 0
 Jaime Jaquez Rebounds 4.5 | O -102 / U -130 | NV over 47.2% | open 4.5 | move 0
 Jaime Jaquez Threes Made 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
@@ -58,7 +58,7 @@ Kyshawn George Threes Made 2.5 | O +136 / U -182 | NV over 39.6% | open 2.5 | mo
 Moussa Diabaté Points 9.5 | O -138 / U +104 | NV over 54.2% | open 9.5 | move 0
 Moussa Diabaté Rebounds 10.5 | O -111 / U -119 | NV over 49.2% | open 10.5 | move 0
 Naz Reid Points 17.5 | O -128 / U -104 | NV over 52.4% | open 17.5 | move 0
-Naz Reid Rebounds 8.5 | O -101 / U -131 | NV over 47.0% | open 8.5 | move 0
+Naz Reid Rebounds 8.5 | O +121 / U -161 | NV over 42.3% | open 8.5 | move 0
 Naz Reid Threes Made 2.5 | O +142 / U -192 | NV over 38.6% | open 2.5 | move 0
 Trae Young Assists 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
 Trae Young Points 16.5 | O +102 / U -136 | NV over 46.2% | open 16.5 | move 0
@@ -73,7 +73,7 @@ Desmond Bane Points 17.5 | O -108 / U -122 | NV over 48.6% | open 17.5 | move 0
 Desmond Bane Threes Made 3.5 | O -108 / U -122 | NV over 48.6% | open 3.5 | move 0
 Dominick Barlow Points 8.5 | O -105 / U -126 | NV over 47.9% | open 8.5 | move 0
 Dominick Barlow Rebounds 5.5 | O +104 / U -138 | NV over 45.8% | open 5.5 | move 0
-Franz Wagner Assists 6.5 | O -113 / U -118 | NV over 49.5% | open 6.5 | move 0
+Franz Wagner Assists 6.5 | O -113 / U -117 | NV over 49.6% | open 6.5 | move 0
 Franz Wagner Points 24.5 | O -119 / U -111 | NV over 50.8% | open 24.5 | move 0
 Franz Wagner Rebounds 6.5 | O +100 / U -132 | NV over 46.8% | open 6.5 | move 0
 Franz Wagner Threes Made 1.5 | O +158 / U -215 | NV over 36.2% | open 1.5 | move 0
@@ -81,7 +81,7 @@ Goga Bitadze Points 7.5 | O -108 / U -123 | NV over 48.5% | open 7.5 | move 0
 Goga Bitadze Rebounds 7.5 | O +114 / U -152 | NV over 43.7% | open 7.5 | move 0
 Jalen Suggs Points 9.5 | O -118 / U -114 | NV over 50.4% | open 9.5 | move 0
 Jalen Suggs Threes Made 1.5 | O +108 / U -144 | NV over 44.9% | open 1.5 | move 0
-Joel Embiid Assists 4.5 | O -133 / U +100 | NV over 53.3% | open 4.5 | move 0
+Joel Embiid Assists 4.5 | O -108 / U -122 | NV over 48.6% | open 4.5 | move 0
 Joel Embiid Points 22.5 | O -102 / U -128 | NV over 47.4% | open 22.5 | move 0
 Joel Embiid Rebounds 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
 LeBron James Assists 6.5 | O +108 / U -144 | NV over 44.9% | open 6.5 | move 0
@@ -109,7 +109,7 @@ Donovan Mitchell Rebounds 4.5 | O -104 / U -128 | NV over 47.6% | open 4.5 | mov
 Donovan Mitchell Threes Made 2.5 | O -110 / U -120 | NV over 49.0% | open 2.5 | move 0
 Draymond Green Assists 6.5 | O +119 / U -159 | NV over 42.7% | open 6.5 | move 0
 Draymond Green Points 5.5 | O -110 / U -120 | NV over 49.0% | open 5.5 | move 0
-Draymond Green Rebounds 5.5 | O +111 / U -147 | NV over 44.3% | open 5.5 | move 0
+Draymond Green Rebounds 5.5 | O +136 / U -182 | NV over 39.6% | open 5.5 | move 0
 Evan Mobley Points 12.5 | O -132 / U +100 | NV over 53.2% | open 12.5 | move 0
 Evan Mobley Rebounds 6.5 | O -130 / U -102 | NV over 52.8% | open 6.5 | move 0
 Evan Mobley Threes Made 1.5 | O +174 / U -240 | NV over 34.1% | open 1.5 | move 0
@@ -127,7 +127,7 @@ Peyton Watson Threes Made 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | mov
 Sam Merrill Points 7.5 | O -118 / U -112 | NV over 50.6% | open 7.5 | move 0
 Sam Merrill Threes Made 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
 Stephen Curry Assists 4.5 | O -122 / U -109 | NV over 51.3% | open 4.5 | move 0
-Stephen Curry Points 25.5 | O +102 / U -136 | NV over 46.2% | open 25.5 | move 0
+Stephen Curry Points 25.5 | O +123 / U -164 | NV over 41.9% | open 25.5 | move 0
 Stephen Curry Threes Made 4.5 | O +116 / U -154 | NV over 43.3% | open 4.5 | move 0
 Yaxel Lendeborg Points 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Yaxel Lendeborg Rebounds 7.5 | O +106 / U -140 | NV over 45.4% | open 7.5 | move 0
@@ -143,7 +143,7 @@ Bobby Portis Rebounds 4.5 | O -153 / U +115 | NV over 56.5% | open 4.5 | move 0
 Davion Mitchell Assists 8.5 | O +115 / U -153 | NV over 43.5% | open 8.5 | move 0
 Davion Mitchell Points 13.5 | O -110 / U -120 | NV over 49.0% | open 13.5 | move 0
 Davion Mitchell Threes Made 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
-Giannis Antetokounmpo Assists 5.5 | O -102 / U -130 | NV over 47.2% | open 5.5 | move 0
+Giannis Antetokounmpo Assists 5.5 | O +118 / U -157 | NV over 42.9% | open 5.5 | move 0
 Giannis Antetokounmpo Points 27.5 | O -115 / U -115 | NV over 50.0% | open 27.5 | move 0
 Giannis Antetokounmpo Rebounds 11.5 | O -149 / U +112 | NV over 55.9% | open 11.5 | move 0
 Jalen Brunson Assists 6.5 | O -112 / U -118 | NV over 49.4% | open 6.5 | move 0
@@ -162,7 +162,7 @@ Landry Shamet Points 10.5 | O -106 / U -125 | NV over 48.1% | open 10.5 | move 0
 Landry Shamet Threes Made 2.5 | O +138 / U -186 | NV over 39.2% | open 2.5 | move 0
 Mikal Bridges Points 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move 0
 Mikal Bridges Threes Made 1.5 | O +100 / U -132 | NV over 46.8% | open 1.5 | move 0
-OG Anunoby Points 16.5 | O -112 / U -118 | NV over 49.4% | open 16.5 | move 0
+OG Anunoby Points 16.5 | O +109 / U -145 | NV over 44.7% | open 16.5 | move 0
 OG Anunoby Rebounds 5.5 | O +110 / U -146 | NV over 44.5% | open 5.5 | move 0
 OG Anunoby Threes Made 1.5 | O -192 / U +142 | NV over 61.4% | open 1.5 | move 0
 
