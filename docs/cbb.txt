@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 12, 04:24 AM CT
+PINNACLE BOARD - updated Sat Dec 12, 04:32 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -204,10 +204,10 @@ Sat 12/12 02:00 PM | Arkansas State @ St. Thomas
   TOTAL: 168 O -107 / U -113 | open 168 | move 0
   ALT TOTALS (O/U): 166 -135/+109, 166.5 -128/+104, 167 -121/-102, 167.5 -115/-108, 168.5 -102/-121, 169 +104/-128, 169.5 +109/-134, 170 +114/-142
 Sat 12/12 02:00 PM | Florida State @ Texas A&M
-  SPREAD: Florida State +5 (-112) / Texas A&M -5 (-104) | open Texas A&M -5 | move 0 | last line move 11:11 PM
-  ALT SPREADS (Texas A&M): -7 +136/-164, -6.5 +126/-151, -6 +116/-138, -5.5 +105/-125, -4.5 -117/-102, -4 -129/+108, -3.5 -140/+117, -3 -152/+127
+  SPREAD: Florida State +5 (-104) / Texas A&M -5 (-112) | open Texas A&M -5 | move 0 | last line move 11:11 PM
+  ALT SPREADS (Texas A&M): -7 +126/-151, -6.5 +117/-139, -6 +107/-128, -5.5 -102/-116, -4.5 -126/+106, -4 -139/+116, -3.5 -152/+126, -3 -165/+136
   TOTAL: 172 O -108 / U -112 | open 172 | move 0
-  ALT TOTALS (O/U): 170 -136/+110, 170.5 -129/+105, 171 -122/-101, 171.5 -116/-107, 172.5 -103/-120, 173 +103/-127, 173.5 +108/-133, 174 +113/-141
+  ALT TOTALS (O/U): 170 -137/+110, 170.5 -129/+105, 171 -123/-100, 171.5 -116/-106, 172.5 -103/-119, 173 +102/-126, 173.5 +107/-133, 174 +113/-140
 Sat 12/12 02:00 PM | Illinois Chicago @ Wisc Milwaukee
   SPREAD: Illinois Chicago -6 (-103) / Wisc Milwaukee +6 (-114) | open Wisc Milwaukee +6 | move 0
   ALT SPREADS (Wisc Milwaukee): +4 +125/-150, +4.5 +116/-138, +5 +106/-127, +5.5 -103/-115, +6.5 -127/+107, +7 -140/+117, +7.5 -153/+128, +8 -166/+138
@@ -398,5 +398,3 @@ Sat 12/12 09:00 PM | Gonzaga @ Creighton
   ALT SPREADS (Creighton): -2 +116/-139, -1.5 +107/-128, -1 +101/-121, +1.5 -118/+101, +2 -133/+111, +2.5 -146/+122, +3 -160/+133, +3.5 -174/+143
   TOTAL: 159.5 O -113 / U -109 | open 159 | move +0.5 | last line move 11:51 PM
   ALT TOTALS (O/U): 157 -148/+119, 157.5 -140/+113, 158 -134/+108, 158.5 -127/+103, 159 -119/-102, 160 -107/-116, 160.5 -101/-122, 161 +105/-129
-
-ERRORS: CBB: HTTP Error 403: Forbidden
