@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 08:26 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 08:34 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -73,7 +73,7 @@ Noah Fant Receptions 1.5 | O -108 / U -122 | NV over 48.6% | open 1.5 | move 0
 Spencer Rattler Pass Attempts 30.5 | O -120 / U -110 | NV over 51.0% | open 32.5 | move -2 (last 09:37 AM)
 Spencer Rattler Pass Completions 18.5 | O -125 / U -106 | NV over 51.9% | open 18.5 | move 0
 Spencer Rattler Passing Yards 187.5 | O -114 / U -114 | NV over 50.0% | open 187.5 | move 0
-Spencer Rattler Rushing Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
+Spencer Rattler Rushing Yards 16.5 | O -112 / U -118 | NV over 49.4% | open 16.5 | move 0
 Spencer Rattler Touchdown Passes 1.5 | O +152 / U -205 | NV over 37.1% | open 1.5 | move 0
 Tetairoa McMillan Receiving Yards 68.5 | O -114 / U -114 | NV over 50.0% | open 68.5 | move 0
 Tetairoa McMillan Receptions 5.5 | O +133 / U -179 | NV over 40.1% | open 5.5 | move 0
@@ -163,7 +163,7 @@ Shedeur Sanders Rushing Yards 26.5 | O -138 / U +104 | NV over 54.2% | open 26.5
 Shedeur Sanders Touchdown Passes 0.5 | O -231 / U +169 | NV over 65.2% | open 1.5 | move -1 (last 09:37 AM)
 
 == Sun 12/13 12:00 PM | Tennessee Titans @ Detroit Lions ==
-Amon-Ra St. Brown Receiving Yards 83.5 | O -113 / U -117 | NV over 49.6% | open 83.5 | move 0
+Amon-Ra St. Brown Receiving Yards 83.5 | O -114 / U -116 | NV over 49.8% | open 83.5 | move 0
 Amon-Ra St. Brown Receptions 6.5 | O -153 / U +115 | NV over 56.5% | open 6.5 | move 0
 Calvin Ridley Receiving Yards 16.5 | O -115 / U -115 | NV over 50.0% | open 16.5 | move 0
 Calvin Ridley Receptions 1.5 | O +105 / U -140 | NV over 45.5% | open 1.5 | move 0
@@ -274,7 +274,7 @@ Darius Cooper Receiving Yards 28.5 | O -114 / U -114 | NV over 50.0% | open 30.5
 Darius Cooper Receptions 2.5 | O +107 / U -141 | NV over 45.2% | open 2.5 | move 0
 DeVonta Smith Receiving Yards 70.5 | O -114 / U -114 | NV over 50.0% | open 70.5 | move 0
 DeVonta Smith Receptions 5.5 | O -128 / U -104 | NV over 52.4% | open 5.5 | move 0
-Deion Burks Receiving Yards 12.5 | O -125 / U -106 | NV over 51.9% | open 12.5 | move 0
+Deion Burks Receiving Yards 12.5 | O -102 / U -130 | NV over 47.2% | open 12.5 | move 0
 Deion Burks Receptions 1.5 | O +161 / U -219 | NV over 35.8% | open 1.5 | move 0
 Joe Milton III Pass Attempts 29.5 | O -116 / U -114 | NV over 50.2% | open 29.5 | move 0
 Joe Milton III Pass Completions 18.5 | O +114 / U -151 | NV over 43.7% | open 18.5 | move 0
@@ -302,7 +302,7 @@ Austin Ekeler Receiving Yards 12.5 | O -114 / U -114 | NV over 50.0% | open 13.5
 Austin Ekeler Receptions 2.5 | O +122 / U -163 | NV over 42.1% | open 2.5 | move 0
 Austin Ekeler Rushing Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
 Brandon Aiyuk Receiving Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 15.5 | move 0
-Brandon Aiyuk Receptions 1.5 | O +107 / U -141 | NV over 45.2% | open 1.5 | move 0
+Brandon Aiyuk Receptions 1.5 | O +107 / U -142 | NV over 45.2% | open 1.5 | move 0
 C.J. Stroud Pass Attempts 35.5 | O -114 / U -114 | NV over 50.0% | open 35.5 | move 0
 C.J. Stroud Pass Completions 22.5 | O -120 / U -110 | NV over 51.0% | open 22.5 | move 0
 C.J. Stroud Passing Yards 262.5 | O -114 / U -114 | NV over 50.0% | open 262.5 | move 0
@@ -377,7 +377,7 @@ Quentin Johnston Receptions 1.5 | O -154 / U +116 | NV over 56.7% | open 1.5 | m
 Tre Tucker Receiving Yards 29.5 | O -117 / U -113 | NV over 50.4% | open 29.5 | move 0
 Tre Tucker Receptions 2.5 | O -106 / U -125 | NV over 48.1% | open 2.5 | move 0
 Tre' Harris Receiving Yards 29.5 | O -114 / U -114 | NV over 50.0% | open 29.5 | move 0
-Tre' Harris Receptions 2.5 | O -153 / U +115 | NV over 56.5% | open 2.5 | move 0
+Tre' Harris Receptions 2.5 | O -152 / U +115 | NV over 56.5% | open 2.5 | move 0
 
 == Sun 12/13 03:25 PM | Los Angeles Rams @ San Francisco 49ers ==
 Blake Corum Receiving Yards 15.5 | O -104 / U -128 | NV over 47.6% | open 15.5 | move 0
