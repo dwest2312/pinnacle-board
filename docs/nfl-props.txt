@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 05:01 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 05:09 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -146,7 +146,7 @@ Justin Tucker Field Goals 1.5 | O -128 / U +102 | NV over 53.1% | open 1.5 | mov
 Kenneth Walker III Receiving Yards 16.5 | O -112 / U -112 | NV over 50.0% | open 18.5 | move -2 (last 09:37 AM)
 Kenneth Walker III Receptions 2.5 | O -113 / U -111 | NV over 50.2% | open 2.5 | move 0
 Kenneth Walker III Rush Attempts 18.5 | O -109 / U -115 | NV over 49.4% | open 19.5 | move -1 (last 09:37 AM)
-Kenneth Walker III Rushing Yards 82.5 | O -124 / U -101 | NV over 52.4% | open 83.5 | move -1 (last 09:14 AM)
+Kenneth Walker III Rushing Yards 82.5 | O -122 / U -103 | NV over 52.0% | open 83.5 | move -1 (last 09:14 AM)
 Kenneth Walker III Touchdowns 0.5 | O -190 / U +149 | NV over 62.0% | open 0.5 | move 0
 Mike Gesicki Receiving Yards 18.5 | O -112 / U -112 | NV over 50.0% | open 20.5 | move -2 (last 09:37 AM)
 Mike Gesicki Receptions 1.5 | O -130 / U +103 | NV over 53.4% | open 2.5 | move -1 (last 09:37 AM)
@@ -285,7 +285,7 @@ D'Andre Swift Receptions 2.5 | O +129 / U -164 | NV over 41.3% | open 2.5 | move
 D'Andre Swift Rush Attempts 13.5 | O +117 / U -147 | NV over 43.6% | open 13.5 | move 0
 D'Andre Swift Rushing Yards 50.5 | O +104 / U -131 | NV over 46.4% | open 50.5 | move 0
 Jaylen Wright Receiving Yards 5.5 | O -148 / U +118 | NV over 56.5% | open 5.5 | move 0
-Jaylen Wright Receptions 1.5 | O -146 / U +116 | NV over 56.2% | open 1.5 | move 0
+Jaylen Wright Receptions 1.5 | O -184 / U +144 | NV over 61.3% | open 1.5 | move 0
 Jaylen Wright Rush Attempts 8.5 | O -138 / U +109 | NV over 54.8% | open 8.5 | move 0
 Jaylen Wright Rushing Yards 26.5 | O -141 / U +112 | NV over 55.4% | open 26.5 | move 0
 Kalif Raymond Receiving Yards 19.5 | O -113 / U -111 | NV over 50.2% | open 21.5 | move -2 (last 09:37 AM)
@@ -401,7 +401,7 @@ Laquon Treadwell Receptions 2.5 | O +166 / U -213 | NV over 35.6% | open 2.5 | m
 Makai Lemon Receiving Yards 35.5 | O -109 / U -115 | NV over 49.4% | open 35.5 | move 0
 Makai Lemon Receptions 3.5 | O +101 / U -126 | NV over 47.2% | open 3.5 | move 0
 Makai Lemon Touchdowns 0.5 | O +300 / U -417 | NV over 23.7% | open 0.5 | move 0
-Saquon Barkley Receiving Yards 6.5 | O +111 / U -139 | NV over 44.9% | open 6.5 | move 0
+Saquon Barkley Receiving Yards 6.5 | O +109 / U -137 | NV over 45.3% | open 6.5 | move 0
 Saquon Barkley Receptions 1.5 | O +215 / U -284 | NV over 30.0% | open 1.5 | move 0
 Saquon Barkley Rush Attempts 13.5 | O -125 / U -101 | NV over 52.5% | open 14.5 | move -1 (last 09:37 AM)
 Saquon Barkley Rushing Yards 56.5 | O -110 / U -114 | NV over 49.6% | open 57.5 | move -1 (last 09:37 AM)
@@ -423,12 +423,12 @@ C.J. Stroud Passing Yards 262.5 | O -109 / U -116 | NV over 49.3% | open 262.5 |
 C.J. Stroud Rushing Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 C.J. Stroud Touchdown Passes 1.5 | O -154 / U +122 | NV over 57.4% | open 1.5 | move 0
 Chig Okonkwo Receiving Yards 41.5 | O -102 / U -123 | NV over 47.8% | open 41.5 | move 0
-Chig Okonkwo Receptions 4.5 | O +114 / U -144 | NV over 44.2% | open 4.5 | move 0
+Chig Okonkwo Receptions 4.5 | O -105 / U -120 | NV over 48.4% | open 4.5 | move 0
 Dalton Schultz Receiving Yards 20.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move +1 (last 09:14 AM)
 Dalton Schultz Receptions 2.5 | O +124 / U -156 | NV over 42.3% | open 2.5 | move 0
 Drew Stevens Field Goals 1.5 | O -162 / U +128 | NV over 58.5% | open 1.5 | move 0
 Dyami Brown Receiving Yards 13.5 | O -196 / U +153 | NV over 62.6% | open 13.5 | move 0
-Dyami Brown Receptions 1.5 | O -141 / U +112 | NV over 55.4% | open 1.5 | move 0
+Dyami Brown Receptions 1.5 | O -127 / U +101 | NV over 52.9% | open 1.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
 Jacory Croskey-Merritt Receptions 1.5 | O -104 / U -120 | NV over 48.3% | open 1.5 | move 0
 Jacory Croskey-Merritt Rush Attempts 14.5 | O +103 / U -129 | NV over 46.7% | open 14.5 | move 0
@@ -451,7 +451,7 @@ Stefon Diggs Receiving Yards 49.5 | O -112 / U -112 | NV over 50.0% | open 49.5 
 Stefon Diggs Receptions 4.5 | O -142 / U +113 | NV over 55.6% | open 4.5 | move 0
 Stefon Diggs Touchdowns 0.5 | O +224 / U -297 | NV over 29.2% | open 0.5 | move 0
 Tank Dell Receiving Yards 33.5 | O -115 / U -109 | NV over 50.6% | open 33.5 | move 0
-Tank Dell Receptions 2.5 | O -154 / U +122 | NV over 57.4% | open 2.5 | move 0
+Tank Dell Receptions 2.5 | O -135 / U +107 | NV over 54.3% | open 2.5 | move 0
 Tank Dell Touchdowns 0.5 | O +335 / U -478 | NV over 21.8% | open 0.5 | move 0
 Treylon Burks Receiving Yards 33.5 | O -112 / U -112 | NV over 50.0% | open 32.5 | move +1 (last 10:35 AM)
 Treylon Burks Receptions 2.5 | O +107 / U -135 | NV over 45.7% | open 2.5 | move 0
