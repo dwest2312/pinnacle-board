@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 12, 02:24 AM CT
+PINNACLE BOARD - updated Sat Dec 12, 02:32 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -228,5 +228,3 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   ALT SPREADS (LSU): -8.5 +128/-157, -8 +122/-149, -7.5 +115/-140, -7 +103/-125, -6 -117/-103, -5.5 -124/+103, -5 -130/+107, -4.5 -135/+111
   TOTAL: 52 O -107 / U -109 | open 52 | move 0
   ALT TOTALS (O/U): 50 -143/+117, 50.5 -136/+112, 51 -126/+104, 51.5 -116/-105, 52.5 -102/-119, 53 +102/-123, 53.5 +105/-127, 54 +111/-135
-
-ERRORS: CBB: HTTP Error 403: Forbidden
