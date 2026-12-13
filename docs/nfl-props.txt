@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 09:18 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 09:26 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -23,7 +23,7 @@ Chris Godwin Jr. Receiving Yards 19.5 | O -114 / U -110 | NV over 50.4% | open 2
 Chris Godwin Jr. Receptions 2.5 | O +102 / U -128 | NV over 46.9% | open 2.5 | move 0
 Derrick Henry Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 10.5 | move 0
 Derrick Henry Receptions 2.5 | O +137 / U -174 | NV over 39.9% | open 2.5 | move 0
-Derrick Henry Rush Attempts 15.5 | O -145 / U +115 | NV over 56.0% | open 15.5 | move 0
+Derrick Henry Rush Attempts 15.5 | O -123 / U -102 | NV over 52.2% | open 15.5 | move 0
 Derrick Henry Rushing Yards 60.5 | O -111 / U -113 | NV over 49.8% | open 60.5 | move 0
 Derrick Henry Touchdowns 0.5 | O -159 / U +126 | NV over 58.1% | open 0.5 | move 0
 Devontez Walker Receiving Yards 12.5 | O -116 / U -108 | NV over 50.8% | open 12.5 | move 0
@@ -52,7 +52,7 @@ Rashod Bateman Receiving Yards 25.5 | O -112 / U -112 | NV over 50.0% | open 25.
 Rashod Bateman Receptions 1.5 | O -144 / U +114 | NV over 55.8% | open 1.5 | move 0
 Riley Patterson Field Goals 1.5 | O -149 / U +118 | NV over 56.6% | open 1.5 | move 0
 Ted Hurst Receiving Yards 29.5 | O -126 / U -100 | NV over 52.7% | open 27.5 | move +2 (last 09:14 AM)
-Ted Hurst Receptions 2.5 | O +157 / U -201 | NV over 36.8% | open 1.5 | move +1 (last 09:14 AM)
+Ted Hurst Receptions 2.5 | O +156 / U -199 | NV over 37.0% | open 1.5 | move +1 (last 09:14 AM)
 Zay Flowers Receiving Yards 80.5 | O -111 / U -113 | NV over 49.8% | open 78.5 | move +2 (last 09:14 AM)
 Zay Flowers Receptions 5.5 | O -154 / U +122 | NV over 57.4% | open 5.5 | move 0
 Zay Flowers Touchdowns 0.5 | O +183 / U -238 | NV over 33.4% | open 0.5 | move 0
@@ -343,7 +343,7 @@ Geno Smith Passing Yards 199.5 | O -112 / U -112 | NV over 50.0% | open 199.5 | 
 Geno Smith Rushing Yards 3.5 | O -114 / U -110 | NV over 50.4% | open 3.5 | move 0
 Geno Smith Touchdown Passes 1.5 | O +157 / U -201 | NV over 36.8% | open 1.5 | move 0
 Jason Sanders Field Goals 1.5 | O -120 / U -104 | NV over 51.7% | open 1.5 | move 0
-Jaylen Waddle Receiving Yards 40.5 | O +114 / U -144 | NV over 44.2% | open 40.5 | move 0
+Jaylen Waddle Receiving Yards 36.5 | O -112 / U -112 | NV over 50.0% | open 40.5 | move -4 (last 09:26 PM)
 Jaylen Waddle Receptions 3.5 | O +110 / U -138 | NV over 45.1% | open 3.5 | move 0
 Jaylen Waddle Touchdowns 0.5 | O +294 / U -408 | NV over 24.0% | open 0.5 | move 0
 Jonah Coleman Receiving Yards 13.5 | O -112 / U -112 | NV over 50.0% | open 13.5 | move 0
@@ -369,7 +369,7 @@ Anthony Gould Receiving Yards 17.5 | O -118 / U -106 | NV over 51.3% | open 17.5
 Anthony Gould Receptions 2.5 | O +134 / U -170 | NV over 40.4% | open 2.5 | move 0
 Anthony Richardson Interceptions 0.5 | O -160 / U +127 | NV over 58.3% | open 0.5 | move 0
 Anthony Richardson Pass Attempts 26.5 | O +102 / U -128 | NV over 46.9% | open 25.5 | move +1 (last 09:14 AM)
-Anthony Richardson Pass Completions 15.5 | O +102 / U -129 | NV over 46.8% | open 14.5 | move +1 (last 09:14 AM)
+Anthony Richardson Pass Completions 15.5 | O +102 / U -128 | NV over 46.9% | open 14.5 | move +1 (last 09:14 AM)
 Anthony Richardson Passing Yards 171.5 | O -108 / U -116 | NV over 49.2% | open 171.5 | move 0
 Anthony Richardson Rush Attempts 8.5 | O -121 / U -104 | NV over 51.8% | open 8.5 | move 0
 Anthony Richardson Rushing Yards 42.5 | O -112 / U -112 | NV over 50.0% | open 40.5 | move +2 (last 09:14 AM)
@@ -456,7 +456,7 @@ Tank Dell Receptions 2.5 | O -136 / U +108 | NV over 54.5% | open 2.5 | move 0
 Tank Dell Touchdowns 0.5 | O +335 / U -478 | NV over 21.8% | open 0.5 | move 0
 Treylon Burks Receiving Yards 33.5 | O -112 / U -112 | NV over 50.0% | open 32.5 | move +1 (last 10:35 AM)
 Treylon Burks Receptions 2.5 | O +107 / U -135 | NV over 45.7% | open 2.5 | move 0
-Woody Marks Receiving Yards 15.5 | O -118 / U -106 | NV over 51.3% | open 15.5 | move 0
+Woody Marks Receiving Yards 15.5 | O -118 / U -107 | NV over 51.2% | open 15.5 | move 0
 Woody Marks Receptions 2.5 | O +110 / U -139 | NV over 45.0% | open 2.5 | move 0
 Woody Marks Rush Attempts 15.5 | O +121 / U -153 | NV over 42.8% | open 15.5 | move 0
 Woody Marks Rushing Yards 53.5 | O +121 / U -152 | NV over 42.9% | open 54.5 | move -1 (last 09:14 AM)
@@ -551,7 +551,7 @@ Konata Mumpfield Receptions 3.5 | O -117 / U -107 | NV over 51.1% | open 3.5 | m
 Konata Mumpfield Touchdowns 0.5 | O +325 / U -460 | NV over 22.3% | open 0.5 | move 0
 Kyren Williams Receiving Yards 15.5 | O -113 / U -111 | NV over 50.2% | open 13.5 | move +2 (last 09:14 AM)
 Kyren Williams Receptions 2.5 | O -143 / U +114 | NV over 55.7% | open 2.5 | move 0
-Kyren Williams Rush Attempts 6.5 | O -105 / U -119 | NV over 48.5% | open 7.5 | move -1 (last 09:14 AM)
+Kyren Williams Rush Attempts 6.5 | O -109 / U -116 | NV over 49.3% | open 7.5 | move -1 (last 09:14 AM)
 Kyren Williams Rushing Yards 23.5 | O -112 / U -112 | NV over 50.0% | open 24.5 | move -1 (last 09:14 AM)
 Kyren Williams Touchdowns 0.5 | O +178 / U -230 | NV over 34.0% | open 0.5 | move 0
 Matthew Stafford Interceptions 0.5 | O -143 / U +113 | NV over 55.6% | open 0.5 | move 0
