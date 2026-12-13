@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 13, 04:30 PM CT",
+ "updated_ct": "Sun Dec 13, 04:38 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -378,27 +378,6 @@
    "open_under_price": 112,
    "line_move": 0.0,
    "changes": 0,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642204677",
-   "league": "NBA",
-   "player": "Jordan Walsh",
-   "stat": "Points",
-   "away": "Boston Celtics",
-   "home": "Brooklyn Nets",
-   "start": "2026-12-13T20:10:00Z",
-   "start_ct": "Sun 12/13 02:10 PM",
-   "line": 7.5,
-   "over_price": -114,
-   "under_price": -116,
-   "nv_over_pct": 49.8,
-   "open_line": 7.5,
-   "open_over_price": -111,
-   "open_under_price": -115,
-   "line_move": 0.0,
-   "changes": 1,
    "last_line_move_ct": null,
    "max_risk": 250
   },
