@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 13, 11:16 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 13, 11:24 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -251,10 +251,6 @@ Gunnar Helm Receiving Yards 20.5 | O -116 / U -104 | NV over 51.3% | open 20.5 |
 Gunnar Helm Receptions 2.5 | O -120 / U -101 | NV over 52.1% | open 2.5 | move 0
 Isaac TeSlaa Receiving Yards 21.5 | O -105 / U -115 | NV over 48.9% | open 17.5 | move +4 (last 07:54 AM)
 Isaac TeSlaa Receptions 1.5 | O +107 / U -129 | NV over 46.2% | open 1.5 | move 0
-Jahmyr Gibbs Receiving Yards 30.5 | O -110 / U -110 | NV over 50.0% | open 30.5 | move 0
-Jahmyr Gibbs Receptions 3.5 | O -124 / U +103 | NV over 52.9% | open 3.5 | move 0
-Jahmyr Gibbs Rush Attempts 17.5 | O -117 / U -103 | NV over 51.5% | open 17.5 | move 0
-Jahmyr Gibbs Rushing Yards 90.5 | O -110 / U -110 | NV over 50.0% | open 91.5 | move -1 (last 07:54 AM)
 Jake Bates Field Goals 1.5 | O -138 / U +114 | NV over 55.4% | open 1.5 | move 0
 Jameson Williams Receiving Yards 63.5 | O -108 / U -112 | NV over 49.6% | open 61.5 | move +2 (last 07:54 AM)
 Jameson Williams Receptions 3.5 | O -151 / U +124 | NV over 57.4% | open 3.5 | move 0
@@ -295,10 +291,6 @@ Caleb Williams Rushing Yards 12.5 | O -117 / U -103 | NV over 51.5% | open 11.5 
 Caleb Williams Touchdown Passes 1.5 | O -125 / U +103 | NV over 53.0% | open 1.5 | move 0
 Chris Bell Receiving Yards 18.5 | O -114 / U -116 | NV over 49.8% | open 18.5 | move 0
 Chris Bell Receptions 2.5 | O +148 / U -200 | NV over 37.7% | open 2.5 | move 0
-D'Andre Swift Receiving Yards 12.5 | O -110 / U -110 | NV over 50.0% | open 13.5 | move -1 (last 07:54 AM)
-D'Andre Swift Receptions 2.5 | O +125 / U -152 | NV over 42.4% | open 2.5 | move 0
-D'Andre Swift Rush Attempts 13.5 | O +127 / U -154 | NV over 42.1% | open 13.5 | move 0
-D'Andre Swift Rushing Yards 50.5 | O +104 / U -126 | NV over 46.8% | open 50.5 | move 0
 Greg Dulcich Receiving Yards 25.5 | O -113 / U -113 | NV over 50.0% | open 25.5 | move 0
 Greg Dulcich Receptions 2.5 | O -171 / U +128 | NV over 59.0% | open 2.5 | move 0
 Jaylen Wright Receiving Yards 8.5 | O -120 / U -101 | NV over 52.1% | open 5.5 | move +3 (last 07:54 AM)
@@ -563,7 +555,6 @@ Brock Purdy Rushing Yards 17.5 | O -110 / U -110 | NV over 50.0% | open 15.5 | m
 Brock Purdy Touchdown Passes 1.5 | O -166 / U +136 | NV over 59.6% | open 1.5 | move 0
 Brock Purdy Touchdowns 0.5 | O +403 / U -562 | NV over 19.0% | open 0.5 | move 0
 CJ Daniels Receiving Yards 7.5 | O -110 / U -110 | NV over 50.0% | open 8.5 | move -1 (last 09:14 AM)
-CJ Daniels Receptions 0.5 | O -158 / U +130 | NV over 58.5% | open 1.5 | move -1 (last 09:14 AM)
 Christian McCaffrey Receiving Yards 34.5 | O -110 / U -110 | NV over 50.0% | open 34.5 | move 0
 Christian McCaffrey Receptions 3.5 | O -161 / U +132 | NV over 58.9% | open 3.5 | move 0
 Christian McCaffrey Rush Attempts 14.5 | O -101 / U -120 | NV over 47.9% | open 14.5 | move 0
@@ -718,7 +709,6 @@ Tucker Kraft Receptions 3.5 | O +105 / U -127 | NV over 46.6% | open 3.5 | move 
 Tucker Kraft Touchdowns 0.5 | O +222 / U -280 | NV over 29.7% | open 0.5 | move 0
 Ty Johnson Receiving Yards 15.5 | O -110 / U -110 | NV over 50.0% | open 15.5 | move 0
 Ty Johnson Receptions 2.5 | O +141 / U -172 | NV over 39.6% | open 2.5 | move 0
-Ty Johnson Rushing Yards 2.5 | O +102 / U -123 | NV over 47.3% | open 2.5 | move 0
 Tyler Bass Field Goals 1.5 | O -127 / U +105 | NV over 53.4% | open 1.5 | move 0
 
 == Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars ==
