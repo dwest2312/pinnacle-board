@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 13, 10:28 AM CT
+PINNACLE BOARD - updated Sun Dec 13, 10:36 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -449,3 +449,5 @@ Sun 12/13 07:00 PM | UCLA @ Washington
   ALT SPREADS (Washington): +7 +143/-174, +7.5 +133/-160, +8 +122/-146, +8.5 +111/-133, +9 +101/-118, +10 -122/+102, +10.5 -133/+111, +11 -144/+120
   TOTAL: 145.5 O -109 / U -111 | open 145.5 | move 0
   ALT TOTALS (O/U): 143.5 -137/+111, 144 -130/+106, 144.5 -123/-100, 145 -117/-106, 146 -104/-119, 146.5 +102/-126, 147 +107/-133, 147.5 +112/-139
+
+ERRORS: CBB: HTTP Error 403: Forbidden
