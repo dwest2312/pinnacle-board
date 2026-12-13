@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 13, 06:02 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 13, 06:10 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -13,7 +13,7 @@ Baker Mayfield Touchdown Passes 1.5 | O +185 / U -240 | NV over 33.2% | open 1.5
 Bucky Irving Receiving Yards 19.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move 0
 Bucky Irving Receptions 3.5 | O +127 / U -160 | NV over 41.7% | open 3.5 | move 0
 Bucky Irving Rush Attempts 20.5 | O -115 / U -109 | NV over 50.6% | open 20.5 | move 0
-Bucky Irving Rushing Yards 85.5 | O -126 / U -100 | NV over 52.7% | open 88.5 | move -3 (last 09:37 AM)
+Bucky Irving Rushing Yards 85.5 | O -126 / U +100 | NV over 52.7% | open 88.5 | move -3 (last 09:37 AM)
 Bucky Irving Touchdowns 0.5 | O -152 / U +121 | NV over 57.1% | open 0.5 | move 0
 Cade Otton Receiving Yards 24.5 | O -123 / U -102 | NV over 52.2% | open 28.5 | move -4 (last 09:37 AM)
 Cade Otton Receptions 2.5 | O -142 / U +113 | NV over 55.6% | open 2.5 | move 0
@@ -135,7 +135,7 @@ Joe Burrow Touchdown Passes 1.5 | O -147 / U +117 | NV over 56.4% | open 1.5 | m
 Josh Downs Receiving Yards 48.5 | O -119 / U -105 | NV over 51.5% | open 48.5 | move 0
 Josh Downs Receptions 4.5 | O +133 / U -168 | NV over 40.6% | open 4.5 | move 0
 Kenneth Walker III Receiving Yards 16.5 | O -112 / U -112 | NV over 50.0% | open 18.5 | move -2 (last 09:37 AM)
-Kenneth Walker III Receptions 2.5 | O -113 / U -111 | NV over 50.2% | open 2.5 | move 0
+Kenneth Walker III Receptions 2.5 | O +104 / U -131 | NV over 46.4% | open 2.5 | move 0
 Kenneth Walker III Rush Attempts 18.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move -1 (last 09:37 AM)
 Kenneth Walker III Rushing Yards 82.5 | O -122 / U -102 | NV over 52.1% | open 83.5 | move -1 (last 09:14 AM)
 Mike Gesicki Receiving Yards 18.5 | O -112 / U -112 | NV over 50.0% | open 20.5 | move -2 (last 09:37 AM)
@@ -425,7 +425,7 @@ Jayden Daniels Touchdown Passes 1.5 | O +170 / U -219 | NV over 35.0% | open 1.5
 Jayden Daniels Touchdowns 0.5 | O +295 / U -409 | NV over 24.0% | open 0.5 | move 0
 Ka'imi Fairbairn Field Goals 1.5 | O -170 / U +134 | NV over 59.6% | open 1.5 | move 0
 Marvin Harrison Jr. Receiving Yards 28.5 | O -113 / U -111 | NV over 50.2% | open 30.5 | move -2 (last 09:14 AM)
-Marvin Harrison Jr. Receptions 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
+Marvin Harrison Jr. Receptions 2.5 | O -111 / U -113 | NV over 49.8% | open 2.5 | move 0
 Nico Collins Receiving Yards 62.5 | O -112 / U -112 | NV over 50.0% | open 62.5 | move 0
 Nico Collins Receptions 4.5 | O -136 / U +108 | NV over 54.5% | open 4.5 | move 0
 Nico Collins Touchdowns 0.5 | O +128 / U -162 | NV over 41.5% | open 0.5 | move 0
