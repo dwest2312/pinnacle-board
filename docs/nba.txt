@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 12, 10:55 PM CT
+PINNACLE BOARD - updated Sat Dec 12, 11:03 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -68,3 +68,5 @@ Sun 12/13 06:10 PM | Los Angeles Clippers @ San Antonio Spurs
   ALT SPREADS (San Antonio Spurs): -9.5 +141/-163, -9 +131/-152, -8.5 +123/-142, -8 +114/-131, -7.5 +106/-121, -6.5 -112/-102, -6 -122/+106, -5.5 -131/+114, -5 -140/+122, -4.5 -151/+131
   TOTAL: 221.5 O -105 / U -109 | open 223 | move -1.5 | last line move 10:23 PM
   ALT TOTALS (O/U): 219 -136/+116, 219.5 -129/+110, 220 -123/+105, 220.5 -117/+100, 221 -111/-105, 222 -101/-115, 222.5 +103/-121, 223 +108/-127, 223.5 +113/-132, 224 +119/-139
+
+ERRORS: NBA: HTTP Error 403: Forbidden
