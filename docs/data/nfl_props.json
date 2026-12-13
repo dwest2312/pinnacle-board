@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 13, 04:22 PM CT",
+ "updated_ct": "Sun Dec 13, 04:30 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -4433,27 +4433,6 @@
    "changes": 10,
    "last_line_move_ct": "07:54 AM",
    "max_risk": 1000
-  },
-  {
-   "id": "1642156372",
-   "league": "NFL",
-   "player": "Amon-Ra St. Brown",
-   "stat": "Touchdowns",
-   "away": "Tennessee Titans",
-   "home": "Detroit Lions",
-   "start": "2026-12-13T18:00:00Z",
-   "start_ct": "Sun 12/13 12:00 PM",
-   "line": 0.5,
-   "over_price": -149,
-   "under_price": 123,
-   "nv_over_pct": 57.2,
-   "open_line": 0.5,
-   "open_over_price": -130,
-   "open_under_price": -102,
-   "line_move": 0.0,
-   "changes": 5,
-   "last_line_move_ct": null,
-   "max_risk": 500
   },
   {
    "id": "1642027647",
