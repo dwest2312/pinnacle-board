@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 13, 06:34 AM CT
+PINNACLE BOARD - updated Sun Dec 13, 06:42 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -9,10 +9,10 @@ Sun 12/13 12:00 PM | Tampa Bay Buccaneers @ Baltimore Ravens
   TOTAL: 43.5 O -109 / U -107 | open 43.5 | move 0
   ALT TOTALS (O/U): 41 -156/+130, 41.5 -146/+122, 42 -136/+114, 42.5 -127/+107, 43 -118/-100, 44 -101/-117, 44.5 +106/-126, 45 +113/-135, 45.5 +121/-145, 46 +129/-155
 Sun 12/13 12:00 PM | New Orleans Saints @ Carolina Panthers
-  SPREAD: New Orleans Saints +5.5 (-102) / Carolina Panthers -5.5 (-111) | open Carolina Panthers -5.5 | move 0 | last line move 08:38 PM
-  ALT SPREADS (Carolina Panthers): -8.5 +140/-164, -8 +138/-162, -7.5 +131/-153, -7 +118/-136, -6.5 +107/-121, -6 -101/-111, -5 -119/+104, -4.5 -126/+109, -4 -136/+117, -3.5 -145/+125
-  TOTAL: 45.5 O -108 / U -108 | open 45.5 | move 0
-  ALT TOTALS (O/U): 43 -155/+129, 43.5 -145/+121, 44 -135/+113, 44.5 -126/+106, 45 -117/-101, 46 -101/-118, 46.5 +107/-127, 47 +114/-136, 47.5 +122/-146, 48 +130/-156
+  SPREAD: New Orleans Saints +5.5 (-101) / Carolina Panthers -5.5 (-110) | open Carolina Panthers -5.5 | move 0 | last line move 08:38 PM
+  ALT SPREADS (Carolina Panthers): -8.5 +141/-162, -8 +140/-160, -7.5 +133/-152, -7 +120/-135, -6.5 +108/-120, -6 -100/-110, -5 -118/+105, -4.5 -125/+110, -4 -134/+118, -3.5 -144/+126
+  TOTAL: 45 O -107 / U -107 | open 45.5 | move -0.5 | last line move 06:42 AM
+  ALT TOTALS (O/U): 43 -141/+123, 43.5 -132/+115, 44 -123/+107, 44.5 -115/+101, 45.5 +102/-114, 46 +109/-125, 46.5 +117/-134, 47 +125/-143, 47.5 +133/-154, 48 +142/-165
 Sun 12/13 12:00 PM | Kansas City Chiefs @ Cincinnati Bengals
   SPREAD: Kansas City Chiefs -2.5 (-111) / Cincinnati Bengals +2.5 (-101) | open Cincinnati Bengals +2.5 | move 0
   ALT SPREADS (Cincinnati Bengals): +1 +115/-133, +1.5 +109/-125, +2 +105/-119, +3 -122/+108, +3.5 -149/+129, +4 -165/+141, +4.5 -173/+148, +5 -184/+156
@@ -24,10 +24,10 @@ Sun 12/13 12:00 PM | Atlanta Falcons @ Cleveland Browns
   TOTAL: 36.5 O -106 / U -110 | open 36 | move +0.5 | last line move 10:55 PM
   ALT TOTALS (O/U): 34 -152/+127, 34.5 -142/+119, 35 -132/+111, 35.5 -124/+104, 36 -115/-103, 37 +101/-120, 37.5 +109/-129, 38 +116/-138, 38.5 +124/-149, 39 +132/-159
 Sun 12/13 12:00 PM | Tennessee Titans @ Detroit Lions
-  SPREAD: Tennessee Titans +9.5 (-104) / Detroit Lions -9.5 (-109) | open Detroit Lions -9.5 | move 0 | last line move 05:49 PM
-  ALT SPREADS (Detroit Lions): -12.5 +132/-154, -12 +131/-152, -11.5 +126/-146, -11 +120/-137, -10.5 +114/-129, -10 +104/-116, -9 -115/+101, -8.5 -120/+104, -8 -128/+111, -7.5 -136/+117
-  TOTAL: 54 O -111 / U -107 | open 53.5 | move +0.5 | last line move 08:22 PM
-  ALT TOTALS (O/U): 52 -146/+122, 52.5 -136/+114, 53 -127/+107, 53.5 -119/-100, 54.5 -102/-115, 55 +105/-125, 55.5 +113/-135, 56 +121/-144, 56.5 +129/-155, 57 +138/-166
+  SPREAD: Tennessee Titans +9.5 (-103) / Detroit Lions -9.5 (-108) | open Detroit Lions -9.5 | move 0 | last line move 05:49 PM
+  ALT SPREADS (Detroit Lions): -12.5 +133/-152, -12 +132/-151, -11.5 +127/-145, -11 +121/-136, -10.5 +115/-128, -10 +105/-115, -9 -114/+102, -8.5 -119/+105, -8 -127/+112, -7.5 -135/+119
+  TOTAL: 54 O -109 / U -105 | open 53.5 | move +0.5 | last line move 08:22 PM
+  ALT TOTALS (O/U): 52 -143/+124, 52.5 -134/+117, 53 -125/+109, 53.5 -117/+102, 54.5 +100/-113, 55 +107/-123, 55.5 +115/-132, 56 +123/-142, 56.5 +132/-152, 57 +140/-163
 Sun 12/13 12:00 PM | Chicago Bears @ Miami Dolphins
   SPREAD: Chicago Bears -17 (-105) / Miami Dolphins +17 (-107) | open Miami Dolphins +15 | move +2 | last line move 05:25 PM
   ALT SPREADS (Miami Dolphins): +14.5 +121/-141, +15 +117/-135, +15.5 +111/-129, +16 +108/-124, +16.5 +104/-118, +17.5 -119/+104, +18 -125/+109, +18.5 -134/+115, +19 -139/+120, +19.5 -148/+127
@@ -44,10 +44,10 @@ Sun 12/13 12:00 PM | Indianapolis Colts @ Philadelphia Eagles
   TOTAL: 42.5 O -107 / U -112 | open 42 | move +0.5 | last line move 01:52 AM
   ALT TOTALS (O/U): 39.5 -165/+137, 40 -154/+128, 40.5 -143/+120, 41 -134/+112, 41.5 -124/+104, 42 -114/-102, 43 +101/-120, 43.5 +108/-128, 44 +115/-138, 44.5 +123/-147
 Sun 12/13 12:00 PM | Houston Texans @ Washington Commanders
-  SPREAD: Houston Texans -3 (-108) / Washington Commanders +3 (-104) | open Washington Commanders +3 | move 0
-  ALT SPREADS (Washington Commanders): +1 +133/-155, +1.5 +127/-148, +2 +122/-141, +2.5 +116/-132, +3.5 -128/+113, +4 -138/+120, +4.5 -148/+127, +5 -156/+134, +5.5 -164/+140
-  TOTAL: 45.5 O -107 / U -111 | open 44.5 | move +1 | last line move 01:52 AM
-  ALT TOTALS (O/U): 42.5 -166/+137, 43 -155/+129, 43.5 -144/+120, 44 -135/+113, 44.5 -125/+105, 45 -115/-102, 46 +100/-119, 46.5 +107/-127, 47 +114/-137, 47.5 +122/-146
+  SPREAD: Houston Texans -3 (-108) / Washington Commanders +3 (-102) | open Washington Commanders +3 | move 0
+  ALT SPREADS (Washington Commanders): +1 +135/-155, +1.5 +129/-148, +2 +123/-139, +2.5 +119/-132, +3.5 -126/+113, +4 -135/+120, +4.5 -145/+127, +5 -153/+134, +5.5 -161/+140
+  TOTAL: 45.5 O -105 / U -109 | open 44.5 | move +1 | last line move 01:52 AM
+  ALT TOTALS (O/U): 42.5 -163/+140, 43 -152/+132, 43.5 -141/+123, 44 -132/+115, 44.5 -123/+107, 45 -113/+100, 46 +102/-117, 46.5 +109/-125, 47 +117/-134, 47.5 +124/-143
 Sun 12/13 03:05 PM | Los Angeles Chargers @ Las Vegas Raiders
   SPREAD: Los Angeles Chargers +3 (-102) / Las Vegas Raiders -3 (-110) | open Las Vegas Raiders -3 | move 0
   ALT SPREADS (Las Vegas Raiders): -5.5 +139/-163, -5 +133/-156, -4.5 +127/-148, -4 +119/-136, -3.5 +110/-125, -2.5 -133/+117, -2 -141/+122, -1.5 -148/+127, -1 -156/+134
