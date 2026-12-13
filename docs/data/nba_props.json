@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 13, 02:45 PM CT",
+ "updated_ct": "Sun Dec 13, 02:53 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -2154,16 +2154,16 @@
    "home": "Indiana Pacers",
    "start": "2026-12-13T22:10:00Z",
    "start_ct": "Sun 12/13 04:10 PM",
-   "line": 2.5,
-   "over_price": -171,
-   "under_price": 128,
-   "nv_over_pct": 59.0,
+   "line": 3.5,
+   "over_price": 109,
+   "under_price": -144,
+   "nv_over_pct": 44.8,
    "open_line": 2.5,
    "open_over_price": -172,
    "open_under_price": 128,
-   "line_move": 0.0,
-   "changes": 1,
-   "last_line_move_ct": null,
+   "line_move": 1.0,
+   "changes": 2,
+   "last_line_move_ct": "02:53 PM",
    "max_risk": 250
   },
   {
