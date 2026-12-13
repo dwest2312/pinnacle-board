@@ -1,85 +1,10 @@
 {
- "updated_utc": "2026-12-13T12:26:18+00:00",
- "updated_ct": "Sun Dec 13, 06:26 AM CT",
+ "updated_utc": "2026-12-13T12:34:21+00:00",
+ "updated_ct": "Sun Dec 13, 06:34 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
  "games": [
-  {
-   "id": "1641978785",
-   "league": "CBB",
-   "away": "Canisius",
-   "home": "Duquesne",
-   "start_ct": "Sat 12/12 06:30 PM",
-   "live": false,
-   "home_spread": -23.5,
-   "away_spread": 23.5,
-   "away_spread_price": -111,
-   "home_spread_price": -105,
-   "open_home_spread": -22.0,
-   "open_away_spread_price": -114,
-   "open_home_spread_price": -106,
-   "spread_move": -1.5,
-   "spread_changes": 14,
-   "spread_last_line_move_ct": "05:49 PM",
-   "alt_spreads": [
-    {
-     "home": -24.5,
-     "away": 24.5,
-     "away_price": -135,
-     "home_price": 113
-    },
-    {
-     "home": -24.0,
-     "away": 24.0,
-     "away_price": -124,
-     "home_price": 104
-    },
-    {
-     "home": -23.0,
-     "away": 23.0,
-     "away_price": -102,
-     "home_price": -116
-    },
-    {
-     "home": -22.5,
-     "away": 22.5,
-     "away_price": 107,
-     "home_price": -127
-    }
-   ],
-   "total": 137.0,
-   "over_price": -112,
-   "under_price": -110,
-   "open_total": 136.5,
-   "open_over_price": -113,
-   "open_under_price": -109,
-   "total_move": 0.5,
-   "total_changes": 13,
-   "total_last_line_move_ct": "06:29 PM",
-   "alt_totals": [
-    {
-     "total": 135.5,
-     "over_price": -133,
-     "under_price": 108
-    },
-    {
-     "total": 136.0,
-     "over_price": -126,
-     "under_price": 102
-    },
-    {
-     "total": 136.5,
-     "over_price": -118,
-     "under_price": -103
-    },
-    {
-     "total": 137.5,
-     "over_price": -105,
-     "under_price": -117
-    }
-   ]
-  },
   {
    "id": "1641423805",
    "league": "NBA",
