@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 09:58 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 12, 10:07 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -35,7 +35,7 @@ Ja'Kobi Lane Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 24.5 
 Ja'Kobi Lane Receptions 2.5 | O +134 / U -170 | NV over 40.4% | open 2.5 | move 0
 Jacoby Brissett Interceptions 0.5 | O -104 / U -121 | NV over 48.2% | open 0.5 | move 0
 Jacoby Brissett Pass Attempts 33.5 | O -118 / U -106 | NV over 51.3% | open 33.5 | move 0
-Jacoby Brissett Pass Completions 21.5 | O -126 / U +101 | NV over 52.8% | open 21.5 | move 0
+Jacoby Brissett Pass Completions 21.5 | O -127 / U +101 | NV over 52.9% | open 21.5 | move 0
 Jacoby Brissett Passing Yards 242.5 | O -104 / U -121 | NV over 48.2% | open 242.5 | move 0
 Jacoby Brissett Rushing Yards 3.5 | O -144 / U +114 | NV over 55.8% | open 3.5 | move 0
 Jacoby Brissett Touchdown Passes 1.5 | O +131 / U -166 | NV over 41.0% | open 1.5 | move 0
@@ -136,7 +136,7 @@ Joe Burrow Pass Attempts 36.5 | O -111 / U -113 | NV over 49.8% | open 35.5 | mo
 Joe Burrow Pass Completions 24.5 | O -115 / U -109 | NV over 50.6% | open 23.5 | move +1 (last 09:37 AM)
 Joe Burrow Passing Yards 270.5 | O -112 / U -112 | NV over 50.0% | open 267.5 | move +3 (last 09:37 AM)
 Joe Burrow Rush Attempts 2.5 | O -132 / U +105 | NV over 53.8% | open 2.5 | move 0
-Joe Burrow Rushing Yards 7.5 | O -118 / U -106 | NV over 51.3% | open 7.5 | move 0
+Joe Burrow Rushing Yards 7.5 | O -125 / U -100 | NV over 52.6% | open 7.5 | move 0
 Joe Burrow Touchdown Passes 1.5 | O -145 / U +116 | NV over 56.1% | open 1.5 | move 0
 Joe Burrow Touchdowns 0.5 | O +710 / U -1396 | NV over 11.7% | open 0.5 | move 0
 Josh Downs Receiving Yards 48.5 | O -119 / U -105 | NV over 51.5% | open 48.5 | move 0
@@ -458,11 +458,11 @@ Treylon Burks Receiving Yards 33.5 | O -112 / U -112 | NV over 50.0% | open 32.5
 Treylon Burks Receptions 2.5 | O +107 / U -135 | NV over 45.7% | open 2.5 | move 0
 Woody Marks Receiving Yards 15.5 | O -118 / U -107 | NV over 51.2% | open 15.5 | move 0
 Woody Marks Receptions 2.5 | O +110 / U -139 | NV over 45.0% | open 2.5 | move 0
-Woody Marks Rush Attempts 15.5 | O +121 / U -153 | NV over 42.8% | open 15.5 | move 0
+Woody Marks Rush Attempts 15.5 | O +122 / U -153 | NV over 42.7% | open 15.5 | move 0
 Woody Marks Rushing Yards 53.5 | O +121 / U -152 | NV over 42.9% | open 54.5 | move -1 (last 09:14 AM)
 Woody Marks Touchdowns 0.5 | O +113 / U -142 | NV over 44.4% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 32.5 | O -112 / U -112 | NV over 50.0% | open 30.5 | move +2 (last 09:14 AM)
-Xavier Hutchinson Receptions 2.5 | O -142 / U +113 | NV over 55.6% | open 2.5 | move 0
+Xavier Hutchinson Receptions 2.5 | O -134 / U +107 | NV over 54.2% | open 2.5 | move 0
 
 == Sun 12/13 03:05 PM | Los Angeles Chargers @ Las Vegas Raiders ==
 Ashton Jeanty Receiving Yards 25.5 | O -112 / U -112 | NV over 50.0% | open 26.5 | move -1 (last 09:14 AM)
@@ -536,7 +536,7 @@ Christian McCaffrey Receiving Yards 34.5 | O -112 / U -112 | NV over 50.0% | ope
 Christian McCaffrey Receptions 3.5 | O -160 / U +127 | NV over 58.3% | open 3.5 | move 0
 Christian McCaffrey Rush Attempts 14.5 | O -125 / U -100 | NV over 52.6% | open 14.5 | move 0
 Christian McCaffrey Rushing Yards 56.5 | O -112 / U -112 | NV over 50.0% | open 56.5 | move 0
-Christian McCaffrey Touchdowns 0.5 | O -187 / U +147 | NV over 61.7% | open 0.5 | move 0
+Christian McCaffrey Touchdowns 0.5 | O -184 / U +145 | NV over 61.4% | open 0.5 | move 0
 Colby Parkinson Receiving Yards 21.5 | O -112 / U -112 | NV over 50.0% | open 21.5 | move 0
 Colby Parkinson Receptions 3.5 | O +133 / U -168 | NV over 40.6% | open 3.5 | move 0
 Colby Parkinson Touchdowns 0.5 | O +457 / U -713 | NV over 17.0% | open 0.5 | move 0
