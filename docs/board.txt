@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 13, 02:00 AM CT
+PINNACLE BOARD - updated Sun Dec 13, 02:08 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -40,9 +40,9 @@ Sun 12/13 12:00 PM | Denver Broncos @ New York Jets
   ALT TOTALS (O/U): 40.5 -160/+133, 41 -149/+125, 41.5 -139/+116, 42 -130/+109, 42.5 -121/+102, 43.5 -104/-115, 44 +104/-123, 44.5 +111/-132, 45 +119/-142, 45.5 +126/-151
 Sun 12/13 12:00 PM | Indianapolis Colts @ Philadelphia Eagles
   SPREAD: Indianapolis Colts +3 (-117) / Philadelphia Eagles -3 (+104) | open Philadelphia Eagles -3 | move 0
-  ALT SPREADS (Philadelphia Eagles): -5.5 +151/-178, -5 +147/-172, -4.5 +140/-164, -4 +133/-153, -3.5 +125/-142, -2.5 -119/+105, -2 -127/+111, -1.5 -134/+116, -1 -141/+122
-  TOTAL: 42.5 O -106 / U -112 | open 42 | move +0.5 | last line move 01:52 AM
-  ALT TOTALS (O/U): 39.5 -164/+136, 40 -153/+128, 40.5 -143/+119, 41 -133/+112, 41.5 -124/+104, 42 -114/-103, 43 +101/-120, 43.5 +108/-128, 44 +115/-138, 44.5 +123/-147
+  ALT SPREADS (Philadelphia Eagles): -5.5 +151/-178, -5 +147/-172, -4.5 +140/-163, -4 +132/-153, -3.5 +125/-142, -2.5 -119/+105, -2 -128/+111, -1.5 -134/+116, -1 -142/+122
+  TOTAL: 42.5 O -107 / U -112 | open 42 | move +0.5 | last line move 01:52 AM
+  ALT TOTALS (O/U): 39.5 -165/+137, 40 -154/+128, 40.5 -143/+120, 41 -134/+112, 41.5 -124/+104, 42 -114/-102, 43 +101/-120, 43.5 +108/-128, 44 +115/-138, 44.5 +123/-147
 Sun 12/13 12:00 PM | Houston Texans @ Washington Commanders
   SPREAD: Houston Texans -3 (-108) / Washington Commanders +3 (-104) | open Washington Commanders +3 | move 0
   ALT SPREADS (Washington Commanders): +1 +133/-155, +1.5 +127/-148, +2 +122/-141, +2.5 +116/-132, +3.5 -128/+113, +4 -138/+120, +4.5 -148/+127, +5 -156/+134, +5.5 -164/+140
@@ -60,9 +60,9 @@ Sun 12/13 03:25 PM | Los Angeles Rams @ San Francisco 49ers
   ALT TOTALS (O/U): 44 -156/+130, 44.5 -146/+122, 45 -136/+114, 45.5 -127/+107, 46 -118/-100, 47 -101/-117, 47.5 +106/-126, 48 +113/-135, 48.5 +121/-145, 49 +129/-155
 Sun 12/13 03:25 PM | New York Giants @ Seattle Seahawks
   SPREAD: New York Giants +9 (-106) / Seattle Seahawks -9 (-108) | open Seattle Seahawks -7.5 | move -1.5 | last line move 09:46 AM
-  ALT SPREADS (Seattle Seahawks): -12 +146/-171, -11.5 +139/-162, -11 +131/-151, -10.5 +120/-136, -10 +109/-123, -9.5 -103/-110, -8.5 -113/-103, -8 -121/+104, -7.5 -128/+111
+  ALT SPREADS (Seattle Seahawks): -12 +145/-171, -11.5 +139/-162, -11 +130/-150, -10.5 +120/-136, -10 +109/-123, -9.5 -103/-110, -8.5 -113/-102, -8 -121/+105, -7.5 -129/+111
   TOTAL: 39.5 O -113 / U -105 | open 40.5 | move -1 | last line move 03:24 PM
-  ALT TOTALS (O/U): 38 -138/+116, 38.5 -129/+109, 39 -121/+101, 40 -105/-113, 40.5 +104/-121, 41 +111/-132, 41.5 +119/-142, 42 +127/-152, 42.5 +136/-164
+  ALT TOTALS (O/U): 38 -138/+116, 38.5 -130/+109, 39 -121/+102, 40 -105/-113, 40.5 +104/-121, 41 +111/-132, 41.5 +119/-142, 42 +127/-152, 42.5 +136/-164
 Sun 12/13 07:20 PM | Buffalo Bills @ Green Bay Packers
   SPREAD: Buffalo Bills -2.5 (-111) / Green Bay Packers +2.5 (-101) | open Green Bay Packers +2.5 | move 0
   ALT SPREADS (Green Bay Packers): +1 +115/-133, +1.5 +110/-126, +2 +104/-118, +3 -125/+110, +3.5 -149/+129, +4 -160/+137, +4.5 -170/+145, +5 -179/+152
@@ -325,8 +325,8 @@ Sun 12/13 02:10 PM | Boston Celtics @ Brooklyn Nets
 Sun 12/13 02:40 PM | Toronto Raptors @ Oklahoma City Thunder
   SPREAD: Toronto Raptors +4.5 (-108) / Oklahoma City Thunder -4.5 (-106) | open Oklahoma City Thunder -4.5 | move 0 | last line move 01:12 AM
   ALT SPREADS (Oklahoma City Thunder): -6.5 +125/-144, -6 +117/-135, -5.5 +110/-126, -5 +102/-117, -4 -115/+102, -3.5 -126/+110, -3 -137/+119, -2.5 -148/+128, -2 -158/+137, -1.5 -169/+146
-  TOTAL: 223.5 O -106 / U -108 | open 224.5 | move -1 | last line move 01:52 AM
-  ALT TOTALS (O/U): 221 -137/+117, 221.5 -130/+111, 222 -124/+106, 222.5 -118/+101, 223 -112/-104, 224 -102/-115, 224.5 +103/-120, 225 +108/-126, 225.5 +113/-132, 226 +119/-139
+  TOTAL: 224 O -106 / U -110 | open 224.5 | move -0.5 | last line move 02:08 AM
+  ALT TOTALS (O/U): 221 -142/+121, 221.5 -134/+115, 222 -129/+110, 222.5 -122/+104, 223 -117/-100, 223.5 -110/-104, 224.5 -101/-116, 225 +104/-122, 225.5 +109/-127, 226 +114/-134
 Sun 12/13 04:10 PM | Detroit Pistons @ Indiana Pacers
   SPREAD: Detroit Pistons +1.5 (-106) / Indiana Pacers -1.5 (-106) | open Indiana Pacers -1.5 | move 0
   ALT SPREADS (Indiana Pacers): -4 +135/-156, -3.5 +126/-145, -3 +118/-136, -2.5 +110/-126, -2 +102/-116, -1 -114/-101, +1 -127/+111, +1.5 -133/+116
