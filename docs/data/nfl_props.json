@@ -1,5 +1,5 @@
 {
- "updated_ct": "Mon Dec 14, 12:32 AM CT",
+ "updated_ct": "Mon Dec 14, 12:40 AM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -86,27 +86,6 @@
    "changes": 5,
    "last_line_move_ct": null,
    "max_risk": 5000
-  },
-  {
-   "id": "1642157077",
-   "league": "NFL",
-   "player": "DJ Moore",
-   "stat": "Touchdowns",
-   "away": "Buffalo Bills",
-   "home": "Green Bay Packers",
-   "start": "2026-12-14T01:20:00Z",
-   "start_ct": "Sun 12/13 07:20 PM",
-   "line": 0.5,
-   "over_price": 209,
-   "under_price": -262,
-   "nv_over_pct": 30.9,
-   "open_line": 0.5,
-   "open_over_price": 215,
-   "open_under_price": -304,
-   "line_move": 0.0,
-   "changes": 7,
-   "last_line_move_ct": null,
-   "max_risk": 1000
   },
   {
    "id": "1642028656",
