@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 14, 03:37 AM CT
+PINNACLE BOARD - updated Mon Dec 14, 03:45 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -68,3 +68,5 @@ Sun 12/20 07:20 PM | Detroit Lions @ Minnesota Vikings
   ALT SPREADS (Minnesota Vikings): -6 +123/-143, -5.5 +117/-136, -5 +111/-128, -4.5 +106/-121, -4 -102/-112, -3 -135/+118, -2.5 -160/+138, -2 -169/+144, -1.5 -176/+149, -1 -185/+157
   TOTAL: 46 O -107 / U -109 | open 46 | move 0
   ALT TOTALS (O/U): 43.5 -154/+128, 44 -144/+120, 44.5 -134/+113, 45 -125/+105, 45.5 -117/-102, 46.5 -100/-119, 47 +107/-128, 47.5 +114/-137, 48 +123/-147, 48.5 +131/-157
+
+ERRORS: NFL: HTTP Error 403: Forbidden
