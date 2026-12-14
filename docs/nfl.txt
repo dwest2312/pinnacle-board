@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Mon Dec 14, 03:58 PM CT
+PINNACLE BOARD - updated Mon Dec 14, 04:06 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (14 games) ==
 Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars
-  SPREAD: Pittsburgh Steelers +5.5 (-102) / Jacksonville Jaguars -5.5 (-110) | open Jacksonville Jaguars -6.5 | move +1 | last line move 03:50 PM
-  ALT SPREADS (Jacksonville Jaguars): -8.5 +146/-168, -8 +140/-161, -7.5 +133/-152, -7 +120/-136, -6.5 +109/-121, -6 +100/-111, -5 -118/+105, -4 -128/+113, -3.5 -137/+120
+  SPREAD: Pittsburgh Steelers +5.5 (-105) / Jacksonville Jaguars -5.5 (-106) | open Jacksonville Jaguars -6.5 | move +1 | last line move 03:50 PM
+  ALT SPREADS (Jacksonville Jaguars): -8.5 +150/-172, -8 +144/-165, -7.5 +137/-157, -7 +124/-140, -6.5 +112/-125, -6 +103/-114, -5 -114/+102, -4 -125/+110, -3.5 -134/+117
   TOTAL: 37.5 O -106 / U -106 | open 38.5 | move -1 | last line move 09:55 AM
-  ALT TOTALS (O/U): 35 -153/+132, 35.5 -143/+124, 36 -133/+116, 36.5 -124/+108, 37 -116/+101, 38 +101/-116, 38.5 +108/-124, 39 +116/-133, 39.5 +124/-143, 40 +132/-152
+  ALT TOTALS (O/U): 35 -152/+132, 35.5 -142/+124, 36 -133/+116, 36.5 -124/+108, 37 -115/+101, 38 +101/-116, 38.5 +108/-124, 39 +116/-133, 39.5 +124/-143, 40 +132/-153
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
   SPREAD: San Francisco 49ers -11 (-109) / Los Angeles Chargers +11 (-104) | open Los Angeles Chargers +12.5 | move -1.5 | last line move 10:52 AM
   ALT SPREADS (Los Angeles Chargers): +9 +127/-148, +9.5 +122/-142, +10 +112/-130, +10.5 +103/-118, +11.5 -111/-101, +12 -116/+102, +12.5 -121/+106, +13 -129/+112, +13.5 -138/+119, +14 -152/+130
@@ -40,9 +40,9 @@ Sun 12/20 12:00 PM | Cleveland Browns @ New York Giants
   ALT TOTALS (O/U): 37 -156/+130, 37.5 -146/+122, 38 -136/+114, 38.5 -127/+107, 39 -118/-101, 40 -101/-117, 40.5 +106/-126, 41 +113/-135, 41.5 +121/-145, 42 +129/-155
 Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers
   SPREAD: New Orleans Saints +6.5 (-101) / Tampa Bay Buccaneers -6.5 (-111) | open Tampa Bay Buccaneers -6.5 | move 0
-  ALT SPREADS (Tampa Bay Buccaneers): -9 +129/-151, -8.5 +126/-146, -8 +119/-138, -7.5 +113/-130, -7 +101/-115, -6 -122/+107, -5.5 -132/+115, -5 -140/+120, -4.5 -147/+126, -4 -159/+136
-  TOTAL: 45 O -112 / U -106 | open 44.5 | move +0.5 | last line move 11:52 PM
-  ALT TOTALS (O/U): 42 -174/+144, 42.5 -162/+135, 43 -151/+126, 43.5 -141/+118, 44 -131/+110, 44.5 -120/+103, 45.5 -104/-114, 46 +102/-122, 46.5 +110/-131, 47 +117/-139
+  ALT SPREADS (Tampa Bay Buccaneers): -9 +130/-151, -8.5 +126/-146, -8 +119/-138, -7.5 +114/-130, -7 +102/-115, -6 -121/+107, -5.5 -132/+115, -5 -140/+120, -4.5 -147/+126, -4 -159/+136
+  TOTAL: 44 O -112 / U -106 | open 44.5 | move -0.5 | last line move 04:06 PM
+  ALT TOTALS (O/U): 42 -148/+123, 42.5 -138/+116, 43 -129/+108, 43.5 -120/+101, 44.5 -103/-114, 45 +104/-124, 45.5 +112/-133, 46 +119/-143, 46.5 +128/-153, 47 +136/-164
 Sun 12/20 12:00 PM | Indianapolis Colts @ Tennessee Titans
   SPREAD: Indianapolis Colts -1 (+100) / Tennessee Titans +1 (-112) | open Tennessee Titans -1.5 | move +2.5 | last line move 09:19 PM
   ALT SPREADS (Tennessee Titans): -2 +113/-131, -1.5 +106/-122, -1 +101/-115, +1.5 -120/+106, +2 -128/+111, +2.5 -136/+117, +3 -161/+137, +3.5 -186/+157
