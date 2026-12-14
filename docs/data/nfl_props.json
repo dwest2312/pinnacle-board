@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 13, 11:20 PM CT",
+ "updated_ct": "Sun Dec 13, 11:28 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -737,27 +737,6 @@
    "changes": 10,
    "last_line_move_ct": "05:58 PM",
    "max_risk": 5000
-  },
-  {
-   "id": "1642157016",
-   "league": "NFL",
-   "player": "Josh Jacobs",
-   "stat": "Touchdowns",
-   "away": "Buffalo Bills",
-   "home": "Green Bay Packers",
-   "start": "2026-12-14T01:20:00Z",
-   "start_ct": "Sun 12/13 07:20 PM",
-   "line": 0.5,
-   "over_price": -127,
-   "under_price": 105,
-   "nv_over_pct": 53.4,
-   "open_line": 0.5,
-   "open_over_price": -140,
-   "open_under_price": 106,
-   "line_move": 0.0,
-   "changes": 4,
-   "last_line_move_ct": null,
-   "max_risk": 3000
   },
   {
    "id": "1642028932",
