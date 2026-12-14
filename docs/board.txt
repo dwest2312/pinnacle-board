@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 14, 06:10 AM CT
+PINNACLE BOARD - updated Mon Dec 14, 06:18 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -364,3 +364,5 @@ Mon 12/14 09:00 PM | Northern Colorado @ Stanford
   ALT SPREADS (Stanford): -22.5 +108/-129, -22 -101/-118, -21 -122/+102, -20.5 -133/+112
   TOTAL: 140 O -113 / U -109 | open 140.5 | move -0.5 | last line move 04:58 AM
   ALT TOTALS (O/U): 139.5 -119/-103, 140.5 -105/-115, 141 -100/-123, 141.5 +105/-130
+
+ERRORS: NFL: HTTP Error 503: Service Unavailable; NBA: HTTP Error 503: Service Unavailable; CBB: HTTP Error 503: Service Unavailable
