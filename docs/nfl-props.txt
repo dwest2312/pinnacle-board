@@ -1,11 +1,11 @@
-PINNACLE NFL PLAYER PROPS - updated Mon Dec 14, 04:14 PM CT
+PINNACLE NFL PLAYER PROPS - updated Mon Dec 14, 04:22 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars ==
 Ameer Abdullah Touchdowns 0.5 | O +520 / U -781 | NV over 15.4% | open 0.5 | move 0
-Bhayshul Tuten Rush Attempts 13.5 | O -101 / U -120 | NV over 47.9% | open 13.5 | move 0
-Bhayshul Tuten Rushing Yards 48.5 | O -109 / U -111 | NV over 49.8% | open 48.5 | move 0
+Bhayshul Tuten Rush Attempts 13.5 | O -110 / U -110 | NV over 50.0% | open 13.5 | move 0
+Bhayshul Tuten Rushing Yards 50.5 | O -109 / U -111 | NV over 49.8% | open 48.5 | move +2 (last 04:22 PM)
 Bhayshul Tuten Touchdowns 0.5 | O +121 / U -147 | NV over 43.2% | open 0.5 | move 0
 Brenton Strange Receiving Yards 33.5 | O -110 / U -110 | NV over 50.0% | open 33.5 | move 0
 Brenton Strange Receptions 3.5 | O +115 / U -139 | NV over 44.4% | open 3.5 | move 0
@@ -27,13 +27,13 @@ Germie Bernard Receptions 2.5 | O +108 / U -131 | NV over 45.9% | open 2.5 | mov
 Germie Bernard Touchdowns 0.5 | O +650 / U -1066 | NV over 12.7% | open 0.5 | move 0
 Jakobi Meyers Receiving Yards 54.5 | O -108 / U -112 | NV over 49.6% | open 54.5 | move 0
 Jakobi Meyers Receptions 4.5 | O -128 / U +106 | NV over 53.6% | open 4.5 | move 0
-Jakobi Meyers Touchdowns 0.5 | O +173 / U -213 | NV over 35.0% | open 0.5 | move 0
+Jakobi Meyers Touchdowns 0.5 | O +190 / U -236 | NV over 32.9% | open 0.5 | move 0
 Jaylen Warren Receiving Yards 17.5 | O -122 / U +101 | NV over 52.5% | open 17.5 | move 0
 Jaylen Warren Receptions 2.5 | O -116 / U -104 | NV over 51.3% | open 2.5 | move 0
 Jaylen Warren Rush Attempts 15.5 | O -108 / U -112 | NV over 49.6% | open 15.5 | move 0
 Jaylen Warren Rushing Yards 54.5 | O -111 / U -109 | NV over 50.2% | open 54.5 | move 0
 Jaylen Warren Touchdowns 0.5 | O +175 / U -216 | NV over 34.7% | open 0.5 | move 0
-Josh Cameron Receiving Yards 37.5 | O +106 / U -128 | NV over 46.4% | open 37.5 | move 0
+Josh Cameron Receiving Yards 37.5 | O +106 / U -129 | NV over 46.3% | open 37.5 | move 0
 Josh Cameron Receptions 3.5 | O +143 / U -175 | NV over 39.3% | open 3.5 | move 0
 Josh Cameron Touchdowns 0.5 | O +348 / U -470 | NV over 21.3% | open 0.5 | move 0
 Mason Rudolph Interceptions 0.5 | O -143 / U +118 | NV over 56.2% | open 0.5 | move 0
@@ -44,15 +44,15 @@ Mason Rudolph Rushing Yards 4.5 | O -115 / U -105 | NV over 51.1% | open 4.5 | m
 Mason Rudolph Touchdown Passes 0.5 | O -168 / U +138 | NV over 59.9% | open 0.5 | move 0
 Max Hurleman Receiving Yards 8.5 | O +104 / U -127 | NV over 46.7% | open 8.5 | move 0
 Max Hurleman Receptions 0.5 | O -185 / U +151 | NV over 62.0% | open 0.5 | move 0
-Michael Pittman Jr. Receiving Yards 11.5 | O -101 / U -120 | NV over 47.9% | open 11.5 | move 0
-Michael Pittman Jr. Receptions 1.5 | O +134 / U -163 | NV over 40.8% | open 1.5 | move 0
+Michael Pittman Jr. Receiving Yards 12.5 | O -110 / U -110 | NV over 50.0% | open 11.5 | move +1 (last 04:22 PM)
+Michael Pittman Jr. Receptions 1.5 | O +116 / U -141 | NV over 44.2% | open 1.5 | move 0
 Michael Pittman Jr. Touchdowns 0.5 | O +870 / U -1703 | NV over 9.8% | open 0.5 | move 0
 Pat Freiermuth Receiving Yards 20.5 | O -118 / U -103 | NV over 51.6% | open 20.5 | move 0
 Pat Freiermuth Receptions 2.5 | O +106 / U -128 | NV over 46.4% | open 2.5 | move 0
 Pat Freiermuth Touchdowns 0.5 | O +515 / U -770 | NV over 15.5% | open 0.5 | move 0
 Rico Dowdle Receiving Yards 7.5 | O +102 / U -124 | NV over 47.2% | open 7.5 | move 0
 Rico Dowdle Receptions 1.5 | O +104 / U -127 | NV over 46.7% | open 1.5 | move 0
-Rico Dowdle Rushing Yards 30.5 | O -106 / U -114 | NV over 49.1% | open 30.5 | move 0
+Rico Dowdle Rushing Yards 30.5 | O -105 / U -115 | NV over 48.9% | open 30.5 | move 0
 Rico Dowdle Touchdowns 0.5 | O +487 / U -715 | NV over 16.3% | open 0.5 | move 0
 Travis Hunter Receiving Yards 14.5 | O -110 / U -110 | NV over 50.0% | open 14.5 | move 0
 Travis Hunter Receptions 1.5 | O -130 / U +107 | NV over 53.9% | open 1.5 | move 0
@@ -60,7 +60,7 @@ Travis Hunter Touchdowns 0.5 | O +611 / U -975 | NV over 13.4% | open 0.5 | move
 Trevor Lawrence Interceptions 0.5 | O -114 / U -106 | NV over 50.9% | open 0.5 | move 0
 Trevor Lawrence Pass Attempts 32.5 | O +108 / U -131 | NV over 45.9% | open 32.5 | move 0
 Trevor Lawrence Pass Completions 19.5 | O +104 / U -126 | NV over 46.8% | open 19.5 | move 0
-Trevor Lawrence Passing Yards 224.5 | O -106 / U -114 | NV over 49.1% | open 224.5 | move 0
+Trevor Lawrence Passing Yards 221.5 | O -110 / U -110 | NV over 50.0% | open 224.5 | move -3 (last 04:22 PM)
 Trevor Lawrence Rushing Yards 13.5 | O -110 / U -110 | NV over 50.0% | open 9.5 | move +4 (last 10:52 AM)
 Trevor Lawrence Touchdown Passes 1.5 | O +120 / U -145 | NV over 43.4% | open 1.5 | move 0
 Trevor Lawrence Touchdowns 0.5 | O +475 / U -692 | NV over 16.6% | open 0.5 | move 0
