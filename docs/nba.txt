@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 14, 06:18 AM CT
+PINNACLE BOARD - updated Mon Dec 14, 06:26 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -64,4 +64,4 @@ Mon 12/14 09:10 PM | New Orleans Pelicans @ Los Angeles Lakers
   TOTAL: 227.5 O -106 / U -108 | open 228 | move -0.5 | last line move 12:48 AM
   ALT TOTALS (O/U): 225 -137/+117, 225.5 -130/+111, 226 -124/+106, 226.5 -118/+101, 227 -113/-103, 228 -102/-114, 228.5 +102/-119, 229 +107/-126, 229.5 +112/-131, 230 +118/-138
 
-ERRORS: NFL: HTTP Error 503: Service Unavailable; NBA: HTTP Error 503: Service Unavailable; CBB: HTTP Error 503: Service Unavailable
+ERRORS: NFL: HTTP Error 503: Service Unavailable; CFB: HTTP Error 503: Service Unavailable; NBA: HTTP Error 503: Service Unavailable; CBB: HTTP Error 503: Service Unavailable

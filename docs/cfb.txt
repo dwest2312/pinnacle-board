@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 14, 06:18 AM CT
+PINNACLE BOARD - updated Mon Dec 14, 06:26 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -204,4 +204,4 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52 O -107 / U -109 | open 52 | move 0
   ALT TOTALS (O/U): 50 -143/+117, 50.5 -137/+112, 51 -126/+104, 51.5 -116/-105, 52.5 -102/-118, 53 +101/-123, 53.5 +105/-127, 54 +111/-135
 
-ERRORS: NFL: HTTP Error 503: Service Unavailable; NBA: HTTP Error 503: Service Unavailable; CBB: HTTP Error 503: Service Unavailable
+ERRORS: NFL: HTTP Error 503: Service Unavailable; CFB: HTTP Error 503: Service Unavailable; NBA: HTTP Error 503: Service Unavailable; CBB: HTTP Error 503: Service Unavailable

@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 14, 06:18 AM CT
+PINNACLE BOARD - updated Mon Dec 14, 06:26 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -69,4 +69,4 @@ Sun 12/20 07:20 PM | Detroit Lions @ Minnesota Vikings
   TOTAL: 46 O -107 / U -109 | open 46 | move 0
   ALT TOTALS (O/U): 43.5 -154/+128, 44 -144/+120, 44.5 -134/+113, 45 -125/+105, 45.5 -117/-102, 46.5 -100/-119, 47 +107/-128, 47.5 +114/-137, 48 +123/-147, 48.5 +131/-157
 
-ERRORS: NFL: HTTP Error 503: Service Unavailable; NBA: HTTP Error 503: Service Unavailable; CBB: HTTP Error 503: Service Unavailable
+ERRORS: NFL: HTTP Error 503: Service Unavailable; CFB: HTTP Error 503: Service Unavailable; NBA: HTTP Error 503: Service Unavailable; CBB: HTTP Error 503: Service Unavailable
