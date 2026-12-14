@@ -1,11 +1,10 @@
-PINNACLE NFL PLAYER PROPS - updated Mon Dec 14, 12:24 AM CT
+PINNACLE NFL PLAYER PROPS - updated Mon Dec 14, 12:32 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Sun 12/13 07:20 PM | Buffalo Bills @ Green Bay Packers ==
 Christian Watson Receiving Yards 72.5 | O -110 / U -110 | NV over 50.0% | open 72.5 | move 0
 Christian Watson Receptions 4.5 | O -117 / U -103 | NV over 51.5% | open 4.5 | move 0
-Christian Watson Touchdowns 0.5 | O +110 / U -133 | NV over 45.5% | open 0.5 | move 0
 DJ Moore Receiving Yards 51.5 | O -113 / U -107 | NV over 50.6% | open 51.5 | move 0
 DJ Moore Receptions 4.5 | O +139 / U -170 | NV over 39.9% | open 4.5 | move 0
 DJ Moore Touchdowns 0.5 | O +209 / U -262 | NV over 30.9% | open 0.5 | move 0
@@ -48,7 +47,6 @@ Khalil Shakir Receptions 3.5 | O -141 / U +116 | NV over 55.8% | open 3.5 | move
 Khalil Shakir Touchdowns 0.5 | O +308 / U -406 | NV over 23.4% | open 0.5 | move 0
 Matthew Golden Receiving Yards 70.5 | O -126 / U +104 | NV over 53.2% | open 70.5 | move 0
 Matthew Golden Receptions 5.5 | O +105 / U -127 | NV over 46.6% | open 5.5 | move 0
-Matthew Golden Touchdowns 0.5 | O +110 / U -133 | NV over 45.5% | open 0.5 | move 0
 Ray Davis Rushing Yards 4.5 | O +101 / U -122 | NV over 47.5% | open 4.5 | move 0
 Savion Williams Receiving Yards 13.5 | O -130 / U +107 | NV over 53.9% | open 12.5 | move +1 (last 09:37 AM)
 Savion Williams Receptions 1.5 | O -132 / U +109 | NV over 54.3% | open 1.5 | move 0
@@ -119,7 +117,7 @@ Travis Hunter Touchdowns 0.5 | O +615 / U -984 | NV over 13.4% | open 0.5 | move
 Trevor Lawrence Interceptions 0.5 | O -140 / U +115 | NV over 55.6% | open 0.5 | move 0
 Trevor Lawrence Pass Attempts 33.5 | O +103 / U -125 | NV over 47.0% | open 33.5 | move 0
 Trevor Lawrence Pass Completions 20.5 | O -107 / U -113 | NV over 49.4% | open 20.5 | move 0
-Trevor Lawrence Passing Yards 229.5 | O +114 / U -138 | NV over 44.6% | open 229.5 | move 0
+Trevor Lawrence Passing Yards 229.5 | O +113 / U -137 | NV over 44.8% | open 229.5 | move 0
 Trevor Lawrence Rushing Yards 9.5 | O -122 / U +101 | NV over 52.5% | open 9.5 | move 0
 Trevor Lawrence Touchdown Passes 1.5 | O +108 / U -131 | NV over 45.9% | open 1.5 | move 0
 Trevor Lawrence Touchdowns 0.5 | O +555 / U -852 | NV over 14.6% | open 0.5 | move 0
