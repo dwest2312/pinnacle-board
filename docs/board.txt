@@ -1,18 +1,8 @@
-PINNACLE BOARD - updated Mon Dec 14, 03:21 AM CT
+PINNACLE BOARD - updated Mon Dec 14, 03:29 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NFL (15 games) ==
-Sun 12/13 03:25 PM | Los Angeles Rams @ San Francisco 49ers
-  SPREAD: Los Angeles Rams +5 (-106) / San Francisco 49ers -5 (-105) | open San Francisco 49ers -6 | move +1 | last line move 07:14 AM
-  ALT SPREADS (San Francisco 49ers): -8 +152/-175, -7.5 +146/-167, -7 +132/-151, -6.5 +119/-134, -6 +111/-124, -5.5 +101/-111, -4.5 -112/+100, -4 -121/+107, -3.5 -132/+116, -3 -158/+138
-  TOTAL: 46.5 O -104 / U -108 | open 46.5 | move 0
-  ALT TOTALS (O/U): 44 -150/+130, 44.5 -140/+122, 45 -130/+114, 45.5 -122/+106, 46 -113/-101, 47 +103/-118, 47.5 +110/-127, 48 +118/-135, 48.5 +126/-145, 49 +134/-155
-Sun 12/13 03:25 PM | New York Giants @ Seattle Seahawks
-  SPREAD: New York Giants +9.5 (-102) / Seattle Seahawks -9.5 (-109) | open Seattle Seahawks -7.5 | move -2 | last line move 02:13 PM
-  ALT SPREADS (Seattle Seahawks): -12.5 +134/-154, -12 +130/-148, -11.5 +125/-143, -11 +120/-135, -10.5 +113/-126, -10 +103/-114, -9 -114/+101, -8.5 -119/+105, -8 -127/+112, -7.5 -135/+118
-  TOTAL: 40 O -109 / U -106 | open 40.5 | move -0.5 | last line move 06:58 AM
-  ALT TOTALS (O/U): 38 -143/+124, 38.5 -134/+116, 39 -125/+109, 39.5 -117/+102, 40.5 +100/-113, 41 +107/-123, 41.5 +115/-132, 42 +123/-142, 42.5 +132/-152, 43 +141/-163
+== NFL (13 games) ==
 Sun 12/13 07:20 PM | Buffalo Bills @ Green Bay Packers
   SPREAD: Buffalo Bills -3 (+104) / Green Bay Packers +3 (-116) | open Green Bay Packers +2.5 | move +0.5 | last line move 06:46 PM
   ALT SPREADS (Green Bay Packers): +1 +125/-142, +1.5 +119/-134, +2 +112/-125, +2.5 +107/-118, +3.5 -141/+125, +4 -152/+133, +4.5 -161/+140, +5 -170/+148
@@ -353,10 +343,10 @@ Mon 12/14 08:10 PM | Minnesota Timberwolves @ Utah Jazz
   TOTAL: 225 O -106 / U -108 | open 223 | move +2 | last line move 12:48 AM
   ALT TOTALS (O/U): 222.5 -135/+115, 223 -129/+111, 223.5 -123/+106, 224 -118/+101, 224.5 -112/-104, 225.5 -103/-114, 226 +102/-120, 226.5 +107/-125, 227 +112/-132, 227.5 +117/-137
 Mon 12/14 09:10 PM | New Orleans Pelicans @ Los Angeles Lakers
-  SPREAD: New Orleans Pelicans +7 (-109) / Los Angeles Lakers -7 (-103) | open Los Angeles Lakers -6.5 | move -0.5 | last line move 11:28 PM
-  ALT SPREADS (Los Angeles Lakers): -9.5 +139/-162, -9 +130/-150, -8.5 +122/-140, -8 +113/-130, -7.5 +105/-120, -6.5 -113/-101, -6 -123/+107, -5.5 -132/+115, -5 -142/+123, -4.5 -152/+132
+  SPREAD: New Orleans Pelicans +6.5 (-103) / Los Angeles Lakers -6.5 (-111) | open Los Angeles Lakers -6.5 | move 0 | last line move 03:29 AM
+  ALT SPREADS (Los Angeles Lakers): -9.5 +142/-165, -9 +133/-153, -8.5 +124/-143, -8 +115/-133, -7.5 +107/-122, -7 -101/-111, -6 -120/+105, -5.5 -130/+113, -5 -139/+121, -4.5 -149/+129
   TOTAL: 227.5 O -106 / U -108 | open 228 | move -0.5 | last line move 12:48 AM
-  ALT TOTALS (O/U): 225 -137/+117, 225.5 -130/+111, 226 -124/+106, 226.5 -118/+101, 227 -113/-104, 228 -102/-114, 228.5 +102/-120, 229 +108/-126, 229.5 +112/-131, 230 +118/-138
+  ALT TOTALS (O/U): 225 -137/+117, 225.5 -130/+111, 226 -124/+106, 226.5 -118/+101, 227 -113/-103, 228 -102/-114, 228.5 +102/-119, 229 +107/-126, 229.5 +112/-131, 230 +118/-138
 
 == College Basketball (15 games) ==
 Sun 12/13 03:30 PM | Texas State @ North Texas
