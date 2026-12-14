@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 14, 01:33 PM CT
+PINNACLE BOARD - updated Mon Dec 14, 01:41 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -283,10 +283,10 @@ Mon 12/14 06:10 PM | Toronto Raptors @ Charlotte Hornets
   TOTAL: 210.5 O -110 / U -104 | open 210.5 | move 0 | last line move 01:25 PM
   ALT TOTALS (O/U): 207.5 -145/+126, 208 -139/+121, 208.5 -132/+115, 209 -127/+110, 209.5 -121/+105, 210 -114/+101, 211 -104/-110, 211.5 +101/-115, 212 +106/-121, 212.5 +110/-127
 Mon 12/14 06:10 PM | Brooklyn Nets @ Detroit Pistons
-  SPREAD: Brooklyn Nets +8.5 (-101) / Detroit Pistons -8.5 (-109) | open Detroit Pistons -8.5 | move 0 | last line move 10:36 AM
-  ALT SPREADS (Detroit Pistons): -11 +131/-149, -10.5 +123/-138, -10 +115/-129, -9.5 +107/-120, -9 -101/-111, -8 -121/+107, -7.5 -131/+116, -7 -141/+125, -6.5 -151/+133, -6 -162/+143
-  TOTAL: 211.5 O -110 / U -104 | open 212 | move -0.5 | last line move 12:53 PM
-  ALT TOTALS (O/U): 209.5 -133/+116, 210 -127/+111, 210.5 -121/+105, 211 -115/+101, 212 -103/-109, 212.5 +101/-115, 213 +106/-121, 213.5 +110/-127, 214 +116/-133, 214.5 +121/-139
+  SPREAD: Brooklyn Nets +9 (-103) / Detroit Pistons -9 (-109) | open Detroit Pistons -8.5 | move -0.5 | last line move 01:41 PM
+  ALT SPREADS (Detroit Pistons): -12 +145/-165, -11.5 +135/-153, -11 +126/-143, -10.5 +118/-133, -10 +109/-122, -9.5 +101/-111, -8.5 -118/+105, -8 -127/+113, -7.5 -136/+121, -7 -146/+129
+  TOTAL: 212 O -104 / U -108 | open 212 | move 0 | last line move 01:41 PM
+  ALT TOTALS (O/U): 209.5 -134/+116, 210 -128/+112, 210.5 -122/+106, 211 -116/+101, 211.5 -110/-104, 212.5 +100/-115, 213 +105/-120, 213.5 +110/-126, 214 +115/-133, 214.5 +120/-138
 Mon 12/14 06:10 PM | Philadelphia 76ers @ Orlando Magic
   SPREAD: Philadelphia 76ers -2 (-104) / Orlando Magic +2 (-106) | open Orlando Magic +2.5 | move -0.5 | last line move 05:06 AM
   ALT SPREADS (Orlando Magic): -1 +119/-134, +1 +108/-121, +1.5 +102/-115, +2.5 -116/+103, +3 -126/+112, +3.5 -135/+120, +4 -145/+129, +4.5 -156/+138
@@ -294,9 +294,9 @@ Mon 12/14 06:10 PM | Philadelphia 76ers @ Orlando Magic
   ALT TOTALS (O/U): 208 -140/+122, 208.5 -133/+116, 209 -128/+111, 209.5 -122/+106, 210 -116/+101, 210.5 -109/-103, 211.5 -101/-114, 212 +104/-120, 212.5 +109/-125, 213 +115/-132
 Mon 12/14 06:40 PM | Washington Wizards @ Boston Celtics
   SPREAD: Washington Wizards +8 (-109) / Boston Celtics -8 (-101) | open Boston Celtics -10.5 | move +2.5 | last line move 11:48 AM
-  ALT SPREADS (Boston Celtics): -10.5 +142/-162, -10 +133/-150, -9.5 +124/-140, -9 +115/-130, -8.5 +107/-120, -7.5 -111/-101, -7 -120/+107, -6.5 -130/+115, -6 -139/+123, -5.5 -149/+132
-  TOTAL: 213 O -105 / U -109 | open 212.5 | move +0.5 | last line move 11:48 AM
-  ALT TOTALS (O/U): 210 -142/+123, 210.5 -134/+117, 211 -129/+112, 211.5 -122/+106, 212 -116/+101, 212.5 -110/-103, 213.5 -100/-114, 214 +105/-120, 214.5 +110/-126, 215 +116/-133
+  ALT SPREADS (Boston Celtics): -10.5 +143/-162, -10 +133/-151, -9.5 +124/-140, -9 +116/-130, -8.5 +107/-120, -7.5 -111/-101, -7 -120/+107, -6.5 -129/+115, -6 -139/+123, -5.5 -149/+132
+  TOTAL: 213 O -106 / U -108 | open 212.5 | move +0.5 | last line move 11:48 AM
+  ALT TOTALS (O/U): 210 -144/+125, 210.5 -136/+118, 211 -130/+113, 211.5 -123/+107, 212 -118/+103, 212.5 -111/-101, 213.5 -101/-113, 214 +104/-119, 214.5 +109/-125, 215 +114/-131
 Mon 12/14 07:10 PM | Miami Heat @ Chicago Bulls
   SPREAD: Miami Heat -8.5 (-103) / Chicago Bulls +8.5 (-107) | open Chicago Bulls +7.5 | move +1 | last line move 11:08 AM
   ALT SPREADS (Chicago Bulls): +6 +134/-152, +6.5 +125/-142, +7 +117/-132, +7.5 +109/-123, +8 +101/-113, +9 -118/+105, +9.5 -128/+113, +10 -137/+122, +10.5 -147/+130, +11 -158/+140
@@ -304,9 +304,9 @@ Mon 12/14 07:10 PM | Miami Heat @ Chicago Bulls
   ALT TOTALS (O/U): 230.5 -139/+121, 231 -133/+116, 231.5 -126/+110, 232 -120/+105, 232.5 -114/-100, 233.5 -103/-111, 234 +102/-117, 234.5 +107/-122, 235 +112/-128, 235.5 +116/-134
 Mon 12/14 07:10 PM | Milwaukee Bucks @ Dallas Mavericks
   SPREAD: Milwaukee Bucks +7 (-105) / Dallas Mavericks -7 (-107) | open Dallas Mavericks -7.5 | move +0.5 | last line move 10:52 AM
-  ALT SPREADS (Dallas Mavericks): -10 +148/-169, -9.5 +138/-157, -9 +129/-146, -8.5 +120/-136, -8 +111/-125, -7.5 +103/-114, -6.5 -116/+103, -6 -124/+111, -5.5 -133/+118, -5 -143/+127
-  TOTAL: 232.5 O -105 / U -109 | open 232 | move +0.5 | last line move 12:37 PM
-  ALT TOTALS (O/U): 229.5 -138/+120, 230 -132/+115, 230.5 -126/+110, 231 -121/+105, 231.5 -114/+101, 232 -110/-104, 233 -100/-114, 233.5 +104/-120, 234 +110/-126
+  ALT SPREADS (Dallas Mavericks): -10 +148/-169, -9.5 +138/-157, -9 +129/-146, -8.5 +120/-135, -8 +111/-125, -7.5 +103/-114, -6.5 -116/+103, -6 -125/+111, -5.5 -133/+118, -5 -143/+127
+  TOTAL: 232 O -108 / U -106 | open 232 | move 0 | last line move 01:41 PM
+  ALT TOTALS (O/U): 229 -143/+124, 229.5 -135/+118, 230 -130/+113, 230.5 -123/+108, 231 -118/+103, 231.5 -112/-101, 232.5 -103/-111, 233 +102/-117, 233.5 +106/-122, 234 +112/-128
 Mon 12/14 07:10 PM | Golden State Warriors @ Memphis Grizzlies
   SPREAD: Golden State Warriors +1 (-107) / Memphis Grizzlies -1 (-103) | open Memphis Grizzlies +1.5 | move -2.5 | last line move 10:52 AM
   ALT SPREADS (Memphis Grizzlies): -3.5 +136/-154, -3 +127/-143, -2.5 +118/-134, -2 +110/-124, -1.5 +101/-114, +1 -117/+104, +1.5 -123/+110, +2 -133/+118
@@ -384,5 +384,3 @@ Mon 12/14 09:00 PM | Northern Colorado @ Stanford
   ALT SPREADS (Stanford): -22.5 +108/-129, -22 -101/-118, -21 -122/+103, -20.5 -133/+112
   TOTAL: 141.5 O -109 / U -111 | open 140.5 | move +1 | last line move 12:21 PM
   ALT TOTALS (O/U): 140.5 -124/+101, 141 -117/-105, 142 -104/-118, 142.5 +101/-124
-
-ERRORS: NBA: HTTP Error 403: Forbidden
