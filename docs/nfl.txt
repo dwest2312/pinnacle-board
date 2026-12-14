@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Mon Dec 14, 10:28 AM CT
+PINNACLE BOARD - updated Mon Dec 14, 10:36 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (12 games) ==
 Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars
-  SPREAD: Pittsburgh Steelers +6 (-104) / Jacksonville Jaguars -6 (-110) | open Jacksonville Jaguars -6.5 | move +0.5 | last line move 11:04 PM
-  ALT SPREADS (Jacksonville Jaguars): -9 +143/-168, -8.5 +139/-162, -8 +132/-154, -7.5 +126/-145, -7 +113/-128, -6.5 -100/-112, -5.5 -120/+105, -5 -126/+109, -4.5 -133/+115, -4 -143/+123
-  TOTAL: 37.5 O -112 / U -106 | open 38.5 | move -1 | last line move 09:55 AM
-  ALT TOTALS (O/U): 34.5 -174/+143, 35 -162/+134, 35.5 -151/+126, 36 -141/+118, 36.5 -131/+110, 37 -120/+103, 38 -104/-114, 38.5 +103/-122, 39 +110/-131, 39.5 +117/-140
+  SPREAD: Pittsburgh Steelers +6 (-105) / Jacksonville Jaguars -6 (-105) | open Jacksonville Jaguars -6.5 | move +0.5 | last line move 11:04 PM
+  ALT SPREADS (Jacksonville Jaguars): -8.5 +139/-160, -8 +134/-153, -7.5 +127/-145, -7 +114/-129, -6.5 +103/-115, -5.5 -115/+104, -5 -124/+110, -4 -135/+119, -3.5 -144/+126
+  TOTAL: 37.5 O -107 / U -105 | open 38.5 | move -1 | last line move 09:55 AM
+  ALT TOTALS (O/U): 35 -154/+133, 35.5 -144/+125, 36 -134/+117, 36.5 -125/+109, 37 -117/+102, 38 -100/-114, 38.5 +107/-123, 39 +115/-132, 39.5 +123/-141, 40 +131/-151
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
   SPREAD: San Francisco 49ers -12 (-108) / Los Angeles Chargers +12 (-107) | open Los Angeles Chargers +12.5 | move -0.5 | last line move 09:51 PM
   ALT SPREADS (Los Angeles Chargers): +11 +104/-121, +11.5 -102/-113, +12.5 -111/-103, +13 -117/+103, +13.5 -122/+108, +14 -137/+121, +14.5 -151/+131, +15 -158/+135
@@ -63,5 +63,3 @@ Sun 12/20 07:20 PM | Detroit Lions @ Minnesota Vikings
   ALT SPREADS (Minnesota Vikings): -6 +123/-143, -5.5 +117/-136, -5 +111/-128, -4.5 +106/-121, -4 -102/-112, -3 -135/+118, -2.5 -160/+138, -2 -169/+144, -1.5 -176/+149, -1 -185/+157
   TOTAL: 46 O -107 / U -109 | open 46 | move 0
   ALT TOTALS (O/U): 43.5 -154/+128, 44 -144/+120, 44.5 -134/+113, 45 -125/+105, 45.5 -117/-102, 46.5 -100/-119, 47 +107/-128, 47.5 +114/-137, 48 +123/-147, 48.5 +131/-157
-
-ERRORS: NFL: HTTP Error 503: Service Unavailable; CFB: HTTP Error 503: Service Unavailable; NBA: HTTP Error 503: Service Unavailable; CBB: HTTP Error 503: Service Unavailable
