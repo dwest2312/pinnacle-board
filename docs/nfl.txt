@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 13, 07:43 PM CT
+PINNACLE BOARD - updated Sun Dec 13, 07:51 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -69,13 +69,13 @@ Sun 12/13 07:20 PM | Buffalo Bills @ Green Bay Packers
   TOTAL: 51.5 O -109 / U -103 | open 50 | move +1.5 | last line move 04:46 PM
   ALT TOTALS (O/U): 49 -157/+136, 49.5 -147/+127, 50 -137/+119, 50.5 -128/+111, 51 -119/+104, 52 -102/-112, 52.5 +105/-121, 53 +112/-129, 53.5 +120/-139, 54 +128/-148
 Mon 12/14 07:15 PM | Pittsburgh Steelers @ Jacksonville Jaguars
-  SPREAD: Pittsburgh Steelers +6.5 (-108) / Jacksonville Jaguars -6.5 (-104) | open Jacksonville Jaguars -6.5 | move 0
-  ALT SPREADS (Jacksonville Jaguars): -9 +139/-162, -8.5 +134/-157, -8 +127/-148, -7.5 +121/-140, -7 +109/-124, -6 -114/+101, -5.5 -125/+109, -5 -132/+114, -4.5 -139/+120, -4 -149/+128
+  SPREAD: Pittsburgh Steelers +6.5 (-107) / Jacksonville Jaguars -6.5 (-105) | open Jacksonville Jaguars -6.5 | move 0
+  ALT SPREADS (Jacksonville Jaguars): -9 +138/-161, -8.5 +133/-156, -8 +126/-147, -7.5 +120/-139, -7 +108/-122, -6 -115/+102, -5.5 -126/+110, -5 -133/+115, -4.5 -140/+121, -4 -151/+130
   TOTAL: 37.5 O -113 / U -105 | open 38.5 | move -1 | last line move 09:55 AM
-  ALT TOTALS (O/U): 34.5 -176/+145, 35 -164/+136, 35.5 -152/+127, 36 -142/+119, 36.5 -132/+111, 37 -121/+104, 38 -105/-113, 38.5 +101/-121, 39 +109/-129, 39.5 +116/-138
+  ALT TOTALS (O/U): 34.5 -176/+145, 35 -164/+136, 35.5 -153/+127, 36 -142/+119, 36.5 -132/+111, 37 -121/+104, 38 -105/-113, 38.5 +101/-120, 39 +108/-129, 39.5 +116/-138
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
   SPREAD: San Francisco 49ers -12.5 (-108) / Los Angeles Chargers +12.5 (-106) | open Los Angeles Chargers +12.5 | move 0
-  ALT SPREADS (Los Angeles Chargers): +11 +109/-126, +11.5 +103/-119, +12 -102/-114, +13 -111/-102, +13.5 -116/+103, +14 -130/+115, +14.5 -144/+125, +15 -150/+129, +15.5 -157/+134
+  ALT SPREADS (Los Angeles Chargers): +11 +109/-127, +11.5 +103/-119, +12 -102/-114, +13 -111/-102, +13.5 -116/+103, +14 -130/+115, +14.5 -144/+125, +15 -150/+129, +15.5 -157/+134
   TOTAL: 47.5 O -108 / U -108 | open 47.5 | move 0
   ALT TOTALS (O/U): 45 -155/+129, 45.5 -145/+121, 46 -135/+113, 46.5 -126/+106, 47 -118/-101, 48 -101/-118, 48.5 +106/-127, 49 +114/-136, 49.5 +122/-146, 50 +130/-156
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
@@ -84,8 +84,8 @@ Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   TOTAL: 39.5 O -107 / U -109 | open 39.5 | move 0
   ALT TOTALS (O/U): 37 -154/+129, 37.5 -144/+121, 38 -134/+113, 38.5 -126/+106, 39 -117/-102, 40 -100/-119, 40.5 +107/-127, 41 +114/-136, 41.5 +122/-146, 42 +130/-157
 Sun 12/20 12:00 PM | Cincinnati Bengals @ Carolina Panthers
-  SPREAD: Cincinnati Bengals -3 (-110) / Carolina Panthers +3 (-102) | open Carolina Panthers +3 | move 0
-  ALT SPREADS (Carolina Panthers): +1 +134/-156, +1.5 +127/-148, +2 +121/-139, +2.5 +116/-132, +3.5 -125/+110, +4 -134/+117, +4.5 -143/+123, +5 -151/+130, +5.5 -158/+136
+  SPREAD: Cincinnati Bengals -3 (-113) / Carolina Panthers +3 (+100) | open Carolina Panthers +3 | move 0
+  ALT SPREADS (Carolina Panthers): +1 +136/-159, +1.5 +129/-151, +2 +124/-142, +2.5 +119/-135, +3.5 -122/+107, +4 -130/+114, +4.5 -140/+120, +5 -147/+126, +5.5 -155/+132
   TOTAL: 52.5 O -108 / U -108 | open 52.5 | move 0
   ALT TOTALS (O/U): 50 -155/+129, 50.5 -145/+121, 51 -135/+113, 51.5 -126/+106, 52 -117/-101, 53 -101/-118, 53.5 +107/-127, 54 +114/-136, 54.5 +122/-146, 55 +130/-156
 Sun 12/20 12:00 PM | Cleveland Browns @ New York Giants
@@ -119,8 +119,8 @@ Sun 12/20 03:25 PM | Denver Broncos @ Las Vegas Raiders
   TOTAL: 44 O -109 / U -107 | open 44 | move 0
   ALT TOTALS (O/U): 41.5 -157/+130, 42 -147/+122, 42.5 -137/+114, 43 -128/+107, 43.5 -119/-100, 44.5 -102/-117, 45 +105/-126, 45.5 +113/-134, 46 +121/-144, 46.5 +128/-154
 Sun 12/20 03:25 PM | Dallas Cowboys @ Los Angeles Rams
-  SPREAD: Dallas Cowboys +5.5 (-105) / Los Angeles Rams -5.5 (-107) | open Los Angeles Rams -5.5 | move 0
-  ALT SPREADS (Los Angeles Rams): -8 +141/-165, -7.5 +134/-156, -7 +120/-140, -6.5 +109/-125, -6 +101/-115, -5 -114/+101, -4.5 -121/+106, -4 -130/+112, -3.5 -139/+120, -3 -165/+141
+  SPREAD: Dallas Cowboys +5.5 (-103) / Los Angeles Rams -5.5 (-109) | open Los Angeles Rams -5.5 | move 0
+  ALT SPREADS (Los Angeles Rams): -8 +139/-163, -7.5 +132/-155, -7 +119/-138, -6.5 +108/-124, -6 +100/-114, -5 -115/+102, -4.5 -122/+107, -4 -132/+114, -3.5 -141/+121, -3 -167/+143
   TOTAL: 51 O -111 / U -106 | open 51 | move 0
   ALT TOTALS (O/U): 48.5 -159/+132, 49 -149/+124, 49.5 -139/+116, 50 -130/+109, 50.5 -121/+101, 51.5 -103/-115, 52 +104/-124, 52.5 +111/-132, 53 +119/-142, 53.5 +126/-152
 Sun 12/20 07:20 PM | Detroit Lions @ Minnesota Vikings
