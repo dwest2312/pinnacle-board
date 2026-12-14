@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 13, 10:32 PM CT",
+ "updated_ct": "Sun Dec 13, 10:40 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -338,27 +338,6 @@
    "changes": 15,
    "last_line_move_ct": "09:37 AM",
    "max_risk": 5000
-  },
-  {
-   "id": "1642156998",
-   "league": "NFL",
-   "player": "James Cook",
-   "stat": "Touchdowns",
-   "away": "Buffalo Bills",
-   "home": "Green Bay Packers",
-   "start": "2026-12-14T01:20:00Z",
-   "start_ct": "Sun 12/13 07:20 PM",
-   "line": 0.5,
-   "over_price": -163,
-   "under_price": 134,
-   "nv_over_pct": 59.2,
-   "open_line": 0.5,
-   "open_over_price": -155,
-   "open_under_price": 116,
-   "line_move": 0.0,
-   "changes": 16,
-   "last_line_move_ct": null,
-   "max_risk": 3000
   },
   {
    "id": "1642157022",
