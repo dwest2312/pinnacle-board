@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Mon Dec 14, 05:18 PM CT
+PINNACLE NFL PLAYER PROPS - updated Mon Dec 14, 05:26 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -25,7 +25,7 @@ Darnell Washington Touchdowns 0.5 | O +665 / U -1104 | NV over 12.5% | open 0.5 
 Germie Bernard Receiving Yards 19.5 | O -115 / U -106 | NV over 51.0% | open 19.5 | move 0
 Germie Bernard Receptions 2.5 | O +108 / U -131 | NV over 45.9% | open 2.5 | move 0
 Germie Bernard Touchdowns 0.5 | O +650 / U -1066 | NV over 12.7% | open 0.5 | move 0
-Jakobi Meyers Receiving Yards 54.5 | O -108 / U -112 | NV over 49.6% | open 54.5 | move 0
+Jakobi Meyers Receiving Yards 54.5 | O -109 / U -111 | NV over 49.8% | open 54.5 | move 0
 Jakobi Meyers Receptions 4.5 | O -144 / U +119 | NV over 56.4% | open 4.5 | move 0
 Jakobi Meyers Touchdowns 0.5 | O +189 / U -235 | NV over 33.0% | open 0.5 | move 0
 Jaylen Warren Receiving Yards 17.5 | O -122 / U +101 | NV over 52.5% | open 17.5 | move 0
@@ -37,8 +37,8 @@ Josh Cameron Receiving Yards 37.5 | O +106 / U -129 | NV over 46.3% | open 37.5 
 Josh Cameron Receptions 3.5 | O +143 / U -175 | NV over 39.3% | open 3.5 | move 0
 Josh Cameron Touchdowns 0.5 | O +350 / U -473 | NV over 21.2% | open 0.5 | move 0
 Mason Rudolph Interceptions 0.5 | O -143 / U +118 | NV over 56.2% | open 0.5 | move 0
-Mason Rudolph Pass Attempts 29.5 | O -114 / U -106 | NV over 50.9% | open 29.5 | move 0
-Mason Rudolph Pass Completions 18.5 | O +105 / U -127 | NV over 46.6% | open 18.5 | move 0
+Mason Rudolph Pass Attempts 29.5 | O -107 / U -113 | NV over 49.4% | open 29.5 | move 0
+Mason Rudolph Pass Completions 18.5 | O +112 / U -136 | NV over 45.0% | open 18.5 | move 0
 Mason Rudolph Passing Yards 184.5 | O -103 / U -117 | NV over 48.5% | open 184.5 | move 0
 Mason Rudolph Rushing Yards 4.5 | O -115 / U -105 | NV over 51.1% | open 4.5 | move 0
 Mason Rudolph Touchdown Passes 0.5 | O -168 / U +138 | NV over 59.9% | open 0.5 | move 0
@@ -46,7 +46,7 @@ Max Hurleman Receiving Yards 8.5 | O +104 / U -127 | NV over 46.7% | open 8.5 | 
 Max Hurleman Receptions 0.5 | O -185 / U +151 | NV over 62.0% | open 0.5 | move 0
 Michael Pittman Jr. Receiving Yards 12.5 | O -110 / U -110 | NV over 50.0% | open 11.5 | move +1 (last 04:22 PM)
 Michael Pittman Jr. Receptions 1.5 | O +116 / U -141 | NV over 44.2% | open 1.5 | move 0
-Michael Pittman Jr. Touchdowns 0.5 | O +869 / U -1701 | NV over 9.9% | open 0.5 | move 0
+Michael Pittman Jr. Touchdowns 0.5 | O +869 / U -1698 | NV over 9.9% | open 0.5 | move 0
 Pat Freiermuth Receiving Yards 20.5 | O -118 / U -102 | NV over 51.7% | open 20.5 | move 0
 Pat Freiermuth Receptions 2.5 | O +106 / U -128 | NV over 46.4% | open 2.5 | move 0
 Pat Freiermuth Touchdowns 0.5 | O +447 / U -639 | NV over 17.5% | open 0.5 | move 0
@@ -61,6 +61,6 @@ Trevor Lawrence Interceptions 0.5 | O -114 / U -106 | NV over 50.9% | open 0.5 |
 Trevor Lawrence Pass Attempts 32.5 | O +108 / U -131 | NV over 45.9% | open 32.5 | move 0
 Trevor Lawrence Pass Completions 19.5 | O +104 / U -125 | NV over 46.9% | open 19.5 | move 0
 Trevor Lawrence Passing Yards 221.5 | O -110 / U -110 | NV over 50.0% | open 224.5 | move -3 (last 04:22 PM)
-Trevor Lawrence Rushing Yards 13.5 | O +101 / U -122 | NV over 47.5% | open 9.5 | move +4 (last 10:52 AM)
+Trevor Lawrence Rushing Yards 13.5 | O -101 / U -119 | NV over 48.0% | open 9.5 | move +4 (last 10:52 AM)
 Trevor Lawrence Touchdown Passes 1.5 | O +120 / U -145 | NV over 43.4% | open 1.5 | move 0
 Trevor Lawrence Touchdowns 0.5 | O +475 / U -692 | NV over 16.6% | open 0.5 | move 0
