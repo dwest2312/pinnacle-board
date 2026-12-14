@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 14, 01:25 PM CT
+PINNACLE BOARD - updated Mon Dec 14, 01:33 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -58,3 +58,5 @@ Mon 12/14 09:10 PM | New Orleans Pelicans @ Los Angeles Lakers
   ALT SPREADS (Los Angeles Lakers): -9 +125/-144, -8.5 +116/-134, -8 +109/-125, -7.5 +101/-116, -6.5 -115/+103, -6 -127/+111, -5.5 -138/+120, -5 -149/+129, -4.5 -159/+138, -4 -172/+148
   TOTAL: 226.5 O -105 / U -109 | open 228 | move -1.5 | last line move 01:25 PM
   ALT TOTALS (O/U): 224 -136/+116, 224.5 -129/+110, 225 -123/+105, 225.5 -117/+100, 226 -111/-105, 227 -101/-116, 227.5 +104/-121, 228 +109/-128, 228.5 +114/-134, 229 +120/-141
+
+ERRORS: NBA: HTTP Error 403: Forbidden

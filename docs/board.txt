@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 14, 01:25 PM CT
+PINNACLE BOARD - updated Mon Dec 14, 01:33 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -44,8 +44,8 @@ Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers
   TOTAL: 45 O -112 / U -106 | open 44.5 | move +0.5 | last line move 11:52 PM
   ALT TOTALS (O/U): 42 -174/+144, 42.5 -162/+135, 43 -151/+126, 43.5 -141/+118, 44 -131/+110, 44.5 -120/+103, 45.5 -104/-114, 46 +102/-122, 46.5 +110/-131, 47 +117/-139
 Sun 12/20 12:00 PM | Indianapolis Colts @ Tennessee Titans
-  SPREAD: Indianapolis Colts -1 (+101) / Tennessee Titans +1 (-114) | open Tennessee Titans -1.5 | move +2.5 | last line move 09:19 PM
-  ALT SPREADS (Tennessee Titans): -2 +113/-130, -1.5 +107/-121, -1 +102/-114, +1.5 -122/+107, +2 -130/+112, +2.5 -139/+120, +3 -177/+151, +3.5 -207/+174
+  SPREAD: Indianapolis Colts -1 (+100) / Tennessee Titans +1 (-112) | open Tennessee Titans -1.5 | move +2.5 | last line move 09:19 PM
+  ALT SPREADS (Tennessee Titans): -2 +113/-131, -1.5 +106/-122, -1 +101/-115, +1.5 -120/+106, +2 -128/+111, +2.5 -136/+117, +3 -161/+137, +3.5 -186/+157
   TOTAL: 48 O -108 / U -108 | open 46.5 | move +1.5 | last line move 11:36 PM
   ALT TOTALS (O/U): 45.5 -155/+129, 46 -145/+121, 46.5 -135/+113, 47 -126/+106, 47.5 -117/-101, 48.5 -101/-118, 49 +107/-127, 49.5 +114/-136, 50 +122/-146, 50.5 +130/-156
 Sun 12/20 12:00 PM | Atlanta Falcons @ Washington Commanders
@@ -350,8 +350,8 @@ Mon 12/14 06:00 PM | Northwestern State @ Tennessee Martin
   TOTAL: 132 O -108 / U -112 | open 132 | move 0
   ALT TOTALS (O/U): 130 -136/+110, 130.5 -129/+104, 131 -122/-101, 131.5 -115/-107, 132.5 -103/-120, 133 +103/-127, 133.5 +108/-134, 134 +114/-142
 Mon 12/14 06:30 PM | College of Charleston @ Belmont
-  SPREAD: College of Charleston -1 (-102) / Belmont +1 (-114) | open Belmont +1 | move 0 | last line move 06:02 AM
-  ALT SPREADS (Belmont): -2 +114/-136, -1.5 +105/-125, -1 -101/-117, +1.5 -124/+104, +2 -137/+114, +2.5 -150/+125, +3 -163/+135
+  SPREAD: College of Charleston +1 (-116) / Belmont -1 (-103) | open Belmont +1 | move -2 | last line move 01:33 PM
+  ALT SPREADS (Belmont): -2.5 +121/-145, -2 +112/-134, -1.5 +103/-123, +1 -116/-100, +1.5 -126/+105, +2 -139/+116
   TOTAL: 153.5 O -108 / U -114 | open 155.5 | move -2 | last line move 11:48 AM
   ALT TOTALS (O/U): 151 -141/+113, 151.5 -134/+108, 152 -128/+103, 152.5 -121/-102, 153 -113/-107, 154 -102/-121, 154.5 +104/-128, 155 +110/-137
 Mon 12/14 07:30 PM | Winthrop @ Wyoming
@@ -384,3 +384,5 @@ Mon 12/14 09:00 PM | Northern Colorado @ Stanford
   ALT SPREADS (Stanford): -22.5 +108/-129, -22 -101/-118, -21 -122/+103, -20.5 -133/+112
   TOTAL: 141.5 O -109 / U -111 | open 140.5 | move +1 | last line move 12:21 PM
   ALT TOTALS (O/U): 140.5 -124/+101, 141 -117/-105, 142 -104/-118, 142.5 +101/-124
+
+ERRORS: NBA: HTTP Error 403: Forbidden
