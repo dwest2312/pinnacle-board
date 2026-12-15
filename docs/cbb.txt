@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 09:16 AM CT
+PINNACLE BOARD - updated Tue Dec 15, 09:24 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -173,3 +173,5 @@ Tue 12/15 09:00 PM | Austin Peay @ Seattle U
   ALT SPREADS (Seattle U): -16.5 +139/-168, -16 +129/-155, -15.5 +118/-142, -15 +108/-129, -14.5 -102/-115, -13.5 -125/+105, -13 -137/+115, -12.5 -148/+124
   TOTAL: 144.5 O -109 / U -111 | open 146 | move -1.5 | last line move 08:43 AM
   ALT TOTALS (O/U): 142.5 -134/+108, 143 -128/+104, 143.5 -122/-101, 144 -116/-106, 145 -104/-119, 145.5 +101/-125, 146 +107/-133, 146.5 +112/-139
+
+ERRORS: NFL: <urlopen error [Errno -3] Temporary failure in name resolution>; CFB: <urlopen error [Errno -3] Temporary failure in name resolution>; NBA: <urlopen error [Errno -3] Temporary failure in name resolution>; CBB: <urlopen error [Errno -3] Temporary failure in name resolution>

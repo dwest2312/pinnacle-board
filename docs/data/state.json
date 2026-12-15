@@ -16149,8 +16149,13 @@
    "seen": "2026-12-15T15:16:02+00:00"
   }
  },
- "updated": "2026-12-15T15:16:02+00:00",
- "errors": [],
+ "updated": "2026-12-15T15:24:25+00:00",
+ "errors": [
+  "NFL: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "CFB: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "NBA: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "CBB: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ ],
  "props": {
   "1642252862": {
    "league": "NBA",

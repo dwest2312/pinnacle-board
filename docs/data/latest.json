@@ -1,9 +1,14 @@
 {
- "updated_utc": "2026-12-15T15:16:02+00:00",
- "updated_ct": "Tue Dec 15, 09:16 AM CT",
+ "updated_utc": "2026-12-15T15:24:25+00:00",
+ "updated_ct": "Tue Dec 15, 09:24 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
- "errors": [],
+ "errors": [
+  "NFL: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "CFB: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "NBA: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "CBB: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ ],
  "games": [
   {
    "id": "1642095549",
