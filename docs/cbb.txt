@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 02:40 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 02:48 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -39,10 +39,10 @@ Tue 12/15 06:00 PM | Campbell @ Duke
   TOTAL: 150 O -109 / U -111 | open 150.5 | move -0.5 | last line move 01:43 PM
   ALT TOTALS (O/U): 149 -123/-101, 149.5 -116/-106, 150.5 -105/-118, 151 +101/-125
 Tue 12/15 06:00 PM | Delaware @ Duquesne
-  SPREAD: Delaware +8.5 (-112) / Duquesne -8.5 (-105) | open Duquesne -8 | move -0.5 | last line move 12:15 PM
-  ALT SPREADS (Duquesne): -10.5 +136/-163, -10 +125/-150, -9.5 +115/-138, -9 +105/-125, -8 -117/-102, -7.5 -129/+108, -7 -141/+118, -6.5 -152/+127
-  TOTAL: 135.5 O -109 / U -111 | open 134.5 | move +1 | last line move 09:52 PM
-  ALT TOTALS (O/U): 133.5 -139/+112, 134 -132/+107, 134.5 -124/+101, 135 -117/-105, 136 -104/-118, 136.5 +101/-124, 137 +106/-131, 137.5 +111/-137
+  SPREAD: Delaware +8.5 (-113) / Duquesne -8.5 (-103) | open Duquesne -8 | move -0.5 | last line move 12:15 PM
+  ALT SPREADS (Duquesne): -10.5 +138/-166, -10 +128/-153, -9.5 +117/-140, -9 +107/-127, -8 -115/-103, -7.5 -127/+106, -7 -138/+116, -6.5 -150/+125
+  TOTAL: 135.5 O -111 / U -109 | open 134.5 | move +1 | last line move 09:52 PM
+  ALT TOTALS (O/U): 133.5 -141/+113, 134 -134/+108, 134.5 -126/+102, 135 -119/-104, 136 -106/-117, 136.5 -100/-123, 137 +105/-130, 137.5 +110/-136
 Tue 12/15 06:00 PM | Northern Kentucky @ East Tenn State
   SPREAD: Northern Kentucky +8.5 (-107) / East Tenn State -8.5 (-109) | open East Tenn State -7 | move -1.5 | last line move 11:02 AM
   ALT SPREADS (East Tenn State): -10.5 +130/-157, -10 +121/-144, -9.5 +111/-132, -9 +101/-120, -8 -122/+102, -7.5 -134/+112, -7 -146/+122, -6.5 -159/+132
@@ -114,10 +114,10 @@ Tue 12/15 07:00 PM | Mount St. Mary's @ Creighton
   TOTAL: 151 O -110 / U -112 | open 151 | move 0 | last line move 08:27 AM
   ALT TOTALS (O/U): 150.5 -116/-106, 151.5 -103/-117, 152 +102/-126, 152.5 +107/-133
 Tue 12/15 07:00 PM | Drake @ Evansville
-  SPREAD: Drake -4 (-108) / Evansville +4 (-108) | open Evansville +3.5 | move +0.5 | last line move 11:18 AM
-  ALT SPREADS (Evansville): +2 +131/-157, +2.5 +121/-145, +3 +111/-133, +3.5 +101/-121, +4.5 -122/+102, +5 -134/+112, +5.5 -146/+122, +6 -158/+132
+  SPREAD: Drake -4 (-104) / Evansville +4 (-113) | open Evansville +3.5 | move +0.5 | last line move 11:18 AM
+  ALT SPREADS (Evansville): +2 +126/-151, +2.5 +117/-139, +3 +107/-128, +3.5 -102/-116, +4.5 -126/+106, +5 -139/+116, +5.5 -152/+127, +6 -165/+137
   TOTAL: 144.5 O -107 / U -113 | open 144.5 | move 0 | last line move 01:19 PM
-  ALT TOTALS (O/U): 142.5 -139/+112, 143 -132/+107, 143.5 -124/+100, 144 -116/-106, 145 -102/-120, 145.5 +103/-127, 146 +109/-134, 146.5 +114/-141
+  ALT TOTALS (O/U): 142.5 -139/+112, 143 -132/+107, 143.5 -124/+100, 144 -116/-106, 145 -102/-121, 145.5 +103/-127, 146 +109/-134, 146.5 +114/-141
 Tue 12/15 07:00 PM | Morgan State @ Maryland
   SPREAD: Morgan State +32 (-113) / Maryland -32 (-106) | open Maryland -31.5 | move -0.5 | last line move 12:31 PM
   ALT SPREADS (Maryland): -32.5 +103/-123, -31.5 -115/-101, -31 -128/+107, -30.5 -140/+117
@@ -139,8 +139,8 @@ Tue 12/15 07:00 PM | Jackson State @ Tulsa
   TOTAL: 146 O -110 / U -112 | open 146.5 | move -0.5 | last line move 11:26 AM
   ALT TOTALS (O/U): 145.5 -116/-106, 146.5 -103/-117, 147 +102/-126, 147.5 +107/-133
 Tue 12/15 07:30 PM | Pacific @ New Mexico State
-  SPREAD: Pacific +2 (-107) / New Mexico State -2 (-109) | open New Mexico State -1 | move -1 | last line move 10:14 AM
-  ALT SPREADS (New Mexico State): -4 +130/-156, -3.5 +120/-144, -3 +111/-132, -2.5 +101/-120, -1.5 -122/+103, -1 -130/+109, +1 -146/+122
+  SPREAD: Pacific +2 (-103) / New Mexico State -2 (-113) | open New Mexico State -1 | move -1 | last line move 10:14 AM
+  ALT SPREADS (New Mexico State): -4 +125/-150, -3.5 +116/-139, -3 +107/-127, -2.5 -103/-116, -1.5 -127/+106, -1 -135/+113, +1 -151/+126
   TOTAL: 139 O -111 / U -111 | open 135.5 | move +3.5 | last line move 01:19 PM
   ALT TOTALS (O/U): 137.5 -129/+104, 138 -123/-100, 138.5 -116/-106, 139.5 -105/-116, 140 -101/-123, 140.5 +104/-128, 141 +108/-134, 141.5 +112/-139
 Tue 12/15 07:45 PM | Sam Houston State @ Nebraska Omaha
@@ -174,7 +174,7 @@ Tue 12/15 08:00 PM | Gardner Webb @ Wake Forest
   TOTAL: 148 O -109 / U -113 | open 150 | move -2 | last line move 01:43 PM
   ALT TOTALS (O/U): 146.5 -129/+104, 147 -122/-101, 147.5 -114/-106, 148.5 -103/-120
 Tue 12/15 09:00 PM | Austin Peay @ Seattle U
-  SPREAD: Austin Peay +14 (-108) / Seattle U -14 (-108) | open Seattle U -14 | move 0 | last line move 08:43 AM
-  ALT SPREADS (Seattle U): -16 +131/-157, -15.5 +121/-145, -15 +111/-133, -14.5 +101/-121, -13.5 -122/+102, -13 -134/+112, -12.5 -146/+122, -12 -158/+132
-  TOTAL: 144.5 O -113 / U -109 | open 146 | move -1.5 | last line move 12:47 PM
-  ALT TOTALS (O/U): 143 -134/+108, 143.5 -127/+103, 144 -120/-103, 145 -106/-114, 145.5 -101/-122, 146 +105/-129, 146.5 +110/-136, 147 +118/-146
+  SPREAD: Austin Peay +14.5 (-111) / Seattle U -14.5 (-107) | open Seattle U -14 | move -0.5 | last line move 02:48 PM
+  ALT SPREADS (Seattle U): -16 +120/-144, -15.5 +112/-133, -15 +103/-122, -14 -118/+101, -13.5 -132/+111, -13 -146/+122, -12.5 -159/+132, -12 -173/+143
+  TOTAL: 144.5 O -114 / U -108 | open 146 | move -1.5 | last line move 12:47 PM
+  ALT TOTALS (O/U): 143 -135/+109, 143.5 -128/+104, 144 -121/-102, 145 -107/-113, 145.5 -102/-120, 146 +103/-128, 146.5 +109/-134, 147 +116/-144
