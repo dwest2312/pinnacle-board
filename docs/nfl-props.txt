@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Tue Dec 15, 01:11 PM CT
+PINNACLE NFL PLAYER PROPS - updated Tue Dec 15, 01:19 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -26,12 +26,12 @@ Justin Herbert Passing Yards 211.5 | O -114 / U -114 | NV over 50.0% | open 211.
 Justin Herbert Rush Attempts 5.5 | O +104 / U -138 | NV over 45.8% | open 5.5 | move 0
 Justin Herbert Rushing Yards 26.5 | O -114 / U -114 | NV over 50.0% | open 26.5 | move 0
 Justin Herbert Touchdown Passes 1.5 | O +140 / U -188 | NV over 39.0% | open 1.5 | move 0
-Kaelon Black Rush Attempts 7.5 | O -138 / U +104 | NV over 54.2% | open 7.5 | move 0
-Kaelon Black Rushing Yards 32.5 | O -114 / U -114 | NV over 50.0% | open 32.5 | move 0
+Kaelon Black Rush Attempts 7.5 | O -116 / U -114 | NV over 50.2% | open 7.5 | move 0
+Kaelon Black Rushing Yards 32.5 | O -115 / U -115 | NV over 50.0% | open 32.5 | move 0
 Keenan Allen Receiving Yards 27.5 | O -114 / U -114 | NV over 50.0% | open 27.5 | move 0
 Keenan Allen Receptions 2.5 | O -158 / U +118 | NV over 57.2% | open 2.5 | move 0
 Ladd McConkey Receiving Yards 58.5 | O -114 / U -114 | NV over 50.0% | open 58.5 | move 0
-Ladd McConkey Receptions 4.5 | O -102 / U -130 | NV over 47.2% | open 4.5 | move 0
+Ladd McConkey Receptions 4.5 | O -146 / U +110 | NV over 55.5% | open 4.5 | move 0
 Mike Evans Receiving Yards 55.5 | O -114 / U -114 | NV over 50.0% | open 55.5 | move 0
 Mike Evans Receptions 3.5 | O -154 / U +116 | NV over 56.7% | open 3.5 | move 0
 Omarion Hampton Receiving Yards 7.5 | O -114 / U -114 | NV over 50.0% | open 7.5 | move 0
@@ -39,7 +39,7 @@ Omarion Hampton Receptions 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | mo
 Omarion Hampton Rush Attempts 15.5 | O -114 / U -114 | NV over 50.0% | open 15.5 | move 0
 Omarion Hampton Rushing Yards 57.5 | O -114 / U -114 | NV over 50.0% | open 57.5 | move 0
 Quentin Johnston Receiving Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
-Quentin Johnston Receptions 2.5 | O +116 / U -154 | NV over 43.3% | open 2.5 | move 0
+Quentin Johnston Receptions 2.5 | O -101 / U -132 | NV over 46.9% | open 2.5 | move 0
 Tre' Harris Receiving Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
 Tre' Harris Receptions 3.5 | O +142 / U -192 | NV over 38.6% | open 3.5 | move 0
 
@@ -80,7 +80,7 @@ Caleb Williams Rushing Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 
 Caleb Williams Touchdown Passes 1.5 | O -162 / U +122 | NV over 57.9% | open 1.5 | move 0
 DJ Moore Receiving Yards 61.5 | O -114 / U -114 | NV over 50.0% | open 61.5 | move 0
 DJ Moore Receptions 4.5 | O +102 / U -136 | NV over 46.2% | open 4.5 | move 0
-Dalton Kincaid Receiving Yards 44.5 | O -114 / U -114 | NV over 50.0% | open 44.5 | move 0
+Dalton Kincaid Receiving Yards 44.5 | O +101 / U -133 | NV over 46.6% | open 44.5 | move 0
 Dalton Kincaid Receptions 3.5 | O -112 / U -118 | NV over 49.4% | open 3.5 | move 0
 Dawson Knox Receiving Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
 Dawson Knox Receptions 1.5 | O +102 / U -136 | NV over 46.2% | open 1.5 | move 0
@@ -94,13 +94,13 @@ Josh Allen Passing Yards 255.5 | O -114 / U -114 | NV over 50.0% | open 255.5 | 
 Josh Allen Rush Attempts 8.5 | O +102 / U -136 | NV over 46.2% | open 8.5 | move 0
 Josh Allen Rushing Yards 42.5 | O -114 / U -114 | NV over 50.0% | open 42.5 | move 0
 Josh Allen Touchdown Passes 1.5 | O -138 / U +104 | NV over 54.2% | open 1.5 | move 0
-Keon Coleman Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 18.5 | move 0
+Keon Coleman Receiving Yards 18.5 | O +101 / U -133 | NV over 46.6% | open 18.5 | move 0
 Keon Coleman Receptions 1.5 | O -110 / U -120 | NV over 49.0% | open 1.5 | move 0
 Khalil Shakir Receiving Yards 54.5 | O -114 / U -114 | NV over 50.0% | open 54.5 | move 0
 Khalil Shakir Receptions 4.5 | O +118 / U -158 | NV over 42.8% | open 4.5 | move 0
 Luther Burden Receiving Yards 54.5 | O -114 / U -114 | NV over 50.0% | open 54.5 | move 0
 Luther Burden Receptions 4.5 | O -122 / U -108 | NV over 51.4% | open 4.5 | move 0
 Rome Odunze Receiving Yards 66.5 | O -114 / U -114 | NV over 50.0% | open 66.5 | move 0
-Rome Odunze Receptions 4.5 | O -118 / U -112 | NV over 50.6% | open 4.5 | move 0
+Rome Odunze Receptions 4.5 | O -107 / U -124 | NV over 48.3% | open 4.5 | move 0
 Ty Johnson Receiving Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
 Ty Johnson Receptions 1.5 | O -198 / U +146 | NV over 62.0% | open 1.5 | move 0

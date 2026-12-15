@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 01:11 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 01:19 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -10,9 +10,9 @@ Tue 12/15 04:30 PM | Kennesaw State @ Tulsa
   ALT TOTALS (O/U): 53 -148/+121, 53.5 -141/+116, 54 -133/+110, 54.5 -124/+102, 55.5 -105/-115, 56 -101/-120, 56.5 +103/-125, 57 +110/-133
 Tue 12/15 08:00 PM | North Texas @ Buffalo
   SPREAD: North Texas -13 (-107) / Buffalo +13 (-109) | open Buffalo +12 | move +1 | last line move 09:42 AM
-  ALT SPREADS (Buffalo): +11.5 +101/-117, +12 -102/-114, +12.5 -105/-111, +13.5 -111/-101, +14 -124/+106, +14.5 -134/+114, +15 -138/+118, +15.5 -142/+121
-  TOTAL: 57 O -109 / U -107 | open 57.5 | move -0.5 | last line move 03:45 AM
-  ALT TOTALS (O/U): 55 -138/+113, 55.5 -126/+104, 56 -121/-100, 56.5 -116/-105, 57.5 -106/-114, 58 +101/-123, 58.5 +108/-131, 59 +116/-141
+  ALT SPREADS (Buffalo): +11.5 +100/-117, +12 -102/-114, +12.5 -105/-111, +13.5 -111/-101, +14 -124/+106, +14.5 -134/+114, +15 -138/+118, +15.5 -142/+121
+  TOTAL: 56.5 O -111 / U -109 | open 57.5 | move -1 | last line move 01:19 PM
+  ALT TOTALS (O/U): 55 -132/+109, 55.5 -121/-100, 56 -116/-104, 57 -104/-112, 57.5 -101/-119, 58 +106/-128, 58.5 +113/-137, 59 +120/-147
 Wed 12/16 06:30 PM | Fresno State @ South Alabama
   SPREAD: Fresno State -3.5 (-113) / South Alabama +3.5 (-107) | open South Alabama +4 | move -0.5 | last line move 02:05 PM
   ALT SPREADS (South Alabama): +2 +131/-161, +2.5 +124/-151, +3 +109/-132, +4 -111/-105, +4.5 -120/-101, +5 -125/+104, +5.5 -131/+108, +6 -140/+115
@@ -203,5 +203,3 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   ALT SPREADS (LSU): -8.5 +127/-155, -8 +121/-148, -7.5 +114/-138, -7 +102/-123, -6 -119/-102, -5.5 -126/+104, -5 -132/+109, -4.5 -137/+113
   TOTAL: 52 O -109 / U -111 | open 52 | move 0
   ALT TOTALS (O/U): 50 -146/+115, 50.5 -139/+110, 51 -129/+102, 51.5 -118/-106, 52.5 -104/-121, 53 -100/-125, 53.5 +103/-129, 54 +109/-137
-
-ERRORS: NBA: HTTP Error 403: Forbidden
