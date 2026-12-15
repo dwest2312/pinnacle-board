@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 01:03 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 01:11 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -83,3 +83,5 @@ Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs
   ALT SPREADS (Kansas City Chiefs): -13 +125/-145, -12.5 +119/-138, -12 +115/-133, -11.5 +111/-127, -11 +103/-117, -10 -117/+103, -9.5 -128/+112, -9 -134/+115, -8.5 -138/+119, -8 -150/+129
   TOTAL: 39 O -105 / U -111 | open 39 | move 0
   ALT TOTALS (O/U): 36.5 -151/+126, 37 -142/+118, 37.5 -132/+111, 38 -123/+104, 38.5 -115/-104, 39.5 +102/-121, 40 +109/-130, 40.5 +116/-139, 41 +125/-149, 41.5 +133/-160
+
+ERRORS: NBA: HTTP Error 403: Forbidden

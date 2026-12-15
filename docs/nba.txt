@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 01:03 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 01:11 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -13,3 +13,5 @@ Tue 12/15 10:10 PM | Denver Nuggets @ Portland Trail Blazers
   ALT SPREADS (Portland Trail Blazers): -1 +119/-134, +1 +107/-121, +1.5 +102/-113, +2.5 -117/+104, +3 -126/+112, +3.5 -134/+119, +4 -144/+128
   TOTAL: 235 O -108 / U -106 | open 230.5 | move +4.5 | last line move 11:43 AM
   ALT TOTALS (O/U): 232 -145/+126, 232.5 -138/+120, 233 -132/+115, 233.5 -125/+109, 234 -119/+104, 234.5 -112/-100, 235.5 -103/-111, 236 +102/-117, 236.5 +107/-123, 237 +112/-129
+
+ERRORS: NBA: HTTP Error 403: Forbidden
