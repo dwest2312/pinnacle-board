@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Tue Dec 15, 01:51 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 01:59 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
-  SPREAD: San Francisco 49ers -10.5 (-109) / Los Angeles Chargers +10.5 (-105) | open Los Angeles Chargers +12.5 | move -2 | last line move 09:34 AM
-  ALT SPREADS (Los Angeles Chargers): +9 +119/-138, +9.5 +114/-133, +10 +104/-120, +11 -112/-101, +11.5 -120/+107, +12 -126/+111, +12.5 -131/+114, +13 -140/+121, +13.5 -149/+128
+  SPREAD: San Francisco 49ers -11 (-103) / Los Angeles Chargers +11 (-110) | open Los Angeles Chargers +12.5 | move -1.5 | last line move 01:59 PM
+  ALT SPREADS (Los Angeles Chargers): +9 +121/-140, +9.5 +116/-135, +10 +106/-122, +10.5 -103/-111, +11.5 -118/+105, +12 -123/+109, +12.5 -129/+112, +13 -138/+118, +13.5 -146/+126, +14 -161/+137
   TOTAL: 50.5 O -107 / U -109 | open 47.5 | move +3 | last line move 11:18 AM
-  ALT TOTALS (O/U): 48 -154/+128, 48.5 -144/+121, 49 -134/+113, 49.5 -126/+105, 50 -117/-102, 51 -100/-119, 51.5 +107/-128, 52 +114/-136, 52.5 +122/-147, 53 +130/-157
+  ALT TOTALS (O/U): 48 -154/+129, 48.5 -144/+121, 49 -134/+113, 49.5 -126/+106, 50 -117/-102, 51 -100/-119, 51.5 +107/-127, 52 +114/-136, 52.5 +122/-146, 53 +130/-157
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   SPREAD: Seattle Seahawks -11 (-109) / Philadelphia Eagles +11 (-104) | open Philadelphia Eagles +9.5 | move +1.5 | last line move 01:49 PM
   ALT SPREADS (Philadelphia Eagles): +9 +126/-146, +9.5 +121/-141, +10 +112/-129, +10.5 +102/-116, +11.5 -110/-102, +12 -115/+101, +12.5 -120/+105, +13 -129/+111, +13.5 -139/+119, +14 -160/+137
@@ -22,7 +22,7 @@ Sun 12/20 12:00 PM | Cincinnati Bengals @ Carolina Panthers
   SPREAD: Cincinnati Bengals -3.5 (-105) / Carolina Panthers +3.5 (-107) | open Carolina Panthers +3 | move +0.5 | last line move 09:19 PM
   ALT SPREADS (Carolina Panthers): +1 +153/-180, +1.5 +145/-170, +2 +138/-162, +2.5 +133/-154, +3 +113/-128, +4 -116/+102, +4.5 -125/+109, +5 -134/+115, +5.5 -141/+121, +6 -152/+130
   TOTAL: 55.5 O -113 / U -105 | open 52.5 | move +3 | last line move 05:42 PM
-  ALT TOTALS (O/U): 53.5 -149/+124, 54 -140/+117, 54.5 -130/+109, 55 -122/+102, 56 -104/-112, 56.5 +103/-123, 57 +111/-132, 57.5 +118/-141, 58 +126/-151, 58.5 +135/-162
+  ALT TOTALS (O/U): 53.5 -149/+125, 54 -140/+117, 54.5 -130/+109, 55 -122/+102, 56 -104/-112, 56.5 +103/-122, 57 +110/-132, 57.5 +118/-141, 58 +126/-151, 58.5 +134/-162
 Sun 12/20 12:00 PM | Miami Dolphins @ Green Bay Packers
   SPREAD: Miami Dolphins +13.5 (-107) / Green Bay Packers -13.5 (-105) | open Green Bay Packers -13.5 | move 0
   ALT SPREADS (Green Bay Packers): -16 +134/-157, -15.5 +129/-151, -15 +124/-144, -14.5 +119/-137, -14 +107/-121, -13 -113/-101, -12.5 -120/+104, -12 -124/+107, -11.5 -129/+112, -11 -139/+120
@@ -36,8 +36,8 @@ Sun 12/20 12:00 PM | Jacksonville Jaguars @ Houston Texans
 Sun 12/20 12:00 PM | Cleveland Browns @ New York Giants
   SPREAD: Cleveland Browns +3 (-112) / New York Giants -3 (-100) | open New York Giants -2.5 | move -0.5 | last line move 05:42 PM
   ALT SPREADS (New York Giants): -5.5 +147/-172, -5 +140/-164, -4.5 +134/-157, -4 +127/-146, -3.5 +120/-136, -2.5 -123/+108, -2 -131/+114, -1.5 -137/+118, -1 -144/+124
-  TOTAL: 40.5 O -109 / U -107 | open 38 | move +2.5 | last line move 01:43 PM
-  ALT TOTALS (O/U): 38 -158/+131, 38.5 -147/+123, 39 -137/+115, 39.5 -128/+108, 40 -119/+100, 41 -102/-116, 41.5 +105/-125, 42 +112/-134, 42.5 +120/-143, 43 +128/-153
+  TOTAL: 40.5 O -111 / U -105 | open 38 | move +2.5 | last line move 01:43 PM
+  ALT TOTALS (O/U): 38 -159/+133, 38.5 -149/+124, 39 -139/+116, 39.5 -130/+109, 40 -121/+101, 41 -103/-115, 41.5 +104/-124, 42 +111/-132, 42.5 +119/-142, 43 +126/-152
 Sun 12/20 12:00 PM | Baltimore Ravens @ Pittsburgh Steelers
   SPREAD: Baltimore Ravens +2.5 (-104) / Pittsburgh Steelers -2.5 (-108) | open Pittsburgh Steelers -2.5 | move 0
   ALT SPREADS (Pittsburgh Steelers): -5 +155/-182, -4.5 +147/-173, -4 +139/-162, -3.5 +131/-151, -3 +112/-127, -2 -116/+102, -1.5 -123/+107, -1 -131/+113
@@ -92,9 +92,9 @@ Tue 12/15 04:30 PM | Kennesaw State @ Tulsa
   ALT TOTALS (O/U): 53 -153/+125, 53.5 -145/+119, 54 -137/+113, 54.5 -128/+106, 55 -116/-101, 56 -104/-117, 56.5 +100/-121, 57 +106/-129
 Tue 12/15 08:00 PM | North Texas @ Buffalo
   SPREAD: North Texas -13.5 (-107) / Buffalo +13.5 (-105) | open Buffalo +12 | move +1.5 | last line move 01:43 PM
-  ALT SPREADS (Buffalo): +11.5 +106/-124, +12 +104/-121, +12.5 +101/-117, +13 -103/-113, +14 -116/-100, +14.5 -126/+108, +15 -131/+112, +15.5 -134/+115
-  TOTAL: 56.5 O -111 / U -109 | open 57.5 | move -1 | last line move 01:19 PM
-  ALT TOTALS (O/U): 55 -132/+109, 55.5 -121/-100, 56 -116/-104, 57 -104/-112, 57.5 -101/-119, 58 +106/-128, 58.5 +112/-137, 59 +120/-147
+  ALT SPREADS (Buffalo): +11.5 +106/-124, +12 +104/-121, +12.5 +101/-117, +13 -103/-113, +14 -117/-100, +14.5 -126/+108, +15 -131/+112, +15.5 -134/+115
+  TOTAL: 56 O -112 / U -108 | open 57.5 | move -1.5 | last line move 01:59 PM
+  ALT TOTALS (O/U): 55 -128/+106, 55.5 -117/-103, 56.5 -108/-112, 57 -101/-116, 57.5 +102/-123, 58 +109/-133, 58.5 +116/-141, 59 +124/-152
 Wed 12/16 06:30 PM | Fresno State @ South Alabama
   SPREAD: Fresno State -4 (-108) / South Alabama +4 (-108) | open South Alabama +4 | move 0 | last line move 01:27 PM
   ALT SPREADS (South Alabama): +2 +134/-165, +2.5 +127/-155, +3 +112/-136, +3.5 -104/-116, +4.5 -116/-104, +5 -122/+101, +5.5 -127/+105, +6 -136/+112
@@ -126,10 +126,10 @@ Sat 12/19 02:30 PM | Boise State @ Texas
   TOTAL: 51 O -115 / U -107 | open 51.5 | move -0.5 | last line move 09:31 AM
   ALT TOTALS (O/U): 49.5 -136/+110, 50 -131/+106, 50.5 -125/+101, 51.5 -104/-114, 52 +101/-125, 52.5 +108/-134, 53 +112/-139, 53.5 +115/-143
 Sat 12/19 06:30 PM | Texas Tech @ Miami Florida
-  SPREAD: Texas Tech +9.5 (-107) / Miami Florida -9.5 (-109) | open Miami Florida -7 | move -2.5 | last line move 01:43 PM
-  ALT SPREADS (Miami Florida): -11.5 +110/-134, -11 +106/-129, -10.5 +102/-124, -10 -104/-116, -8.5 -116/-104, -8 -123/+101, -7.5 -129/+107
-  TOTAL: 61 O -110 / U -108 | open 64.5 | move -3.5 | last line move 01:43 PM
-  ALT TOTALS (O/U): 59 -136/+110, 59.5 -127/+103, 60 -123/-101, 60.5 -118/-104, 61.5 -106/-116, 62 +101/-124, 62.5 +107/-132, 63 +113/-139
+  SPREAD: Texas Tech +8.5 (-112) / Miami Florida -8.5 (-108) | open Miami Florida -7 | move -1.5 | last line move 01:59 PM
+  ALT SPREADS (Miami Florida): -11.5 +117/-143, -11 +114/-138, -10.5 +109/-133, -10 +103/-125, -9.5 -101/-115, -8 -114/-106, -7.5 -121/-100
+  TOTAL: 61.5 O -112 / U -110 | open 64.5 | move -3 | last line move 01:59 PM
+  ALT TOTALS (O/U): 59 -143/+115, 59.5 -133/+108, 60 -130/+105, 60.5 -125/+101, 61 -116/-102, 62 -105/-118, 62.5 +101/-125, 63 +107/-132
 Mon 12/21 10:00 AM | Appalachian State @ Middle Tennessee State
   SPREAD: Appalachian State -6.5 (-108) / Middle Tennessee State +6.5 (-108) | open Middle Tennessee State +3 | move +3.5 | last line move 04:22 PM
   ALT SPREADS (Middle Tennessee State): +4.5 +113/-137, +5 +108/-132, +5.5 +104/-126, +6 -103/-118, +7 -126/+104, +7.5 -141/+116, +8 -152/+124, +8.5 -161/+131
@@ -288,10 +288,10 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
 
 == NBA (2 games) ==
 Tue 12/15 07:10 PM | San Antonio Spurs @ Cleveland Cavaliers
-  SPREAD: San Antonio Spurs -5.5 (-106) / Cleveland Cavaliers +5.5 (-106) | open Cleveland Cavaliers +4.5 | move +1 | last line move 12:15 PM
-  ALT SPREADS (Cleveland Cavaliers): +3 +136/-157, +3.5 +127/-146, +4 +119/-137, +4.5 +110/-127, +5 +102/-117, +6 -116/+102, +6.5 -126/+110, +7 -136/+118, +7.5 -145/+126, +8 -156/+135
-  TOTAL: 223 O -107 / U -109 | open 226 | move -3 | last line move 01:43 PM
-  ALT TOTALS (O/U): 221 -131/+112, 221.5 -124/+106, 222 -118/+101, 222.5 -112/-104, 223.5 -101/-114, 224 +104/-121, 224.5 +109/-127, 225 +115/-134, 225.5 +120/-140, 226 +126/-148
+  SPREAD: San Antonio Spurs -5.5 (-107) / Cleveland Cavaliers +5.5 (-105) | open Cleveland Cavaliers +4.5 | move +1 | last line move 12:15 PM
+  ALT SPREADS (Cleveland Cavaliers): +3 +137/-159, +3.5 +128/-148, +4 +120/-138, +4.5 +112/-128, +5 +103/-118, +6 -115/+101, +6.5 -125/+109, +7 -134/+117, +7.5 -144/+125, +8 -155/+134
+  TOTAL: 223 O -106 / U -110 | open 226 | move -3 | last line move 01:43 PM
+  ALT TOTALS (O/U): 221 -130/+111, 221.5 -123/+106, 222 -118/+101, 222.5 -112/-105, 223.5 -100/-114, 224 +104/-122, 224.5 +109/-128, 225 +115/-135, 225.5 +120/-141, 226 +127/-149
 Tue 12/15 10:10 PM | Denver Nuggets @ Portland Trail Blazers
   SPREAD: Denver Nuggets -2 (-104) / Portland Trail Blazers +2 (-108) | open Portland Trail Blazers +1.5 | move +0.5 | last line move 02:09 AM
   ALT SPREADS (Portland Trail Blazers): -1 +119/-134, +1 +107/-121, +1.5 +102/-113, +2.5 -117/+104, +3 -126/+112, +3.5 -134/+119, +4 -144/+128
@@ -360,10 +360,10 @@ Tue 12/15 06:00 PM | Youngstown State @ Mississippi
   TOTAL: 147.5 O -114 / U -108 | open 146 | move +1.5 | last line move 01:03 PM
   ALT TOTALS (O/U): 148 -107/-115, 148.5 -101/-120, 149 +104/-128, 149.5 +108/-134
 Tue 12/15 06:00 PM | North Carolina @ NC State
-  SPREAD: North Carolina +2 (-111) / NC State -2 (-105) | open NC State -1 | move -1 | last line move 01:27 PM
-  ALT SPREADS (NC State): -4 +135/-163, -3.5 +125/-150, -3 +115/-137, -2.5 +105/-125, -1.5 -117/-101, -1 -125/+105, +1 -140/+117
-  TOTAL: 150.5 O -109 / U -113 | open 152 | move -1.5 | last line move 11:26 AM
-  ALT TOTALS (O/U): 147.5 -146/+117, 148 -140/+113, 148.5 -133/+108, 149 -127/+103, 149.5 -120/-101, 150 -115/-107, 151 -102/-120, 151.5 +103/-128
+  SPREAD: North Carolina +2 (-112) / NC State -2 (-104) | open NC State -1 | move -1 | last line move 01:27 PM
+  ALT SPREADS (NC State): -4 +136/-164, -3.5 +126/-151, -3 +116/-138, -2.5 +105/-125, -1.5 -117/-102, -1 -124/+104, +1 -139/+116
+  TOTAL: 150.5 O -109 / U -111 | open 152 | move -1.5 | last line move 11:26 AM
+  ALT TOTALS (O/U): 148.5 -135/+109, 149 -129/+105, 149.5 -123/-100, 150 -117/-106, 151 -104/-119, 151.5 +102/-126, 152 +108/-134, 152.5 +114/-141
 Tue 12/15 06:00 PM | Drexel @ Pittsburgh
   SPREAD: Drexel +20 (-104) / Pittsburgh -20 (-112) | open Pittsburgh -20.5 | move +0.5 | last line move 10:24 PM
   ALT SPREADS (Pittsburgh): -21 +106/-126, -20.5 -103/-116, -19.5 -124/+104, -19 -136/+114
@@ -380,15 +380,15 @@ Tue 12/15 06:00 PM | Central Connecticut @ VCU
   TOTAL: 138.5 O -111 / U -109 | open 138.5 | move 0 | last line move 12:31 PM
   ALT TOTALS (O/U): 137.5 -125/+101, 138 -118/-104, 139 -105/-117, 139.5 +101/-124
 Tue 12/15 06:30 PM | East Texas A&M @ Central Arkansas
-  SPREAD: East Texas A&M +12 (-105) / Central Arkansas -12 (-113) | open Central Arkansas -12.5 | move +0.5 | last line move 09:42 AM
-  ALT SPREADS (Central Arkansas): -14.5 +140/-169, -14 +130/-156, -13.5 +119/-142, -13 +108/-129, -12.5 -101/-115, -11.5 -125/+105, -11 -136/+114, -10.5 -147/+123
-  TOTAL: 144.5 O -109 / U -113 | open 144.5 | move 0
-  ALT TOTALS (O/U): 142 -144/+116, 142.5 -136/+110, 143 -129/+105, 143.5 -122/-101, 144 -114/-106, 145 -103/-119, 145.5 +102/-125, 146 +107/-132
+  SPREAD: East Texas A&M +12 (-108) / Central Arkansas -12 (-110) | open Central Arkansas -12.5 | move +0.5 | last line move 09:42 AM
+  ALT SPREADS (Central Arkansas): -14.5 +144/-174, -14 +133/-160, -13.5 +122/-147, -13 +112/-133, -12.5 +102/-118, -11.5 -121/+102, -11 -132/+111, -10.5 -143/+120
+  TOTAL: 144 O -113 / U -107 | open 144.5 | move -0.5 | last line move 01:59 PM
+  ALT TOTALS (O/U): 142 -141/+114, 142.5 -134/+108, 143 -127/+103, 143.5 -120/-103, 144.5 -107/-115, 145 -102/-121, 145.5 +103/-127, 146 +109/-134
 Tue 12/15 06:30 PM | Mississippi Valley State @ Mississippi State
-  SPREAD: Mississippi Valley State +32 (-108) / Mississippi State -32 (-108) | open Mississippi State -33 | move +1 | last line move 09:16 AM
-  ALT SPREADS (Mississippi State): -33 +110/-131, -32.5 +101/-120, -31.5 -120/+101, -31 -131/+110
-  TOTAL: 148 O -112 / U -110 | open 147 | move +1 | last line move 01:19 PM
-  ALT TOTALS (O/U): 147.5 -119/-104, 148.5 -105/-115, 149 -100/-123, 149.5 +104/-129
+  SPREAD: Mississippi Valley State +31.5 (-108) / Mississippi State -31.5 (-108) | open Mississippi State -33 | move +1.5 | last line move 01:59 PM
+  ALT SPREADS (Mississippi State): -32.5 +110/-131, -32 +101/-120, -31 -120/+101, -30.5 -131/+110
+  TOTAL: 148 O -109 / U -113 | open 147 | move +1 | last line move 01:19 PM
+  ALT TOTALS (O/U): 147.5 -116/-106, 148.5 -102/-119, 149 +102/-126, 149.5 +107/-133
 Tue 12/15 06:30 PM | Incarnate Word @ Texas Tech
   SPREAD: Incarnate Word +35.5 (-114) / Texas Tech -35.5 (-104) | open Texas Tech -34.5 | move -1 | last line move 01:43 PM
   ALT SPREADS (Texas Tech): -36 +105/-125, -35 -113/-103, -34.5 -126/+106, -34 -138/+115
@@ -400,10 +400,10 @@ Tue 12/15 07:00 PM | Wisc Milwaukee @ Arkansas Little Rock
   TOTAL: 151.5 O -112 / U -108 | open 150.5 | move +1 | last line move 11:26 AM
   ALT TOTALS (O/U): 149.5 -141/+114, 150 -134/+108, 150.5 -126/+102, 151 -120/-103, 152 -107/-115, 152.5 -102/-121, 153 +104/-128, 153.5 +108/-134
 Tue 12/15 07:00 PM | Middle Tennessee State @ Auburn
-  SPREAD: Middle Tennessee State +23 (-112) / Auburn -23 (-106) | open Auburn -22.5 | move -0.5 | last line move 01:43 PM
-  ALT SPREADS (Auburn): -23.5 +103/-122, -22.5 -116/-101, -22 -128/+108, -21.5 -140/+118
-  TOTAL: 145.5 O -109 / U -113 | open 144 | move +1.5 | last line move 01:43 PM
-  ALT TOTALS (O/U): 144 -130/+105, 144.5 -122/-101, 145 -114/-106, 146 -103/-119
+  SPREAD: Middle Tennessee State +23 (-112) / Auburn -23 (-107) | open Auburn -22.5 | move -0.5 | last line move 01:43 PM
+  ALT SPREADS (Auburn): -23.5 +102/-122, -22.5 -116/-100, -22 -129/+108, -21.5 -141/+118
+  TOTAL: 145.5 O -111 / U -111 | open 144 | move +1.5 | last line move 01:43 PM
+  ALT TOTALS (O/U): 144 -133/+108, 144.5 -125/+101, 145 -117/-103, 146 -106/-117
 Tue 12/15 07:00 PM | Mount St. Mary's @ Creighton
   SPREAD: Mount St. Mary's +31 (-106) / Creighton -31 (-110) | open Creighton -32 | move +1 | last line move 10:30 AM
   ALT SPREADS (Creighton): -32 +108/-128, -31.5 -101/-117, -30.5 -123/+103, -30 -134/+112
@@ -411,9 +411,9 @@ Tue 12/15 07:00 PM | Mount St. Mary's @ Creighton
   ALT TOTALS (O/U): 150.5 -116/-106, 151.5 -103/-117, 152 +102/-126, 152.5 +107/-133
 Tue 12/15 07:00 PM | Drake @ Evansville
   SPREAD: Drake -4 (-109) / Evansville +4 (-107) | open Evansville +3.5 | move +0.5 | last line move 11:18 AM
-  ALT SPREADS (Evansville): +2 +133/-160, +2.5 +123/-147, +3 +113/-135, +3.5 +103/-122, +4.5 -120/+101, +5 -132/+111, +5.5 -144/+120, +6 -156/+130
-  TOTAL: 144.5 O -111 / U -109 | open 144.5 | move 0 | last line move 01:19 PM
-  ALT TOTALS (O/U): 142.5 -143/+115, 143 -136/+110, 143.5 -127/+103, 144 -119/-103, 145 -105/-117, 145.5 +100/-123, 146 +106/-131, 146.5 +111/-137
+  ALT SPREADS (Evansville): +2 +132/-159, +2.5 +123/-147, +3 +113/-134, +3.5 +103/-122, +4.5 -120/+101, +5 -132/+111, +5.5 -144/+120, +6 -156/+130
+  TOTAL: 144.5 O -108 / U -113 | open 144.5 | move 0 | last line move 01:19 PM
+  ALT TOTALS (O/U): 142.5 -139/+112, 143 -132/+107, 143.5 -124/+100, 144 -116/-106, 145 -102/-120, 145.5 +103/-127, 146 +109/-134, 146.5 +113/-141
 Tue 12/15 07:00 PM | Morgan State @ Maryland
   SPREAD: Morgan State +32 (-113) / Maryland -32 (-106) | open Maryland -31.5 | move -0.5 | last line move 12:31 PM
   ALT SPREADS (Maryland): -32.5 +103/-123, -31.5 -115/-101, -31 -128/+107, -30.5 -140/+117
@@ -425,10 +425,10 @@ Tue 12/15 07:00 PM | Florida A&M @ Saint Louis
   TOTAL: 158 O -109 / U -113 | open 158.5 | move -0.5 | last line move 10:30 AM
   ALT TOTALS (O/U): 157.5 -116/-106, 158.5 -102/-119, 159 +103/-127, 159.5 +108/-134
 Tue 12/15 07:00 PM | UC San Diego @ St. Thomas
-  SPREAD: UC San Diego +6.5 (-111) / St. Thomas -6.5 (-105) | open St. Thomas -6 | move -0.5 | last line move 01:03 PM
-  ALT SPREADS (St. Thomas): -8.5 +135/-163, -8 +125/-150, -7.5 +115/-137, -7 +105/-125, -6 -117/-101, -5.5 -129/+108, -5 -141/+118, -4.5 -153/+127
+  SPREAD: UC San Diego +6.5 (-113) / St. Thomas -6.5 (-103) | open St. Thomas -6 | move -0.5 | last line move 01:03 PM
+  ALT SPREADS (St. Thomas): -8.5 +137/-166, -8 +127/-153, -7.5 +117/-140, -7 +106/-127, -6 -116/-103, -5.5 -127/+107, -5 -139/+116, -4.5 -150/+125
   TOTAL: 156 O -111 / U -109 | open 156 | move 0 | last line move 11:18 AM
-  ALT TOTALS (O/U): 154 -140/+113, 154.5 -132/+107, 155 -126/+102, 155.5 -119/-104, 156.5 -105/-117, 157 +100/-124, 157.5 +105/-130, 158 +111/-138
+  ALT TOTALS (O/U): 154 -140/+113, 154.5 -132/+107, 155 -126/+102, 155.5 -119/-104, 156.5 -105/-117, 157 +100/-124, 157.5 +106/-130, 158 +111/-138
 Tue 12/15 07:00 PM | Jackson State @ Tulsa
   SPREAD: Jackson State +22.5 (-111) / Tulsa -22.5 (-105) | open Tulsa -24.5 | move +2 | last line move 01:27 PM
   ALT SPREADS (Tulsa): -23.5 +113/-135, -23 +104/-123, -22 -117/-102, -21.5 -127/+107
@@ -437,8 +437,8 @@ Tue 12/15 07:00 PM | Jackson State @ Tulsa
 Tue 12/15 07:30 PM | Pacific @ New Mexico State
   SPREAD: Pacific +2 (-110) / New Mexico State -2 (-106) | open New Mexico State -1 | move -1 | last line move 10:14 AM
   ALT SPREADS (New Mexico State): -4 +133/-161, -3.5 +123/-148, -3 +114/-135, -2.5 +103/-123, -1.5 -119/+100, -1 -127/+106, +1 -142/+119
-  TOTAL: 139 O -114 / U -108 | open 135.5 | move +3.5 | last line move 01:19 PM
-  ALT TOTALS (O/U): 137.5 -133/+107, 138 -126/+102, 138.5 -120/-103, 139.5 -107/-113, 140 -103/-119, 140.5 +101/-125, 141 +106/-131, 141.5 +110/-136
+  TOTAL: 139 O -111 / U -111 | open 135.5 | move +3.5 | last line move 01:19 PM
+  ALT TOTALS (O/U): 137.5 -129/+105, 138 -123/-100, 138.5 -117/-106, 139.5 -105/-115, 140 -101/-122, 140.5 +104/-128, 141 +108/-134, 141.5 +112/-139
 Tue 12/15 07:45 PM | Sam Houston State @ Nebraska Omaha
   SPREAD: Sam Houston State -6 (-113) / Nebraska Omaha +6 (-105) | open Nebraska Omaha +5.5 | move +0.5 | last line move 12:15 PM
   ALT SPREADS (Nebraska Omaha): +4.5 +122/-146, +5 +113/-135, +5.5 +104/-124, +6.5 -116/-101, +7 -130/+109, +7.5 -143/+120, +8 -157/+130, +8.5 -170/+141
@@ -450,10 +450,10 @@ Tue 12/15 08:00 PM | Weber State @ BYU
   TOTAL: 171 O -108 / U -112 | open 170 | move +1 | last line move 01:43 PM
   ALT TOTALS (O/U): 170 -123/-101, 170.5 -116/-107, 171.5 -103/-119, 172 +102/-126
 Tue 12/15 08:00 PM | Cal Poly SLO @ Colorado
-  SPREAD: Cal Poly SLO +16.5 (-109) / Colorado -16.5 (-107) | open Colorado -17 | move +0.5 | last line move 12:47 PM
-  ALT SPREADS (Colorado): -18.5 +132/-159, -18 +122/-146, -17.5 +112/-134, -17 +102/-122, -16 -120/+101, -15.5 -132/+111, -15 -145/+121, -14.5 -157/+131
-  TOTAL: 156.5 O -113 / U -107 | open 156.5 | move 0 | last line move 01:03 PM
-  ALT TOTALS (O/U): 154.5 -141/+114, 155 -135/+109, 155.5 -127/+103, 156 -121/-102, 157 -107/-115, 157.5 -101/-122, 158 +105/-130, 158.5 +111/-137
+  SPREAD: Cal Poly SLO +16.5 (-108) / Colorado -16.5 (-108) | open Colorado -17 | move +0.5 | last line move 12:47 PM
+  ALT SPREADS (Colorado): -18.5 +132/-158, -18 +122/-146, -17.5 +112/-134, -17 +102/-121, -16 -121/+101, -15.5 -133/+111, -15 -145/+121, -14.5 -157/+131
+  TOTAL: 157 O -110 / U -112 | open 156.5 | move +0.5 | last line move 01:59 PM
+  ALT TOTALS (O/U): 154.5 -145/+117, 155 -138/+112, 155.5 -131/+106, 156 -124/+101, 156.5 -116/-104, 157.5 -104/-119, 158 +102/-126, 158.5 +108/-133
 Tue 12/15 08:00 PM | Mercer @ New Mexico
   SPREAD: Mercer +21.5 (-108) / New Mexico -21.5 (-110) | open New Mexico -22 | move +0.5 | last line move 01:03 PM
   ALT SPREADS (New Mexico): -23 +120/-143, -22.5 +110/-131, -22 +101/-118, -21 -120/+101
