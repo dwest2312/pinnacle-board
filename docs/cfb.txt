@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 02:24 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 02:32 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -10,9 +10,9 @@ Tue 12/15 04:30 PM | Kennesaw State @ Tulsa
   ALT TOTALS (O/U): 53 -153/+125, 53.5 -146/+119, 54 -138/+113, 54.5 -128/+106, 55 -116/-101, 56 -104/-116, 56.5 +100/-121, 57 +106/-129
 Tue 12/15 08:00 PM | North Texas @ Buffalo
   SPREAD: North Texas -13.5 (-107) / Buffalo +13.5 (-105) | open Buffalo +12 | move +1.5 | last line move 01:43 PM
-  ALT SPREADS (Buffalo): +11.5 +106/-124, +12 +104/-121, +12.5 +101/-117, +13 -103/-113, +14 -117/-100, +14.5 -126/+108, +15 -131/+112, +15.5 -134/+115
+  ALT SPREADS (Buffalo): +11.5 +106/-123, +12 +103/-120, +12.5 +100/-117, +13 -103/-113, +14 -117/+100, +14.5 -127/+109, +15 -131/+112, +15.5 -135/+115
   TOTAL: 56 O -112 / U -108 | open 57.5 | move -1.5 | last line move 01:59 PM
-  ALT TOTALS (O/U): 55 -128/+106, 55.5 -117/-103, 56.5 -108/-112, 57 -101/-116, 57.5 +102/-123, 58 +109/-133, 58.5 +116/-141, 59 +124/-152
+  ALT TOTALS (O/U): 55 -128/+105, 55.5 -117/-104, 56.5 -107/-113, 57 -100/-116, 57.5 +102/-124, 58 +110/-134, 58.5 +117/-142, 59 +125/-153
 Wed 12/16 06:30 PM | Fresno State @ South Alabama
   SPREAD: Fresno State -4 (-108) / South Alabama +4 (-108) | open South Alabama +4 | move 0 | last line move 01:27 PM
   ALT SPREADS (South Alabama): +2 +134/-165, +2.5 +127/-155, +3 +112/-136, +3.5 -104/-116, +4.5 -116/-104, +5 -122/+101, +5.5 -127/+105, +6 -136/+112
@@ -20,9 +20,9 @@ Wed 12/16 06:30 PM | Fresno State @ South Alabama
   ALT TOTALS (O/U): 53.5 -138/+111, 54 -131/+106, 54.5 -124/+100, 55.5 -104/-114, 56 -102/-121, 56.5 +101/-125, 57 +107/-132, 57.5 +111/-138
 Fri 12/18 10:00 AM | Connecticut @ Florida Atlantic
   SPREAD: Connecticut -2 (-111) / Florida Atlantic +2 (-109) | open Florida Atlantic +3 | move -1 | last line move 11:48 AM
-  ALT SPREADS (Florida Atlantic): -1 +115/-140, +1 +102/-124, +1.5 -104/-117, +2.5 -112/-104, +3 -134/+111, +3.5 -154/+126, +4 -164/+134, +4.5 -172/+139
-  TOTAL: 65.5 O -108 / U -110 | open 65 | move +0.5 | last line move 05:01 PM
-  ALT TOTALS (O/U): 63.5 -138/+111, 64 -133/+108, 64.5 -128/+103, 65 -119/-104, 66 -105/-118, 66.5 +101/-124, 67 +105/-129, 67.5 +108/-134
+  ALT SPREADS (Florida Atlantic): -1 +115/-140, +1 +102/-124, +1.5 -104/-116, +2.5 -113/-104, +3 -135/+111, +3.5 -155/+126, +4 -165/+134, +4.5 -173/+140
+  TOTAL: 67 O -110 / U -112 | open 65 | move +2 | last line move 02:32 PM
+  ALT TOTALS (O/U): 64.5 -146/+118, 65 -137/+111, 65.5 -127/+103, 66 -121/-102, 66.5 -112/-106, 67.5 -105/-117, 68 -100/-123, 68.5 +104/-129
 Fri 12/18 01:30 PM | Cincinnati @ Alabama
   SPREAD: Cincinnati +14 (-107) / Alabama -14 (-109) | open Alabama -13.5 | move -0.5 | last line move 09:58 PM
   ALT SPREADS (Alabama): -16 +106/-129, -15.5 +103/-125, -15 +100/-121, -14.5 -103/-118, -13.5 -120/-101, -13 -124/+102, -12.5 -128/+105, -12 -131/+108
@@ -89,10 +89,10 @@ Wed 12/23 06:30 PM | Stanford @ Oregon State
   TOTAL: 65.5 O -113 / U -111 | open 65.5 | move 0
   ALT TOTALS (O/U): 64 -136/+108, 64.5 -130/+104, 65 -121/-103, 66 -105/-116, 66.5 -101/-124, 67 +102/-129, 67.5 +106/-133, 68 +111/-140
 Wed 12/23 08:00 PM | Liberty @ New Mexico
-  SPREAD: Liberty -3 (-109) / New Mexico +3 (-107) | open New Mexico +3 | move 0
-  ALT SPREADS (New Mexico): +1 +122/-150, +1.5 +116/-141, +2 +111/-135, +2.5 +106/-129, +3.5 -127/+105, +4 -137/+113, +4.5 -146/+119, +5 -153/+125
-  TOTAL: 42 O -110 / U -110 | open 42 | move 0
-  ALT TOTALS (O/U): 40 -149/+118, 40.5 -139/+110, 41 -128/+102, 41.5 -116/-108, 42.5 -108/-116, 43 -103/-122, 43.5 +102/-129, 44 +111/-140
+  SPREAD: Liberty -3 (-108) / New Mexico +3 (-108) | open New Mexico +3 | move 0
+  ALT SPREADS (New Mexico): +1 +122/-149, +1.5 +116/-141, +2 +111/-135, +2.5 +106/-128, +3.5 -128/+105, +4 -138/+113, +4.5 -146/+120, +5 -154/+126
+  TOTAL: 43.5 O -114 / U -110 | open 42 | move +1.5 | last line move 02:32 PM
+  ALT TOTALS (O/U): 42 -133/+106, 42.5 -128/+102, 43 -121/-104, 44 -103/-118, 44.5 +103/-130, 45 +112/-142, 45.5 +120/-152, 46 +125/-158
 Thu 12/24 01:30 PM | Wyoming @ Tulane
   SPREAD: Wyoming -2.5 (-108) / Tulane +2.5 (-108) | open Tulane +2.5 | move 0
   ALT SPREADS (Tulane): +1 +108/-131, +1.5 +101/-123, +2 -104/-117, +3 -127/+105, +3.5 -146/+119, +4 -156/+127, +4.5 -163/+133
@@ -121,8 +121,8 @@ Sat 12/26 02:30 PM | Illinois @ North Carolina
 Sat 12/26 04:30 PM | Marshall @ Central Michigan
   SPREAD: Marshall -3 (-112) / Central Michigan +3 (-104) | open Central Michigan +2 | move +1 | last line move 12:11 PM
   ALT SPREADS (Central Michigan): +1 +126/-154, +1.5 +119/-145, +2 +114/-139, +2.5 +109/-132, +3.5 -123/+101, +4 -132/+109, +4.5 -140/+115, +5 -147/+121
-  TOTAL: 49 O -108 / U -112 | open 49 | move 0
-  ALT TOTALS (O/U): 47 -143/+113, 47.5 -133/+106, 48 -124/-101, 48.5 -116/-109, 49.5 -104/-120, 50 +100/-126, 50.5 +104/-131, 51 +113/-143
+  TOTAL: 49 O -109 / U -111 | open 49 | move 0
+  ALT TOTALS (O/U): 47 -145/+115, 47.5 -135/+107, 48 -126/+100, 48.5 -117/-107, 49.5 -105/-119, 50 -101/-125, 50.5 +103/-130, 51 +112/-142
 Sat 12/26 06:30 PM | Minnesota @ Central Florida
   SPREAD: Minnesota +3 (-102) / Central Florida -3 (-119) | open Central Florida -3.5 | move +0.5 | last line move 07:18 PM
   ALT SPREADS (Central Florida): -5.5 +120/-146, -5 +116/-141, -4.5 +111/-135, -4 +105/-127, -3.5 +100/-117, -2.5 -137/+113, -2 -145/+119, -1.5 -152/+124
