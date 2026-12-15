@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 05:54 AM CT
+PINNACLE BOARD - updated Tue Dec 15, 06:02 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -92,9 +92,9 @@ Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs
 == College Football (40 games) ==
 Tue 12/15 04:30 PM | Kennesaw State @ Tulsa
   SPREAD: Kennesaw State +3.5 (-110) / Tulsa -3.5 (-106) | open Tulsa -7 | move +3.5 | last line move 01:53 AM
-  ALT SPREADS (Tulsa): -5.5 +114/-139, -5 +110/-134, -4.5 +105/-127, -4 -101/-120, -3 -129/+106, -2.5 -151/+123, -2 -162/+132, -1.5 -170/+138
-  TOTAL: 54.5 O -108 / U -110 | open 53.5 | move +1 | last line move 02:41 AM
-  ALT TOTALS (O/U): 52.5 -132/+107, 53 -128/+103, 53.5 -123/-100, 54 -117/-106, 55 -102/-121, 55.5 +106/-131, 56 +110/-136, 56.5 +114/-141
+  ALT SPREADS (Tulsa): -5.5 +114/-139, -5 +110/-133, -4.5 +105/-127, -4 -101/-119, -3 -129/+107, -2.5 -151/+124, -2 -162/+132, -1.5 -170/+138
+  TOTAL: 53.5 O -109 / U -109 | open 53.5 | move 0 | last line move 06:02 AM
+  ALT TOTALS (O/U): 51.5 -135/+109, 52 -127/+103, 52.5 -119/-103, 53 -115/-107, 54 -104/-118, 54.5 +101/-125, 55 +109/-135, 55.5 +117/-145
 Tue 12/15 08:00 PM | North Texas @ Buffalo
   SPREAD: North Texas -13.5 (-108) / Buffalo +13.5 (-108) | open Buffalo +12 | move +1.5 | last line move 12:56 AM
   ALT SPREADS (Buffalo): +11.5 +103/-125, +12 +101/-122, +12.5 -102/-118, +13 -106/-114, +14 -120/-101, +14.5 -130/+107, +15 -134/+110, +15.5 -137/+113
@@ -358,22 +358,7 @@ Tue 12/15 10:10 PM | Denver Nuggets @ Portland Trail Blazers
   TOTAL: 232 O -107 / U -107 | open 230.5 | move +1.5 | last line move 10:56 PM
   ALT TOTALS (O/U): 229.5 -135/+116, 230 -130/+111, 230.5 -124/+106, 231 -118/+101, 231.5 -113/-103, 232.5 -103/-114, 233 +102/-119, 233.5 +107/-125, 234 +112/-131, 234.5 +117/-137
 
-== College Basketball (32 games) ==
-Mon 12/14 06:00 PM | Stetson @ Cincinnati
-  SPREAD: Stetson +29.5 (-105) / Cincinnati -29.5 (-111) | open Cincinnati -30 | move +0.5 | last line move 03:42 PM
-  ALT SPREADS (Cincinnati): -30.5 +106/-127, -30 -102/-116, -29 -124/+104, -28.5 -135/+113
-  TOTAL: 148 O -114 / U -108 | open 147 | move +1 | last line move 05:50 PM
-  ALT TOTALS (O/U): 147.5 -121/-102, 148.5 -107/-113, 149 -102/-121, 149.5 +103/-127
-Mon 12/14 06:00 PM | Towson @ Howard
-  SPREAD: Towson -1 (-103) / Howard +1 (-113) | open Howard +1 | move 0
-  ALT SPREADS (Howard): -2 +115/-138, -1.5 +106/-126, -1 +100/-119, +1.5 -122/+103, +2 -135/+113, +2.5 -148/+123, +3 -161/+133
-  TOTAL: 138.5 O -111 / U -109 | open 136.5 | move +2 | last line move 05:42 PM
-  ALT TOTALS (O/U): 136.5 -138/+112, 137 -132/+107, 137.5 -125/+101, 138 -119/-104, 139 -107/-116, 139.5 -101/-122, 140 +104/-128, 140.5 +108/-134
-Mon 12/14 06:00 PM | Northwestern State @ Tennessee Martin
-  SPREAD: Northwestern State +9 (-103) / Tennessee Martin -9 (-113) | open Tennessee Martin -9 | move 0
-  ALT SPREADS (Tennessee Martin): -11 +126/-151, -10.5 +116/-139, -10 +107/-127, -9.5 -103/-116, -8.5 -126/+106, -8 -139/+117, -7.5 -152/+127, -7 -165/+137
-  TOTAL: 132.5 O -109 / U -113 | open 132 | move +0.5 | last line move 05:50 PM
-  ALT TOTALS (O/U): 130 -143/+115, 130.5 -136/+110, 131 -129/+105, 131.5 -123/-101, 132 -115/-106, 133 -103/-120, 133.5 +103/-127, 134 +108/-134
+== College Basketball (29 games) ==
 Mon 12/14 06:30 PM | College of Charleston @ Belmont
   SPREAD: College of Charleston -1 (-105) / Belmont +1 (-111) | open Belmont +1 | move 0 | last line move 05:26 PM
   ALT SPREADS (Belmont): -2 +118/-140, -1.5 +108/-129, -1 +102/-121, +1.5 -120/+101, +2 -132/+111, +2.5 -145/+121, +3 -157/+131
