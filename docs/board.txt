@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Tue Dec 15, 09:24 AM CT
+PINNACLE BOARD - updated Tue Dec 15, 09:34 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
-  SPREAD: San Francisco 49ers -11 (-110) / Los Angeles Chargers +11 (-103) | open Los Angeles Chargers +12.5 | move -1.5 | last line move 10:52 AM
-  ALT SPREADS (Los Angeles Chargers): +9 +128/-149, +9.5 +123/-143, +10 +112/-130, +10.5 +103/-118, +11.5 -111/-102, +12 -115/+102, +12.5 -121/+106, +13 -129/+111, +13.5 -137/+118, +14 -151/+130
-  TOTAL: 50 O -111 / U -107 | open 47.5 | move +2.5 | last line move 09:11 PM
-  ALT TOTALS (O/U): 48 -146/+122, 48.5 -137/+115, 49 -128/+107, 49.5 -119/+100, 50.5 -102/-115, 51 +105/-125, 51.5 +113/-134, 52 +120/-144, 52.5 +129/-155, 53 +137/-165
+  SPREAD: San Francisco 49ers -10.5 (-109) / Los Angeles Chargers +10.5 (-105) | open Los Angeles Chargers +12.5 | move -2 | last line move 09:34 AM
+  ALT SPREADS (Los Angeles Chargers): +9 +118/-137, +9.5 +114/-132, +10 +103/-119, +11 -113/-100, +11.5 -121/+108, +12 -127/+111, +12.5 -133/+115, +13 -141/+122, +13.5 -150/+129
+  TOTAL: 50 O -110 / U -108 | open 47.5 | move +2.5 | last line move 09:11 PM
+  ALT TOTALS (O/U): 48 -145/+121, 48.5 -136/+114, 49 -126/+106, 49.5 -118/-100, 50.5 -101/-115, 51 +106/-126, 51.5 +114/-135, 52 +121/-145, 52.5 +130/-156, 53 +138/-167
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   SPREAD: Seattle Seahawks -11 (-109) / Philadelphia Eagles +11 (-104) | open Philadelphia Eagles +9.5 | move +1.5 | last line move 01:49 PM
   ALT SPREADS (Philadelphia Eagles): +9 +125/-146, +9.5 +121/-141, +10 +112/-129, +10.5 +101/-116, +11.5 -111/-102, +12 -115/+101, +12.5 -120/+105, +13 -129/+111, +13.5 -139/+119, +14 -161/+137
@@ -86,10 +86,10 @@ Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs
 
 == College Football (40 games) ==
 Tue 12/15 04:30 PM | Kennesaw State @ Tulsa
-  SPREAD: Kennesaw State +4 (-104) / Tulsa -4 (-112) | open Tulsa -7 | move +3 | last line move 07:47 AM
-  ALT SPREADS (Tulsa): -6.5 +118/-138, -6 +112/-131, -5.5 +105/-123, -5 +101/-118, -4.5 -102/-110, -3.5 -120/+103, -3 -144/+122, -2.5 -166/+140
-  TOTAL: 52.5 O -112 / U -108 | open 53.5 | move -1 | last line move 06:10 AM
-  ALT TOTALS (O/U): 51.5 -128/+105, 52 -120/-101, 53 -108/-112, 53.5 -102/-114, 54 +102/-123, 54.5 +107/-130, 55 +116/-141, 55.5 +123/-151
+  SPREAD: Kennesaw State +4 (-105) / Tulsa -4 (-111) | open Tulsa -7 | move +3 | last line move 07:47 AM
+  ALT SPREADS (Tulsa): -6.5 +118/-139, -6 +112/-132, -5.5 +106/-123, -5 +101/-118, -4.5 -102/-111, -3.5 -119/+102, -3 -143/+122, -2.5 -165/+139
+  TOTAL: 52.5 O -111 / U -109 | open 53.5 | move -1 | last line move 06:10 AM
+  ALT TOTALS (O/U): 51.5 -126/+104, 52 -119/-102, 53 -107/-113, 53.5 -101/-115, 54 +103/-125, 54.5 +108/-131, 55 +117/-143, 55.5 +124/-152
 Tue 12/15 08:00 PM | North Texas @ Buffalo
   SPREAD: North Texas -12.5 (-109) / Buffalo +12.5 (-107) | open Buffalo +12 | move +0.5 | last line move 07:55 AM
   ALT SPREADS (Buffalo): +11.5 -101/-115, +12 -104/-112, +13 -111/-105, +13.5 -113/+101, +14 -126/+108, +14.5 -136/+116, +15 -140/+120, +15.5 -144/+123
@@ -288,22 +288,22 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
 
 == NBA (2 games) ==
 Tue 12/15 07:10 PM | San Antonio Spurs @ Cleveland Cavaliers
-  SPREAD: San Antonio Spurs -4.5 (-110) / Cleveland Cavaliers +4.5 (-101) | open Cleveland Cavaliers +4.5 | move 0 | last line move 02:25 AM
-  ALT SPREADS (Cleveland Cavaliers): +2 +142/-161, +2.5 +133/-151, +3 +125/-141, +3.5 +116/-131, +4 +107/-121, +5 -111/-101, +5.5 -120/+107, +6 -129/+115, +6.5 -138/+123, +7 -149/+131
-  TOTAL: 224.5 O -106 / U -106 | open 226 | move -1.5 | last line move 06:58 AM
-  ALT TOTALS (O/U): 222 -137/+120, 222.5 -130/+113, 223 -124/+108, 223.5 -118/+103, 224 -113/-102, 225 -102/-112, 225.5 +103/-118, 226 +108/-124, 226.5 +113/-130, 227 +119/-136
+  SPREAD: San Antonio Spurs -4.5 (-109) / Cleveland Cavaliers +4.5 (-101) | open Cleveland Cavaliers +4.5 | move 0 | last line move 02:25 AM
+  ALT SPREADS (Cleveland Cavaliers): +2 +141/-160, +2.5 +132/-150, +3 +124/-140, +3.5 +115/-130, +4 +106/-120, +5 -112/-101, +5.5 -121/+107, +6 -130/+115, +6.5 -139/+123, +7 -150/+132
+  TOTAL: 225 O -105 / U -109 | open 226 | move -1 | last line move 09:34 AM
+  ALT TOTALS (O/U): 222 -142/+123, 222.5 -134/+117, 223 -129/+112, 223.5 -122/+106, 224 -116/+102, 224.5 -110/-102, 225.5 -100/-114, 226 +105/-120, 226.5 +109/-126, 227 +115/-132
 Tue 12/15 10:10 PM | Denver Nuggets @ Portland Trail Blazers
-  SPREAD: Denver Nuggets -2 (-102) / Portland Trail Blazers +2 (-110) | open Portland Trail Blazers +1.5 | move +0.5 | last line move 02:09 AM
-  ALT SPREADS (Portland Trail Blazers): -1 +116/-131, +1 +105/-118, +1.5 -100/-110, +2.5 -119/+106, +3 -129/+114, +3.5 -138/+122, +4 -148/+131
-  TOTAL: 233.5 O -107 / U -107 | open 230.5 | move +3 | last line move 08:43 AM
-  ALT TOTALS (O/U): 230.5 -142/+123, 231 -136/+118, 231.5 -129/+113, 232 -124/+108, 232.5 -117/+102, 233 -111/-101, 234 -102/-113, 234.5 +103/-118, 235 +108/-124, 235.5 +113/-130
+  SPREAD: Denver Nuggets -2 (-105) / Portland Trail Blazers +2 (-107) | open Portland Trail Blazers +1.5 | move +0.5 | last line move 02:09 AM
+  ALT SPREADS (Portland Trail Blazers): -1 +120/-135, +1 +108/-121, +1.5 +103/-113, +2.5 -116/+103, +3 -125/+111, +3.5 -134/+118, +4 -143/+127
+  TOTAL: 233.5 O -106 / U -108 | open 230.5 | move +3 | last line move 08:43 AM
+  ALT TOTALS (O/U): 230.5 -140/+122, 231 -134/+117, 231.5 -128/+111, 232 -122/+107, 232.5 -116/+101, 233 -110/-102, 234 -101/-114, 234.5 +104/-119, 235 +109/-125, 235.5 +114/-131
 
 == College Basketball (34 games) ==
 Tue 12/15 04:00 PM | Siena @ Monmouth
-  SPREAD: Siena -6.5 (-113) / Monmouth +6.5 (-103) | open Monmouth +6 | move +0.5 | last line move 09:16 AM
-  ALT SPREADS (Monmouth): +4.5 +137/-166, +5 +127/-153, +5.5 +117/-140, +6 +107/-127, +7 -116/-103, +7.5 -127/+107, +8 -139/+116, +8.5 -150/+125
-  TOTAL: 168.5 O -112 / U -108 | open 167 | move +1.5 | last line move 08:43 AM
-  ALT TOTALS (O/U): 166.5 -141/+114, 167 -134/+109, 167.5 -127/+103, 168 -120/-103, 169 -107/-115, 169.5 -101/-122, 170 +104/-128, 170.5 +109/-134
+  SPREAD: Siena -6.5 (-114) / Monmouth +6.5 (-103) | open Monmouth +6 | move +0.5 | last line move 09:16 AM
+  ALT SPREADS (Monmouth): +4.5 +138/-167, +5 +128/-153, +5.5 +117/-140, +6 +107/-127, +7 -115/-103, +7.5 -126/+106, +8 -138/+115, +8.5 -149/+125
+  TOTAL: 169.5 O -110 / U -110 | open 167 | move +2.5 | last line move 09:34 AM
+  ALT TOTALS (O/U): 167.5 -139/+112, 168 -132/+107, 168.5 -124/+100, 169 -117/-105, 170 -105/-117, 170.5 -100/-123, 171 +105/-130, 171.5 +109/-135
 Tue 12/15 04:00 PM | North Alabama @ Morehead State
   SPREAD: North Alabama +1 (-110) / Morehead State -1 (-106) | open Morehead State +1.5 | move -2.5 | last line move 08:43 AM
   ALT SPREADS (Morehead State): -3 +130/-156, -2.5 +120/-143, -2 +110/-131, -1.5 -100/-118, +1 -122/+103, +1.5 -130/+109, +2 -142/+119
@@ -325,10 +325,10 @@ Tue 12/15 06:00 PM | Delaware State @ Connecticut
   TOTAL: 139.5 O -108 / U -114 | open 139 | move +0.5 | last line move 08:27 AM
   ALT TOTALS (O/U): 138 -129/+104, 138.5 -121/-102, 139 -114/-107, 140 -102/-121
 Tue 12/15 06:00 PM | UT Rio Grande Valley @ Dayton
-  SPREAD: UT Rio Grande Valley +12.5 (-105) / Dayton -12.5 (-111) | open Dayton -12.5 | move 0
-  ALT SPREADS (Dayton): -14.5 +128/-153, -14 +118/-141, -13.5 +109/-129, -13 -101/-118, -12 -124/+105, -11.5 -137/+115, -11 -150/+125, -10.5 -162/+135
-  TOTAL: 141 O -109 / U -113 | open 141 | move 0
-  ALT TOTALS (O/U): 138.5 -143/+116, 139 -137/+111, 139.5 -130/+105, 140 -123/-100, 140.5 -115/-105, 141.5 -103/-119, 142 +102/-126, 142.5 +107/-133
+  SPREAD: UT Rio Grande Valley +12.5 (-106) / Dayton -12.5 (-110) | open Dayton -12.5 | move 0
+  ALT SPREADS (Dayton): -14.5 +128/-154, -14 +119/-142, -13.5 +109/-130, -13 -100/-118, -12 -124/+104, -11.5 -136/+114, -11 -149/+124, -10.5 -161/+134
+  TOTAL: 140.5 O -109 / U -111 | open 141 | move -0.5 | last line move 09:34 AM
+  ALT TOTALS (O/U): 138.5 -137/+111, 139 -131/+106, 139.5 -124/+100, 140 -117/-106, 141 -104/-119, 141.5 +102/-126, 142 +107/-133, 142.5 +112/-139
 Tue 12/15 06:00 PM | Campbell @ Duke
   SPREAD: Campbell +31 (-108) / Duke -31 (-110) | open Duke -32.5 | move +1.5 | last line move 08:27 AM
   ALT SPREADS (Duke): -32.5 +119/-143, -32 +110/-131, -31.5 +101/-117, -30.5 -120/+101
@@ -385,10 +385,10 @@ Tue 12/15 06:30 PM | Mississippi Valley State @ Mississippi State
   TOTAL: 147.5 O -108 / U -114 | open 147 | move +0.5 | last line move 09:16 AM
   ALT TOTALS (O/U): 145.5 -136/+110, 146 -129/+104, 146.5 -121/-100, 147 -115/-107
 Tue 12/15 06:30 PM | Incarnate Word @ Texas Tech
-  SPREAD: Incarnate Word +35 (-111) / Texas Tech -35 (-107) | open Texas Tech -34.5 | move -0.5 | last line move 09:16 AM
-  ALT SPREADS (Texas Tech): -35.5 +102/-121, -34.5 -117/+100, -34 -130/+109, -33.5 -142/+119
-  TOTAL: 140 O -108 / U -112 | open 138.5 | move +1.5 | last line move 09:16 AM
-  ALT TOTALS (O/U): 139 -123/-100, 139.5 -115/-107, 140.5 -103/-119, 141 +102/-126
+  SPREAD: Incarnate Word +35 (-113) / Texas Tech -35 (-105) | open Texas Tech -34.5 | move -0.5 | last line move 09:16 AM
+  ALT SPREADS (Texas Tech): -35.5 +104/-123, -34.5 -114/-102, -34 -127/+107, -33.5 -139/+116
+  TOTAL: 139.5 O -108 / U -114 | open 138.5 | move +1 | last line move 09:34 AM
+  ALT TOTALS (O/U): 139 -115/-107, 140 -102/-119, 140.5 +103/-127, 141 +108/-134
 Tue 12/15 07:00 PM | Wisc Milwaukee @ Arkansas Little Rock
   SPREAD: Wisc Milwaukee +4.5 (-111) / Arkansas Little Rock -4.5 (-105) | open Arkansas Little Rock -4 | move -0.5 | last line move 12:08 AM
   ALT SPREADS (Arkansas Little Rock): -6.5 +135/-163, -6 +125/-150, -5.5 +115/-137, -5 +105/-125, -4 -117/-101, -3.5 -129/+108, -3 -141/+118, -2.5 -153/+127
@@ -440,34 +440,32 @@ Tue 12/15 07:45 PM | Sam Houston State @ Nebraska Omaha
   TOTAL: 148.5 O -113 / U -107 | open 150.5 | move -2 | last line move 08:43 AM
   ALT TOTALS (O/U): 146.5 -137/+111, 147 -132/+107, 147.5 -126/+102, 148 -120/-103, 149 -108/-115, 149.5 -102/-121, 150 +105/-129, 150.5 +110/-137
 Tue 12/15 08:00 PM | Weber State @ BYU
-  SPREAD: Weber State +34 (-108) / BYU -34 (-108) | open BYU -34.5 | move +0.5 | last line move 10:24 PM
-  ALT SPREADS (BYU): -35 +110/-131, -34.5 +101/-120, -33.5 -120/+101, -33 -131/+110
-  TOTAL: 170.5 O -111 / U -111 | open 170 | move +0.5 | last line move 01:53 AM
-  ALT TOTALS (O/U): 169 -131/+106, 169.5 -124/+101, 170 -116/-104, 171 -105/-118
+  SPREAD: Weber State +34 (-107) / BYU -34 (-109) | open BYU -34.5 | move +0.5 | last line move 10:24 PM
+  ALT SPREADS (BYU): -35 +109/-130, -34.5 -100/-119, -33.5 -121/+102, -33 -132/+111
+  TOTAL: 171 O -108 / U -112 | open 170 | move +1 | last line move 09:34 AM
+  ALT TOTALS (O/U): 170 -122/-101, 170.5 -115/-107, 171.5 -103/-120, 172 +103/-127
 Tue 12/15 08:00 PM | Cal Poly SLO @ Colorado
   SPREAD: Cal Poly SLO +17 (-110) / Colorado -17 (-106) | open Colorado -17 | move 0
   ALT SPREADS (Colorado): -19 +133/-161, -18.5 +124/-148, -18 +114/-136, -17.5 +104/-123, -16.5 -119/+100, -16 -131/+110, -15.5 -143/+119, -15 -155/+129
   TOTAL: 157.5 O -111 / U -109 | open 156.5 | move +1 | last line move 08:43 AM
   ALT TOTALS (O/U): 155.5 -140/+113, 156 -134/+108, 156.5 -126/+102, 157 -119/-104, 158 -106/-116, 158.5 -101/-123, 159 +105/-129, 159.5 +109/-135
 Tue 12/15 08:00 PM | Mercer @ New Mexico
-  SPREAD: Mercer +21.5 (-106) / New Mexico -21.5 (-113) | open New Mexico -22 | move +0.5 | last line move 02:09 AM
-  ALT SPREADS (New Mexico): -23 +117/-140, -22.5 +107/-128, -22 -101/-115, -21 -123/+103
-  TOTAL: 163 O -110 / U -112 | open 162.5 | move +0.5 | last line move 05:46 AM
-  ALT TOTALS (O/U): 161.5 -130/+105, 162 -123/-100, 162.5 -115/-105, 163.5 -104/-119
+  SPREAD: Mercer +22 (-112) / New Mexico -22 (-104) | open New Mexico -22 | move 0 | last line move 09:34 AM
+  ALT SPREADS (New Mexico): -23 +114/-136, -22.5 +104/-124, -21.5 -116/-103, -21 -126/+106
+  TOTAL: 164.5 O -108 / U -112 | open 162.5 | move +2 | last line move 09:34 AM
+  ALT TOTALS (O/U): 163.5 -122/-101, 164 -116/-107, 165 -104/-119, 165.5 +101/-125
 Tue 12/15 08:00 PM | Clemson @ South Carolina
   SPREAD: Clemson +3 (-110) / South Carolina -3 (-106) | open South Carolina -4 | move +1 | last line move 08:27 AM
   ALT SPREADS (South Carolina): -5 +134/-161, -4.5 +124/-148, -4 +114/-136, -3.5 +104/-123, -2.5 -119/-100, -2 -131/+110, -1.5 -142/+119, -1 -150/+125
   TOTAL: 134.5 O -112 / U -110 | open 135 | move -0.5 | last line move 10:24 PM
   ALT TOTALS (O/U): 133 -131/+106, 133.5 -124/+101, 134 -118/-104, 135 -104/-116, 135.5 +100/-124, 136 +106/-131, 136.5 +111/-138, 137 +117/-146
 Tue 12/15 08:00 PM | Gardner Webb @ Wake Forest
-  SPREAD: Gardner Webb +28.5 (-112) / Wake Forest -28.5 (-106) | open Wake Forest -28.5 | move 0 | last line move 09:16 AM
-  ALT SPREADS (Wake Forest): -29 +103/-122, -28 -116/-101, -27.5 -128/+108, -27 -140/+118
-  TOTAL: 148 O -110 / U -112 | open 150 | move -2 | last line move 09:16 AM
-  ALT TOTALS (O/U): 146.5 -129/+104, 147 -123/-101, 147.5 -115/-105, 148.5 -104/-119
+  SPREAD: Gardner Webb +28.5 (-110) / Wake Forest -28.5 (-108) | open Wake Forest -28.5 | move 0 | last line move 09:16 AM
+  ALT SPREADS (Wake Forest): -29 +101/-120, -28 -118/+101, -27.5 -131/+110, -27 -143/+120
+  TOTAL: 148 O -111 / U -111 | open 150 | move -2 | last line move 09:16 AM
+  ALT TOTALS (O/U): 146.5 -130/+105, 147 -124/+100, 147.5 -116/-104, 148.5 -105/-118
 Tue 12/15 09:00 PM | Austin Peay @ Seattle U
   SPREAD: Austin Peay +14 (-104) / Seattle U -14 (-114) | open Seattle U -14 | move 0 | last line move 08:43 AM
   ALT SPREADS (Seattle U): -16.5 +139/-168, -16 +129/-155, -15.5 +118/-142, -15 +108/-129, -14.5 -102/-115, -13.5 -125/+105, -13 -137/+115, -12.5 -148/+124
   TOTAL: 144.5 O -109 / U -111 | open 146 | move -1.5 | last line move 08:43 AM
   ALT TOTALS (O/U): 142.5 -134/+108, 143 -128/+104, 143.5 -122/-101, 144 -116/-106, 145 -104/-119, 145.5 +101/-125, 146 +107/-133, 146.5 +112/-139
-
-ERRORS: NFL: <urlopen error [Errno -3] Temporary failure in name resolution>; CFB: <urlopen error [Errno -3] Temporary failure in name resolution>; NBA: <urlopen error [Errno -3] Temporary failure in name resolution>; CBB: <urlopen error [Errno -3] Temporary failure in name resolution>

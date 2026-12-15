@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Tue Dec 15, 09:24 AM CT
+PINNACLE BOARD - updated Tue Dec 15, 09:34 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
-  SPREAD: San Francisco 49ers -11 (-110) / Los Angeles Chargers +11 (-103) | open Los Angeles Chargers +12.5 | move -1.5 | last line move 10:52 AM
-  ALT SPREADS (Los Angeles Chargers): +9 +128/-149, +9.5 +123/-143, +10 +112/-130, +10.5 +103/-118, +11.5 -111/-102, +12 -115/+102, +12.5 -121/+106, +13 -129/+111, +13.5 -137/+118, +14 -151/+130
-  TOTAL: 50 O -111 / U -107 | open 47.5 | move +2.5 | last line move 09:11 PM
-  ALT TOTALS (O/U): 48 -146/+122, 48.5 -137/+115, 49 -128/+107, 49.5 -119/+100, 50.5 -102/-115, 51 +105/-125, 51.5 +113/-134, 52 +120/-144, 52.5 +129/-155, 53 +137/-165
+  SPREAD: San Francisco 49ers -10.5 (-109) / Los Angeles Chargers +10.5 (-105) | open Los Angeles Chargers +12.5 | move -2 | last line move 09:34 AM
+  ALT SPREADS (Los Angeles Chargers): +9 +118/-137, +9.5 +114/-132, +10 +103/-119, +11 -113/-100, +11.5 -121/+108, +12 -127/+111, +12.5 -133/+115, +13 -141/+122, +13.5 -150/+129
+  TOTAL: 50 O -110 / U -108 | open 47.5 | move +2.5 | last line move 09:11 PM
+  ALT TOTALS (O/U): 48 -145/+121, 48.5 -136/+114, 49 -126/+106, 49.5 -118/-100, 50.5 -101/-115, 51 +106/-126, 51.5 +114/-135, 52 +121/-145, 52.5 +130/-156, 53 +138/-167
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   SPREAD: Seattle Seahawks -11 (-109) / Philadelphia Eagles +11 (-104) | open Philadelphia Eagles +9.5 | move +1.5 | last line move 01:49 PM
   ALT SPREADS (Philadelphia Eagles): +9 +125/-146, +9.5 +121/-141, +10 +112/-129, +10.5 +101/-116, +11.5 -111/-102, +12 -115/+101, +12.5 -120/+105, +13 -129/+111, +13.5 -139/+119, +14 -161/+137
@@ -83,5 +83,3 @@ Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs
   ALT SPREADS (Kansas City Chiefs): -13 +125/-145, -12.5 +119/-138, -12 +115/-133, -11.5 +110/-127, -11 +103/-117, -10 -117/+103, -9.5 -128/+112, -9 -134/+115, -8.5 -138/+119, -8 -150/+129
   TOTAL: 39 O -107 / U -109 | open 39 | move 0
   ALT TOTALS (O/U): 36.5 -154/+129, 37 -144/+121, 37.5 -134/+113, 38 -126/+106, 38.5 -117/-102, 39.5 -100/-119, 40 +107/-127, 40.5 +114/-136, 41 +122/-146, 41.5 +130/-157
-
-ERRORS: NFL: <urlopen error [Errno -3] Temporary failure in name resolution>; CFB: <urlopen error [Errno -3] Temporary failure in name resolution>; NBA: <urlopen error [Errno -3] Temporary failure in name resolution>; CBB: <urlopen error [Errno -3] Temporary failure in name resolution>
