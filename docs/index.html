@@ -11,7 +11,7 @@ table.main th{background:#222;color:#fff;text-align:left} tr.big>td{background:#
 small{color:#777} a{color:#0645ad} details{margin-top:4px} summary{cursor:pointer;color:#0645ad;font-size:12px}
 .alts{display:flex;gap:10px;margin-top:4px} table.alt{border-collapse:collapse;font-size:12px} table.alt td,table.alt th{border:1px solid #e3e3e3;padding:2px 6px;background:#fcfcfc;color:#222;font-weight:normal}
 table.alt th{background:#f0f0f0} .filt{margin:8px 0} .filt input,.filt select{padding:5px 8px;font-size:14px}</style></head><body>
-<header><h1>Pinnacle Board</h1><div class="meta">Updated Tue Dec 15, 09:14 PM CT · main = most evenly priced number · Open = first number this board recorded · highlighted: spread moved ≥1 or total ≥1.5 · alt lines within 3 points
+<header><h1>Pinnacle Board</h1><div class="meta">Updated Tue Dec 15, 09:22 PM CT · main = most evenly priced number · Open = first number this board recorded · highlighted: spread moved ≥1 or total ≥1.5 · alt lines within 3 points
 · <a href="board.txt">plain text</a> · <a href="data/latest.json">JSON</a></div>
 <nav class="tabs"><a class="on" href="index.html">All</a><a class="" href="nfl.html">NFL</a><a class="" href="cfb.html">College Football</a><a class="" href="nba.html">NBA</a><a class="" href="cbb.html">College Basketball</a><a class="" href="nfl-props.html">NFL Props</a><a class="" href="nba-props.html">NBA Props</a></nav></header><main><div class=filt><input id=tq placeholder="Search team" oninput="tf()"></div><script>function tf(){const q=document.getElementById("tq").value.toLowerCase().trim();document.querySelectorAll("tr[data-team]").forEach(r=>{r.style.display=(!q||r.dataset.team.includes(q))?"":"none"});document.querySelectorAll("table.gt").forEach(t=>{const h=t.previousElementSibling;const n=t.querySelectorAll("tr[data-team]:not([style*=none])").length;t.style.display=n?"":"none";if(h)h.style.display=n?"":"none"})}</script><h2 id="NFL">NFL <small>(16)</small></h2><table class="main gt"><thead><tr><th>Start (CT)</th><th>Matchup</th><th>Spread now</th><th>Spread open</th><th>Move</th><th>Total now</th><th>Total open</th><th>Move</th></tr></thead><tbody><tr class="big" data-team="san francisco 49ers los angeles chargers"><td>Thu 12/17 07:15 PM</td>
 <td>San Francisco 49ers<br>Los Angeles Chargers<details><summary>Alt lines (20)</summary><div class=alts><table class=alt><tr><th>San Francisco 49ers</th><th>Los Angeles Chargers</th></tr><tr><td>-9 -140</td><td>+9 +121</td></tr><tr><td>-9.5 -135</td><td>+9.5 +116</td></tr><tr><td>-10 -122</td><td>+10 +106</td></tr><tr><td>-10.5 -111</td><td>+10.5 -103</td></tr><tr><td>-11.5 +105</td><td>+11.5 -118</td></tr><tr><td>-12 +109</td><td>+12 -123</td></tr><tr><td>-12.5 +112</td><td>+12.5 -129</td></tr><tr><td>-13 +118</td><td>+13 -138</td></tr><tr><td>-13.5 +126</td><td>+13.5 -146</td></tr><tr><td>-14 +137</td><td>+14 -161</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 48 -154</td><td>U 48 +129</td></tr><tr><td>O 48.5 -144</td><td>U 48.5 +121</td></tr><tr><td>O 49 -134</td><td>U 49 +113</td></tr><tr><td>O 49.5 -126</td><td>U 49.5 +106</td></tr><tr><td>O 50 -117</td><td>U 50 -102</td></tr><tr><td>O 51 -100</td><td>U 51 -119</td></tr><tr><td>O 51.5 +107</td><td>U 51.5 -127</td></tr><tr><td>O 52 +114</td><td>U 52 -136</td></tr><tr><td>O 52.5 +122</td><td>U 52.5 -146</td></tr><tr><td>O 53 +130</td><td>U 53 -157</td></tr></table></div></details></td>
@@ -70,8 +70,8 @@ table.alt th{background:#f0f0f0} .filt{margin:8px 0} .filt input,.filt select{pa
 <td>O 39 -106<br>U 39 -110</td>
 <td>O 39 -107<br>U 39 -109</td>
 <td><span class="z">0</span><br><small></small></td></tr><tr class="big" data-team="new orleans saints tampa bay buccaneers"><td>Sun 12/20 12:00 PM</td>
-<td>New Orleans Saints<br>Tampa Bay Buccaneers<details><summary>Alt lines (20)</summary><div class=alts><table class=alt><tr><th>New Orleans Saints</th><th>Tampa Bay Buccaneers</th></tr><tr><td>+9 -152</td><td>-9 +131</td></tr><tr><td>+8.5 -148</td><td>-8.5 +127</td></tr><tr><td>+8 -139</td><td>-8 +120</td></tr><tr><td>+7.5 -132</td><td>-7.5 +115</td></tr><tr><td>+7 -116</td><td>-7 +102</td></tr><tr><td>+6 +106</td><td>-6 -121</td></tr><tr><td>+5.5 +114</td><td>-5.5 -131</td></tr><tr><td>+5 +119</td><td>-5 -139</td></tr><tr><td>+4.5 +125</td><td>-4.5 -146</td></tr><tr><td>+4 +135</td><td>-4 -158</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 40 -158</td><td>U 40 +131</td></tr><tr><td>O 40.5 -148</td><td>U 40.5 +123</td></tr><tr><td>O 41 -138</td><td>U 41 +115</td></tr><tr><td>O 41.5 -129</td><td>U 41.5 +108</td></tr><tr><td>O 42 -120</td><td>U 42 +101</td></tr><tr><td>O 43 -103</td><td>U 43 -116</td></tr><tr><td>O 43.5 +105</td><td>U 43.5 -125</td></tr><tr><td>O 44 +112</td><td>U 44 -133</td></tr><tr><td>O 44.5 +120</td><td>U 44.5 -143</td></tr><tr><td>O 45 +127</td><td>U 45 -153</td></tr></table></div></details></td>
-<td>+6.5 -102<br>-6.5 -110</td>
+<td>New Orleans Saints<br>Tampa Bay Buccaneers<details><summary>Alt lines (20)</summary><div class=alts><table class=alt><tr><th>New Orleans Saints</th><th>Tampa Bay Buccaneers</th></tr><tr><td>+9 -155</td><td>-9 +132</td></tr><tr><td>+8.5 -150</td><td>-8.5 +129</td></tr><tr><td>+8 -141</td><td>-8 +122</td></tr><tr><td>+7.5 -134</td><td>-7.5 +116</td></tr><tr><td>+7 -118</td><td>-7 +104</td></tr><tr><td>+6 +105</td><td>-6 -119</td></tr><tr><td>+5.5 +113</td><td>-5.5 -129</td></tr><tr><td>+5 +118</td><td>-5 -137</td></tr><tr><td>+4.5 +124</td><td>-4.5 -144</td></tr><tr><td>+4 +133</td><td>-4 -156</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 40 -158</td><td>U 40 +131</td></tr><tr><td>O 40.5 -148</td><td>U 40.5 +123</td></tr><tr><td>O 41 -138</td><td>U 41 +115</td></tr><tr><td>O 41.5 -129</td><td>U 41.5 +108</td></tr><tr><td>O 42 -120</td><td>U 42 +101</td></tr><tr><td>O 43 -103</td><td>U 43 -116</td></tr><tr><td>O 43.5 +105</td><td>U 43.5 -124</td></tr><tr><td>O 44 +112</td><td>U 44 -133</td></tr><tr><td>O 44.5 +120</td><td>U 44.5 -143</td></tr><tr><td>O 45 +127</td><td>U 45 -153</td></tr></table></div></details></td>
+<td>+6.5 -104<br>-6.5 -109</td>
 <td>+6.5 -107<br>-6.5 -105</td>
 <td><span class="z">0</span><br><small></small></td>
 <td>O 42.5 -110<br>U 42.5 -106</td>
@@ -112,8 +112,8 @@ table.alt th{background:#f0f0f0} .filt{margin:8px 0} .filt input,.filt select{pa
 <td>O 51.5 -111<br>U 51.5 -107</td>
 <td>O 51 -108<br>U 51 -108</td>
 <td><span class="up">+0.5</span><br><small>01:09 PM</small></td></tr><tr class="big" data-team="detroit lions minnesota vikings"><td>Sun 12/20 07:20 PM</td>
-<td>Detroit Lions<br>Minnesota Vikings<details><summary>Alt lines (19)</summary><div class=alts><table class=alt><tr><th>Detroit Lions</th><th>Minnesota Vikings</th></tr><tr><td>+7 -153</td><td>-7 +131</td></tr><tr><td>+6.5 -134</td><td>-6.5 +115</td></tr><tr><td>+6 -124</td><td>-6 +108</td></tr><tr><td>+5.5 -117</td><td>-5.5 +103</td></tr><tr><td>+5 -110</td><td>-5 -103</td></tr><tr><td>+4 +104</td><td>-4 -118</td></tr><tr><td>+3.5 +111</td><td>-3.5 -127</td></tr><tr><td>+3 +136</td><td>-3 -159</td></tr><tr><td>+2.5 +156</td><td>-2.5 -184</td></tr><tr><td>+2 +164</td><td>-2 -195</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 43.5 -138</td><td>U 43.5 +116</td></tr><tr><td>O 44 -129</td><td>U 44 +109</td></tr><tr><td>O 44.5 -121</td><td>U 44.5 +101</td></tr><tr><td>O 45.5 -105</td><td>U 45.5 -113</td></tr><tr><td>O 46 +104</td><td>U 46 -121</td></tr><tr><td>O 46.5 +111</td><td>U 46.5 -132</td></tr><tr><td>O 47 +119</td><td>U 47 -142</td></tr><tr><td>O 47.5 +127</td><td>U 47.5 -152</td></tr><tr><td>O 48 +136</td><td>U 48 -164</td></tr></table></div></details></td>
-<td>+4.5 -104<br>-4.5 -108</td>
+<td>Detroit Lions<br>Minnesota Vikings<details><summary>Alt lines (19)</summary><div class=alts><table class=alt><tr><th>Detroit Lions</th><th>Minnesota Vikings</th></tr><tr><td>+7 -153</td><td>-7 +132</td></tr><tr><td>+6.5 -134</td><td>-6.5 +116</td></tr><tr><td>+6 -125</td><td>-6 +108</td></tr><tr><td>+5.5 -118</td><td>-5.5 +103</td></tr><tr><td>+5 -111</td><td>-5 -103</td></tr><tr><td>+4 +104</td><td>-4 -118</td></tr><tr><td>+3.5 +111</td><td>-3.5 -127</td></tr><tr><td>+3 +136</td><td>-3 -158</td></tr><tr><td>+2.5 +156</td><td>-2.5 -184</td></tr><tr><td>+2 +164</td><td>-2 -194</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 43.5 -138</td><td>U 43.5 +116</td></tr><tr><td>O 44 -129</td><td>U 44 +109</td></tr><tr><td>O 44.5 -121</td><td>U 44.5 +101</td></tr><tr><td>O 45.5 -105</td><td>U 45.5 -113</td></tr><tr><td>O 46 +104</td><td>U 46 -121</td></tr><tr><td>O 46.5 +111</td><td>U 46.5 -132</td></tr><tr><td>O 47 +119</td><td>U 47 -142</td></tr><tr><td>O 47.5 +127</td><td>U 47.5 -152</td></tr><tr><td>O 48 +136</td><td>U 48 -164</td></tr></table></div></details></td>
+<td>+4.5 -105<br>-4.5 -108</td>
 <td>+3 -109<br>-3 -103</td>
 <td><span class="dn">-1.5</span><br><small>04:00 PM</small></td>
 <td>O 45 -113<br>U 45 -105</td>
@@ -489,7 +489,7 @@ table.alt th{background:#f0f0f0} .filt{margin:8px 0} .filt input,.filt select{pa
 <td><span class="z">0</span><br><small></small></td>
 <td>O 225 -106<br>U 225 -110</td>
 <td>O 224.5 -107<br>U 224.5 -107</td>
-<td><span class="up">+0.5</span><br><small>09:06 PM</small></td></tr></tbody></table><h2 id="CBB">College Basketball <small>(35)</small></h2><table class="main gt"><thead><tr><th>Start (CT)</th><th>Matchup</th><th>Spread now</th><th>Spread open</th><th>Move</th><th>Total now</th><th>Total open</th><th>Move</th></tr></thead><tbody><tr class="big" data-team="siena monmouth"><td>Tue 12/15 04:00 PM</td>
+<td><span class="up">+0.5</span><br><small>09:06 PM</small></td></tr></tbody></table><h2 id="CBB">College Basketball <small>(59)</small></h2><table class="main gt"><thead><tr><th>Start (CT)</th><th>Matchup</th><th>Spread now</th><th>Spread open</th><th>Move</th><th>Total now</th><th>Total open</th><th>Move</th></tr></thead><tbody><tr class="big" data-team="siena monmouth"><td>Tue 12/15 04:00 PM</td>
 <td>Siena<br>Monmouth<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Siena</th><th>Monmouth</th></tr><tr><td>-4.5 -167</td><td>+4.5 +139</td></tr><tr><td>-5 -154</td><td>+5 +128</td></tr><tr><td>-5.5 -141</td><td>+5.5 +118</td></tr><tr><td>-6 -128</td><td>+6 +107</td></tr><tr><td>-6.5 -114</td><td>+6.5 -102</td></tr><tr><td>-7.5 +106</td><td>+7.5 -126</td></tr><tr><td>-8 +115</td><td>+8 -137</td></tr><tr><td>-8.5 +124</td><td>+8.5 -149</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 168.5 -139</td><td>U 168.5 +112</td></tr><tr><td>O 169 -133</td><td>U 169 +107</td></tr><tr><td>O 169.5 -125</td><td>U 169.5 +101</td></tr><tr><td>O 170 -118</td><td>U 170 -104</td></tr><tr><td>O 171 -107</td><td>U 171 -116</td></tr><tr><td>O 171.5 -102</td><td>U 171.5 -121</td></tr><tr><td>O 172 +103</td><td>U 172 -127</td></tr><tr><td>O 172.5 +107</td><td>U 172.5 -133</td></tr></table></div></details></td>
 <td>-7 -104<br>+7 -115</td>
 <td>-6 -109<br>+6 -109</td>
@@ -734,4 +734,172 @@ table.alt th{background:#f0f0f0} .filt{margin:8px 0} .filt input,.filt select{pa
 <td><span class="dn">-1</span><br><small>09:06 PM</small></td>
 <td>O 147 -107<br>U 147 -113</td>
 <td>O 146 -111<br>U 146 -113</td>
-<td><span class="up">+1</span><br><small>09:06 PM</small></td></tr></tbody></table></main></body></html>
+<td><span class="up">+1</span><br><small>09:06 PM</small></td></tr><tr class="" data-team="west georgia georgia"><td>Wed 12/16 05:00 PM</td>
+<td>West Georgia<br>Georgia<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>West Georgia</th><th>Georgia</th></tr><tr><td>+33 -158</td><td>-33 +129</td></tr><tr><td>+32.5 -145</td><td>-32.5 +119</td></tr><tr><td>+32 -133</td><td>-32 +110</td></tr><tr><td>+31.5 -121</td><td>-31.5 -100</td></tr><tr><td>+30.5 +102</td><td>-30.5 -123</td></tr><tr><td>+30 +112</td><td>-30 -136</td></tr><tr><td>+29.5 +121</td><td>-29.5 -148</td></tr><tr><td>+29 +131</td><td>-29 -161</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 158.5 -145</td><td>U 158.5 +115</td></tr><tr><td>O 159 -139</td><td>U 159 +110</td></tr><tr><td>O 159.5 -131</td><td>U 159.5 +104</td></tr><tr><td>O 160 -124</td><td>U 160 -101</td></tr><tr><td>O 160.5 -116</td><td>U 160.5 -106</td></tr><tr><td>O 161.5 -104</td><td>U 161.5 -120</td></tr><tr><td>O 162 +101</td><td>U 162 -127</td></tr><tr><td>O 162.5 +106</td><td>U 162.5 -134</td></tr></table></div></details></td>
+<td>+31 -108<br>-31 -110</td>
+<td>+31 -108<br>-31 -110</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 161 -111<br>U 161 -113</td>
+<td>O 161 -111<br>U 161 -113</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="akron buffalo"><td>Wed 12/16 05:30 PM</td>
+<td>Akron<br>Buffalo<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Akron</th><th>Buffalo</th></tr><tr><td>-2.5 -160</td><td>+2.5 +130</td></tr><tr><td>-3 -147</td><td>+3 +121</td></tr><tr><td>-3.5 -135</td><td>+3.5 +111</td></tr><tr><td>-4 -123</td><td>+4 +101</td></tr><tr><td>-5 +100</td><td>+5 -122</td></tr><tr><td>-5.5 +110</td><td>+5.5 -134</td></tr><tr><td>-6 +120</td><td>+6 -146</td></tr><tr><td>-6.5 +129</td><td>+6.5 -159</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 139 -148</td><td>U 139 +117</td></tr><tr><td>O 139.5 -140</td><td>U 139.5 +111</td></tr><tr><td>O 140 -134</td><td>U 140 +106</td></tr><tr><td>O 140.5 -126</td><td>U 140.5 +101</td></tr><tr><td>O 141 -118</td><td>U 141 -104</td></tr><tr><td>O 142 -107</td><td>U 142 -118</td></tr><tr><td>O 142.5 -101</td><td>U 142.5 -124</td></tr><tr><td>O 143 +104</td><td>U 143 -131</td></tr></table></div></details></td>
+<td>-4.5 -109<br>+4.5 -109</td>
+<td>-4.5 -109<br>+4.5 -109</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 141.5 -113<br>U 141.5 -111</td>
+<td>O 141.5 -113<br>U 141.5 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="sacred heart georgetown"><td>Wed 12/16 05:30 PM</td>
+<td>Sacred Heart<br>Georgetown<details><summary>Alt lines (8)</summary><div class=alts><table class=alt><tr><th>Sacred Heart</th><th>Georgetown</th></tr><tr><td>+23 -135</td><td>-23 +111</td></tr><tr><td>+22.5 -123</td><td>-22.5 +102</td></tr><tr><td>+21.5 -102</td><td>-21.5 -119</td></tr><tr><td>+21 +107</td><td>-21 -130</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 160.5 -121</td><td>U 160.5 -104</td></tr><tr><td>O 161.5 -107</td><td>U 161.5 -116</td></tr><tr><td>O 162 -102</td><td>U 162 -124</td></tr><tr><td>O 162.5 +104</td><td>U 162.5 -130</td></tr></table></div></details></td>
+<td>+22 -111<br>-22 -107</td>
+<td>+22 -111<br>-22 -107</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 161 -114<br>U 161 -110</td>
+<td>O 161 -114<br>U 161 -110</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="st. peter&#x27;s rutgers"><td>Wed 12/16 05:30 PM</td>
+<td>St. Peter&#x27;s<br>Rutgers<details><summary>Alt lines (8)</summary><div class=alts><table class=alt><tr><th>St. Peter&#x27;s</th><th>Rutgers</th></tr><tr><td>+24 -123</td><td>-24 +102</td></tr><tr><td>+23 -102</td><td>-23 -117</td></tr><tr><td>+22.5 +107</td><td>-22.5 -130</td></tr><tr><td>+22 +116</td><td>-22 -142</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 134.5 -128</td><td>U 134.5 +101</td></tr><tr><td>O 135 -121</td><td>U 135 -104</td></tr><tr><td>O 136 -108</td><td>U 136 -117</td></tr><tr><td>O 136.5 -102</td><td>U 136.5 -124</td></tr></table></div></details></td>
+<td>+23.5 -113<br>-23.5 -107</td>
+<td>+23.5 -113<br>-23.5 -107</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 135.5 -113<br>U 135.5 -109</td>
+<td>O 135.5 -113<br>U 135.5 -109</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="dartmouth temple"><td>Wed 12/16 05:30 PM</td>
+<td>Dartmouth<br>Temple<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Dartmouth</th><th>Temple</th></tr><tr><td>+12.5 -158</td><td>-12.5 +129</td></tr><tr><td>+12 -146</td><td>-12 +119</td></tr><tr><td>+11.5 -133</td><td>-11.5 +110</td></tr><tr><td>+11 -121</td><td>-11 +100</td></tr><tr><td>+10 +102</td><td>-10 -123</td></tr><tr><td>+9.5 +111</td><td>-9.5 -135</td></tr><tr><td>+9 +121</td><td>-9 -148</td></tr><tr><td>+8.5 +131</td><td>-8.5 -160</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 148.5 -148</td><td>U 148.5 +117</td></tr><tr><td>O 149 -141</td><td>U 149 +112</td></tr><tr><td>O 149.5 -133</td><td>U 149.5 +106</td></tr><tr><td>O 150 -127</td><td>U 150 +101</td></tr><tr><td>O 150.5 -118</td><td>U 150.5 -104</td></tr><tr><td>O 151.5 -107</td><td>U 151.5 -117</td></tr><tr><td>O 152 -101</td><td>U 152 -124</td></tr><tr><td>O 152.5 +104</td><td>U 152.5 -130</td></tr></table></div></details></td>
+<td>+10.5 -108<br>-10.5 -110</td>
+<td>+10.5 -108<br>-10.5 -110</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 151 -113<br>U 151 -111</td>
+<td>O 151 -113<br>U 151 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="ohio ball state"><td>Wed 12/16 06:00 PM</td>
+<td>Ohio<br>Ball State<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Ohio</th><th>Ball State</th></tr><tr><td>-2.5 -159</td><td>+2.5 +130</td></tr><tr><td>-3 -147</td><td>+3 +120</td></tr><tr><td>-3.5 -134</td><td>+3.5 +110</td></tr><tr><td>-4 -122</td><td>+4 +101</td></tr><tr><td>-5 +101</td><td>+5 -122</td></tr><tr><td>-5.5 +111</td><td>+5.5 -135</td></tr><tr><td>-6 +121</td><td>+6 -147</td></tr><tr><td>-6.5 +130</td><td>+6.5 -160</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 147 -140</td><td>U 147 +111</td></tr><tr><td>O 147.5 -132</td><td>U 147.5 +105</td></tr><tr><td>O 148 -126</td><td>U 148 +100</td></tr><tr><td>O 148.5 -119</td><td>U 148.5 -106</td></tr><tr><td>O 149.5 -106</td><td>U 149.5 -119</td></tr><tr><td>O 150 +100</td><td>U 150 -126</td></tr><tr><td>O 150.5 +105</td><td>U 150.5 -132</td></tr><tr><td>O 151 +111</td><td>U 151 -140</td></tr></table></div></details></td>
+<td>-4.5 -109<br>+4.5 -109</td>
+<td>-4.5 -109<br>+4.5 -109</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 149 -111<br>U 149 -111</td>
+<td>O 149 -111<br>U 149 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="miami ohio bowling green"><td>Wed 12/16 06:00 PM</td>
+<td>Miami Ohio<br>Bowling Green<details><summary>Alt lines (15)</summary><div class=alts><table class=alt><tr><th>Miami Ohio</th><th>Bowling Green</th></tr><tr><td>+1.5 -144</td><td>-1.5 +118</td></tr><tr><td>+1 -136</td><td>-1 +112</td></tr><tr><td>-1 -120</td><td>+1 -101</td></tr><tr><td>-2 -101</td><td>+2 -119</td></tr><tr><td>-2.5 +108</td><td>+2.5 -131</td></tr><tr><td>-3 +118</td><td>+3 -143</td></tr><tr><td>-3.5 +127</td><td>+3.5 -156</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 154.5 -139</td><td>U 154.5 +110</td></tr><tr><td>O 155 -133</td><td>U 155 +105</td></tr><tr><td>O 155.5 -125</td><td>U 155.5 -100</td></tr><tr><td>O 156 -119</td><td>U 156 -106</td></tr><tr><td>O 157 -106</td><td>U 157 -119</td></tr><tr><td>O 157.5 -100</td><td>U 157.5 -126</td></tr><tr><td>O 158 +105</td><td>U 158 -133</td></tr><tr><td>O 158.5 +110</td><td>U 158.5 -139</td></tr></table></div></details></td>
+<td>-1.5 -111<br>+1.5 -107</td>
+<td>-1.5 -111<br>+1.5 -107</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 156.5 -111<br>U 156.5 -111</td>
+<td>O 156.5 -111<br>U 156.5 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="florida international central florida"><td>Wed 12/16 06:00 PM</td>
+<td>Florida International<br>Central Florida<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Florida International</th><th>Central Florida</th></tr><tr><td>+18.5 -159</td><td>-18.5 +129</td></tr><tr><td>+18 -146</td><td>-18 +120</td></tr><tr><td>+17.5 -134</td><td>-17.5 +110</td></tr><tr><td>+17 -122</td><td>-17 +100</td></tr><tr><td>+16 +101</td><td>-16 -123</td></tr><tr><td>+15.5 +111</td><td>-15.5 -135</td></tr><tr><td>+15 +121</td><td>-15 -147</td></tr><tr><td>+14.5 +130</td><td>-14.5 -160</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 165 -142</td><td>U 165 +112</td></tr><tr><td>O 165.5 -134</td><td>U 165.5 +107</td></tr><tr><td>O 166 -128</td><td>U 166 +102</td></tr><tr><td>O 166.5 -121</td><td>U 166.5 -104</td></tr><tr><td>O 167.5 -107</td><td>U 167.5 -117</td></tr><tr><td>O 168 -102</td><td>U 168 -124</td></tr><tr><td>O 168.5 +104</td><td>U 168.5 -130</td></tr><tr><td>O 169 +109</td><td>U 169 -138</td></tr></table></div></details></td>
+<td>+16.5 -109<br>-16.5 -109</td>
+<td>+16.5 -109<br>-16.5 -109</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 167 -113<br>U 167 -109</td>
+<td>O 167 -113<br>U 167 -109</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="coastal carolina georgia southern"><td>Wed 12/16 06:00 PM</td>
+<td>Coastal Carolina<br>Georgia Southern<details><summary>Alt lines (15)</summary><div class=alts><table class=alt><tr><th>Coastal Carolina</th><th>Georgia Southern</th></tr><tr><td>+4.5 -159</td><td>-4.5 +130</td></tr><tr><td>+4 -147</td><td>-4 +120</td></tr><tr><td>+3.5 -134</td><td>-3.5 +111</td></tr><tr><td>+3 -122</td><td>-3 +101</td></tr><tr><td>+2 +101</td><td>-2 -122</td></tr><tr><td>+1.5 +111</td><td>-1.5 -134</td></tr><tr><td>+1 +117</td><td>-1 -142</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 151.5 -130</td><td>U 151.5 +104</td></tr><tr><td>O 152 -124</td><td>U 152 -101</td></tr><tr><td>O 152.5 -117</td><td>U 152.5 -107</td></tr><tr><td>O 153.5 -104</td><td>U 153.5 -118</td></tr><tr><td>O 154 +101</td><td>U 154 -127</td></tr><tr><td>O 154.5 +106</td><td>U 154.5 -134</td></tr><tr><td>O 155 +112</td><td>U 155 -141</td></tr><tr><td>O 155.5 +117</td><td>U 155.5 -148</td></tr></table></div></details></td>
+<td>+2.5 -109<br>-2.5 -109</td>
+<td>+2.5 -109<br>-2.5 -109</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 153 -111<br>U 153 -113</td>
+<td>O 153 -111<br>U 153 -113</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="georgia state james madison"><td>Wed 12/16 06:00 PM</td>
+<td>Georgia State<br>James Madison<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Georgia State</th><th>James Madison</th></tr><tr><td>+10.5 -165</td><td>-10.5 +134</td></tr><tr><td>+10 -152</td><td>-10 +124</td></tr><tr><td>+9.5 -139</td><td>-9.5 +114</td></tr><tr><td>+9 -126</td><td>-9 +104</td></tr><tr><td>+8 -103</td><td>-8 -118</td></tr><tr><td>+7.5 +107</td><td>-7.5 -130</td></tr><tr><td>+7 +116</td><td>-7 -142</td></tr><tr><td>+6.5 +126</td><td>-6.5 -154</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 146.5 -138</td><td>U 146.5 +110</td></tr><tr><td>O 147 -132</td><td>U 147 +105</td></tr><tr><td>O 147.5 -125</td><td>U 147.5 -101</td></tr><tr><td>O 148 -118</td><td>U 148 -107</td></tr><tr><td>O 149 -105</td><td>U 149 -120</td></tr><tr><td>O 149.5 +101</td><td>U 149.5 -127</td></tr><tr><td>O 150 +106</td><td>U 150 -134</td></tr><tr><td>O 150.5 +111</td><td>U 150.5 -140</td></tr></table></div></details></td>
+<td>+8.5 -113<br>-8.5 -105</td>
+<td>+8.5 -113<br>-8.5 -105</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 148.5 -110<br>U 148.5 -112</td>
+<td>O 148.5 -110<br>U 148.5 -112</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="old dominion marshall"><td>Wed 12/16 06:00 PM</td>
+<td>Old Dominion<br>Marshall<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Old Dominion</th><th>Marshall</th></tr><tr><td>+4.5 -171</td><td>-4.5 +139</td></tr><tr><td>+4 -157</td><td>-4 +128</td></tr><tr><td>+3.5 -144</td><td>-3.5 +118</td></tr><tr><td>+3 -131</td><td>-3 +108</td></tr><tr><td>+2.5 -116</td><td>-2.5 -102</td></tr><tr><td>+1.5 +104</td><td>-1.5 -126</td></tr><tr><td>+1 +109</td><td>-1 -133</td></tr><tr><td>-1 +121</td><td>+1 -148</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 138 -149</td><td>U 138 +117</td></tr><tr><td>O 138.5 -141</td><td>U 138.5 +111</td></tr><tr><td>O 139 -134</td><td>U 139 +106</td></tr><tr><td>O 139.5 -126</td><td>U 139.5 +101</td></tr><tr><td>O 140 -119</td><td>U 140 -104</td></tr><tr><td>O 141 -107</td><td>U 141 -118</td></tr><tr><td>O 141.5 -101</td><td>U 141.5 -124</td></tr><tr><td>O 142 +104</td><td>U 142 -131</td></tr></table></div></details></td>
+<td>+2 -106<br>-2 -114</td>
+<td>+2 -106<br>-2 -114</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 140.5 -113<br>U 140.5 -111</td>
+<td>O 140.5 -113<br>U 140.5 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="alabama south florida"><td>Wed 12/16 06:00 PM</td>
+<td>Alabama<br>South Florida<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Alabama</th><th>South Florida</th></tr><tr><td>-5 -166</td><td>+5 +135</td></tr><tr><td>-5.5 -153</td><td>+5.5 +125</td></tr><tr><td>-6 -140</td><td>+6 +115</td></tr><tr><td>-6.5 -127</td><td>+6.5 +105</td></tr><tr><td>-7.5 -103</td><td>+7.5 -117</td></tr><tr><td>-8 +106</td><td>+8 -129</td></tr><tr><td>-8.5 +116</td><td>+8.5 -141</td></tr><tr><td>-9 +125</td><td>+9 -152</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 172.5 -149</td><td>U 172.5 +118</td></tr><tr><td>O 173 -143</td><td>U 173 +113</td></tr><tr><td>O 173.5 -136</td><td>U 173.5 +108</td></tr><tr><td>O 174 -129</td><td>U 174 +103</td></tr><tr><td>O 174.5 -121</td><td>U 174.5 -102</td></tr><tr><td>O 175 -116</td><td>U 175 -108</td></tr><tr><td>O 176 -104</td><td>U 176 -120</td></tr><tr><td>O 176.5 +101</td><td>U 176.5 -127</td></tr></table></div></details></td>
+<td>-7 -114<br>+7 -105</td>
+<td>-7 -114<br>+7 -105</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 175.5 -110<br>U 175.5 -114</td>
+<td>O 175.5 -110<br>U 175.5 -114</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="canisius syracuse"><td>Wed 12/16 06:00 PM</td>
+<td>Canisius<br>Syracuse<details><summary>Alt lines (8)</summary><div class=alts><table class=alt><tr><th>Canisius</th><th>Syracuse</th></tr><tr><td>+32 -124</td><td>-32 +103</td></tr><tr><td>+31 -103</td><td>-31 -116</td></tr><tr><td>+30.5 +106</td><td>-30.5 -129</td></tr><tr><td>+30 +115</td><td>-30 -140</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 142.5 -127</td><td>U 142.5 +101</td></tr><tr><td>O 143 -120</td><td>U 143 -104</td></tr><tr><td>O 144 -107</td><td>U 144 -117</td></tr><tr><td>O 144.5 -101</td><td>U 144.5 -124</td></tr></table></div></details></td>
+<td>+31.5 -114<br>-31.5 -106</td>
+<td>+31.5 -114<br>-31.5 -106</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 143.5 -112<br>U 143.5 -110</td>
+<td>O 143.5 -112<br>U 143.5 -110</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="oakland toledo"><td>Wed 12/16 06:00 PM</td>
+<td>Oakland<br>Toledo<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Oakland</th><th>Toledo</th></tr><tr><td>+7 -164</td><td>-7 +134</td></tr><tr><td>+6.5 -151</td><td>-6.5 +124</td></tr><tr><td>+6 -138</td><td>-6 +114</td></tr><tr><td>+5.5 -126</td><td>-5.5 +104</td></tr><tr><td>+4.5 -102</td><td>-4.5 -119</td></tr><tr><td>+4 +108</td><td>-4 -131</td></tr><tr><td>+3.5 +117</td><td>-3.5 -142</td></tr><tr><td>+3 +126</td><td>-3 -154</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 151.5 -138</td><td>U 151.5 +109</td></tr><tr><td>O 152 -131</td><td>U 152 +104</td></tr><tr><td>O 152.5 -124</td><td>U 152.5 -101</td></tr><tr><td>O 153 -118</td><td>U 153 -107</td></tr><tr><td>O 154 -105</td><td>U 154 -120</td></tr><tr><td>O 154.5 +101</td><td>U 154.5 -127</td></tr><tr><td>O 155 +106</td><td>U 155 -134</td></tr><tr><td>O 155.5 +111</td><td>U 155.5 -141</td></tr></table></div></details></td>
+<td>+5 -112<br>-5 -106</td>
+<td>+5 -112<br>-5 -106</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 153.5 -110<br>U 153.5 -112</td>
+<td>O 153.5 -110<br>U 153.5 -112</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="northern arizona west virginia"><td>Wed 12/16 06:00 PM</td>
+<td>Northern Arizona<br>West Virginia<details><summary>Alt lines (8)</summary><div class=alts><table class=alt><tr><th>Northern Arizona</th><th>West Virginia</th></tr><tr><td>+29 -129</td><td>-29 +106</td></tr><tr><td>+28.5 -118</td><td>-28.5 -102</td></tr><tr><td>+27.5 +102</td><td>-27.5 -124</td></tr><tr><td>+27 +111</td><td>-27 -135</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 136 -126</td><td>U 136 -100</td></tr><tr><td>O 136.5 -119</td><td>U 136.5 -106</td></tr><tr><td>O 137.5 -106</td><td>U 137.5 -119</td></tr><tr><td>O 138 +100</td><td>U 138 -126</td></tr></table></div></details></td>
+<td>+28 -107<br>-28 -111</td>
+<td>+28 -107<br>-28 -111</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 137 -111<br>U 137 -111</td>
+<td>O 137 -111<br>U 137 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="south alabama arkansas state"><td>Wed 12/16 07:00 PM</td>
+<td>South Alabama<br>Arkansas State<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>South Alabama</th><th>Arkansas State</th></tr><tr><td>+9 -154</td><td>-9 +126</td></tr><tr><td>+8.5 -142</td><td>-8.5 +117</td></tr><tr><td>+8 -130</td><td>-8 +107</td></tr><tr><td>+7.5 -118</td><td>-7.5 -102</td></tr><tr><td>+6.5 +104</td><td>-6.5 -126</td></tr><tr><td>+6 +114</td><td>-6 -139</td></tr><tr><td>+5.5 +124</td><td>-5.5 -152</td></tr><tr><td>+5 +134</td><td>-5 -165</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 157 -140</td><td>U 157 +111</td></tr><tr><td>O 157.5 -133</td><td>U 157.5 +105</td></tr><tr><td>O 158 -126</td><td>U 158 +100</td></tr><tr><td>O 158.5 -119</td><td>U 158.5 -106</td></tr><tr><td>O 159.5 -106</td><td>U 159.5 -119</td></tr><tr><td>O 160 -100</td><td>U 160 -126</td></tr><tr><td>O 160.5 +105</td><td>U 160.5 -132</td></tr><tr><td>O 161 +111</td><td>U 161 -140</td></tr></table></div></details></td>
+<td>+7 -106<br>-7 -112</td>
+<td>+7 -106<br>-7 -112</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 159 -111<br>U 159 -111</td>
+<td>O 159 -111<br>U 159 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="oral roberts oklahoma state"><td>Wed 12/16 07:00 PM</td>
+<td>Oral Roberts<br>Oklahoma State<details><summary>Alt lines (8)</summary><div class=alts><table class=alt><tr><th>Oral Roberts</th><th>Oklahoma State</th></tr><tr><td>+24.5 -129</td><td>-24.5 +106</td></tr><tr><td>+24 -118</td><td>-24 -102</td></tr><tr><td>+23 +102</td><td>-23 -124</td></tr><tr><td>+22.5 +111</td><td>-22.5 -135</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 153 -126</td><td>U 153 +100</td></tr><tr><td>O 153.5 -119</td><td>U 153.5 -106</td></tr><tr><td>O 154.5 -106</td><td>U 154.5 -119</td></tr><tr><td>O 155 +100</td><td>U 155 -126</td></tr></table></div></details></td>
+<td>+23.5 -106<br>-23.5 -112</td>
+<td>+23.5 -106<br>-23.5 -112</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 154 -111<br>U 154 -111</td>
+<td>O 154 -111<br>U 154 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="morehead state tennessee"><td>Wed 12/16 07:00 PM</td>
+<td>Morehead State<br>Tennessee<details><summary>Alt lines (8)</summary><div class=alts><table class=alt><tr><th>Morehead State</th><th>Tennessee</th></tr><tr><td>+32.5 -124</td><td>-32.5 +102</td></tr><tr><td>+31.5 -102</td><td>-31.5 -116</td></tr><tr><td>+31 +106</td><td>-31 -129</td></tr><tr><td>+30.5 +116</td><td>-30.5 -141</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 142.5 -125</td><td>U 142.5 -100</td></tr><tr><td>O 143 -119</td><td>U 143 -106</td></tr><tr><td>O 144 -106</td><td>U 144 -119</td></tr><tr><td>O 144.5 -100</td><td>U 144.5 -126</td></tr></table></div></details></td>
+<td>+32 -114<br>-32 -106</td>
+<td>+32 -114<br>-32 -106</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 143.5 -111<br>U 143.5 -111</td>
+<td>O 143.5 -111<br>U 143.5 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="ul - monroe ul - lafayette"><td>Wed 12/16 07:00 PM</td>
+<td>UL - Monroe<br>UL - Lafayette<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>UL - Monroe</th><th>UL - Lafayette</th></tr><tr><td>+11 -153</td><td>-11 +125</td></tr><tr><td>+10.5 -141</td><td>-10.5 +116</td></tr><tr><td>+10 -129</td><td>-10 +106</td></tr><tr><td>+9.5 -117</td><td>-9.5 -103</td></tr><tr><td>+8.5 +105</td><td>-8.5 -127</td></tr><tr><td>+8 +115</td><td>-8 -140</td></tr><tr><td>+7.5 +125</td><td>-7.5 -153</td></tr><tr><td>+7 +135</td><td>-7 -166</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 133 -140</td><td>U 133 +111</td></tr><tr><td>O 133.5 -133</td><td>U 133.5 +106</td></tr><tr><td>O 134 -126</td><td>U 134 +100</td></tr><tr><td>O 134.5 -119</td><td>U 134.5 -105</td></tr><tr><td>O 135.5 -106</td><td>U 135.5 -118</td></tr><tr><td>O 136 -100</td><td>U 136 -125</td></tr><tr><td>O 136.5 +105</td><td>U 136.5 -132</td></tr><tr><td>O 137 +110</td><td>U 137 -139</td></tr></table></div></details></td>
+<td>+9 -105<br>-9 -114</td>
+<td>+9 -105<br>-9 -114</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 135 -111<br>U 135 -111</td>
+<td>O 135 -111<br>U 135 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="san francisco texas state"><td>Wed 12/16 07:30 PM</td>
+<td>San Francisco<br>Texas State<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>San Francisco</th><th>Texas State</th></tr><tr><td>+11.5 -157</td><td>-11.5 +128</td></tr><tr><td>+11 -145</td><td>-11 +119</td></tr><tr><td>+10.5 -132</td><td>-10.5 +109</td></tr><tr><td>+10 -120</td><td>-10 -101</td></tr><tr><td>+9 +102</td><td>-9 -124</td></tr><tr><td>+8.5 +112</td><td>-8.5 -136</td></tr><tr><td>+8 +122</td><td>-8 -149</td></tr><tr><td>+7.5 +132</td><td>-7.5 -162</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 135.5 -141</td><td>U 135.5 +112</td></tr><tr><td>O 136 -134</td><td>U 136 +107</td></tr><tr><td>O 136.5 -127</td><td>U 136.5 +101</td></tr><tr><td>O 137 -120</td><td>U 137 -104</td></tr><tr><td>O 138 -107</td><td>U 138 -117</td></tr><tr><td>O 138.5 -101</td><td>U 138.5 -124</td></tr><tr><td>O 139 +104</td><td>U 139 -131</td></tr><tr><td>O 139.5 +109</td><td>U 139.5 -138</td></tr></table></div></details></td>
+<td>+9.5 -107<br>-9.5 -111</td>
+<td>+9.5 -107<br>-9.5 -111</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 137.5 -112<br>U 137.5 -110</td>
+<td>O 137.5 -112<br>U 137.5 -110</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="louisiana tech troy"><td>Wed 12/16 07:30 PM</td>
+<td>Louisiana Tech<br>Troy<details><summary>Alt lines (15)</summary><div class=alts><table class=alt><tr><th>Louisiana Tech</th><th>Troy</th></tr><tr><td>+1 -142</td><td>-1 +117</td></tr><tr><td>-1 -127</td><td>+1 +105</td></tr><tr><td>-1.5 -119</td><td>+1.5 -101</td></tr><tr><td>-2.5 +103</td><td>+2.5 -125</td></tr><tr><td>-3 +113</td><td>+3 -137</td></tr><tr><td>-3.5 +123</td><td>+3.5 -150</td></tr><tr><td>-4 +133</td><td>+4 -163</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 133 -140</td><td>U 133 +111</td></tr><tr><td>O 133.5 -132</td><td>U 133.5 +105</td></tr><tr><td>O 134 -126</td><td>U 134 -100</td></tr><tr><td>O 134.5 -119</td><td>U 134.5 -106</td></tr><tr><td>O 135.5 -106</td><td>U 135.5 -119</td></tr><tr><td>O 136 +100</td><td>U 136 -126</td></tr><tr><td>O 136.5 +105</td><td>U 136.5 -132</td></tr><tr><td>O 137 +111</td><td>U 137 -140</td></tr></table></div></details></td>
+<td>-2 -107<br>+2 -111</td>
+<td>-2 -107<br>+2 -111</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 135 -111<br>U 135 -111</td>
+<td>O 135 -111<br>U 135 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="utah valley boise state"><td>Wed 12/16 08:00 PM</td>
+<td>Utah Valley<br>Boise State<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Utah Valley</th><th>Boise State</th></tr><tr><td>+17.5 -149</td><td>-17.5 +122</td></tr><tr><td>+17 -137</td><td>-17 +113</td></tr><tr><td>+16.5 -126</td><td>-16.5 +104</td></tr><tr><td>+15.5 -102</td><td>-15.5 -116</td></tr><tr><td>+15 +107</td><td>-15 -130</td></tr><tr><td>+14.5 +118</td><td>-14.5 -143</td></tr><tr><td>+14 +128</td><td>-14 -157</td></tr><tr><td>+13.5 +138</td><td>-13.5 -170</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 159.5 -140</td><td>U 159.5 +111</td></tr><tr><td>O 160 -134</td><td>U 160 +106</td></tr><tr><td>O 160.5 -127</td><td>U 160.5 +101</td></tr><tr><td>O 161 -120</td><td>U 161 -105</td></tr><tr><td>O 162 -107</td><td>U 162 -118</td></tr><tr><td>O 162.5 -101</td><td>U 162.5 -124</td></tr><tr><td>O 163 +105</td><td>U 163 -132</td></tr><tr><td>O 163.5 +109</td><td>U 163.5 -138</td></tr></table></div></details></td>
+<td>+16 -115<br>-16 -106</td>
+<td>+16 -115<br>-16 -106</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 161.5 -112<br>U 161.5 -110</td>
+<td>O 161.5 -112<br>U 161.5 -110</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="memphis texas"><td>Wed 12/16 08:00 PM</td>
+<td>Memphis<br>Texas<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Memphis</th><th>Texas</th></tr><tr><td>+17.5 -159</td><td>-17.5 +129</td></tr><tr><td>+17 -146</td><td>-17 +120</td></tr><tr><td>+16.5 -134</td><td>-16.5 +110</td></tr><tr><td>+16 -122</td><td>-16 +101</td></tr><tr><td>+15 +101</td><td>-15 -123</td></tr><tr><td>+14.5 +111</td><td>-14.5 -135</td></tr><tr><td>+14 +121</td><td>-14 -147</td></tr><tr><td>+13.5 +130</td><td>-13.5 -160</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 159.5 -139</td><td>U 159.5 +110</td></tr><tr><td>O 160 -133</td><td>U 160 +105</td></tr><tr><td>O 160.5 -125</td><td>U 160.5 -100</td></tr><tr><td>O 161 -119</td><td>U 161 -106</td></tr><tr><td>O 162 -106</td><td>U 162 -119</td></tr><tr><td>O 162.5 -100</td><td>U 162.5 -126</td></tr><tr><td>O 163 +105</td><td>U 163 -133</td></tr><tr><td>O 163.5 +110</td><td>U 163.5 -139</td></tr></table></div></details></td>
+<td>+15.5 -109<br>-15.5 -109</td>
+<td>+15.5 -109<br>-15.5 -109</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 161.5 -111<br>U 161.5 -111</td>
+<td>O 161.5 -111<br>U 161.5 -111</td>
+<td><span class="z">0</span><br><small></small></td></tr><tr class="" data-team="portland utah"><td>Wed 12/16 08:00 PM</td>
+<td>Portland<br>Utah<details><summary>Alt lines (16)</summary><div class=alts><table class=alt><tr><th>Portland</th><th>Utah</th></tr><tr><td>+13 -154</td><td>-13 +126</td></tr><tr><td>+12.5 -142</td><td>-12.5 +117</td></tr><tr><td>+12 -131</td><td>-12 +108</td></tr><tr><td>+11.5 -119</td><td>-11.5 -102</td></tr><tr><td>+10.5 +104</td><td>-10.5 -126</td></tr><tr><td>+10 +114</td><td>-10 -138</td></tr><tr><td>+9.5 +124</td><td>-9.5 -151</td></tr><tr><td>+9 +134</td><td>-9 -164</td></tr></table><table class=alt><tr><th>Over</th><th>Under</th></tr><tr><td>O 147.5 -139</td><td>U 147.5 +110</td></tr><tr><td>O 148 -133</td><td>U 148 +106</td></tr><tr><td>O 148.5 -126</td><td>U 148.5 +100</td></tr><tr><td>O 149 -120</td><td>U 149 -105</td></tr><tr><td>O 150 -106</td><td>U 150 -118</td></tr><tr><td>O 150.5 -100</td><td>U 150.5 -125</td></tr><tr><td>O 151 +105</td><td>U 151 -133</td></tr><tr><td>O 151.5 +111</td><td>U 151.5 -139</td></tr></table></div></details></td>
+<td>+11 -106<br>-11 -112</td>
+<td>+11 -106<br>-11 -112</td>
+<td><span class="z">0</span><br><small></small></td>
+<td>O 149.5 -112<br>U 149.5 -110</td>
+<td>O 149.5 -112<br>U 149.5 -110</td>
+<td><span class="z">0</span><br><small></small></td></tr></tbody></table></main></body></html>
