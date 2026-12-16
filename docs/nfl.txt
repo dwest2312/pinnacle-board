@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 16, 03:57 AM CT
+PINNACLE BOARD - updated Wed Dec 16, 04:05 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -15,9 +15,9 @@ Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   ALT TOTALS (O/U): 37 -157/+131, 37.5 -147/+123, 38 -137/+115, 38.5 -128/+107, 39 -119/-100, 40 -102/-117, 40.5 +105/-125, 41 +112/-134, 41.5 +120/-144, 42 +128/-154
 Sat 12/19 07:20 PM | Chicago Bears @ Buffalo Bills
   SPREAD: Chicago Bears +3 (-118) / Buffalo Bills -3 (+104) | open Buffalo Bills -2.5 | move -0.5 | last line move 08:02 PM
-  ALT SPREADS (Buffalo Bills): -5 +146/-171, -4.5 +140/-163, -4 +132/-153, -3.5 +124/-143, -2.5 -119/+106, -2 -127/+111, -1.5 -134/+117, -1 -142/+122
-  TOTAL: 56.5 O -111 / U -106 | open 54.5 | move +2 | last line move 04:32 PM
-  ALT TOTALS (O/U): 54 -159/+132, 54.5 -149/+124, 55 -139/+116, 55.5 -130/+109, 56 -121/+101, 57 -103/-115, 57.5 +104/-124, 58 +111/-132, 58.5 +119/-142, 59 +127/-152
+  ALT SPREADS (Buffalo Bills): -5 +146/-171, -4.5 +140/-163, -4 +134/-157, -3.5 +125/-144, -2.5 -119/+106, -2 -125/+110, -1.5 -131/+114, -1 -140/+121
+  TOTAL: 56.5 O -105 / U -111 | open 54.5 | move +2 | last line move 04:32 PM
+  ALT TOTALS (O/U): 54 -151/+126, 54.5 -142/+119, 55 -132/+111, 55.5 -123/+104, 56 -115/-104, 57 +102/-121, 57.5 +109/-130, 58 +116/-139, 58.5 +125/-149, 59 +133/-160
 Sun 12/20 12:00 PM | Cincinnati Bengals @ Carolina Panthers
   SPREAD: Cincinnati Bengals -3.5 (-104) / Carolina Panthers +3.5 (-108) | open Carolina Panthers +3 | move +0.5 | last line move 09:19 PM
   ALT SPREADS (Carolina Panthers): +1 +152/-179, +1.5 +144/-169, +2 +138/-161, +2.5 +132/-153, +3 +112/-127, +4 -117/+103, +4.5 -126/+110, +5 -134/+116, +5.5 -142/+122, +6 -153/+131
@@ -40,9 +40,9 @@ Sun 12/20 12:00 PM | Cleveland Browns @ New York Giants
   ALT TOTALS (O/U): 39 -155/+129, 39.5 -145/+121, 40 -135/+113, 40.5 -126/+106, 41 -118/-101, 42 -101/-118, 42.5 +106/-127, 43 +114/-136, 43.5 +122/-146, 44 +130/-156
 Sun 12/20 12:00 PM | Baltimore Ravens @ Pittsburgh Steelers
   SPREAD: Baltimore Ravens +2.5 (-103) / Pittsburgh Steelers -2.5 (-109) | open Pittsburgh Steelers -2.5 | move 0
-  ALT SPREADS (Pittsburgh Steelers): -5 +154/-181, -4.5 +146/-172, -4 +138/-161, -3.5 +130/-150, -3 +111/-126, -2 -117/+103, -1.5 -124/+108, -1 -132/+114
-  TOTAL: 39 O -106 / U -110 | open 39 | move 0
-  ALT TOTALS (O/U): 36.5 -152/+127, 37 -142/+119, 37.5 -133/+111, 38 -124/+104, 38.5 -115/-103, 39.5 +101/-120, 40 +109/-129, 40.5 +116/-138, 41 +124/-149, 41.5 +132/-159
+  ALT SPREADS (Pittsburgh Steelers): -5 +154/-182, -4.5 +146/-172, -4 +138/-162, -3.5 +130/-151, -3 +111/-126, -2 -116/+102, -1.5 -123/+108, -1 -131/+113
+  TOTAL: 39 O -112 / U -104 | open 39 | move 0
+  ALT TOTALS (O/U): 36.5 -161/+134, 37 -151/+126, 37.5 -140/+117, 38 -131/+110, 38.5 -122/+103, 39.5 -105/-114, 40 +103/-122, 40.5 +110/-131, 41 +117/-140, 41.5 +125/-150
 Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers
   SPREAD: New Orleans Saints +6.5 (-104) / Tampa Bay Buccaneers -6.5 (-109) | open Tampa Bay Buccaneers -6.5 | move 0
   ALT SPREADS (Tampa Bay Buccaneers): -9 +132/-155, -8.5 +129/-150, -8 +122/-141, -7.5 +116/-134, -7 +104/-118, -6 -119/+105, -5.5 -129/+113, -5 -137/+118, -4.5 -144/+124, -4 -156/+133
