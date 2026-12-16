@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Wed Dec 16, 07:58 AM CT
+PINNACLE BOARD - updated Wed Dec 16, 08:06 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
   SPREAD: San Francisco 49ers -10.5 (-107) / Los Angeles Chargers +10.5 (-107) | open Los Angeles Chargers +12.5 | move -2 | last line move 07:50 AM
-  ALT SPREADS (Los Angeles Chargers): +9 +117/-136, +9.5 +113/-131, +10 +103/-119, +11 -116/+102, +11.5 -126/+112, +12 -131/+115, +12.5 -138/+120, +13 -144/+124, +13.5 -149/+128
-  TOTAL: 50.5 O -107 / U -109 | open 47.5 | move +3 | last line move 11:18 AM
-  ALT TOTALS (O/U): 48 -154/+128, 48.5 -144/+120, 49 -134/+112, 49.5 -125/+105, 50 -117/-102, 51 -100/-119, 51.5 +107/-128, 52 +115/-137, 52.5 +123/-147, 53 +131/-157
+  ALT SPREADS (Los Angeles Chargers): +9 +117/-136, +9.5 +113/-131, +10 +103/-119, +11 -116/+102, +11.5 -126/+112, +12 -131/+115, +12.5 -138/+120, +13 -145/+124, +13.5 -149/+128
+  TOTAL: 50.5 O -104 / U -112 | open 47.5 | move +3 | last line move 11:18 AM
+  ALT TOTALS (O/U): 48 -150/+125, 48.5 -140/+117, 49 -131/+110, 49.5 -122/+103, 50 -114/-105, 51 +103/-122, 51.5 +110/-131, 52 +118/-140, 52.5 +126/-151, 53 +134/-161
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   SPREAD: Seattle Seahawks -11 (-109) / Philadelphia Eagles +11 (-104) | open Philadelphia Eagles +9.5 | move +1.5 | last line move 01:49 PM
   ALT SPREADS (Philadelphia Eagles): +9 +126/-146, +9.5 +121/-141, +10 +112/-130, +10.5 +102/-117, +11.5 -110/-102, +12 -115/+101, +12.5 -120/+105, +13 -128/+111, +13.5 -138/+119, +14 -160/+137
@@ -44,10 +44,10 @@ Sun 12/20 12:00 PM | Baltimore Ravens @ Pittsburgh Steelers
   TOTAL: 39 O -112 / U -104 | open 39 | move 0
   ALT TOTALS (O/U): 36.5 -161/+134, 37 -151/+126, 37.5 -140/+117, 38 -131/+110, 38.5 -122/+103, 39.5 -105/-114, 40 +103/-122, 40.5 +110/-131, 41 +117/-140, 41.5 +125/-150
 Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers
-  SPREAD: New Orleans Saints +6.5 (-104) / Tampa Bay Buccaneers -6.5 (-109) | open Tampa Bay Buccaneers -6.5 | move 0
-  ALT SPREADS (Tampa Bay Buccaneers): -9 +132/-155, -8.5 +129/-150, -8 +122/-141, -7.5 +116/-134, -7 +104/-118, -6 -119/+105, -5.5 -129/+113, -5 -137/+118, -4.5 -144/+124, -4 -156/+133
-  TOTAL: 42.5 O -110 / U -106 | open 44.5 | move -2 | last line move 06:55 PM
-  ALT TOTALS (O/U): 40 -158/+131, 40.5 -148/+123, 41 -138/+115, 41.5 -129/+108, 42 -120/+101, 43 -103/-116, 43.5 +105/-124, 44 +112/-133, 44.5 +120/-143, 45 +127/-153
+  SPREAD: New Orleans Saints +6.5 (-103) / Tampa Bay Buccaneers -6.5 (-109) | open Tampa Bay Buccaneers -6.5 | move 0
+  ALT SPREADS (Tampa Bay Buccaneers): -9 +132/-154, -8.5 +128/-150, -8 +122/-141, -7.5 +116/-133, -7 +104/-118, -6 -119/+105, -5.5 -129/+113, -5 -137/+118, -4.5 -144/+124, -4 -156/+133
+  TOTAL: 43 O -107 / U -111 | open 44.5 | move -1.5 | last line move 08:06 AM
+  ALT TOTALS (O/U): 40 -166/+137, 40.5 -155/+129, 41 -144/+121, 41.5 -135/+113, 42 -125/+105, 42.5 -115/-102, 43.5 +100/-119, 44 +107/-127, 44.5 +114/-137, 45 +122/-146
 Sun 12/20 12:00 PM | Indianapolis Colts @ Tennessee Titans
   SPREAD: Indianapolis Colts -1 (-103) / Tennessee Titans +1 (-109) | open Tennessee Titans -1.5 | move +2.5 | last line move 09:19 PM
   ALT SPREADS (Tennessee Titans): -2 +116/-134, -1.5 +109/-125, -1 +104/-118, +1.5 -117/+103, +2 -125/+109, +2.5 -133/+115, +3 -157/+134, +3.5 -182/+154
@@ -65,9 +65,9 @@ Sun 12/20 03:05 PM | New York Jets @ Arizona Cardinals
   ALT TOTALS (O/U): 41 -155/+129, 41.5 -145/+121, 42 -135/+113, 42.5 -126/+106, 43 -118/-101, 44 -101/-118, 44.5 +107/-127, 45 +114/-136, 45.5 +122/-146, 46 +130/-156
 Sun 12/20 03:25 PM | Denver Broncos @ Las Vegas Raiders
   SPREAD: Denver Broncos -6.5 (-106) / Las Vegas Raiders +6.5 (-106) | open Las Vegas Raiders +5 | move +1.5 | last line move 04:54 PM
-  ALT SPREADS (Las Vegas Raiders): +4 +132/-153, +4.5 +122/-142, +5 +117/-135, +5.5 +111/-127, +6 +102/-116, +7 -119/+105, +7.5 -135/+117, +8 -142/+122, +8.5 -151/+129, +9 -153/+131
-  TOTAL: 45 O -110 / U -108 | open 44 | move +1 | last line move 01:09 PM
-  ALT TOTALS (O/U): 42 -171/+141, 42.5 -160/+133, 43 -148/+124, 43.5 -139/+116, 44 -129/+108, 44.5 -118/+101, 45.5 -103/-116, 46 +104/-124, 46.5 +111/-133, 47 +119/-142
+  ALT SPREADS (Las Vegas Raiders): +4 +132/-154, +4.5 +122/-142, +5 +117/-135, +5.5 +111/-127, +6 +103/-116, +7 -119/+105, +7.5 -135/+117, +8 -142/+122, +8.5 -151/+129, +9 -153/+131
+  TOTAL: 45.5 O -107 / U -110 | open 44 | move +1.5 | last line move 08:06 AM
+  ALT TOTALS (O/U): 43 -153/+128, 43.5 -143/+120, 44 -133/+112, 44.5 -125/+105, 45 -116/-102, 46 +100/-119, 46.5 +108/-128, 47 +115/-137, 47.5 +123/-148, 48 +131/-158
 Sun 12/20 03:25 PM | Dallas Cowboys @ Los Angeles Rams
   SPREAD: Dallas Cowboys +3.5 (-114) / Los Angeles Rams -3.5 (+101) | open Los Angeles Rams -5.5 | move +2 | last line move 12:37 PM
   ALT SPREADS (Los Angeles Rams): -6 +141/-165, -5.5 +130/-152, -5 +124/-144, -4.5 +117/-135, -4 +110/-125, -3 -118/+104, -2.5 -144/+125, -2 -151/+130, -1.5 -160/+137, -1 -182/+155
