@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 10:43 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 10:51 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -15,9 +15,9 @@ Tue 12/15 10:10 PM | Denver Nuggets @ Portland Trail Blazers
   ALT TOTALS (O/U): 232 -143/+124, 232.5 -136/+118, 233 -130/+113, 233.5 -123/+107, 234 -117/+102, 234.5 -110/-102, 235.5 -100/-114, 236 +105/-120, 236.5 +110/-126, 237 +115/-132
 Wed 12/16 06:10 PM | Washington Wizards @ Boston Celtics
   SPREAD: Washington Wizards +12 (-104) / Boston Celtics -12 (-108) | open Boston Celtics -12 | move 0
-  ALT SPREADS (Boston Celtics): -14.5 +133/-154, -14 +124/-143, -13.5 +116/-134, -13 +108/-124, -12.5 +100/-115, -11.5 -119/+104, -11 -129/+112, -10.5 -139/+121, -10 -149/+129, -9.5 -160/+138
-  TOTAL: 219 O -110 / U -106 | open 217 | move +2 | last line move 10:02 PM
-  ALT TOTALS (O/U): 216 -148/+125, 216.5 -140/+119, 217 -134/+115, 217.5 -127/+109, 218 -122/+104, 218.5 -115/+100, 219.5 -105/-111, 220 +100/-117, 220.5 +105/-123, 221 +110/-129
+  ALT SPREADS (Boston Celtics): -14.5 +134/-154, -14 +125/-144, -13.5 +117/-134, -13 +109/-124, -12.5 +100/-115, -11.5 -118/+103, -11 -128/+112, -10.5 -138/+120, -10 -148/+129, -9.5 -159/+138
+  TOTAL: 219 O -106 / U -110 | open 217 | move +2 | last line move 10:02 PM
+  ALT TOTALS (O/U): 216 -141/+120, 216.5 -134/+114, 217 -128/+110, 217.5 -122/+104, 218 -116/-100, 218.5 -110/-104, 219.5 -101/-116, 220 +104/-122, 220.5 +109/-128, 221 +115/-135
 Wed 12/16 06:10 PM | Los Angeles Clippers @ Charlotte Hornets
   SPREAD: Los Angeles Clippers +3 (-102) / Charlotte Hornets -3 (-110) | open Charlotte Hornets -3 | move 0
   ALT SPREADS (Charlotte Hornets): -5.5 +131/-151, -5 +122/-141, -4.5 +114/-131, -4 +106/-122, -3.5 -102/-113, -2.5 -121/+105, -2 -131/+114, -1.5 -141/+123, -1 -148/+128
@@ -64,7 +64,7 @@ Wed 12/16 07:40 PM | Milwaukee Bucks @ Houston Rockets
   TOTAL: 229 O -108 / U -106 | open 229 | move 0
   ALT TOTALS (O/U): 226.5 -137/+117, 227 -131/+112, 227.5 -125/+107, 228 -119/+102, 228.5 -114/-103, 229.5 -104/-113, 230 +101/-118, 230.5 +106/-124, 231 +111/-130, 231.5 +116/-136
 Wed 12/16 08:40 PM | Los Angeles Lakers @ Minnesota Timberwolves
-  SPREAD: Los Angeles Lakers +3 (-108) / Minnesota Timberwolves -3 (-106) | open Minnesota Timberwolves -2.5 | move -0.5 | last line move 10:02 PM
-  ALT SPREADS (Minnesota Timberwolves): -5 +126/-145, -4.5 +117/-135, -4 +110/-126, -3.5 +102/-117, -2.5 -114/+102, -2 -126/+110, -1.5 -137/+119, -1 -144/+125
-  TOTAL: 226 O -105 / U -109 | open 224.5 | move +1.5 | last line move 10:02 PM
-  ALT TOTALS (O/U): 223.5 -134/+115, 224 -129/+110, 224.5 -122/+105, 225 -117/+100, 225.5 -111/-105, 226.5 -101/-115, 227 +103/-121, 227.5 +108/-126, 228 +113/-133, 228.5 +118/-138
+  SPREAD: Los Angeles Lakers +3 (-109) / Minnesota Timberwolves -3 (-105) | open Minnesota Timberwolves -2.5 | move -0.5 | last line move 10:02 PM
+  ALT SPREADS (Minnesota Timberwolves): -5 +126/-145, -4.5 +118/-135, -4 +110/-126, -3.5 +103/-118, -2.5 -114/+101, -2 -125/+109, -1.5 -136/+118, -1 -143/+124
+  TOTAL: 225.5 O -106 / U -110 | open 224.5 | move +1 | last line move 10:51 PM
+  ALT TOTALS (O/U): 223.5 -128/+109, 224 -122/+105, 224.5 -117/-100, 225 -111/-105, 226 -100/-114, 226.5 +103/-120, 227 +108/-126, 227.5 +113/-132, 228 +119/-139, 228.5 +123/-145
