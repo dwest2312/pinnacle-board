@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Wed Dec 16, 05:30 PM CT
+PINNACLE BOARD - updated Wed Dec 16, 05:38 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == College Football (38 games) ==
 Wed 12/16 06:30 PM | Fresno State @ South Alabama
   SPREAD: Fresno State -3 (+102) / South Alabama +3 (-114) | open South Alabama +4 | move -1 | last line move 03:29 PM
-  ALT SPREADS (South Alabama): +1 +120/-140, +1.5 +112/-131, +2 +107/-125, +2.5 +101/-118, +3.5 -136/+116, +4 -144/+123, +4.5 -151/+128, +5 -158/+134
-  TOTAL: 55.5 O -111 / U -109 | open 56 | move -0.5 | last line move 03:29 PM
-  ALT TOTALS (O/U): 54 -139/+114, 54.5 -131/+108, 55 -121/-100, 56 -105/-111, 56.5 -103/-117, 57 +102/-124, 57.5 +107/-130, 58 +115/-139
+  ALT SPREADS (South Alabama): +1 +120/-141, +1.5 +112/-131, +2 +107/-125, +2.5 +101/-118, +3.5 -136/+116, +4 -144/+122, +4.5 -150/+128, +5 -158/+134
+  TOTAL: 56 O -107 / U -109 | open 56 | move 0 | last line move 05:38 PM
+  ALT TOTALS (O/U): 54 -141/+116, 54.5 -133/+109, 55 -123/+101, 55.5 -113/-107, 56.5 -105/-115, 57 +101/-122, 57.5 +105/-128, 58 +113/-137
 Fri 12/18 10:00 AM | Connecticut @ Florida Atlantic
   SPREAD: Connecticut -2 (-109) / Florida Atlantic +2 (-109) | open Florida Atlantic +3 | move -1 | last line move 11:48 AM
   ALT SPREADS (Florida Atlantic): -1 +115/-138, +1 +103/-122, +1.5 -104/-115, +2.5 -112/-102, +3 -135/+113, +3.5 -155/+129, +4 -165/+137, +4.5 -172/+142
@@ -140,17 +140,17 @@ Tue 12/29 04:30 PM | Oklahoma State @ Clemson
   ALT TOTALS (O/U): 49.5 -146/+115, 50 -141/+111, 50.5 -134/+106, 51 -124/-102, 52 -106/-118, 52.5 -100/-125, 53 +103/-130, 53.5 +107/-134
 Tue 12/29 08:00 PM | Houston @ Oregon
   SPREAD: Houston +3.5 (-113) / Oregon -3.5 (-107) | open Oregon -4 | move +0.5 | last line move 06:06 PM
-  ALT SPREADS (Oregon): -6 +120/-146, -5.5 +113/-137, -5 +108/-132, -4.5 +104/-126, -4 +100/-117, -3 -125/+103, -2.5 -144/+118, -2 -153/+125
-  TOTAL: 56 O -111 / U -113 | open 56 | move 0
-  ALT TOTALS (O/U): 53.5 -148/+117, 54 -141/+112, 54.5 -133/+106, 55 -124/-101, 55.5 -113/-107, 56.5 -107/-118, 57 -101/-124, 57.5 +103/-130
+  ALT SPREADS (Oregon): -6 +120/-146, -5.5 +113/-137, -5 +109/-132, -4.5 +104/-126, -4 +100/-117, -3 -125/+103, -2.5 -144/+118, -2 -153/+125
+  TOTAL: 56.5 O -111 / U -113 | open 56 | move +0.5 | last line move 05:38 PM
+  ALT TOTALS (O/U): 53.5 -154/+121, 54 -147/+116, 54.5 -138/+110, 55 -129/+103, 55.5 -117/-103, 56 -115/-109, 57 -105/-119, 57.5 -100/-125
 Wed 12/30 10:30 AM | Louisville @ Auburn
   SPREAD: Louisville +7.5 (-116) / Auburn -7.5 (-104) | open Auburn -7 | move -0.5 | last line move 10:10 AM
   ALT SPREADS (Auburn): -9 +111/-135, -8.5 +108/-131, -8 +102/-124, -7 -116/-101, -6.5 -132/+109, -6 -141/+116, -5.5 -148/+121, -5 -155/+127
   TOTAL: 50 O -111 / U -109 | open 50 | move 0
   ALT TOTALS (O/U): 48 -142/+113, 48.5 -131/+104, 49 -125/-101, 49.5 -118/-106, 50.5 -109/-115, 51 -100/-125, 51.5 +107/-135, 52 +115/-145
 Wed 12/30 02:00 PM | Penn State @ Kentucky
-  SPREAD: Penn State +3 (-115) / Kentucky -3 (-102) | open Kentucky -3 | move 0
-  ALT SPREADS (Kentucky): -5 +128/-157, -4.5 +123/-150, -4 +117/-143, -3.5 +110/-134, -2.5 -120/-101, -2 -126/+104, -1.5 -132/+109, -1 -141/+116
+  SPREAD: Penn State +3 (-116) / Kentucky -3 (-101) | open Kentucky -3 | move 0
+  ALT SPREADS (Kentucky): -5 +130/-159, -4.5 +124/-152, -4 +118/-144, -3.5 +112/-136, -2.5 -118/-102, -2 -125/+103, -1.5 -131/+108, -1 -139/+115
   TOTAL: 46.5 O -109 / U -111 | open 46.5 | move 0
   ALT TOTALS (O/U): 44.5 -137/+108, 45 -128/+101, 45.5 -118/-106, 46 -114/-110, 47 -104/-121, 47.5 +102/-129, 48 +110/-138, 48.5 +116/-147
 Thu 12/31 11:00 AM | Florida @ Nebraska
@@ -169,13 +169,13 @@ Thu 12/31 02:45 PM | USC @ Mississippi
   TOTAL: 61.5 O -107 / U -113 | open 58.5 | move +3 | last line move 03:33 PM
   ALT TOTALS (O/U): 59.5 -135/+107, 60 -130/+103, 60.5 -125/-101, 61 -117/-107, 62 -102/-123, 62.5 +104/-131, 63 +110/-139, 63.5 +116/-146
 Thu 12/31 06:30 PM | Baylor @ Missouri
-  SPREAD: Baylor +3 (-103) / Missouri -3 (-114) | open Missouri -3.5 | move +0.5 | last line move 09:13 AM
-  ALT SPREADS (Missouri): -5 +120/-146, -4.5 +114/-139, -4 +108/-131, -3.5 +101/-122, -2.5 -134/+110, -2 -141/+116, -1.5 -146/+120, -1 -155/+127
-  TOTAL: 42 O -109 / U -111 | open 42 | move 0
+  SPREAD: Baylor +3 (-104) / Missouri -3 (-112) | open Missouri -3.5 | move +0.5 | last line move 09:13 AM
+  ALT SPREADS (Missouri): -5 +122/-148, -4.5 +116/-141, -4 +109/-133, -3.5 +102/-124, -2.5 -132/+109, -2 -139/+114, -1.5 -144/+118, -1 -153/+125
+  TOTAL: 42 O -110 / U -110 | open 42 | move 0
   ALT TOTALS (O/U): 40 -153/+120, 40.5 -142/+112, 41 -129/+103, 41.5 -116/-108, 42.5 -107/-117, 43 -101/-124, 43.5 +104/-131, 44 +113/-142
 Sat 01/02 11:00 AM | Oklahoma @ Wisconsin
-  SPREAD: Oklahoma -3.5 (-114) / Wisconsin +3.5 (-106) | open Wisconsin +3.5 | move 0
-  ALT SPREADS (Wisconsin): +2 +135/-166, +2.5 +127/-156, +3 +111/-135, +4 -112/-104, +4.5 -122/+101, +5 -128/+105, +5.5 -132/+109, +6 -141/+116
+  SPREAD: Oklahoma -3.5 (-112) / Wisconsin +3.5 (-108) | open Wisconsin +3.5 | move 0
+  ALT SPREADS (Wisconsin): +2 +133/-164, +2.5 +126/-154, +3 +110/-133, +4 -114/-103, +4.5 -124/+102, +5 -130/+107, +5.5 -134/+111, +6 -143/+118
   TOTAL: 37.5 O -110 / U -110 | open 37.5 | move 0
   ALT TOTALS (O/U): 35.5 -151/+119, 36 -145/+115, 36.5 -138/+109, 37 -125/-100, 38 -104/-121, 38.5 +103/-130, 39 +107/-135, 39.5 +110/-139
 Sat 01/02 02:30 PM | Memphis @ Louisiana Tech
