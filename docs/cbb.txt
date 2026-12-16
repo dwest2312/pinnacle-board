@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 09:22 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 09:30 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -214,20 +214,20 @@ Wed 12/16 06:00 PM | Miami Ohio @ Bowling Green
   TOTAL: 156.5 O -111 / U -111 | open 156.5 | move 0
   ALT TOTALS (O/U): 154.5 -139/+110, 155 -133/+105, 155.5 -125/-100, 156 -119/-106, 157 -106/-119, 157.5 -100/-126, 158 +105/-133, 158.5 +110/-139
 Wed 12/16 06:00 PM | Florida International @ Central Florida
-  SPREAD: Florida International +16.5 (-109) / Central Florida -16.5 (-109) | open Central Florida -16.5 | move 0
-  ALT SPREADS (Central Florida): -18.5 +129/-159, -18 +120/-146, -17.5 +110/-134, -17 +100/-122, -16 -123/+101, -15.5 -135/+111, -15 -147/+121, -14.5 -160/+130
-  TOTAL: 167 O -113 / U -109 | open 167 | move 0
-  ALT TOTALS (O/U): 165 -142/+112, 165.5 -134/+107, 166 -128/+102, 166.5 -121/-104, 167.5 -107/-117, 168 -102/-124, 168.5 +104/-130, 169 +109/-138
+  SPREAD: Florida International +17 (-106) / Central Florida -17 (-115) | open Central Florida -16.5 | move -0.5 | last line move 09:30 PM
+  ALT SPREADS (Central Florida): -19.5 +138/-170, -19 +128/-157, -18.5 +118/-143, -18 +107/-130, -17.5 -102/-116, -16.5 -126/+104, -16 -137/+113, -15.5 -149/+122
+  TOTAL: 167.5 O -109 / U -115 | open 167 | move +0.5 | last line move 09:30 PM
+  ALT TOTALS (O/U): 165 -144/+114, 165.5 -136/+108, 166 -130/+103, 166.5 -123/-102, 167 -115/-107, 168 -103/-122, 168.5 +102/-128, 169 +108/-135
 Wed 12/16 06:00 PM | Coastal Carolina @ Georgia Southern
   SPREAD: Coastal Carolina +2.5 (-109) / Georgia Southern -2.5 (-109) | open Georgia Southern -2.5 | move 0
-  ALT SPREADS (Georgia Southern): -4.5 +130/-159, -4 +120/-147, -3.5 +111/-134, -3 +101/-122, -2 -122/+101, -1.5 -134/+111, -1 -142/+117
-  TOTAL: 153 O -111 / U -113 | open 153 | move 0
-  ALT TOTALS (O/U): 151.5 -130/+104, 152 -124/-101, 152.5 -117/-107, 153.5 -104/-118, 154 +101/-127, 154.5 +106/-134, 155 +112/-141, 155.5 +117/-148
+  ALT SPREADS (Georgia Southern): -4.5 +130/-159, -4 +120/-147, -3.5 +110/-134, -3 +101/-122, -2 -122/+101, -1.5 -135/+111, -1 -143/+117
+  TOTAL: 154 O -110 / U -114 | open 153 | move +1 | last line move 09:30 PM
+  ALT TOTALS (O/U): 151.5 -144/+114, 152 -138/+109, 152.5 -130/+103, 153 -124/-102, 153.5 -116/-106, 154.5 -104/-120, 155 +101/-127, 155.5 +106/-134
 Wed 12/16 06:00 PM | Georgia State @ James Madison
-  SPREAD: Georgia State +8.5 (-113) / James Madison -8.5 (-105) | open James Madison -8.5 | move 0
-  ALT SPREADS (James Madison): -10.5 +134/-165, -10 +124/-152, -9.5 +114/-139, -9 +104/-126, -8 -118/-103, -7.5 -130/+107, -7 -142/+116, -6.5 -154/+126
-  TOTAL: 148.5 O -110 / U -112 | open 148.5 | move 0
-  ALT TOTALS (O/U): 146.5 -138/+110, 147 -132/+105, 147.5 -125/-101, 148 -118/-107, 149 -105/-120, 149.5 +101/-127, 150 +106/-134, 150.5 +111/-140
+  SPREAD: Georgia State +7.5 (-105) / James Madison -7.5 (-113) | open James Madison -8.5 | move +1 | last line move 09:30 PM
+  ALT SPREADS (James Madison): -9.5 +125/-153, -9 +116/-141, -8.5 +107/-129, -8 -103/-118, -7 -127/+105, -6.5 -140/+115, -6 -153/+125, -5.5 -166/+135
+  TOTAL: 148.5 O -109 / U -113 | open 148.5 | move 0
+  ALT TOTALS (O/U): 146.5 -137/+108, 147 -130/+104, 147.5 -123/-102, 148 -117/-108, 149 -104/-121, 149.5 +102/-128, 150 +107/-135, 150.5 +112/-142
 Wed 12/16 06:00 PM | Old Dominion @ Marshall
   SPREAD: Old Dominion +2 (-106) / Marshall -2 (-114) | open Marshall -2 | move 0
   ALT SPREADS (Marshall): -4.5 +139/-171, -4 +128/-157, -3.5 +118/-144, -3 +108/-131, -2.5 -102/-116, -1.5 -126/+104, -1 -133/+109, +1 -148/+121
@@ -244,10 +244,10 @@ Wed 12/16 06:00 PM | Canisius @ Syracuse
   TOTAL: 143.5 O -112 / U -110 | open 143.5 | move 0
   ALT TOTALS (O/U): 142.5 -127/+101, 143 -120/-104, 144 -107/-117, 144.5 -101/-124
 Wed 12/16 06:00 PM | Oakland @ Toledo
-  SPREAD: Oakland +5 (-112) / Toledo -5 (-106) | open Toledo -5 | move 0
-  ALT SPREADS (Toledo): -7 +134/-164, -6.5 +124/-151, -6 +114/-138, -5.5 +104/-126, -4.5 -119/-102, -4 -131/+108, -3.5 -142/+117, -3 -154/+126
+  SPREAD: Oakland +5 (-107) / Toledo -5 (-111) | open Toledo -5 | move 0
+  ALT SPREADS (Toledo): -7 +127/-156, -6.5 +118/-144, -6 +108/-132, -5.5 -101/-120, -4.5 -125/+103, -4 -137/+113, -3.5 -150/+123, -3 -163/+132
   TOTAL: 153.5 O -110 / U -112 | open 153.5 | move 0
-  ALT TOTALS (O/U): 151.5 -138/+109, 152 -131/+104, 152.5 -124/-101, 153 -118/-107, 154 -105/-120, 154.5 +101/-127, 155 +106/-134, 155.5 +111/-141
+  ALT TOTALS (O/U): 151.5 -138/+110, 152 -132/+105, 152.5 -125/-101, 153 -118/-106, 154 -105/-120, 154.5 +101/-126, 155 +106/-134, 155.5 +111/-140
 Wed 12/16 06:00 PM | Northern Arizona @ West Virginia
   SPREAD: Northern Arizona +28 (-107) / West Virginia -28 (-111) | open West Virginia -28 | move 0
   ALT SPREADS (West Virginia): -29 +106/-129, -28.5 -102/-118, -27.5 -124/+102, -27 -135/+111
@@ -259,10 +259,10 @@ Wed 12/16 07:00 PM | South Alabama @ Arkansas State
   TOTAL: 159 O -111 / U -111 | open 159 | move 0
   ALT TOTALS (O/U): 157 -140/+111, 157.5 -133/+105, 158 -126/+100, 158.5 -119/-106, 159.5 -106/-119, 160 -100/-126, 160.5 +105/-132, 161 +111/-140
 Wed 12/16 07:00 PM | Oral Roberts @ Oklahoma State
-  SPREAD: Oral Roberts +23.5 (-106) / Oklahoma State -23.5 (-112) | open Oklahoma State -23.5 | move 0
-  ALT SPREADS (Oklahoma State): -24.5 +106/-129, -24 -102/-118, -23 -124/+102, -22.5 -135/+111
-  TOTAL: 154 O -111 / U -111 | open 154 | move 0
-  ALT TOTALS (O/U): 153 -126/+100, 153.5 -119/-106, 154.5 -106/-119, 155 +100/-126
+  SPREAD: Oral Roberts +24 (-104) / Oklahoma State -24 (-114) | open Oklahoma State -23.5 | move -0.5 | last line move 09:30 PM
+  ALT SPREADS (Oklahoma State): -25 +104/-126, -24.5 -105/-116, -23.5 -127/+104, -23 -138/+114
+  TOTAL: 154 O -114 / U -108 | open 154 | move 0
+  ALT TOTALS (O/U): 153 -129/+103, 153.5 -122/-103, 154.5 -108/-116, 155 -103/-122
 Wed 12/16 07:00 PM | Morehead State @ Tennessee
   SPREAD: Morehead State +32 (-114) / Tennessee -32 (-106) | open Tennessee -32 | move 0
   ALT SPREADS (Tennessee): -32.5 +102/-124, -31.5 -116/-102, -31 -129/+106, -30.5 -141/+116
@@ -274,20 +274,20 @@ Wed 12/16 07:00 PM | UL - Monroe @ UL - Lafayette
   TOTAL: 135 O -111 / U -111 | open 135 | move 0
   ALT TOTALS (O/U): 133 -140/+111, 133.5 -133/+106, 134 -126/+100, 134.5 -119/-105, 135.5 -106/-118, 136 -100/-125, 136.5 +105/-132, 137 +110/-139
 Wed 12/16 07:30 PM | San Francisco @ Texas State
-  SPREAD: San Francisco +9.5 (-107) / Texas State -9.5 (-111) | open Texas State -9.5 | move 0
-  ALT SPREADS (Texas State): -11.5 +128/-157, -11 +119/-145, -10.5 +109/-132, -10 -101/-120, -9 -124/+102, -8.5 -136/+112, -8 -149/+122, -7.5 -162/+132
-  TOTAL: 137.5 O -112 / U -110 | open 137.5 | move 0
-  ALT TOTALS (O/U): 135.5 -141/+112, 136 -134/+107, 136.5 -127/+101, 137 -120/-104, 138 -107/-117, 138.5 -101/-124, 139 +104/-131, 139.5 +109/-138
+  SPREAD: San Francisco +8.5 (-109) / Texas State -8.5 (-109) | open Texas State -9.5 | move +1 | last line move 09:30 PM
+  ALT SPREADS (Texas State): -10.5 +130/-160, -10 +121/-147, -9.5 +111/-135, -9 +101/-122, -8 -122/+101, -7.5 -134/+110, -7 -146/+120, -6.5 -159/+130
+  TOTAL: 137.5 O -110 / U -112 | open 137.5 | move 0
+  ALT TOTALS (O/U): 135.5 -138/+109, 136 -132/+105, 136.5 -124/-101, 137 -118/-107, 138 -105/-120, 138.5 +101/-127, 139 +106/-134, 139.5 +111/-140
 Wed 12/16 07:30 PM | Louisiana Tech @ Troy
-  SPREAD: Louisiana Tech -2 (-107) / Troy +2 (-111) | open Troy +2 | move 0
-  ALT SPREADS (Troy): -1 +117/-142, +1 +105/-127, +1.5 -101/-119, +2.5 -125/+103, +3 -137/+113, +3.5 -150/+123, +4 -163/+133
+  SPREAD: Louisiana Tech -2 (-112) / Troy +2 (-107) | open Troy +2 | move 0
+  ALT SPREADS (Troy): -1 +122/-149, +1 +110/-133, +1.5 +103/-125, +2.5 -119/-101, +3 -131/+108, +3.5 -143/+118, +4 -155/+127
   TOTAL: 135 O -111 / U -111 | open 135 | move 0
-  ALT TOTALS (O/U): 133 -140/+111, 133.5 -132/+105, 134 -126/-100, 134.5 -119/-106, 135.5 -106/-119, 136 +100/-126, 136.5 +105/-132, 137 +111/-140
+  ALT TOTALS (O/U): 133 -140/+111, 133.5 -133/+105, 134 -126/+100, 134.5 -119/-105, 135.5 -106/-118, 136 -100/-125, 136.5 +105/-132, 137 +111/-139
 Wed 12/16 08:00 PM | Utah Valley @ Boise State
-  SPREAD: Utah Valley +16 (-115) / Boise State -16 (-106) | open Boise State -16 | move 0
-  ALT SPREADS (Boise State): -17.5 +122/-149, -17 +113/-137, -16.5 +104/-126, -15.5 -116/-102, -15 -130/+107, -14.5 -143/+118, -14 -157/+128, -13.5 -170/+138
-  TOTAL: 161.5 O -112 / U -110 | open 161.5 | move 0
-  ALT TOTALS (O/U): 159.5 -140/+111, 160 -134/+106, 160.5 -127/+101, 161 -120/-105, 162 -107/-118, 162.5 -101/-124, 163 +105/-132, 163.5 +109/-138
+  SPREAD: Utah Valley +17 (-112) / Boise State -17 (-108) | open Boise State -16 | move -1 | last line move 09:30 PM
+  ALT SPREADS (Boise State): -18.5 +120/-146, -18 +111/-135, -17.5 +102/-123, -16.5 -119/-100, -16 -133/+110, -15.5 -147/+120, -15 -160/+131, -14.5 -174/+141
+  TOTAL: 162 O -109 / U -115 | open 161.5 | move +0.5 | last line move 09:30 PM
+  ALT TOTALS (O/U): 159.5 -144/+114, 160 -137/+109, 160.5 -130/+103, 161 -123/-102, 161.5 -115/-107, 162.5 -103/-121, 163 +102/-128, 163.5 +107/-135
 Wed 12/16 08:00 PM | Memphis @ Texas
   SPREAD: Memphis +15.5 (-109) / Texas -15.5 (-109) | open Texas -15.5 | move 0
   ALT SPREADS (Texas): -17.5 +129/-159, -17 +120/-146, -16.5 +110/-134, -16 +101/-122, -15 -123/+101, -14.5 -135/+111, -14 -147/+121, -13.5 -160/+130
