@@ -1,5 +1,5 @@
 {
- "updated_ct": "Wed Dec 16, 10:47 AM CT",
+ "updated_ct": "Wed Dec 16, 10:55 AM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -1092,6 +1092,27 @@
    "open_under_price": -112,
    "line_move": 0.0,
    "changes": 1,
+   "last_line_move_ct": null,
+   "max_risk": 250
+  },
+  {
+   "id": "1642320216",
+   "league": "NFL",
+   "player": "AJ Barner",
+   "stat": "Touchdowns",
+   "away": "Seattle Seahawks",
+   "home": "Philadelphia Eagles",
+   "start": "2026-12-19T22:00:00Z",
+   "start_ct": "Sat 12/19 04:00 PM",
+   "line": 0.5,
+   "over_price": 173,
+   "under_price": -237,
+   "nv_over_pct": 34.2,
+   "open_line": 0.5,
+   "open_over_price": 173,
+   "open_under_price": -237,
+   "line_move": 0.0,
+   "changes": 0,
    "last_line_move_ct": null,
    "max_risk": 250
   },
