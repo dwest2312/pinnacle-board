@@ -1,5 +1,5 @@
 {
- "updated_ct": "Wed Dec 16, 04:09 PM CT",
+ "updated_ct": "Wed Dec 16, 04:17 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -9996,27 +9996,6 @@
    "open_under_price": -106,
    "line_move": 0.0,
    "changes": 4,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642318155",
-   "league": "NBA",
-   "player": "Terrence Shannon Jr.",
-   "stat": "Points",
-   "away": "Los Angeles Lakers",
-   "home": "Minnesota Timberwolves",
-   "start": "2026-12-17T02:40:00Z",
-   "start_ct": "Wed 12/16 08:40 PM",
-   "line": 11.5,
-   "over_price": -118,
-   "under_price": -112,
-   "nv_over_pct": 50.6,
-   "open_line": 11.5,
-   "open_over_price": -118,
-   "open_under_price": -112,
-   "line_move": 0.0,
-   "changes": 0,
    "last_line_move_ct": null,
    "max_risk": 250
   },
