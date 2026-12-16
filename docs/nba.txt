@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 15, 10:27 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 10:35 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -15,9 +15,9 @@ Tue 12/15 10:10 PM | Denver Nuggets @ Portland Trail Blazers
   ALT TOTALS (O/U): 232 -143/+124, 232.5 -136/+118, 233 -130/+113, 233.5 -123/+107, 234 -117/+102, 234.5 -110/-102, 235.5 -100/-114, 236 +105/-120, 236.5 +110/-126, 237 +115/-132
 Wed 12/16 06:10 PM | Washington Wizards @ Boston Celtics
   SPREAD: Washington Wizards +12 (-104) / Boston Celtics -12 (-108) | open Boston Celtics -12 | move 0
-  ALT SPREADS (Boston Celtics): -14.5 +133/-154, -14 +124/-143, -13.5 +116/-133, -13 +108/-124, -12.5 -100/-114, -11.5 -119/+104, -11 -129/+112, -10.5 -139/+121, -10 -149/+129, -9.5 -160/+138
-  TOTAL: 219 O -108 / U -108 | open 217 | move +2 | last line move 10:02 PM
-  ALT TOTALS (O/U): 216 -145/+124, 216.5 -138/+118, 217 -132/+113, 217.5 -125/+107, 218 -120/+102, 218.5 -113/-102, 219.5 -103/-113, 220 +102/-119, 220.5 +107/-125, 221 +112/-131
+  ALT SPREADS (Boston Celtics): -14.5 +133/-154, -14 +124/-143, -13.5 +116/-134, -13 +108/-124, -12.5 +100/-115, -11.5 -119/+104, -11 -129/+112, -10.5 -139/+121, -10 -149/+129, -9.5 -160/+138
+  TOTAL: 219 O -110 / U -106 | open 217 | move +2 | last line move 10:02 PM
+  ALT TOTALS (O/U): 216 -148/+125, 216.5 -140/+119, 217 -134/+115, 217.5 -127/+109, 218 -122/+104, 218.5 -115/+100, 219.5 -105/-111, 220 +100/-117, 220.5 +105/-123, 221 +110/-129
 Wed 12/16 06:10 PM | Los Angeles Clippers @ Charlotte Hornets
   SPREAD: Los Angeles Clippers +3 (-102) / Charlotte Hornets -3 (-110) | open Charlotte Hornets -3 | move 0
   ALT SPREADS (Charlotte Hornets): -5.5 +131/-151, -5 +122/-141, -4.5 +114/-131, -4 +106/-122, -3.5 -102/-113, -2.5 -121/+105, -2 -131/+114, -1.5 -141/+123, -1 -148/+128
@@ -39,10 +39,10 @@ Wed 12/16 06:40 PM | Dallas Mavericks @ Brooklyn Nets
   TOTAL: 225.5 O -107 / U -107 | open 225.5 | move 0
   ALT TOTALS (O/U): 223 -136/+117, 223.5 -130/+111, 224 -124/+106, 224.5 -118/+101, 225 -113/-103, 226 -103/-114, 226.5 +102/-119, 227 +107/-125, 227.5 +111/-130, 228 +117/-137
 Wed 12/16 07:10 PM | Utah Jazz @ Chicago Bulls
-  SPREAD: Utah Jazz +2.5 (-109) / Chicago Bulls -2.5 (-103) | open Chicago Bulls -2.5 | move 0
-  ALT SPREADS (Chicago Bulls): -5 +139/-161, -4.5 +130/-150, -4 +122/-140, -3.5 +113/-130, -3 +105/-120, -2 -114/-101, -1.5 -123/+107, -1 -129/+113
-  TOTAL: 236.5 O -106 / U -110 | open 236 | move +0.5 | last line move 10:19 PM
-  ALT TOTALS (O/U): 233.5 -141/+120, 234 -135/+115, 234.5 -128/+109, 235 -123/+105, 235.5 -117/+100, 236 -111/-104, 237 -102/-115, 237.5 +103/-120, 238 +108/-126, 238.5 +113/-132
+  SPREAD: Utah Jazz +2 (-105) / Chicago Bulls -2 (-109) | open Chicago Bulls -2.5 | move +0.5 | last line move 10:35 PM
+  ALT SPREADS (Chicago Bulls): -5 +145/-168, -4.5 +135/-156, -4 +126/-146, -3.5 +118/-135, -3 +109/-125, -2.5 +101/-113, -1.5 -118/+103, -1 -124/+108, +1 -136/+119
+  TOTAL: 236.5 O -107 / U -109 | open 236 | move +0.5 | last line move 10:19 PM
+  ALT TOTALS (O/U): 233.5 -141/+120, 234 -135/+115, 234.5 -128/+110, 235 -123/+105, 235.5 -117/+100, 236 -111/-103, 237 -102/-115, 237.5 +103/-120, 238 +108/-126, 238.5 +113/-132
 Wed 12/16 07:10 PM | Miami Heat @ Memphis Grizzlies
   SPREAD: Miami Heat -2.5 (-103) / Memphis Grizzlies +2.5 (-109) | open Memphis Grizzlies +2.5 | move 0
   ALT SPREADS (Memphis Grizzlies): +1 +112/-129, +1.5 +107/-122, +2 -101/-113, +3 -120/+105, +3.5 -131/+114, +4 -141/+122, +4.5 -151/+131, +5 -162/+140
@@ -50,14 +50,14 @@ Wed 12/16 07:10 PM | Miami Heat @ Memphis Grizzlies
   ALT TOTALS (O/U): 226 -138/+118, 226.5 -131/+112, 227 -125/+107, 227.5 -119/+102, 228 -114/-103, 229 -103/-113, 229.5 +101/-118, 230 +107/-125, 230.5 +111/-130, 231 +117/-137
 Wed 12/16 07:10 PM | New York Knicks @ New Orleans Pelicans
   SPREAD: New York Knicks -6 (-106) / New Orleans Pelicans +6 (-106) | open New Orleans Pelicans +6 | move 0
-  ALT SPREADS (New Orleans Pelicans): +3.5 +136/-157, +4 +127/-146, +4.5 +118/-136, +5 +110/-126, +5.5 +102/-117, +6.5 -117/+102, +7 -126/+110, +7.5 -136/+118, +8 -146/+127, +8.5 -157/+136
-  TOTAL: 222.5 O -109 / U -105 | open 222.5 | move 0
-  ALT TOTALS (O/U): 220 -139/+119, 220.5 -132/+113, 221 -127/+108, 221.5 -120/+103, 222 -115/-101, 223 -105/-111, 223.5 -100/-117, 224 +105/-123, 224.5 +110/-128, 225 +115/-135
+  ALT SPREADS (New Orleans Pelicans): +3.5 +135/-157, +4 +126/-146, +4.5 +118/-136, +5 +110/-126, +5.5 +102/-116, +6.5 -117/+102, +7 -127/+110, +7.5 -136/+119, +8 -146/+127, +8.5 -157/+136
+  TOTAL: 224.5 O -108 / U -108 | open 222.5 | move +2 | last line move 10:35 PM
+  ALT TOTALS (O/U): 221.5 -143/+122, 222 -137/+117, 222.5 -131/+112, 223 -125/+107, 223.5 -119/+102, 224 -112/-102, 225 -103/-114, 225.5 +102/-119, 226 +107/-125, 226.5 +112/-131
 Wed 12/16 07:10 PM | Sacramento Kings @ Oklahoma City Thunder
   SPREAD: Sacramento Kings +14.5 (-105) / Oklahoma City Thunder -14.5 (-109) | open Oklahoma City Thunder -15 | move +0.5 | last line move 09:14 PM
-  ALT SPREADS (Oklahoma City Thunder): -17.5 +146/-169, -17 +136/-157, -16.5 +127/-146, -16 +118/-136, -15.5 +109/-125, -15 +101/-114, -14 -118/+103, -13.5 -127/+110, -13 -136/+118, -12.5 -146/+126
-  TOTAL: 225.5 O -108 / U -108 | open 225.5 | move 0
-  ALT TOTALS (O/U): 223.5 -131/+112, 224 -126/+108, 224.5 -119/+102, 225 -114/-102, 226 -102/-112, 226.5 +101/-118, 227 +106/-124, 227.5 +111/-130, 228 +117/-137, 228.5 +122/-143
+  ALT SPREADS (Oklahoma City Thunder): -17.5 +145/-169, -17 +136/-157, -16.5 +127/-146, -16 +118/-136, -15.5 +109/-125, -15 +101/-114, -14 -118/+103, -13.5 -127/+111, -13 -136/+118, -12.5 -146/+127
+  TOTAL: 227 O -111 / U -105 | open 225.5 | move +1.5 | last line move 10:35 PM
+  ALT TOTALS (O/U): 225 -135/+115, 225.5 -128/+109, 226 -122/+105, 226.5 -116/-100, 227.5 -104/-110, 228 -100/-116, 228.5 +104/-122, 229 +110/-128, 229.5 +114/-134, 230 +121/-142
 Wed 12/16 07:40 PM | Milwaukee Bucks @ Houston Rockets
   SPREAD: Milwaukee Bucks +15 (-107) / Houston Rockets -15 (-105) | open Houston Rockets -15 | move 0
   ALT SPREADS (Houston Rockets): -17.5 +137/-158, -17 +127/-147, -16.5 +119/-137, -16 +111/-127, -15.5 +102/-117, -14.5 -116/+101, -14 -126/+109, -13.5 -135/+118, -13 -145/+126, -12.5 -156/+135
