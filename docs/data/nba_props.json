@@ -1,5 +1,5 @@
 {
- "updated_ct": "Tue Dec 15, 07:14 PM CT",
+ "updated_ct": "Tue Dec 15, 07:22 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -810,16 +810,16 @@
    "home": "Cleveland Cavaliers",
    "start": "2026-12-16T01:10:00Z",
    "start_ct": "Tue 12/15 07:10 PM",
-   "line": 1.5,
-   "over_price": -196,
-   "under_price": 146,
-   "nv_over_pct": 62.0,
+   "line": 2.5,
+   "over_price": 141,
+   "under_price": -190,
+   "nv_over_pct": 38.8,
    "open_line": 1.5,
    "open_over_price": -178,
    "open_under_price": 133,
-   "line_move": 0.0,
-   "changes": 6,
-   "last_line_move_ct": null,
+   "line_move": 1.0,
+   "changes": 7,
+   "last_line_move_ct": "07:22 PM",
    "max_risk": 250
   },
   {
