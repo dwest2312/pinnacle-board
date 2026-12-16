@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 16, 04:13 AM CT
+PINNACLE BOARD - updated Wed Dec 16, 04:21 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -122,9 +122,9 @@ Sat 12/19 11:00 AM | Iowa @ Tennessee
   ALT TOTALS (O/U): 35 -135/+109, 35.5 -128/+104, 36 -123/-101, 37 -103/-116, 37.5 +106/-131, 38 +115/-143, 38.5 +123/-153, 39 +127/-158
 Sat 12/19 02:30 PM | Boise State @ Texas
   SPREAD: Boise State +19 (-109) / Texas -19 (-111) | open Texas -20.5 | move +1.5 | last line move 09:31 AM
-  ALT SPREADS (Texas): -20.5 +102/-124, -20 -102/-118, -19.5 -107/-113, -18.5 -113/-103, -18 -123/+102, -17.5 -131/+108, -17 -141/+116, -16.5 -149/+122
+  ALT SPREADS (Texas): -20.5 +102/-124, -20 -102/-118, -19.5 -108/-113, -18.5 -113/-103, -18 -123/+102, -17.5 -131/+108, -17 -141/+116, -16.5 -149/+122
   TOTAL: 51 O -115 / U -107 | open 51.5 | move -0.5 | last line move 09:31 AM
-  ALT TOTALS (O/U): 49.5 -136/+110, 50 -131/+106, 50.5 -125/+101, 51.5 -104/-114, 52 +101/-125, 52.5 +108/-134, 53 +112/-139, 53.5 +115/-143
+  ALT TOTALS (O/U): 49.5 -136/+110, 50 -131/+106, 50.5 -125/+101, 51.5 -104/-114, 52 +101/-125, 52.5 +108/-134, 53 +112/-139, 53.5 +115/-142
 Sat 12/19 06:30 PM | Texas Tech @ Miami Florida
   SPREAD: Texas Tech +7.5 (-113) / Miami Florida -7.5 (-103) | open Miami Florida -7 | move -0.5 | last line move 03:04 PM
   ALT SPREADS (Miami Florida): -9.5 +111/-135, -9 +109/-132, -8.5 +106/-129, -8 +101/-122, -7 -119/-102, -6.5 -133/+110, -6 -143/+118, -5.5 -152/+124
@@ -136,8 +136,8 @@ Mon 12/21 10:00 AM | Appalachian State @ Middle Tennessee State
   TOTAL: 52.5 O -113 / U -109 | open 53 | move -0.5 | last line move 03:10 PM
   ALT TOTALS (O/U): 51 -140/+113, 51.5 -128/+104, 52 -121/-102, 53 -107/-111, 53.5 -106/-117, 54 +100/-123, 54.5 +105/-130, 55 +114/-142
 Mon 12/21 01:30 PM | Western Michigan @ Texas State
-  SPREAD: Western Michigan +13.5 (-104) / Texas State -13.5 (-112) | open Texas State -12.5 | move -1 | last line move 03:10 PM
-  ALT SPREADS (Texas State): -15.5 +115/-140, -15 +111/-135, -14.5 +107/-130, -14 -103/-118, -13 -119/-101, -12.5 -124/+102, -12 -129/+106, -11.5 -133/+109
+  SPREAD: Western Michigan +13.5 (-103) / Texas State -13.5 (-113) | open Texas State -12.5 | move -1 | last line move 03:10 PM
+  ALT SPREADS (Texas State): -15.5 +115/-139, -15 +111/-135, -14.5 +107/-130, -14 -103/-117, -13 -120/-101, -12.5 -125/+103, -12 -129/+107, -11.5 -133/+110
   TOTAL: 56.5 O -111 / U -111 | open 56.5 | move 0
   ALT TOTALS (O/U): 53.5 -157/+126, 54 -150/+121, 54.5 -141/+114, 55 -132/+107, 55.5 -119/+100, 56 -116/-106, 57 -106/-116, 57.5 -102/-121
 Tue 12/22 12:30 PM | Delaware @ Miami Ohio
@@ -360,8 +360,8 @@ Wed 12/16 07:40 PM | Milwaukee Bucks @ Houston Rockets
 Wed 12/16 08:40 PM | Los Angeles Lakers @ Minnesota Timberwolves
   SPREAD: Los Angeles Lakers +3 (-109) / Minnesota Timberwolves -3 (-105) | open Minnesota Timberwolves -2.5 | move -0.5 | last line move 10:02 PM
   ALT SPREADS (Minnesota Timberwolves): -5 +127/-146, -4.5 +118/-136, -4 +111/-127, -3.5 +103/-118, -2.5 -113/+101, -2 -125/+109, -1.5 -135/+118, -1 -142/+124
-  TOTAL: 226 O -106 / U -108 | open 224.5 | move +1.5 | last line move 01:16 AM
-  ALT TOTALS (O/U): 223.5 -134/+114, 224 -128/+110, 224.5 -122/+105, 225 -117/+100, 225.5 -112/-104, 226.5 -102/-115, 227 +103/-120, 227.5 +108/-126, 228 +113/-132, 228.5 +118/-138
+  TOTAL: 225.5 O -110 / U -106 | open 224.5 | move +1 | last line move 04:21 AM
+  ALT TOTALS (O/U): 223.5 -132/+113, 224 -127/+108, 224.5 -121/+103, 225 -115/-101, 226 -104/-110, 226.5 -100/-116, 227 +104/-122, 227.5 +109/-127, 228 +115/-134, 228.5 +119/-140
 
 == College Basketball (57 games) ==
 Tue 12/15 05:00 PM | Stony Brook @ Ohio State
@@ -615,10 +615,10 @@ Wed 12/16 07:00 PM | Oral Roberts @ Oklahoma State
   TOTAL: 155 O -110 / U -110 | open 154 | move +1 | last line move 11:31 PM
   ALT TOTALS (O/U): 154 -125/+101, 154.5 -117/-105, 155.5 -105/-117, 156 +100/-124
 Wed 12/16 07:00 PM | Morehead State @ Tennessee
-  SPREAD: Morehead State +31.5 (-105) / Tennessee -31.5 (-111) | open Tennessee -32 | move +0.5 | last line move 11:07 PM
-  ALT SPREADS (Tennessee): -32.5 +107/-127, -32 -102/-117, -31 -123/+104, -30.5 -135/+113
-  TOTAL: 142.5 O -108 / U -112 | open 143.5 | move -1 | last line move 11:31 PM
-  ALT TOTALS (O/U): 141.5 -121/-102, 142 -115/-107, 143 -103/-120, 143.5 +103/-127
+  SPREAD: Morehead State +31.5 (-109) / Tennessee -31.5 (-107) | open Tennessee -32 | move +0.5 | last line move 11:07 PM
+  ALT SPREADS (Tennessee): -32.5 +111/-132, -32 +102/-121, -31 -119/+100, -30.5 -130/+109
+  TOTAL: 142 O -114 / U -108 | open 143.5 | move -1.5 | last line move 04:21 AM
+  ALT TOTALS (O/U): 141.5 -120/-103, 142.5 -107/-113, 143 -102/-121, 143.5 +104/-128
 Wed 12/16 07:00 PM | UL - Monroe @ UL - Lafayette
   SPREAD: UL - Monroe +9 (-104) / UL - Lafayette -9 (-113) | open UL - Lafayette -9 | move 0
   ALT SPREADS (UL - Lafayette): -11 +126/-151, -10.5 +117/-139, -10 +107/-128, -9.5 -102/-116, -8.5 -126/+106, -8 -139/+116, -7.5 -152/+126, -7 -165/+137
