@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 16, 12:43 AM CT
+PINNACLE BOARD - updated Wed Dec 16, 12:52 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -300,8 +300,8 @@ Tue 12/15 10:10 PM | Denver Nuggets @ Portland Trail Blazers
 Wed 12/16 06:00 PM | Cleveland Cavaliers @ Orlando Magic
   SPREAD: Cleveland Cavaliers +3.5 (-110) / Orlando Magic -3.5 (-104) | open Orlando Magic -3.5 | move 0
   ALT SPREADS (Orlando Magic): -5.5 +128/-148, -5 +120/-138, -4.5 +112/-128, -4 +104/-119, -3 -112/-100, -2.5 -124/+108, -2 -134/+117, -1.5 -144/+125, -1 -151/+131
-  TOTAL: 217.5 O -107 / U -107 | open 217.5 | move 0
-  ALT TOTALS (O/U): 215 -137/+117, 215.5 -130/+111, 216 -124/+106, 216.5 -118/+101, 217 -113/-103, 218 -103/-113, 218.5 +102/-119, 219 +107/-125, 219.5 +111/-130, 220 +117/-137
+  TOTAL: 217 O -108 / U -108 | open 217.5 | move -0.5 | last line move 12:52 AM
+  ALT TOTALS (O/U): 215 -130/+111, 215.5 -124/+106, 216 -118/+101, 216.5 -113/-104, 217.5 -102/-113, 218 +102/-119, 218.5 +107/-125, 219 +112/-131, 219.5 +117/-137, 220 +123/-144
 Wed 12/16 06:10 PM | Washington Wizards @ Boston Celtics
   SPREAD: Washington Wizards +12 (-105) / Boston Celtics -12 (-107) | open Boston Celtics -12 | move 0
   ALT SPREADS (Boston Celtics): -14.5 +134/-155, -14 +126/-145, -13.5 +117/-135, -13 +109/-125, -12.5 +101/-116, -11.5 -118/+103, -11 -127/+111, -10.5 -137/+119, -10 -147/+128, -9.5 -158/+137
@@ -359,7 +359,7 @@ Wed 12/16 07:40 PM | Milwaukee Bucks @ Houston Rockets
   ALT TOTALS (O/U): 226.5 -129/+111, 227 -124/+106, 227.5 -117/+101, 228 -112/-104, 229 -101/-114, 229.5 +103/-120, 230 +108/-126, 230.5 +113/-132, 231 +118/-139, 231.5 +123/-145
 Wed 12/16 08:40 PM | Los Angeles Lakers @ Minnesota Timberwolves
   SPREAD: Los Angeles Lakers +3 (-110) / Minnesota Timberwolves -3 (-104) | open Minnesota Timberwolves -2.5 | move -0.5 | last line move 10:02 PM
-  ALT SPREADS (Minnesota Timberwolves): -5 +128/-148, -4.5 +120/-138, -4 +112/-129, -3.5 +104/-120, -2.5 -112/-100, -2 -123/+107, -1.5 -134/+116, -1 -140/+122
+  ALT SPREADS (Minnesota Timberwolves): -5 +128/-147, -4.5 +119/-137, -4 +112/-128, -3.5 +104/-119, -2.5 -113/+100, -2 -124/+108, -1.5 -134/+117, -1 -141/+123
   TOTAL: 225 O -110 / U -106 | open 224.5 | move +0.5 | last line move 11:07 PM
   ALT TOTALS (O/U): 223.5 -126/+108, 224 -121/+104, 224.5 -115/-101, 225.5 -105/-111, 226 +101/-115, 226.5 +104/-122, 227 +110/-128, 227.5 +114/-134, 228 +120/-141
 
@@ -596,7 +596,7 @@ Wed 12/16 06:00 PM | Old Dominion @ Marshall
   ALT TOTALS (O/U): 138 -139/+112, 138.5 -132/+106, 139 -125/+101, 139.5 -118/-104, 140.5 -106/-117, 141 +100/-124, 141.5 +105/-130, 142 +111/-138
 Wed 12/16 06:00 PM | Alabama @ South Florida
   SPREAD: Alabama -7 (-109) / South Florida +7 (-107) | open South Florida +7 | move 0
-  ALT SPREADS (South Florida): +5 +133/-160, +5.5 +123/-147, +6 +113/-135, +6.5 +103/-122, +7.5 -120/+101, +8 -132/+110, +8.5 -144/+120, +9 -156/+130
+  ALT SPREADS (South Florida): +5 +132/-159, +5.5 +122/-147, +6 +113/-134, +6.5 +103/-122, +7.5 -120/+101, +8 -132/+111, +8.5 -144/+121, +9 -156/+130
   TOTAL: 176 O -109 / U -111 | open 175.5 | move +0.5 | last line move 11:15 PM
   ALT TOTALS (O/U): 174 -136/+110, 174.5 -129/+104, 175 -123/-101, 175.5 -116/-106, 176.5 -104/-118, 177 +101/-124, 177.5 +106/-131, 178 +111/-137
 Wed 12/16 06:00 PM | Canisius @ Syracuse
