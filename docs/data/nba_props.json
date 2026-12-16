@@ -1,5 +1,5 @@
 {
- "updated_ct": "Wed Dec 16, 02:41 PM CT",
+ "updated_ct": "Wed Dec 16, 02:49 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -3989,27 +3989,6 @@
    "open_over_price": -115,
    "open_under_price": -115,
    "line_move": 1.0,
-   "changes": 2,
-   "last_line_move_ct": "11:36 AM",
-   "max_risk": 250
-  },
-  {
-   "id": "1642317846",
-   "league": "NBA",
-   "player": "Yaxel Lendeborg",
-   "stat": "Pts & Rebs & Asts",
-   "away": "Golden State Warriors",
-   "home": "Indiana Pacers",
-   "start": "2026-12-17T00:10:00Z",
-   "start_ct": "Wed 12/16 06:10 PM",
-   "line": 31.5,
-   "over_price": -108,
-   "under_price": -122,
-   "nv_over_pct": 48.6,
-   "open_line": 29.5,
-   "open_over_price": -140,
-   "open_under_price": 105,
-   "line_move": 2.0,
    "changes": 2,
    "last_line_move_ct": "11:36 AM",
    "max_risk": 250
