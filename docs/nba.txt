@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Tue Dec 15, 07:38 PM CT
+PINNACLE BOARD - updated Tue Dec 15, 07:46 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (2 games) ==
+== NBA (9 games) ==
 Tue 12/15 07:10 PM | San Antonio Spurs @ Cleveland Cavaliers
   SPREAD: San Antonio Spurs -3.5 (-106) / Cleveland Cavaliers +3.5 (-106) | open Cleveland Cavaliers +4.5 | move -1 | last line move 06:49 PM
   ALT SPREADS (Cleveland Cavaliers): +1 +132/-153, +1.5 +127/-146, +2 +118/-136, +2.5 +110/-126, +3 +102/-117, +4 -117/+102, +4.5 -126/+110, +5 -136/+118, +5.5 -146/+127, +6 -157/+136
@@ -13,3 +13,38 @@ Tue 12/15 10:10 PM | Denver Nuggets @ Portland Trail Blazers
   ALT SPREADS (Portland Trail Blazers): +1 +119/-135, +1.5 +114/-128, +2 +105/-118, +3 -113/+100, +3.5 -122/+109, +4 -132/+117, +4.5 -141/+125, +5 -152/+134
   TOTAL: 235.5 O -105 / U -109 | open 230.5 | move +5 | last line move 07:14 PM
   ALT TOTALS (O/U): 232.5 -141/+123, 233 -135/+118, 233.5 -128/+112, 234 -122/+107, 234.5 -115/+102, 235 -111/-104, 236 -100/-114, 236.5 +105/-120, 237 +110/-126
+Wed 12/16 06:10 PM | Washington Wizards @ Boston Celtics
+  SPREAD: Washington Wizards +12 (-104) / Boston Celtics -12 (-108) | open Boston Celtics -12 | move 0
+  ALT SPREADS (Boston Celtics): -14.5 +133/-154, -14 +124/-143, -13.5 +116/-133, -13 +108/-124, -12.5 -100/-114, -11.5 -119/+104, -11 -129/+112, -10.5 -139/+121, -10 -149/+129, -9.5 -160/+138
+  TOTAL: 217 O -106 / U -110 | open 217 | move 0
+  ALT TOTALS (O/U): 214 -142/+121, 214.5 -135/+115, 215 -129/+110, 215.5 -122/+105, 216 -117/+100, 216.5 -111/-104, 217.5 -102/-115, 218 +103/-121, 218.5 +108/-126, 219 +114/-133
+Wed 12/16 06:10 PM | Los Angeles Clippers @ Charlotte Hornets
+  SPREAD: Los Angeles Clippers +3 (-105) / Charlotte Hornets -3 (-107) | open Charlotte Hornets -3 | move 0
+  ALT SPREADS (Charlotte Hornets): -5.5 +134/-155, -5 +125/-144, -4.5 +117/-134, -4 +109/-125, -3.5 +101/-115, -2.5 -118/+103, -2 -128/+111, -1.5 -138/+120, -1 -144/+125
+  TOTAL: 213 O -107 / U -107 | open 213 | move 0
+  ALT TOTALS (O/U): 210.5 -136/+116, 211 -130/+111, 211.5 -124/+106, 212 -118/+101, 212.5 -113/-104, 213.5 -103/-113, 214 +102/-119, 214.5 +107/-125, 215 +112/-131, 215.5 +117/-137
+Wed 12/16 06:10 PM | Phoenix Suns @ Detroit Pistons
+  SPREAD: Phoenix Suns +5 (-106) / Detroit Pistons -5 (-106) | open Detroit Pistons -5 | move 0
+  ALT SPREADS (Detroit Pistons): -7.5 +136/-157, -7 +127/-146, -6.5 +118/-136, -6 +110/-126, -5.5 +102/-117, -4.5 -117/+102, -4 -126/+110, -3.5 -136/+118, -3 -146/+127, -2.5 -157/+136
+  TOTAL: 216.5 O -105 / U -109 | open 216.5 | move 0
+  ALT TOTALS (O/U): 214 -135/+115, 214.5 -128/+110, 215 -123/+105, 215.5 -117/-100, 216 -111/-105, 217 -101/-115, 217.5 +103/-121, 218 +109/-127, 218.5 +113/-132, 219 +119/-140
+Wed 12/16 06:10 PM | Golden State Warriors @ Indiana Pacers
+  SPREAD: Golden State Warriors +1.5 (-105) / Indiana Pacers -1.5 (-107) | open Indiana Pacers -1.5 | move 0
+  ALT SPREADS (Indiana Pacers): -4 +135/-156, -3.5 +126/-145, -3 +118/-135, -2.5 +109/-125, -2 +101/-116, -1 -114/-100, +1 -127/+111, +1.5 -134/+116
+  TOTAL: 232.5 O -110 / U -106 | open 232.5 | move 0
+  ALT TOTALS (O/U): 230.5 -132/+113, 231 -127/+108, 231.5 -120/+103, 232 -115/-101, 233 -104/-110, 233.5 -100/-116, 234 +105/-122, 234.5 +109/-128, 235 +115/-134, 235.5 +119/-140
+Wed 12/16 07:10 PM | Utah Jazz @ Chicago Bulls
+  SPREAD: Utah Jazz +2.5 (-106) / Chicago Bulls -2.5 (-106) | open Chicago Bulls -2.5 | move 0
+  ALT SPREADS (Chicago Bulls): -5 +136/-157, -4.5 +127/-146, -4 +118/-136, -3.5 +110/-126, -3 +102/-117, -2 -117/+102, -1.5 -126/+110, -1 -133/+116
+  TOTAL: 236 O -107 / U -107 | open 236 | move 0
+  ALT TOTALS (O/U): 233.5 -136/+116, 234 -130/+111, 234.5 -124/+106, 235 -118/+101, 235.5 -113/-103, 236.5 -103/-113, 237 +102/-119, 237.5 +106/-124, 238 +112/-131, 238.5 +116/-136
+Wed 12/16 07:10 PM | Miami Heat @ Memphis Grizzlies
+  SPREAD: Miami Heat -2.5 (-103) / Memphis Grizzlies +2.5 (-109) | open Memphis Grizzlies +2.5 | move 0
+  ALT SPREADS (Memphis Grizzlies): +1 +112/-129, +1.5 +107/-123, +2 -101/-113, +3 -120/+105, +3.5 -130/+114, +4 -140/+122, +4.5 -151/+131, +5 -162/+140
+  TOTAL: 230 O -107 / U -107 | open 230 | move 0
+  ALT TOTALS (O/U): 227.5 -136/+116, 228 -130/+111, 228.5 -123/+106, 229 -118/+101, 229.5 -113/-104, 230.5 -103/-114, 231 +102/-119, 231.5 +107/-125, 232 +112/-131, 232.5 +117/-137
+Wed 12/16 07:10 PM | New York Knicks @ New Orleans Pelicans
+  SPREAD: New York Knicks -6 (-108) / New Orleans Pelicans +6 (-104) | open New Orleans Pelicans +6 | move 0
+  ALT SPREADS (New Orleans Pelicans): +3.5 +138/-160, +4 +129/-149, +4.5 +121/-139, +5 +112/-129, +5.5 +104/-119, +6.5 -114/-100, +7 -124/+108, +7.5 -134/+116, +8 -143/+124, +8.5 -154/+133
+  TOTAL: 222.5 O -107 / U -107 | open 222.5 | move 0
+  ALT TOTALS (O/U): 220 -137/+117, 220.5 -130/+111, 221 -124/+107, 221.5 -118/+101, 222 -113/-103, 223 -103/-113, 223.5 +102/-119, 224 +107/-125, 224.5 +111/-130, 225 +117/-137
