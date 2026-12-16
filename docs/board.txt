@@ -1,11 +1,11 @@
-PINNACLE BOARD - updated Wed Dec 16, 12:27 AM CT
+PINNACLE BOARD - updated Wed Dec 16, 12:35 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
   SPREAD: San Francisco 49ers -11 (-103) / Los Angeles Chargers +11 (-110) | open Los Angeles Chargers +12.5 | move -1.5 | last line move 01:59 PM
-  ALT SPREADS (Los Angeles Chargers): +9 +121/-140, +9.5 +116/-135, +10 +106/-122, +10.5 -103/-111, +11.5 -118/+105, +12 -123/+109, +12.5 -129/+112, +13 -138/+118, +13.5 -146/+126, +14 -161/+137
+  ALT SPREADS (Los Angeles Chargers): +9 +121/-141, +9.5 +116/-135, +10 +106/-123, +10.5 -103/-111, +11.5 -118/+105, +12 -123/+108, +12.5 -129/+112, +13 -137/+118, +13.5 -146/+126, +14 -161/+137
   TOTAL: 50.5 O -107 / U -109 | open 47.5 | move +3 | last line move 11:18 AM
   ALT TOTALS (O/U): 48 -154/+129, 48.5 -144/+121, 49 -134/+113, 49.5 -126/+106, 50 -117/-102, 51 -100/-119, 51.5 +107/-127, 52 +114/-136, 52.5 +122/-146, 53 +130/-157
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
@@ -102,9 +102,9 @@ Wed 12/16 06:30 PM | Fresno State @ South Alabama
   ALT TOTALS (O/U): 53.5 -140/+113, 54 -133/+108, 54.5 -126/+102, 55 -117/-106, 56 -104/-118, 56.5 -101/-123, 57 +105/-129, 57.5 +109/-135
 Fri 12/18 10:00 AM | Connecticut @ Florida Atlantic
   SPREAD: Connecticut -2 (-111) / Florida Atlantic +2 (-109) | open Florida Atlantic +3 | move -1 | last line move 11:48 AM
-  ALT SPREADS (Florida Atlantic): -1 +115/-140, +1 +102/-124, +1.5 -104/-116, +2.5 -113/-104, +3 -135/+111, +3.5 -155/+127, +4 -165/+134, +4.5 -173/+140
-  TOTAL: 67 O -112 / U -110 | open 65 | move +2 | last line move 02:32 PM
-  ALT TOTALS (O/U): 64.5 -149/+120, 65 -141/+113, 65.5 -130/+106, 66 -124/+100, 66.5 -115/-104, 67.5 -108/-114, 68 -103/-120, 68.5 +102/-126
+  ALT SPREADS (Florida Atlantic): -1 +115/-140, +1 +102/-124, +1.5 -104/-116, +2.5 -113/-103, +3 -135/+111, +3.5 -155/+127, +4 -165/+135, +4.5 -173/+140
+  TOTAL: 67.5 O -112 / U -110 | open 65 | move +2.5 | last line move 12:35 AM
+  ALT TOTALS (O/U): 64.5 -155/+124, 65 -146/+118, 65.5 -136/+110, 66 -129/+104, 66.5 -120/+101, 67 -117/-105, 68 -107/-115, 68.5 -102/-121
 Fri 12/18 01:30 PM | Cincinnati @ Alabama
   SPREAD: Cincinnati +14 (-107) / Alabama -14 (-109) | open Alabama -13.5 | move -0.5 | last line move 09:58 PM
   ALT SPREADS (Alabama): -16 +106/-129, -15.5 +103/-125, -15 +100/-121, -14.5 -103/-118, -13.5 -120/-101, -13 -124/+102, -12.5 -128/+105, -12 -131/+108
@@ -328,8 +328,8 @@ Wed 12/16 06:40 PM | Dallas Mavericks @ Brooklyn Nets
   TOTAL: 225.5 O -107 / U -107 | open 225.5 | move 0
   ALT TOTALS (O/U): 223 -136/+117, 223.5 -130/+111, 224 -124/+106, 224.5 -118/+101, 225 -113/-103, 226 -103/-114, 226.5 +102/-119, 227 +107/-125, 227.5 +111/-130, 228 +117/-137
 Wed 12/16 06:40 PM | San Antonio Spurs @ Toronto Raptors
-  SPREAD: San Antonio Spurs -1.5 (-111) / Toronto Raptors +1.5 (-103) | open Toronto Raptors +1.5 | move 0
-  ALT SPREADS (Toronto Raptors): -1.5 +118/-136, -1 +113/-130, +1 +103/-118, +2 -111/-101, +2.5 -122/+107, +3 -132/+115, +3.5 -143/+124, +4 -153/+132, +4.5 -165/+142
+  SPREAD: San Antonio Spurs -1.5 (-107) / Toronto Raptors +1.5 (-107) | open Toronto Raptors +1.5 | move 0
+  ALT SPREADS (Toronto Raptors): -1.5 +113/-130, -1 +108/-124, +1 -102/-112, +2 -116/+103, +2.5 -128/+111, +3 -139/+121, +3.5 -150/+130, +4 -161/+139, +4.5 -173/+149
   TOTAL: 218.5 O -107 / U -109 | open 218.5 | move 0
   ALT TOTALS (O/U): 216.5 -129/+110, 217 -123/+106, 217.5 -117/+101, 218 -112/-104, 219 -101/-114, 219.5 +103/-120, 220 +108/-126, 220.5 +113/-132, 221 +118/-139, 221.5 +123/-145
 Wed 12/16 07:10 PM | Utah Jazz @ Chicago Bulls
@@ -348,18 +348,18 @@ Wed 12/16 07:10 PM | New York Knicks @ New Orleans Pelicans
   TOTAL: 224.5 O -108 / U -108 | open 222.5 | move +2 | last line move 10:35 PM
   ALT TOTALS (O/U): 221.5 -143/+122, 222 -137/+117, 222.5 -131/+112, 223 -125/+107, 223.5 -119/+102, 224 -112/-102, 225 -103/-114, 225.5 +102/-119, 226 +107/-125, 226.5 +112/-131
 Wed 12/16 07:10 PM | Sacramento Kings @ Oklahoma City Thunder
-  SPREAD: Sacramento Kings +14.5 (-105) / Oklahoma City Thunder -14.5 (-109) | open Oklahoma City Thunder -15 | move +0.5 | last line move 09:14 PM
-  ALT SPREADS (Oklahoma City Thunder): -17.5 +145/-169, -17 +136/-157, -16.5 +127/-146, -16 +118/-136, -15.5 +109/-125, -15 +101/-114, -14 -118/+103, -13.5 -127/+111, -13 -136/+118, -12.5 -146/+127
+  SPREAD: Sacramento Kings +14.5 (-109) / Oklahoma City Thunder -14.5 (-103) | open Oklahoma City Thunder -15 | move +0.5 | last line move 09:14 PM
+  ALT SPREADS (Oklahoma City Thunder): -17 +140/-162, -16.5 +131/-151, -16 +122/-140, -15.5 +114/-130, -15 +105/-120, -14 -113/-101, -13.5 -122/+107, -13 -132/+115, -12.5 -141/+123, -12 -152/+132
   TOTAL: 227 O -111 / U -105 | open 225.5 | move +1.5 | last line move 10:35 PM
-  ALT TOTALS (O/U): 225 -135/+115, 225.5 -128/+109, 226 -122/+105, 226.5 -116/-100, 227.5 -104/-110, 228 -100/-116, 228.5 +104/-122, 229 +110/-128, 229.5 +114/-134, 230 +121/-142
+  ALT TOTALS (O/U): 225 -135/+115, 225.5 -128/+109, 226 -122/+105, 226.5 -116/-100, 227.5 -104/-110, 228 -100/-116, 228.5 +104/-122, 229 +110/-128, 229.5 +114/-134, 230 +121/-141
 Wed 12/16 07:40 PM | Milwaukee Bucks @ Houston Rockets
-  SPREAD: Milwaukee Bucks +15 (-107) / Houston Rockets -15 (-105) | open Houston Rockets -15 | move 0
-  ALT SPREADS (Houston Rockets): -17.5 +137/-158, -17 +128/-147, -16.5 +119/-137, -16 +111/-127, -15.5 +103/-118, -14.5 -116/+101, -14 -125/+109, -13.5 -135/+117, -13 -145/+126, -12.5 -155/+134
-  TOTAL: 228 O -109 / U -107 | open 229 | move -1 | last line move 12:19 AM
-  ALT TOTALS (O/U): 226.5 -125/+107, 227 -120/+103, 227.5 -114/-102, 228.5 -104/-112, 229 +102/-117, 229.5 +106/-123, 230 +111/-130, 230.5 +116/-135, 231 +122/-143
+  SPREAD: Milwaukee Bucks +15 (-110) / Houston Rockets -15 (-102) | open Houston Rockets -15 | move 0
+  ALT SPREADS (Houston Rockets): -17.5 +141/-163, -17 +131/-152, -16.5 +123/-141, -16 +114/-131, -15.5 +106/-121, -14.5 -112/-102, -14 -122/+106, -13.5 -131/+114, -13 -140/+122, -12.5 -151/+131
+  TOTAL: 228.5 O -107 / U -109 | open 229 | move -0.5 | last line move 12:35 AM
+  ALT TOTALS (O/U): 226.5 -129/+111, 227 -124/+106, 227.5 -117/+101, 228 -112/-104, 229 -101/-114, 229.5 +103/-120, 230 +108/-126, 230.5 +113/-132, 231 +118/-139, 231.5 +123/-145
 Wed 12/16 08:40 PM | Los Angeles Lakers @ Minnesota Timberwolves
-  SPREAD: Los Angeles Lakers +3 (-110) / Minnesota Timberwolves -3 (-105) | open Minnesota Timberwolves -2.5 | move -0.5 | last line move 10:02 PM
-  ALT SPREADS (Minnesota Timberwolves): -5 +127/-147, -4.5 +119/-137, -4 +111/-128, -3.5 +103/-119, -2.5 -113/+100, -2 -124/+108, -1.5 -135/+117, -1 -142/+123
+  SPREAD: Los Angeles Lakers +3 (-110) / Minnesota Timberwolves -3 (-104) | open Minnesota Timberwolves -2.5 | move -0.5 | last line move 10:02 PM
+  ALT SPREADS (Minnesota Timberwolves): -5 +128/-148, -4.5 +120/-138, -4 +112/-129, -3.5 +104/-120, -2.5 -112/-100, -2 -123/+107, -1.5 -134/+116, -1 -140/+122
   TOTAL: 225 O -110 / U -106 | open 224.5 | move +0.5 | last line move 11:07 PM
   ALT TOTALS (O/U): 223.5 -126/+108, 224 -121/+104, 224.5 -115/-101, 225.5 -105/-111, 226 +101/-115, 226.5 +104/-122, 227 +110/-128, 227.5 +114/-134, 228 +120/-141
 
@@ -595,20 +595,20 @@ Wed 12/16 06:00 PM | Old Dominion @ Marshall
   TOTAL: 140 O -111 / U -109 | open 140.5 | move -0.5 | last line move 11:15 PM
   ALT TOTALS (O/U): 138 -139/+112, 138.5 -132/+106, 139 -125/+101, 139.5 -118/-104, 140.5 -106/-117, 141 +100/-124, 141.5 +105/-130, 142 +111/-138
 Wed 12/16 06:00 PM | Alabama @ South Florida
-  SPREAD: Alabama -7 (-113) / South Florida +7 (-103) | open South Florida +7 | move 0
-  ALT SPREADS (South Florida): +5 +137/-165, +5.5 +127/-152, +6 +117/-139, +6.5 +106/-127, +7.5 -116/-103, +8 -127/+107, +8.5 -139/+116, +9 -150/+125
+  SPREAD: Alabama -7 (-109) / South Florida +7 (-107) | open South Florida +7 | move 0
+  ALT SPREADS (South Florida): +5 +133/-160, +5.5 +123/-147, +6 +113/-135, +6.5 +103/-122, +7.5 -120/+101, +8 -132/+110, +8.5 -144/+120, +9 -156/+130
   TOTAL: 176 O -109 / U -111 | open 175.5 | move +0.5 | last line move 11:15 PM
-  ALT TOTALS (O/U): 174 -136/+110, 174.5 -129/+104, 175 -123/-100, 175.5 -116/-106, 176.5 -105/-118, 177 +101/-124, 177.5 +105/-130, 178 +111/-137
+  ALT TOTALS (O/U): 174 -136/+110, 174.5 -129/+104, 175 -123/-101, 175.5 -116/-106, 176.5 -104/-118, 177 +101/-124, 177.5 +106/-131, 178 +111/-137
 Wed 12/16 06:00 PM | Canisius @ Syracuse
   SPREAD: Canisius +32 (-104) / Syracuse -32 (-113) | open Syracuse -31.5 | move -0.5 | last line move 11:15 PM
   ALT SPREADS (Syracuse): -33 +105/-125, -32.5 -103/-115, -31.5 -125/+105, -31 -137/+115
   TOTAL: 144 O -111 / U -111 | open 143.5 | move +0.5 | last line move 11:15 PM
   ALT TOTALS (O/U): 142.5 -132/+107, 143 -125/+101, 143.5 -117/-104, 144.5 -105/-118
 Wed 12/16 06:00 PM | Oakland @ Toledo
-  SPREAD: Oakland +5 (-105) / Toledo -5 (-111) | open Toledo -5 | move 0
-  ALT SPREADS (Toledo): -7 +128/-154, -6.5 +119/-142, -6 +109/-130, -5.5 -101/-118, -4.5 -124/+104, -4 -137/+114, -3.5 -149/+125, -3 -162/+134
+  SPREAD: Oakland +5.5 (-115) / Toledo -5.5 (-104) | open Toledo -5 | move -0.5 | last line move 12:35 AM
+  ALT SPREADS (Toledo): -7 +124/-149, -6.5 +115/-137, -6 +106/-126, -5 -114/-102, -4.5 -128/+107, -4 -141/+118, -3.5 -154/+128, -3 -167/+138
   TOTAL: 153 O -109 / U -113 | open 153.5 | move -0.5 | last line move 12:03 AM
-  ALT TOTALS (O/U): 151.5 -128/+104, 152 -122/-101, 152.5 -116/-107, 153.5 -102/-119, 154 +103/-127, 154.5 +108/-134, 155 +114/-142, 155.5 +119/-148
+  ALT TOTALS (O/U): 151.5 -129/+104, 152 -122/-101, 152.5 -116/-107, 153.5 -102/-119, 154 +103/-127, 154.5 +108/-134, 155 +114/-142, 155.5 +119/-148
 Wed 12/16 06:00 PM | Northern Arizona @ West Virginia
   SPREAD: Northern Arizona +28 (-108) / West Virginia -28 (-108) | open West Virginia -28 | move 0
   ALT SPREADS (West Virginia): -29 +110/-131, -28.5 +101/-120, -27.5 -120/+101, -27 -131/+110
@@ -655,7 +655,7 @@ Wed 12/16 08:00 PM | Memphis @ Texas
   TOTAL: 161 O -113 / U -109 | open 161.5 | move -0.5 | last line move 10:19 PM
   ALT TOTALS (O/U): 159.5 -132/+107, 160 -126/+102, 160.5 -120/-103, 161.5 -106/-114, 162 -101/-122, 162.5 +104/-129, 163 +110/-136, 163.5 +115/-143
 Wed 12/16 08:00 PM | Portland @ Utah
-  SPREAD: Portland +11 (-105) / Utah -11 (-111) | open Utah -11 | move 0
-  ALT SPREADS (Utah): -13 +128/-153, -12.5 +118/-141, -12 +109/-129, -11.5 -101/-118, -10.5 -125/+105, -10 -137/+115, -9.5 -150/+125, -9 -163/+135
+  SPREAD: Portland +11 (-108) / Utah -11 (-108) | open Utah -11 | move 0
+  ALT SPREADS (Utah): -13 +132/-158, -12.5 +122/-146, -12 +112/-134, -11.5 +102/-122, -10.5 -121/+101, -10 -133/+111, -9.5 -145/+121, -9 -157/+131
   TOTAL: 149.5 O -111 / U -109 | open 149.5 | move 0
-  ALT TOTALS (O/U): 147.5 -138/+111, 148 -132/+106, 148.5 -125/+101, 149 -119/-104, 150 -105/-117, 150.5 +100/-124, 151 +106/-131, 151.5 +112/-138
+  ALT TOTALS (O/U): 147.5 -137/+111, 148 -131/+106, 148.5 -124/+101, 149 -118/-104, 150 -105/-117, 150.5 +101/-124, 151 +107/-132, 151.5 +112/-139
