@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Wed Dec 16, 11:03 AM CT
+PINNACLE BOARD - updated Wed Dec 16, 11:11 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
-  SPREAD: San Francisco 49ers -11 (-103) / Los Angeles Chargers +11 (-110) | open Los Angeles Chargers +12.5 | move -1.5 | last line move 10:23 AM
-  ALT SPREADS (Los Angeles Chargers): +9 +123/-142, +9.5 +118/-137, +10 +108/-125, +10.5 -102/-113, +11.5 -119/+106, +12 -124/+110, +12.5 -132/+115, +13 -137/+118, +13.5 -142/+122, +14 -159/+136
-  TOTAL: 50.5 O -105 / U -111 | open 47.5 | move +3 | last line move 11:18 AM
-  ALT TOTALS (O/U): 48 -150/+125, 48.5 -141/+118, 49 -131/+110, 49.5 -123/+103, 50 -114/-104, 51 +102/-122, 51.5 +110/-131, 52 +117/-140, 52.5 +125/-150, 53 +134/-161
+  SPREAD: San Francisco 49ers -10.5 (-108) / Los Angeles Chargers +10.5 (-106) | open Los Angeles Chargers +12.5 | move -2 | last line move 11:11 AM
+  ALT SPREADS (Los Angeles Chargers): +9 +118/-137, +9.5 +113/-131, +10 +104/-120, +11 -116/+102, +11.5 -125/+111, +12 -131/+115, +12.5 -138/+120, +13 -144/+124, +13.5 -148/+127
+  TOTAL: 50.5 O -104 / U -112 | open 47.5 | move +3 | last line move 11:18 AM
+  ALT TOTALS (O/U): 48 -150/+125, 48.5 -140/+118, 49 -131/+110, 49.5 -122/+103, 50 -114/-104, 51 +102/-122, 51.5 +110/-131, 52 +117/-140, 52.5 +126/-151, 53 +134/-161
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   SPREAD: Seattle Seahawks -11 (-109) / Philadelphia Eagles +11 (-104) | open Philadelphia Eagles +9.5 | move +1.5 | last line move 01:49 PM
   ALT SPREADS (Philadelphia Eagles): +9 +126/-146, +9.5 +121/-141, +10 +112/-130, +10.5 +102/-117, +11.5 -110/-102, +12 -115/+101, +12.5 -120/+105, +13 -128/+111, +13.5 -138/+119, +14 -160/+137
@@ -64,13 +64,13 @@ Sun 12/20 03:05 PM | New York Jets @ Arizona Cardinals
   TOTAL: 43.5 O -108 / U -108 | open 45.5 | move -2 | last line move 10:30 AM
   ALT TOTALS (O/U): 41 -155/+129, 41.5 -145/+121, 42 -135/+113, 42.5 -126/+106, 43 -118/-101, 44 -101/-118, 44.5 +107/-127, 45 +114/-136, 45.5 +122/-146, 46 +130/-156
 Sun 12/20 03:25 PM | Denver Broncos @ Las Vegas Raiders
-  SPREAD: Denver Broncos -7 (-106) / Las Vegas Raiders +7 (-107) | open Las Vegas Raiders +5 | move +2 | last line move 09:35 AM
-  ALT SPREADS (Las Vegas Raiders): +4 +145/-170, +4.5 +135/-157, +5 +129/-151, +5.5 +123/-142, +6 +114/-130, +6.5 +105/-118, +7.5 -122/+107, +8 -129/+111, +8.5 -138/+119, +9 -140/+120
+  SPREAD: Denver Broncos -7 (-105) / Las Vegas Raiders +7 (-108) | open Las Vegas Raiders +5 | move +2 | last line move 09:35 AM
+  ALT SPREADS (Las Vegas Raiders): +4.5 +134/-156, +5 +128/-149, +5.5 +121/-141, +6 +113/-130, +6.5 +104/-118, +7.5 -123/+108, +8 -129/+113, +8.5 -139/+120, +9 -141/+121, +9.5 -146/+125
   TOTAL: 45.5 O -107 / U -109 | open 44 | move +1.5 | last line move 08:06 AM
-  ALT TOTALS (O/U): 43 -154/+128, 43.5 -144/+120, 44 -134/+112, 44.5 -125/+105, 45 -116/-102, 46 +100/-119, 46.5 +108/-128, 47 +115/-137, 47.5 +123/-147, 48 +131/-157
+  ALT TOTALS (O/U): 43 -153/+128, 43.5 -144/+120, 44 -134/+112, 44.5 -125/+105, 45 -116/-102, 46 +100/-119, 46.5 +108/-128, 47 +115/-137, 47.5 +123/-147, 48 +131/-157
 Sun 12/20 03:25 PM | Dallas Cowboys @ Los Angeles Rams
-  SPREAD: Dallas Cowboys +3.5 (-118) / Los Angeles Rams -3.5 (+105) | open Los Angeles Rams -5.5 | move +2 | last line move 12:37 PM
-  ALT SPREADS (Los Angeles Rams): -6 +137/-160, -5.5 +130/-151, -5 +124/-144, -4.5 +118/-136, -4 +112/-127, -3 -119/+105, -2.5 -147/+127, -2 -158/+135, -1.5 -161/+137, -1 -183/+155
+  SPREAD: Dallas Cowboys +3 (+104) / Los Angeles Rams -3 (-118) | open Los Angeles Rams -5.5 | move +2.5 | last line move 11:11 AM
+  ALT SPREADS (Los Angeles Rams): -6 +138/-161, -5.5 +131/-153, -5 +125/-145, -4.5 +119/-137, -4 +113/-128, -3.5 +106/-119, -2.5 -146/+127, -2 -157/+134, -1.5 -159/+136, -1 -181/+154
   TOTAL: 51.5 O -110 / U -108 | open 51 | move +0.5 | last line move 01:09 PM
   ALT TOTALS (O/U): 48.5 -171/+141, 49 -159/+132, 49.5 -148/+124, 50 -138/+116, 50.5 -129/+108, 51 -118/+101, 52 -103/-116, 52.5 +104/-124, 53 +111/-133, 53.5 +119/-142
 Sun 12/20 07:20 PM | Detroit Lions @ Minnesota Vikings
