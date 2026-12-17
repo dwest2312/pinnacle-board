@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Thu Dec 17, 06:38 AM CT
+PINNACLE BOARD - updated Thu Dec 17, 06:46 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -91,13 +91,13 @@ Fri 12/18 10:00 AM | Connecticut @ Florida Atlantic
   TOTAL: 67.5 O -111 / U -109 | open 65 | move +2.5 | last line move 12:35 AM
   ALT TOTALS (O/U): 64.5 -153/+125, 65 -144/+118, 65.5 -134/+110, 66 -127/+105, 66.5 -118/+101, 67 -115/-105, 68 -105/-115, 68.5 -100/-121
 Fri 12/18 01:30 PM | Cincinnati @ Alabama
-  SPREAD: Cincinnati +16.5 (-110) / Alabama -16.5 (-108) | open Alabama -13.5 | move -3 | last line move 08:11 PM
-  ALT SPREADS (Alabama): -17 -101/-118, -16 -111/-107, -15.5 -115/-103, -15 -117/+102, -14.5 -123/+103, -14 -134/+113, -13.5 -145/+121
+  SPREAD: Cincinnati +15.5 (-109) / Alabama -15.5 (-109) | open Alabama -13.5 | move -2 | last line move 06:46 AM
+  ALT SPREADS (Alabama): -18.5 +125/-149, -18 +119/-142, -17.5 +111/-132, -17 +105/-125, -16.5 +100/-115, -16 -105/-113, -15 -112/-106, -14.5 -116/-102
   TOTAL: 54.5 O -110 / U -106 | open 54.5 | move 0
-  ALT TOTALS (O/U): 52.5 -133/+109, 53 -129/+106, 53.5 -125/+103, 54 -118/-102, 55 -103/-117, 55.5 +105/-127, 56 +110/-133, 56.5 +114/-138
+  ALT TOTALS (O/U): 52.5 -133/+109, 53 -129/+106, 53.5 -125/+103, 54 -118/-102, 55 -103/-118, 55.5 +105/-127, 56 +110/-133, 56.5 +114/-139
 Fri 12/18 07:00 PM | Indiana @ BYU
-  SPREAD: Indiana -1.5 (-110) / BYU +1.5 (-108) | open BYU -1 | move +2.5 | last line move 09:31 PM
-  ALT SPREADS (BYU): -1.5 +113/-134, -1 +108/-128, +1 -101/-113, +2 -113/-105, +2.5 -118/-101, +3 -138/+116
+  SPREAD: Indiana -1 (-104) / BYU +1 (-110) | open BYU -1 | move +2 | last line move 06:46 AM
+  ALT SPREADS (BYU): -2 +110/-131, -1.5 +105/-124, -1 -101/-118, +1.5 -117/-101, +2 -123/+104, +2.5 -129/+108, +3 -151/+126
   TOTAL: 43.5 O -113 / U -107 | open 44 | move -0.5 | last line move 05:05 PM
   ALT TOTALS (O/U): 42 -131/+108, 42.5 -126/+104, 43 -120/-101, 44 -103/-113, 44.5 +103/-125, 45 +111/-135, 45.5 +118/-144, 46 +123/-150
 Sat 12/19 11:00 AM | Iowa @ Tennessee
@@ -271,17 +271,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52 O -109 / U -111 | open 52 | move 0
   ALT TOTALS (O/U): 50 -146/+115, 50.5 -139/+110, 51 -129/+102, 51.5 -118/-106, 52.5 -104/-121, 53 -100/-125, 53.5 +103/-129, 54 +109/-137
 
-== NBA (11 games) ==
-Wed 12/16 06:40 PM | Dallas Mavericks @ Brooklyn Nets
-  SPREAD: Dallas Mavericks -5 (-103) / Brooklyn Nets +5 (-109) | open Brooklyn Nets +3.5 | move +1.5 | last line move 06:42 PM
-  ALT SPREADS (Brooklyn Nets): +2 +144/-164, +2.5 +135/-153, +3 +127/-143, +3.5 +118/-133, +4 +109/-122, +4.5 +101/-111, +5.5 -118/+105, +6 -127/+113, +6.5 -136/+121, +7 -146/+129
-  TOTAL: 223 O -108 / U -106 | open 225.5 | move -2.5 | last line move 06:26 PM
-  ALT TOTALS (O/U): 221 -132/+115, 221.5 -125/+109, 222 -119/+104, 222.5 -113/-101, 223.5 -102/-110, 224 +102/-117, 224.5 +107/-123, 225 +113/-129, 225.5 +118/-135, 226 +124/-142
-Wed 12/16 06:40 PM | San Antonio Spurs @ Toronto Raptors
-  SPREAD: San Antonio Spurs -2.5 (-108) / Toronto Raptors +2.5 (-102) | open Toronto Raptors +1.5 | move +1 | last line move 05:54 PM
-  ALT SPREADS (Toronto Raptors): +1 +120/-135, +1.5 +114/-129, +2 +106/-119, +3 -112/-100, +3.5 -122/+108, +4 -131/+116, +4.5 -140/+124, +5 -151/+133
-  TOTAL: 217 O -106 / U -108 | open 218.5 | move -1.5 | last line move 06:26 PM
-  ALT TOTALS (O/U): 215 -129/+113, 215.5 -123/+107, 216 -117/+102, 216.5 -111/-103, 217.5 -100/-112, 218 +104/-119, 218.5 +109/-125, 219 +114/-131, 219.5 +119/-137, 220 +125/-144
+== NBA (9 games) ==
 Wed 12/16 07:10 PM | Utah Jazz @ Chicago Bulls
   SPREAD: Utah Jazz +1 (-105) / Chicago Bulls -1 (-105) | open Chicago Bulls -2.5 | move +1.5 | last line move 06:10 PM
   ALT SPREADS (Chicago Bulls): -3.5 +135/-152, -3 +125/-142, -2.5 +117/-132, -2 +109/-122, -1.5 +100/-113, +1 -119/+105, +1.5 -125/+111, +2 -135/+119
@@ -323,8 +313,8 @@ Thu 12/17 06:10 PM | Dallas Mavericks @ Philadelphia 76ers
   TOTAL: 225.5 O -109 / U -107 | open 224 | move +1.5 | last line move 01:57 AM
   ALT TOTALS (O/U): 222.5 -143/+122, 223 -138/+117, 223.5 -131/+112, 224 -125/+107, 224.5 -119/+102, 225 -113/-101, 226 -103/-113, 226.5 +101/-118, 227 +106/-124, 227.5 +111/-130
 Thu 12/17 08:10 PM | Atlanta Hawks @ Denver Nuggets
-  SPREAD: Atlanta Hawks +4.5 (-107) / Denver Nuggets -4.5 (-105) | open Denver Nuggets -7 | move +2.5 | last line move 03:25 AM
-  ALT SPREADS (Denver Nuggets): -7 +137/-158, -6.5 +128/-147, -6 +120/-137, -5.5 +111/-128, -5 +103/-118, -4 -116/+101, -3.5 -125/+109, -3 -135/+117, -2.5 -144/+125, -2 -154/+133
+  SPREAD: Atlanta Hawks +4.5 (-110) / Denver Nuggets -4.5 (-102) | open Denver Nuggets -7 | move +2.5 | last line move 03:25 AM
+  ALT SPREADS (Denver Nuggets): -7 +141/-163, -6.5 +131/-152, -6 +123/-142, -5.5 +114/-131, -5 +106/-121, -4 -112/-102, -3.5 -122/+106, -3 -131/+114, -2.5 -140/+122, -2 -150/+130
   TOTAL: 233 O -110 / U -106 | open 232.5 | move +0.5 | last line move 02:45 AM
   ALT TOTALS (O/U): 231 -133/+114, 231.5 -126/+108, 232 -121/+104, 232.5 -115/-101, 233.5 -104/-110, 234 -100/-116, 234.5 +104/-122, 235 +110/-128, 235.5 +114/-134, 236 +120/-141
 
@@ -410,10 +400,10 @@ Thu 12/17 05:00 PM | Illinois State @ Murray State
   TOTAL: 152.5 O -113 / U -109 | open 151 | move +1.5 | last line move 01:16 AM
   ALT TOTALS (O/U): 150 -147/+118, 150.5 -139/+112, 151 -132/+107, 151.5 -125/+101, 152 -118/-103, 153 -107/-115, 153.5 -102/-121, 154 +103/-128
 Thu 12/17 07:00 PM | Wisc Green Bay @ North Dakota
-  SPREAD: Wisc Green Bay +1 (-109) / North Dakota -1 (-107) | open North Dakota +1 | move -2 | last line move 11:16 PM
-  ALT SPREADS (North Dakota): -3 +129/-155, -2.5 +119/-143, -2 +109/-130, -1.5 -101/-118, +1 -123/+103, +1.5 -130/+109, +2 -142/+119
+  SPREAD: Wisc Green Bay +1 (-105) / North Dakota -1 (-111) | open North Dakota +1 | move -2 | last line move 11:16 PM
+  ALT SPREADS (North Dakota): -3 +124/-149, -2.5 +115/-137, -2 +105/-125, -1.5 -105/-113, +1 -128/+107, +1.5 -136/+114, +2 -149/+124
   TOTAL: 148 O -107 / U -113 | open 149 | move -1 | last line move 01:41 AM
-  ALT TOTALS (O/U): 146 -134/+108, 146.5 -127/+103, 147 -121/-102, 147.5 -115/-108, 148.5 -102/-121, 149 +103/-128, 149.5 +108/-134, 150 +114/-142
+  ALT TOTALS (O/U): 146 -134/+108, 146.5 -127/+103, 147 -121/-102, 147.5 -115/-107, 148.5 -102/-121, 149 +103/-128, 149.5 +108/-134, 150 +114/-142
 Thu 12/17 08:00 PM | Idaho State @ UC Davis
   SPREAD: Idaho State +5 (-108) / UC Davis -5 (-108) | open UC Davis -5 | move 0
   ALT SPREADS (UC Davis): -7 +131/-158, -6.5 +122/-146, -6 +112/-133, -5.5 +102/-121, -4.5 -121/+102, -4 -133/+112, -3.5 -145/+121, -3 -157/+131
