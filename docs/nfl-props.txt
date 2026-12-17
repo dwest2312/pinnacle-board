@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 17, 10:40 AM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 17, 10:48 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -41,7 +41,7 @@ Justin Herbert Touchdowns 0.5 | O +436 / U -620 | NV over 17.8% | open 0.5 | mov
 Kaelon Black Rush Attempts 7.5 | O -115 / U -105 | NV over 51.1% | open 7.5 | move 0
 Kaelon Black Rushing Yards 29.5 | O -113 / U -107 | NV over 50.6% | open 32.5 | move -3 (last 09:27 AM)
 Kaelon Black Touchdowns 0.5 | O +274 / U -355 | NV over 25.5% | open 0.5 | move 0
-Keaton Mitchell Rushing Yards 6.5 | O -110 / U -110 | NV over 50.0% | open 6.5 | move 0
+Keaton Mitchell Rushing Yards 6.5 | O +104 / U -127 | NV over 46.7% | open 6.5 | move 0
 Keenan Allen Receiving Yards 34.5 | O -115 / U -105 | NV over 51.1% | open 27.5 | move +7 (last 09:43 AM)
 Keenan Allen Receptions 3.5 | O +116 / U -141 | NV over 44.2% | open 2.5 | move +1 (last 09:03 AM)
 Keenan Allen Touchdowns 0.5 | O +232 / U -294 | NV over 28.8% | open 0.5 | move 0
@@ -164,3 +164,11 @@ Ty Johnson Receptions 1.5 | O -197 / U +146 | NV over 62.0% | open 1.5 | move 0
 Tyler Bass Field Goals 1.5 | O -120 / U -106 | NV over 51.5% | open 1.5 | move 0
 Zavion Thomas Receiving Yards 8.5 | O -118 / U -112 | NV over 50.6% | open 8.5 | move 0
 Zavion Thomas Receptions 1.5 | O +182 / U -250 | NV over 33.2% | open 1.5 | move 0
+
+== Sun 12/20 12:00 PM | Atlanta Falcons @ Washington Commanders ==
+Andy Dalton Pass Attempts 33.5 | O -122 / U -108 | NV over 51.4% | open 33.5 | move 0
+Andy Dalton Pass Completions 20.5 | O -130 / U -102 | NV over 52.8% | open 20.5 | move 0
+Andy Dalton Passing Yards 215.5 | O -115 / U -115 | NV over 50.0% | open 215.5 | move 0
+Andy Dalton Touchdown Passes 0.5 | O -256 / U +185 | NV over 67.2% | open 0.5 | move 0
+Bijan Robinson Rush Attempts 18.5 | O -108 / U -122 | NV over 48.6% | open 18.5 | move 0
+Bijan Robinson Rushing Yards 80.5 | O -125 / U -106 | NV over 51.9% | open 80.5 | move 0
