@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 16, 09:31 PM CT
+PINNACLE BOARD - updated Wed Dec 16, 09:39 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -224,10 +224,10 @@ Wed 12/16 09:30 PM | Southern @ Oregon
   TOTAL: 155.5 O -111 / U -111 | open 153.5 | move +2 | last line move 08:59 PM
   ALT TOTALS (O/U): 155 -117/-105, 156 -104/-117, 156.5 +101/-124, 157 +106/-131
 Thu 12/17 05:00 PM | Illinois State @ Murray State
-  SPREAD: Illinois State +9 (-108) / Murray State -9 (-108) | open Murray State -9 | move 0
-  ALT SPREADS (Murray State): -11 +131/-157, -10.5 +121/-145, -10 +112/-133, -9.5 +102/-121, -8.5 -121/+102, -8 -133/+112, -7.5 -146/+122, -7 -158/+131
-  TOTAL: 151 O -111 / U -109 | open 151 | move 0
-  ALT TOTALS (O/U): 149 -140/+113, 149.5 -132/+107, 150 -126/+102, 150.5 -119/-104, 151.5 -106/-117, 152 -100/-123, 152.5 +105/-130, 153 +111/-137
+  SPREAD: Illinois State +9 (-107) / Murray State -9 (-109) | open Murray State -9 | move 0
+  ALT SPREADS (Murray State): -11 +130/-157, -10.5 +121/-144, -10 +111/-132, -9.5 +101/-120, -8.5 -122/+102, -8 -134/+112, -7.5 -146/+122, -7 -159/+132
+  TOTAL: 151.5 O -112 / U -110 | open 151 | move +0.5 | last line move 09:39 PM
+  ALT TOTALS (O/U): 149 -148/+119, 149.5 -140/+113, 150 -134/+108, 150.5 -126/+102, 151 -118/-102, 152 -106/-116, 152.5 -101/-122, 153 +105/-129
 Thu 12/17 07:00 PM | Wisc Green Bay @ North Dakota
   SPREAD: Wisc Green Bay -1 (-106) / North Dakota +1 (-112) | open North Dakota +1 | move 0
   ALT SPREADS (North Dakota): -2 +116/-138, -1.5 +107/-127, -1 +101/-120, +1.5 -118/+101, +2 -133/+111, +2.5 -146/+122, +3 -160/+133, +3.5 -174/+144
@@ -243,3 +243,5 @@ Thu 12/17 08:30 PM | Cleveland State @ Oregon State
   ALT SPREADS (Oregon State): -23 +104/-127, -22.5 -104/-116, -21.5 -126/+104, -21 -138/+113
   TOTAL: 157 O -109 / U -114 | open 157 | move 0
   ALT TOTALS (O/U): 156 -123/-102, 156.5 -116/-108, 157.5 -104/-121, 158 +102/-128
+
+ERRORS: NFL: HTTP Error 403: Forbidden; CFB: HTTP Error 403: Forbidden
