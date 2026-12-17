@@ -1,5 +1,5 @@
 {
- "updated_ct": "Wed Dec 16, 09:07 PM CT",
+ "updated_ct": "Wed Dec 16, 09:15 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -978,16 +978,16 @@
    "home": "Los Angeles Chargers",
    "start": "2026-12-18T01:15:00Z",
    "start_ct": "Thu 12/17 07:15 PM",
-   "line": 36.5,
-   "over_price": -133,
-   "under_price": 106,
-   "nv_over_pct": 54.0,
+   "line": 40.5,
+   "over_price": -115,
+   "under_price": -109,
+   "nv_over_pct": 50.6,
    "open_line": 31.5,
    "open_over_price": -114,
    "open_under_price": -114,
-   "line_move": 5.0,
-   "changes": 6,
-   "last_line_move_ct": "04:09 PM",
+   "line_move": 9.0,
+   "changes": 7,
+   "last_line_move_ct": "09:15 PM",
    "max_risk": 500
   },
   {
