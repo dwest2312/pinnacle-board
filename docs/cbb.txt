@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Wed Dec 16, 08:03 PM CT
+PINNACLE BOARD - updated Wed Dec 16, 08:11 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== College Basketball (44 games) ==
+== College Basketball (47 games) ==
 Wed 12/16 05:00 PM | Norfolk State @ Columbia
   SPREAD: Norfolk State +11 (-108) / Columbia -11 (-108) | open Columbia -10.5 | move -0.5 | last line move 10:23 AM
   ALT SPREADS (Columbia): -13 +131/-157, -12.5 +121/-145, -12 +111/-133, -11.5 +101/-121, -10.5 -121/+102, -10 -134/+112, -9.5 -146/+122, -9 -158/+132
@@ -204,10 +204,10 @@ Wed 12/16 08:00 PM | Utah Valley @ Boise State
   TOTAL: 162.5 O -109 / U -114 | open 161.5 | move +1 | last line move 07:14 PM
   ALT TOTALS (O/U): 160 -147/+118, 160.5 -139/+112, 161 -131/+106, 161.5 -122/-101, 162 -114/-106, 163 -103/-120, 163.5 +102/-126, 164 +107/-133
 Wed 12/16 08:00 PM | Long Island @ Louisville
-  SPREAD: Long Island +34 (-104) / Louisville -34 (-112) | open Louisville -34 | move 0 | last line move 07:55 PM
-  ALT SPREADS (Louisville): -35 +106/-127, -34.5 -102/-116, -33.5 -124/+104, -33 -136/+114
-  TOTAL: 148.5 O -109 / U -113 | open 151.5 | move -3 | last line move 07:22 PM
-  ALT TOTALS (O/U): 147 -127/+103, 147.5 -121/-102, 148 -114/-106, 149 -103/-120
+  SPREAD: Long Island +34.5 (-103) / Louisville -34.5 (-113) | open Louisville -34 | move -0.5 | last line move 08:11 PM
+  ALT SPREADS (Louisville): -35.5 +105/-125, -35 -103/-115, -34 -125/+105, -33.5 -137/+115
+  TOTAL: 148.5 O -113 / U -109 | open 151.5 | move -3 | last line move 07:22 PM
+  ALT TOTALS (O/U): 147 -132/+107, 147.5 -126/+102, 148 -118/-102, 149 -106/-116
 Wed 12/16 08:00 PM | Memphis @ Texas
   SPREAD: Memphis +16 (-107) / Texas -16 (-109) | open Texas -15.5 | move -0.5 | last line move 07:22 PM
   ALT SPREADS (Texas): -18 +130/-156, -17.5 +120/-144, -17 +110/-132, -16.5 +101/-120, -15.5 -123/+103, -15 -135/+113, -14.5 -147/+123, -14 -160/+133
@@ -223,3 +223,18 @@ Wed 12/16 09:30 PM | Southern @ Oregon
   ALT SPREADS (Oregon): -28 +107/-127, -27.5 -102/-117, -26.5 -123/+104, -26 -135/+113
   TOTAL: 153.5 O -110 / U -110 | open 153.5 | move 0 | last line move 02:57 PM
   ALT TOTALS (O/U): 152.5 -124/+101, 153 -118/-105, 154 -105/-118, 154.5 +101/-125
+Thu 12/17 05:00 PM | Illinois State @ Murray State
+  SPREAD: Illinois State +9 (-109) / Murray State -9 (-109) | open Murray State -9 | move 0
+  ALT SPREADS (Murray State): -11 +130/-159, -10.5 +120/-147, -10 +110/-134, -9.5 +101/-122, -8.5 -122/+101, -8 -135/+111, -7.5 -147/+120, -7 -159/+130
+  TOTAL: 151 O -110 / U -112 | open 151 | move 0
+  ALT TOTALS (O/U): 149 -139/+110, 149.5 -131/+104, 150 -125/-101, 150.5 -118/-107, 151.5 -105/-120, 152 +101/-127, 152.5 +106/-133, 153 +112/-141
+Thu 12/17 07:00 PM | Wisc Green Bay @ North Dakota
+  SPREAD: Wisc Green Bay -1 (-107) / North Dakota +1 (-113) | open North Dakota +1 | move 0
+  ALT SPREADS (North Dakota): -2 +115/-140, -1.5 +106/-128, -1 +100/-121, +1.5 -119/+100, +2 -134/+110, +2.5 -148/+121, +3 -162/+132, +3.5 -176/+142
+  TOTAL: 149 O -110 / U -112 | open 149 | move 0
+  ALT TOTALS (O/U): 147 -139/+110, 147.5 -131/+104, 148 -125/-101, 148.5 -118/-107, 149.5 -105/-120, 150 +101/-127, 150.5 +106/-133, 151 +112/-141
+Thu 12/17 08:00 PM | Idaho State @ UC Davis
+  SPREAD: Idaho State +5 (-105) / UC Davis -5 (-113) | open UC Davis -5 | move 0
+  ALT SPREADS (UC Davis): -7 +125/-153, -6.5 +116/-141, -6 +107/-129, -5.5 -103/-118, -4.5 -127/+105, -4 -140/+115, -3.5 -153/+125, -3 -166/+135
+  TOTAL: 146 O -113 / U -109 | open 146 | move 0
+  ALT TOTALS (O/U): 144 -142/+113, 144.5 -135/+107, 145 -128/+102, 145.5 -121/-104, 146.5 -108/-117, 147 -102/-123, 147.5 +103/-130, 148 +109/-137
