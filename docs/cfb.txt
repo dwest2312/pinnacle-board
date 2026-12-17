@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 17, 04:42 PM CT
+PINNACLE BOARD - updated Thu Dec 17, 04:50 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == College Football (39 games) ==
 Fri 12/18 10:00 AM | Connecticut @ Florida Atlantic
   SPREAD: Connecticut -1.5 (-105) / Florida Atlantic +1.5 (-109) | open Florida Atlantic +3 | move -1.5 | last line move 01:45 PM
-  ALT SPREADS (Florida Atlantic): -1.5 +114/-136, -1 +108/-128, +1 -105/-113, +2 -117/-101, +2.5 -123/+103, +3 -145/+121, +3.5 -165/+137
-  TOTAL: 69 O -109 / U -111 | open 65 | move +4 | last line move 03:46 PM
-  ALT TOTALS (O/U): 66.5 -140/+115, 67 -136/+112, 67.5 -130/+107, 68 -124/+102, 68.5 -115/-101, 69.5 -101/-120, 70 +103/-125, 70.5 +107/-130
+  ALT SPREADS (Florida Atlantic): -1.5 +114/-136, -1 +108/-129, +1 -105/-113, +2 -117/-101, +2.5 -123/+103, +3 -145/+121, +3.5 -165/+137
+  TOTAL: 69 O -111 / U -109 | open 65 | move +4 | last line move 03:46 PM
+  ALT TOTALS (O/U): 66.5 -143/+117, 67 -138/+114, 67.5 -133/+109, 68 -126/+104, 68.5 -118/+101, 69.5 -103/-117, 70 +101/-122, 70.5 +105/-127
 Fri 12/18 01:30 PM | Cincinnati @ Alabama
   SPREAD: Cincinnati +15.5 (-107) / Alabama -15.5 (-111) | open Alabama -13.5 | move -2 | last line move 01:45 PM
   ALT SPREADS (Alabama): -18.5 +120/-144, -18 +114/-137, -17.5 +108/-128, -17 +102/-121, -16.5 -102/-112, -16 -107/-111, -15 -114/-104, -14.5 -117/-101
@@ -80,9 +80,9 @@ Wed 12/23 04:30 PM | UTSA @ Air Force
   ALT TOTALS (O/U): 52.5 -135/+107, 53 -131/+104, 53.5 -127/+101, 54 -120/-105, 55 -104/-121, 55.5 +104/-131, 56 +109/-137, 56.5 +113/-143
 Wed 12/23 06:30 PM | Stanford @ Oregon State
   SPREAD: Stanford +2 (-108) / Oregon State -2 (-112) | open Oregon State -2 | move 0
-  ALT SPREADS (Oregon State): -4.5 +142/-175, -4 +136/-167, -3.5 +127/-156, -3 +111/-135, -2.5 -105/-112, -1.5 -118/-103, -1 -126/+104, +1 -141/+116
-  TOTAL: 66.5 O -109 / U -115 | open 65.5 | move +1 | last line move 01:37 PM
-  ALT TOTALS (O/U): 64 -146/+116, 64.5 -140/+111, 65 -131/+104, 65.5 -121/-103, 66 -113/-107, 67 -105/-119, 67.5 -101/-124, 68 +104/-130
+  ALT SPREADS (Oregon State): -4.5 +142/-175, -4 +136/-167, -3.5 +128/-156, -3 +111/-135, -2.5 -104/-112, -1.5 -118/-103, -1 -125/+103, +1 -141/+116
+  TOTAL: 66.5 O -111 / U -113 | open 65.5 | move +1 | last line move 01:37 PM
+  ALT TOTALS (O/U): 64 -149/+118, 64.5 -143/+113, 65 -134/+106, 65.5 -124/-101, 66 -115/-105, 67 -107/-117, 67.5 -103/-122, 68 +102/-128
 Wed 12/23 08:00 PM | Liberty @ New Mexico
   SPREAD: Liberty -3 (-108) / New Mexico +3 (-108) | open New Mexico +3 | move 0
   ALT SPREADS (New Mexico): +1 +122/-149, +1.5 +116/-141, +2 +111/-135, +2.5 +106/-128, +3.5 -128/+105, +4 -138/+113, +4.5 -146/+120, +5 -154/+126
@@ -154,10 +154,10 @@ Wed 12/30 10:30 AM | Louisville @ Auburn
   TOTAL: 50 O -111 / U -109 | open 50 | move 0
   ALT TOTALS (O/U): 48 -142/+113, 48.5 -131/+104, 49 -125/-101, 49.5 -118/-106, 50.5 -109/-115, 51 -100/-125, 51.5 +107/-135, 52 +115/-145
 Wed 12/30 02:00 PM | Penn State @ Kentucky
-  SPREAD: Penn State +3 (-117) / Kentucky -3 (-103) | open Kentucky -3 | move 0 | last line move 02:01 PM
-  ALT SPREADS (Kentucky): -4.5 +124/-151, -4 +118/-144, -3.5 +111/-135, -2.5 -117/+101, -2 -126/+104, -1.5 -132/+109, -1 -141/+116
+  SPREAD: Penn State +3 (-113) / Kentucky -3 (-104) | open Kentucky -3 | move 0 | last line move 02:01 PM
+  ALT SPREADS (Kentucky): -5 +127/-155, -4.5 +121/-148, -4 +116/-141, -3.5 +109/-132, -2.5 -122/+101, -2 -129/+106, -1.5 -135/+111, -1 -144/+118
   TOTAL: 45 O -110 / U -110 | open 46.5 | move -1.5 | last line move 01:45 PM
-  ALT TOTALS (O/U): 43 -152/+120, 43.5 -143/+113, 44 -132/+105, 44.5 -121/-104, 45.5 -104/-121, 46 -100/-126, 46.5 +103/-130, 47 +110/-139
+  ALT TOTALS (O/U): 43 -152/+120, 43.5 -142/+113, 44 -132/+105, 44.5 -121/-104, 45.5 -104/-121, 46 -100/-126, 46.5 +103/-130, 47 +110/-139
 Thu 12/31 11:00 AM | Florida @ Nebraska
   SPREAD: Florida -2.5 (-112) / Nebraska +2.5 (-104) | open Nebraska +3 | move -0.5 | last line move 07:22 PM
   ALT SPREADS (Nebraska): +1 +110/-133, +1.5 +103/-125, +2 -101/-120, +3 -125/+103, +3.5 -144/+118, +4 -155/+126, +4.5 -163/+132
