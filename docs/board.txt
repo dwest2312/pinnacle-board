@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 16, 08:35 PM CT
+PINNACLE BOARD - updated Wed Dec 16, 08:43 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -49,8 +49,8 @@ Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers
   TOTAL: 43 O -107 / U -111 | open 44.5 | move -1.5 | last line move 08:06 AM
   ALT TOTALS (O/U): 40 -166/+137, 40.5 -155/+129, 41 -144/+121, 41.5 -135/+113, 42 -125/+105, 42.5 -115/-102, 43.5 +100/-119, 44 +107/-127, 44.5 +114/-137, 45 +122/-146
 Sun 12/20 12:00 PM | Indianapolis Colts @ Tennessee Titans
-  SPREAD: Indianapolis Colts -1 (-104) / Tennessee Titans +1 (-108) | open Tennessee Titans -1.5 | move +2.5 | last line move 09:19 PM
-  ALT SPREADS (Tennessee Titans): -2 +117/-135, -1.5 +110/-126, -1 +105/-119, +1.5 -116/+102, +2 -124/+108, +2.5 -132/+114, +3 -156/+133, +3.5 -180/+153
+  SPREAD: Indianapolis Colts -1 (-106) / Tennessee Titans +1 (-106) | open Tennessee Titans -1.5 | move +2.5 | last line move 09:19 PM
+  ALT SPREADS (Tennessee Titans): -2 +119/-138, -1.5 +112/-129, -1 +107/-122, +1.5 -114/+100, +2 -121/+106, +2.5 -129/+112, +3 -153/+131, +3.5 -178/+151
   TOTAL: 48 O -110 / U -106 | open 46.5 | move +1.5 | last line move 11:36 PM
   ALT TOTALS (O/U): 45.5 -158/+131, 46 -148/+123, 46.5 -137/+115, 47 -128/+108, 47.5 -120/+101, 48.5 -102/-116, 49 +105/-125, 49.5 +112/-133, 50 +120/-143, 50.5 +128/-153
 Sun 12/20 12:00 PM | Atlanta Falcons @ Washington Commanders
@@ -276,7 +276,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52 O -109 / U -111 | open 52 | move 0
   ALT TOTALS (O/U): 50 -146/+115, 50.5 -139/+110, 51 -129/+102, 51.5 -118/-106, 52.5 -104/-121, 53 -100/-125, 53.5 +103/-129, 54 +109/-137
 
-== NBA (13 games) ==
+== NBA (14 games) ==
 Wed 12/16 06:10 PM | Washington Wizards @ Boston Celtics
   SPREAD: Washington Wizards +9.5 (-102) / Boston Celtics -9.5 (-108) | open Boston Celtics -12 | move +2.5 | last line move 06:10 PM
   ALT SPREADS (Boston Celtics): -12 +133/-151, -11.5 +124/-140, -11 +116/-131, -10.5 +108/-122, -10 -100/-112, -9 -119/+106, -8.5 -129/+114, -8 -139/+123, -7.5 -149/+131, -7 -160/+141
@@ -338,10 +338,15 @@ Wed 12/16 07:40 PM | Milwaukee Bucks @ Houston Rockets
   TOTAL: 231.5 O -109 / U -107 | open 229 | move +2.5 | last line move 07:22 PM
   ALT TOTALS (O/U): 228.5 -146/+124, 229 -140/+119, 229.5 -133/+113, 230 -127/+109, 230.5 -120/+103, 231 -113/+100, 232 -104/-112, 232.5 +101/-118, 233 +106/-124, 233.5 +111/-130
 Wed 12/16 08:40 PM | Los Angeles Lakers @ Minnesota Timberwolves
-  SPREAD: Los Angeles Lakers -1.5 (-105) / Minnesota Timberwolves +1.5 (-105) | open Minnesota Timberwolves -2.5 | move +4 | last line move 08:11 PM
-  ALT SPREADS (Minnesota Timberwolves): -1.5 +116/-133, -1 +110/-127, +1 -101/-114, +2 -116/+102, +2.5 -126/+110, +3 -136/+118, +3.5 -146/+126, +4 -157/+135
-  TOTAL: 223 O -110 / U -106 | open 224.5 | move -1.5 | last line move 08:27 PM
-  ALT TOTALS (O/U): 221.5 -127/+109, 222 -122/+104, 222.5 -116/-101, 223.5 -105/-111, 224 +102/-115, 224.5 +105/-123, 225 +111/-130, 225.5 +116/-136, 226 +123/-144
+  SPREAD: Los Angeles Lakers -1.5 (-107) / Minnesota Timberwolves +1.5 (-103) | open Minnesota Timberwolves -2.5 | move +4 | last line move 08:11 PM
+  ALT SPREADS (Minnesota Timberwolves): -1.5 +118/-136, -1 +113/-129, +1 +101/-116, +2 -114/-100, +2.5 -124/+108, +3 -133/+116, +3.5 -143/+124, +4 -153/+133
+  TOTAL: 222.5 O -104 / U -108 | open 224.5 | move -2 | last line move 08:43 PM
+  ALT TOTALS (O/U): 220 -135/+116, 220.5 -128/+110, 221 -123/+105, 221.5 -117/-100, 222 -111/-105, 223 -101/-116, 223.5 +104/-121, 224 +110/-128, 224.5 +115/-134, 225 +121/-142
+Thu 12/17 08:10 PM | Atlanta Hawks @ Denver Nuggets
+  SPREAD: Atlanta Hawks +7 (-107) / Denver Nuggets -7 (-105) | open Denver Nuggets -7 | move 0
+  ALT SPREADS (Denver Nuggets): -9.5 +136/-158, -9 +127/-147, -8.5 +119/-137, -8 +111/-127, -7.5 +102/-117, -6.5 -116/+101, -6 -126/+110, -5.5 -135/+118, -5 -145/+126, -4.5 -156/+135
+  TOTAL: 232.5 O -107 / U -107 | open 232.5 | move 0
+  ALT TOTALS (O/U): 230 -137/+117, 230.5 -130/+111, 231 -124/+106, 231.5 -118/+101, 232 -113/-103, 233 -103/-113, 233.5 +102/-119, 234 +107/-125, 234.5 +111/-130, 235 +117/-137
 
 == College Basketball (47 games) ==
 Wed 12/16 05:00 PM | Norfolk State @ Columbia
@@ -560,10 +565,10 @@ Wed 12/16 08:00 PM | Portland @ Utah
   TOTAL: 151.5 O -112 / U -110 | open 149.5 | move +2 | last line move 07:55 PM
   ALT TOTALS (O/U): 150 -134/+108, 150.5 -125/+102, 151 -119/-104, 152 -106/-114, 152.5 -102/-121, 153 +103/-128, 153.5 +108/-134, 154 +113/-141
 Wed 12/16 09:30 PM | Southern @ Oregon
-  SPREAD: Southern +27 (-105) / Oregon -27 (-111) | open Oregon -29.5 | move +2.5 | last line move 02:41 PM
-  ALT SPREADS (Oregon): -28 +107/-127, -27.5 -102/-117, -26.5 -123/+104, -26 -135/+113
-  TOTAL: 153.5 O -110 / U -110 | open 153.5 | move 0 | last line move 02:57 PM
-  ALT TOTALS (O/U): 152.5 -124/+101, 153 -118/-105, 154 -105/-118, 154.5 +101/-125
+  SPREAD: Southern +27.5 (-112) / Oregon -27.5 (-106) | open Oregon -29.5 | move +2 | last line move 08:43 PM
+  ALT SPREADS (Oregon): -28 +103/-122, -27 -116/-101, -26.5 -129/+108, -26 -141/+118
+  TOTAL: 154.5 O -111 / U -109 | open 153.5 | move +1 | last line move 08:43 PM
+  ALT TOTALS (O/U): 153.5 -127/+103, 154 -120/-103, 155 -106/-116, 155.5 -100/-123
 Thu 12/17 05:00 PM | Illinois State @ Murray State
   SPREAD: Illinois State +9 (-109) / Murray State -9 (-109) | open Murray State -9 | move 0
   ALT SPREADS (Murray State): -11 +130/-159, -10.5 +120/-147, -10 +110/-134, -9.5 +101/-122, -8.5 -122/+101, -8 -135/+111, -7.5 -147/+121, -7 -160/+130
