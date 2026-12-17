@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 17, 01:37 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 17, 01:45 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -24,7 +24,7 @@ David Njoku Receptions 2.5 | O -145 / U +119 | NV over 56.4% | open 2.5 | move 0
 David Njoku Touchdowns 0.5 | O +360 / U -488 | NV over 20.8% | open 0.5 | move 0
 Deebo Samuel Sr. Receiving Yards 39.5 | O -115 / U -115 | NV over 50.0% | open 33.5 | move +6 (last 09:03 AM)
 Deebo Samuel Sr. Receptions 3.5 | O -102 / U -119 | NV over 48.2% | open 3.5 | move 0
-Deebo Samuel Sr. Rushing Yards 7.5 | O -110 / U -110 | NV over 50.0% | open 7.5 | move 0
+Deebo Samuel Sr. Rushing Yards 7.5 | O -119 / U -102 | NV over 51.8% | open 7.5 | move 0
 Deebo Samuel Sr. Touchdowns 0.5 | O +197 / U -246 | NV over 32.1% | open 0.5 | move 0
 Eddy Piñeiro Field Goals 1.5 | O -122 / U +100 | NV over 52.4% | open 1.5 | move 0
 George Kittle Receiving Yards 54.5 | O -110 / U -110 | NV over 50.0% | open 53.5 | move +1 (last 09:35 AM)
@@ -38,11 +38,11 @@ Justin Herbert Rush Attempts 5.5 | O +128 / U -156 | NV over 41.9% | open 5.5 | 
 Justin Herbert Rushing Yards 26.5 | O -103 / U -118 | NV over 48.4% | open 26.5 | move 0
 Justin Herbert Touchdown Passes 1.5 | O +159 / U -195 | NV over 36.9% | open 1.5 | move 0
 Justin Herbert Touchdowns 0.5 | O +426 / U -601 | NV over 18.1% | open 0.5 | move 0
-Kaelon Black Rush Attempts 7.5 | O -110 / U -110 | NV over 50.0% | open 7.5 | move 0
+Kaelon Black Rush Attempts 7.5 | O -119 / U -101 | NV over 52.0% | open 7.5 | move 0
 Kaelon Black Rushing Yards 29.5 | O -115 / U -105 | NV over 51.1% | open 32.5 | move -3 (last 09:27 AM)
 Kaelon Black Touchdowns 0.5 | O +277 / U -359 | NV over 25.3% | open 0.5 | move 0
 Keaton Mitchell Rushing Yards 5.5 | O -100 / U -121 | NV over 47.7% | open 6.5 | move -1 (last 12:00 PM)
-Keenan Allen Receiving Yards 34.5 | O -118 / U -102 | NV over 51.7% | open 27.5 | move +7 (last 09:43 AM)
+Keenan Allen Receiving Yards 34.5 | O -120 / U -101 | NV over 52.1% | open 27.5 | move +7 (last 09:43 AM)
 Keenan Allen Receptions 3.5 | O +114 / U -139 | NV over 44.6% | open 2.5 | move +1 (last 09:03 AM)
 Keenan Allen Touchdowns 0.5 | O +231 / U -293 | NV over 28.8% | open 0.5 | move 0
 Ladd McConkey Receiving Yards 66.5 | O -108 / U -112 | NV over 49.6% | open 58.5 | move +8 (last 09:03 AM)
@@ -312,7 +312,7 @@ Devaughn Vele Receptions 3.5 | O +123 / U -164 | NV over 41.9% | open 3.5 | move
 Emeka Egbuka Receiving Yards 47.5 | O -114 / U -114 | NV over 50.0% | open 47.5 | move 0
 Emeka Egbuka Receptions 4.5 | O +104 / U -138 | NV over 45.8% | open 4.5 | move 0
 Jalen McMillan Receiving Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
-Jalen McMillan Receptions 1.5 | O -128 / U -104 | NV over 52.4% | open 1.5 | move 0
+Jalen McMillan Receptions 1.5 | O -103 / U -129 | NV over 47.4% | open 1.5 | move 0
 Jordyn Tyson Receiving Yards 34.5 | O -103 / U -129 | NV over 47.4% | open 34.5 | move 0
 Jordyn Tyson Receptions 3.5 | O -106 / U -125 | NV over 48.1% | open 3.5 | move 0
 Juwan Johnson Receiving Yards 23.5 | O -114 / U -114 | NV over 50.0% | open 23.5 | move 0
@@ -344,8 +344,8 @@ Anthony Richardson Touchdown Passes 1.5 | O +145 / U -195 | NV over 38.2% | open
 Calvin Ridley Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
 Calvin Ridley Receptions 1.5 | O +144 / U -194 | NV over 38.3% | open 1.5 | move 0
 Cam Ward Pass Attempts 32.5 | O -140 / U +106 | NV over 54.6% | open 32.5 | move 0
-Cam Ward Pass Completions 21.5 | O -120 / U -110 | NV over 51.0% | open 21.5 | move 0
-Cam Ward Passing Yards 238.5 | O -115 / U -115 | NV over 50.0% | open 238.5 | move 0
+Cam Ward Pass Completions 21.5 | O -116 / U -114 | NV over 50.2% | open 21.5 | move 0
+Cam Ward Passing Yards 238.5 | O -111 / U -119 | NV over 49.2% | open 238.5 | move 0
 Cam Ward Rushing Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Cam Ward Touchdown Passes 1.5 | O +106 / U -140 | NV over 45.4% | open 1.5 | move 0
 Carnell Tate Receiving Yards 82.5 | O -114 / U -114 | NV over 50.0% | open 82.5 | move 0
