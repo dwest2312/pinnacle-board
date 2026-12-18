@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 01:46 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 01:54 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -14,8 +14,8 @@ DeVonta Smith Touchdowns 0.5 | O +271 / U -369 | NV over 25.5% | open 0.5 | move
 Elijah Moore Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 Elijah Moore Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | move 0
 Emanuel Wilson Receiving Yards 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
-Emanuel Wilson Receptions 0.5 | O -164 / U +130 | NV over 58.8% | open 0.5 | move 0
-Emanuel Wilson Rush Attempts 8.5 | O -108 / U -116 | NV over 49.2% | open 8.5 | move 0
+Emanuel Wilson Receptions 0.5 | O -164 / U +129 | NV over 58.7% | open 0.5 | move 0
+Emanuel Wilson Rush Attempts 8.5 | O -128 / U +102 | NV over 53.1% | open 8.5 | move 0
 Emanuel Wilson Rushing Yards 37.5 | O -112 / U -112 | NV over 50.0% | open 30.5 | move +7 (last 11:30 AM)
 Jake Elliott Field Goals 1.5 | O +139 / U -176 | NV over 39.6% | open 1.5 | move 0
 Jason Myers Field Goals 1.5 | O -200 / U +156 | NV over 63.1% | open 1.5 | move 0
@@ -215,7 +215,7 @@ Jacoby Brissett Touchdown Passes 1.5 | O +200 / U -279 | NV over 31.2% | open 1.
 Jaylen Warren Receiving Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
 Jaylen Warren Receptions 3.5 | O +147 / U -198 | NV over 37.9% | open 3.5 | move 0
 Jaylen Warren Rush Attempts 15.5 | O +109 / U -145 | NV over 44.7% | open 15.5 | move 0
-Jaylen Warren Rushing Yards 62.5 | O -102 / U -129 | NV over 47.3% | open 70.5 | move -8 (last 11:54 AM)
+Jaylen Warren Rushing Yards 62.5 | O -102 / U -130 | NV over 47.2% | open 70.5 | move -8 (last 11:54 AM)
 Justice Hill Receiving Yards 16.5 | O -125 / U -106 | NV over 51.9% | open 16.5 | move 0
 Justice Hill Receptions 2.5 | O -138 / U +104 | NV over 54.2% | open 2.5 | move 0
 Mark Andrews Receiving Yards 17.5 | O -122 / U -108 | NV over 51.4% | open 17.5 | move 0
@@ -440,7 +440,7 @@ Kyren Williams Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.
 Kyren Williams Receptions 2.5 | O +115 / U -153 | NV over 43.5% | open 2.5 | move 0
 Kyren Williams Rush Attempts 8.5 | O -119 / U -111 | NV over 50.8% | open 8.5 | move 0
 Kyren Williams Rushing Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 37.5 | move 0
-Matthew Stafford Pass Attempts 30.5 | O +128 / U -172 | NV over 41.0% | open 30.5 | move 0
+Matthew Stafford Pass Attempts 30.5 | O +129 / U -173 | NV over 40.8% | open 30.5 | move 0
 Matthew Stafford Pass Completions 20.5 | O -101 / U -131 | NV over 47.0% | open 20.5 | move 0
 Matthew Stafford Passing Yards 233.5 | O -114 / U -114 | NV over 50.0% | open 233.5 | move 0
 Matthew Stafford Rushing Yards 0.5 | O +112 / U -146 | NV over 44.3% | open 0.5 | move 0
