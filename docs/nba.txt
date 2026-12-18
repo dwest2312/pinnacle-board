@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 18, 01:30 PM CT
+PINNACLE BOARD - updated Fri Dec 18, 01:38 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -9,10 +9,10 @@ Fri 12/18 06:10 PM | Oklahoma City Thunder @ Charlotte Hornets
   TOTAL: 212 O -109 / U -105 | open 212 | move 0 | last line move 12:26 PM
   ALT TOTALS (O/U): 209 -145/+126, 209.5 -137/+120, 210 -132/+115, 210.5 -125/+109, 211 -120/+105, 211.5 -113/+101, 212.5 -104/-111, 213 +101/-116, 213.5 +106/-121, 214 +111/-128
 Fri 12/18 06:10 PM | New York Knicks @ Washington Wizards
-  SPREAD: New York Knicks -7 (-107) / Washington Wizards +7 (-103) | open Washington Wizards +7 | move 0 | last line move 09:53 AM
-  ALT SPREADS (Washington Wizards): +4.5 +140/-159, +5 +131/-148, +5.5 +122/-138, +6 +114/-128, +6.5 +105/-118, +7.5 -113/+101, +8 -123/+109, +8.5 -132/+117, +9 -141/+125, +9.5 -152/+134
+  SPREAD: New York Knicks -7 (-109) / Washington Wizards +7 (-101) | open Washington Wizards +7 | move 0 | last line move 09:53 AM
+  ALT SPREADS (Washington Wizards): +4.5 +143/-162, +5 +133/-151, +5.5 +124/-140, +6 +116/-130, +6.5 +107/-120, +7.5 -111/-101, +8 -120/+107, +8.5 -130/+115, +9 -139/+123, +9.5 -149/+132
   TOTAL: 219.5 O -106 / U -108 | open 220 | move -0.5 | last line move 11:38 AM
-  ALT TOTALS (O/U): 216.5 -141/+122, 217 -135/+118, 217.5 -128/+112, 218 -123/+107, 218.5 -117/+102, 219 -110/-102, 220 -100/-114, 220.5 +104/-120, 221 +110/-126, 221.5 +115/-132
+  ALT TOTALS (O/U): 216.5 -141/+123, 217 -135/+118, 217.5 -128/+112, 218 -123/+107, 218.5 -117/+102, 219 -110/-102, 220 -100/-114, 220.5 +104/-120, 221 +110/-126, 221.5 +115/-132
 Fri 12/18 06:40 PM | Utah Jazz @ Boston Celtics
   SPREAD: Utah Jazz +12.5 (-105) / Boston Celtics -12.5 (-105) | open Boston Celtics -13 | move +0.5 | last line move 07:52 AM
   ALT SPREADS (Boston Celtics): -15 +137/-155, -14.5 +127/-144, -14 +119/-134, -13.5 +111/-125, -13 +102/-115, -12 -116/+103, -11.5 -126/+112, -11 -135/+120, -10.5 -145/+128, -10 -156/+138
@@ -20,9 +20,9 @@ Fri 12/18 06:40 PM | Utah Jazz @ Boston Celtics
   ALT TOTALS (O/U): 221 -143/+124, 221.5 -136/+118, 222 -130/+113, 222.5 -124/+108, 223 -118/+103, 223.5 -112/-100, 224.5 -103/-111, 225 +102/-117, 225.5 +106/-122, 226 +112/-128
 Fri 12/18 06:40 PM | Orlando Magic @ Brooklyn Nets
   SPREAD: Orlando Magic -4 (-108) / Brooklyn Nets +4 (-104) | open Brooklyn Nets +2.5 | move +1.5 | last line move 11:38 AM
-  ALT SPREADS (Brooklyn Nets): +2 +128/-144, +2.5 +120/-135, +3 +112/-126, +3.5 +104/-117, +4.5 -112/+101, +5 -123/+109, +5.5 -133/+118, +6 -144/+127, +6.5 -154/+136, +7 -166/+146
-  TOTAL: 213 O -106 / U -108 | open 215 | move -2 | last line move 07:20 AM
-  ALT TOTALS (O/U): 211 -129/+113, 211.5 -123/+107, 212 -117/+102, 212.5 -111/-103, 213.5 -100/-112, 214 +104/-119, 214.5 +108/-124, 215 +114/-131, 215.5 +119/-137, 216 +125/-144
+  ALT SPREADS (Brooklyn Nets): +2 +128/-144, +2.5 +120/-135, +3 +112/-126, +3.5 +104/-117, +4.5 -112/+101, +5 -123/+109, +5.5 -134/+118, +6 -144/+127, +6.5 -154/+136, +7 -166/+146
+  TOTAL: 212 O -108 / U -104 | open 215 | move -3 | last line move 01:38 PM
+  ALT TOTALS (O/U): 209.5 -139/+121, 210 -133/+116, 210.5 -126/+110, 211 -120/+105, 211.5 -114/-100, 212.5 -103/-111, 213 +102/-116, 213.5 +106/-122, 214 +112/-128, 214.5 +117/-134
 Fri 12/18 06:40 PM | Cleveland Cavaliers @ Detroit Pistons
   SPREAD: Cleveland Cavaliers -1 (-100) / Detroit Pistons +1 (-112) | open Detroit Pistons -1 | move +2 | last line move 11:54 AM
   ALT SPREADS (Detroit Pistons): -2 +115/-129, -1.5 +106/-119, -1 +101/-111, +1.5 -118/+105, +2 -127/+113, +2.5 -136/+121, +3 -146/+130
@@ -59,7 +59,7 @@ Fri 12/18 07:10 PM | Sacramento Kings @ New Orleans Pelicans
   TOTAL: 232 O -105 / U -109 | open 232 | move 0 | last line move 01:14 PM
   ALT TOTALS (O/U): 229 -140/+122, 229.5 -133/+116, 230 -127/+111, 230.5 -121/+106, 231 -116/+101, 231.5 -109/-103, 232.5 +100/-115, 233 +105/-121, 233.5 +110/-127, 234 +116/-133
 Fri 12/18 07:10 PM | Chicago Bulls @ San Antonio Spurs
-  SPREAD: Chicago Bulls +12.5 (-104) / San Antonio Spurs -12.5 (-108) | open San Antonio Spurs -13 | move +0.5 | last line move 01:22 PM
-  ALT SPREADS (San Antonio Spurs): -15.5 +146/-166, -15 +136/-155, -14.5 +128/-144, -14 +119/-134, -13.5 +110/-123, -13 +102/-112, -12 -117/+104, -11.5 -126/+112, -11 -135/+120, -10.5 -145/+128
+  SPREAD: Chicago Bulls +12.5 (-103) / San Antonio Spurs -12.5 (-110) | open San Antonio Spurs -13 | move +0.5 | last line move 01:22 PM
+  ALT SPREADS (San Antonio Spurs): -15.5 +145/-164, -15 +135/-153, -14.5 +126/-142, -14 +117/-132, -13.5 +108/-122, -13 +100/-111, -12 -119/+106, -11.5 -128/+113, -11 -137/+121, -10.5 -147/+130
   TOTAL: 223 O -107 / U -105 | open 226 | move -3 | last line move 09:12 AM
   ALT TOTALS (O/U): 220.5 -140/+121, 221 -133/+116, 221.5 -126/+110, 222 -120/+105, 222.5 -114/-101, 223.5 -102/-112, 224 +103/-118, 224.5 +108/-124, 225 +114/-131, 225.5 +119/-137
