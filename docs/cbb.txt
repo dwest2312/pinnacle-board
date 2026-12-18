@@ -1,13 +1,8 @@
-PINNACLE BOARD - updated Fri Dec 18, 07:28 AM CT
+PINNACLE BOARD - updated Fri Dec 18, 07:36 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== College Basketball (28 games) ==
-Thu 12/17 07:30 PM | Nicholls State @ Houston Christian
-  SPREAD: Nicholls State +9 (-105) / Houston Christian -9 (-113) | open Houston Christian -9.5 | move +0.5 | last line move 12:49 PM
-  ALT SPREADS (Houston Christian): -11.5 +141/-170, -11 +130/-156, -10.5 +120/-143, -10 +109/-130, -9.5 -101/-116, -8.5 -124/+104, -8 -135/+113, -7.5 -147/+122
-  TOTAL: 143 O -108 / U -112 | open 144 | move -1 | last line move 07:32 PM
-  ALT TOTALS (O/U): 141 -137/+111, 141.5 -130/+105, 142 -124/+100, 142.5 -117/-105, 143.5 -103/-120, 144 +104/-128, 144.5 +110/-136, 145 +116/-144
+== College Basketball (27 games) ==
 Thu 12/17 08:00 PM | Bethune Cookman @ Iowa
   SPREAD: Bethune Cookman +24.5 (-106) / Iowa -24.5 (-112) | open Iowa -26.5 | move +2 | last line move 08:04 PM
   ALT SPREADS (Iowa): -26 +118/-141, -25.5 +108/-129, -25 -101/-116, -24 -122/+103
@@ -143,3 +138,5 @@ Fri 12/18 09:00 PM | San Jose State @ Stanford
   ALT SPREADS (Stanford): -13.5 +134/-162, -13 +124/-149, -12.5 +114/-136, -12 +104/-124, -11 -118/-101, -10.5 -130/+109, -10 -142/+119, -9.5 -154/+128
   TOTAL: 144.5 O -109 / U -111 | open 143.5 | move +1 | last line move 11:17 PM
   ALT TOTALS (O/U): 142.5 -137/+111, 143 -130/+105, 143.5 -123/-100, 144 -116/-106, 145 -104/-119, 145.5 +101/-125, 146 +107/-132, 146.5 +111/-138
+
+ERRORS: CBB: HTTP Error 403: Forbidden
