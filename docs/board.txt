@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 17, 06:27 PM CT
+PINNACLE BOARD - updated Thu Dec 17, 06:35 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/17 07:15 PM | San Francisco 49ers @ Los Angeles Chargers
-  SPREAD: San Francisco 49ers -9.5 (-107) / Los Angeles Chargers +9.5 (-104) | open Los Angeles Chargers +12.5 | move -3 | last line move 05:23 PM
-  ALT SPREADS (Los Angeles Chargers): +7.5 +116/-132, +8 +109/-124, +8.5 +101/-114, +9 -103/-110, +10 -116/+106, +10.5 -132/+118, +11 -141/+125, +11.5 -151/+132, +12 -157/+137, +12.5 -162/+141
-  TOTAL: 50.5 O -105 / U -107 | open 47.5 | move +3 | last line move 05:07 PM
-  ALT TOTALS (O/U): 48 -152/+131, 48.5 -142/+123, 49 -132/+115, 49.5 -123/+108, 50 -115/+100, 51 +102/-116, 51.5 +109/-125, 52 +116/-134, 52.5 +125/-144, 53 +133/-153
+  SPREAD: San Francisco 49ers -9.5 (-106) / Los Angeles Chargers +9.5 (-105) | open Los Angeles Chargers +12.5 | move -3 | last line move 05:23 PM
+  ALT SPREADS (Los Angeles Chargers): +7.5 +115/-131, +8 +107/-122, +8.5 -101/-113, +9 -104/-108, +10 -118/+107, +10.5 -134/+120, +11 -142/+126, +11.5 -153/+134, +12 -159/+139, +12.5 -164/+143
+  TOTAL: 50.5 O -106 / U -106 | open 47.5 | move +3 | last line move 05:07 PM
+  ALT TOTALS (O/U): 48 -153/+133, 48.5 -143/+124, 49 -133/+116, 49.5 -125/+109, 50 -116/+101, 51 +100/-115, 51.5 +108/-124, 52 +115/-132, 52.5 +123/-142, 53 +131/-152
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   SPREAD: Seattle Seahawks -11 (-108) / Philadelphia Eagles +11 (-105) | open Philadelphia Eagles +9.5 | move +1.5 | last line move 05:23 PM
   ALT SPREADS (Philadelphia Eagles): +9 +128/-149, +9.5 +123/-144, +10 +114/-132, +10.5 +103/-118, +11.5 -109/-103, +12 -119/+105, +12.5 -125/+109, +13 -132/+114, +13.5 -138/+119, +14 -160/+137
@@ -69,10 +69,10 @@ Sun 12/20 03:25 PM | Denver Broncos @ Las Vegas Raiders
   TOTAL: 45.5 O -105 / U -111 | open 44 | move +1.5 | last line move 08:06 AM
   ALT TOTALS (O/U): 43 -151/+126, 43.5 -142/+119, 44 -132/+111, 44.5 -123/+104, 45 -115/-103, 46 +102/-121, 46.5 +109/-130, 47 +116/-139, 47.5 +124/-149, 48 +133/-160
 Sun 12/20 03:25 PM | Dallas Cowboys @ Los Angeles Rams
-  SPREAD: Dallas Cowboys +3.5 (-106) / Los Angeles Rams -3.5 (-106) | open Los Angeles Rams -5.5 | move +2 | last line move 04:09 PM
-  ALT SPREADS (Los Angeles Rams): -6 +124/-145, -5.5 +118/-137, -5 +112/-130, -4.5 +107/-123, -4 +101/-114, -3 -133/+117, -2.5 -161/+139, -2 -173/+147, -1.5 -175/+149, -1 -200/+168
+  SPREAD: Dallas Cowboys +3.5 (-104) / Los Angeles Rams -3.5 (-108) | open Los Angeles Rams -5.5 | move +2 | last line move 04:09 PM
+  ALT SPREADS (Los Angeles Rams): -6 +122/-142, -5.5 +116/-135, -5 +110/-128, -4.5 +105/-121, -4 -101/-112, -3 -135/+118, -2.5 -162/+140, -2 -174/+148, -1.5 -175/+149, -1 -199/+167
   TOTAL: 51.5 O -110 / U -108 | open 51 | move +0.5 | last line move 01:09 PM
-  ALT TOTALS (O/U): 48.5 -171/+142, 49 -160/+133, 49.5 -149/+124, 50 -139/+116, 50.5 -129/+108, 51 -118/+101, 52 -103/-115, 52.5 +104/-123, 53 +111/-132, 53.5 +118/-141
+  ALT TOTALS (O/U): 48.5 -171/+142, 49 -160/+133, 49.5 -149/+124, 50 -139/+116, 50.5 -129/+108, 51 -118/+101, 52 -103/-116, 52.5 +104/-124, 53 +111/-133, 53.5 +118/-142
 Sun 12/20 07:20 PM | Detroit Lions @ Minnesota Vikings
   SPREAD: Detroit Lions +4 (-103) / Minnesota Vikings -4 (-110) | open Minnesota Vikings -3 | move -1 | last line move 06:19 PM
   ALT SPREADS (Minnesota Vikings): -7 +141/-166, -6.5 +125/-145, -6 +117/-136, -5.5 +108/-124, -5 +104/-118, -4.5 +101/-114, -3.5 -119/+104, -3 -147/+126, -2.5 -172/+146, -2 -181/+154
@@ -293,10 +293,10 @@ Thu 12/17 06:10 PM | Dallas Mavericks @ Philadelphia 76ers
   TOTAL: 226.5 O -105 / U -107 | open 224 | move +2.5 | last line move 06:03 PM
   ALT TOTALS (O/U): 224 -136/+116, 224.5 -129/+110, 225 -123/+105, 225.5 -117/+100, 226 -112/-104, 227 -102/-115, 227.5 +103/-120, 228 +108/-126, 228.5 +112/-131, 229 +118/-139
 Thu 12/17 08:10 PM | Atlanta Hawks @ Denver Nuggets
-  SPREAD: Atlanta Hawks +4.5 (-105) / Denver Nuggets -4.5 (-105) | open Denver Nuggets -7 | move +2.5 | last line move 03:25 AM
-  ALT SPREADS (Denver Nuggets): -7 +137/-155, -6.5 +127/-144, -6 +119/-134, -5.5 +111/-125, -5 +102/-115, -4 -116/+103, -3.5 -126/+112, -3 -135/+120, -2.5 -145/+128, -2 -155/+137
-  TOTAL: 234 O -108 / U -104 | open 232.5 | move +1.5 | last line move 12:49 PM
-  ALT TOTALS (O/U): 231.5 -138/+120, 232 -132/+115, 232.5 -126/+110, 233 -121/+105, 233.5 -115/+100, 234.5 -104/-110, 235 +101/-115, 235.5 +105/-121, 236 +111/-127, 236.5 +115/-133
+  SPREAD: Atlanta Hawks +4.5 (-107) / Denver Nuggets -4.5 (-103) | open Denver Nuggets -7 | move +2.5 | last line move 03:25 AM
+  ALT SPREADS (Denver Nuggets): -7 +140/-159, -6.5 +131/-148, -6 +122/-138, -5.5 +114/-128, -5 +105/-118, -4 -113/+101, -3.5 -122/+109, -3 -132/+117, -2.5 -141/+125, -2 -151/+133
+  TOTAL: 234 O -105 / U -107 | open 232.5 | move +1.5 | last line move 12:49 PM
+  ALT TOTALS (O/U): 231.5 -134/+117, 232 -129/+112, 232.5 -123/+107, 233 -117/+102, 233.5 -112/-103, 234.5 -101/-113, 235 +104/-119, 235.5 +108/-124, 236 +114/-131, 236.5 +119/-136
 
 == College Basketball (14 games) ==
 Thu 12/17 05:00 PM | Illinois State @ Murray State
@@ -330,20 +330,20 @@ Thu 12/17 06:30 PM | Middle Tennessee State @ UAB
   TOTAL: 149 O -112 / U -108 | open 150 | move -1 | last line move 10:32 AM
   ALT TOTALS (O/U): 147 -139/+113, 147.5 -132/+107, 148 -126/+102, 148.5 -119/-104, 149.5 -107/-115, 150 -101/-122, 150.5 +104/-128, 151 +110/-136
 Thu 12/17 07:00 PM | Grambling @ Duke
-  SPREAD: Grambling +35.5 (-105) / Duke -35.5 (-111) | open Duke -35.5 | move 0 | last line move 05:31 PM
-  ALT SPREADS (Duke): -36.5 +107/-127, -36 -102/-116, -35 -124/+104, -34.5 -135/+113
-  TOTAL: 147.5 O -108 / U -112 | open 147.5 | move 0 | last line move 05:31 PM
-  ALT TOTALS (O/U): 146.5 -123/-101, 147 -116/-106, 148 -103/-120, 148.5 +103/-127
+  SPREAD: Grambling +35.5 (-104) / Duke -35.5 (-112) | open Duke -35.5 | move 0 | last line move 05:31 PM
+  ALT SPREADS (Duke): -36.5 +106/-126, -36 -103/-116, -35 -124/+104, -34.5 -136/+114
+  TOTAL: 147.5 O -110 / U -110 | open 147.5 | move 0 | last line move 05:31 PM
+  ALT TOTALS (O/U): 146.5 -124/+101, 147 -118/-105, 148 -104/-118, 148.5 +101/-125
 Thu 12/17 07:00 PM | North Carolina A&T @ Howard
   SPREAD: North Carolina A&T +7.5 (-113) / Howard -7.5 (-103) | open Howard -8 | move +0.5 | last line move 05:47 PM
   ALT SPREADS (Howard): -9.5 +138/-166, -9 +127/-153, -8.5 +117/-140, -8 +107/-127, -7 -115/-103, -6.5 -127/+107, -6 -138/+116, -5.5 -150/+125
   TOTAL: 143.5 O -109 / U -113 | open 144.5 | move -1 | last line move 01:29 PM
   ALT TOTALS (O/U): 141 -143/+115, 141.5 -135/+109, 142 -129/+104, 142.5 -122/-101, 143 -115/-106, 144 -102/-121, 144.5 +104/-128, 145 +110/-136
 Thu 12/17 07:00 PM | Wisc Green Bay @ North Dakota
-  SPREAD: Wisc Green Bay -1 (-110) / North Dakota +1 (-106) | open North Dakota +1 | move 0 | last line move 01:45 PM
-  ALT SPREADS (North Dakota): -2 +123/-147, -1.5 +113/-135, -1 +107/-127, +1.5 -114/-104, +2 -126/+106, +2.5 -138/+116, +3 -150/+125
-  TOTAL: 151 O -111 / U -109 | open 149 | move +2 | last line move 05:23 PM
-  ALT TOTALS (O/U): 149 -142/+115, 149.5 -134/+108, 150 -127/+103, 150.5 -119/-104, 151.5 -106/-116, 152 -101/-122, 152.5 +104/-128, 153 +109/-135
+  SPREAD: Wisc Green Bay +1.5 (-112) / North Dakota -1.5 (-106) | open North Dakota +1 | move -2.5 | last line move 06:35 PM
+  ALT SPREADS (North Dakota): -3 +123/-147, -2.5 +114/-136, -2 +104/-124, -1 -112/-104, +1 -129/+108, +1.5 -137/+115
+  TOTAL: 151 O -110 / U -110 | open 149 | move +2 | last line move 05:23 PM
+  ALT TOTALS (O/U): 149 -140/+113, 149.5 -132/+106, 150 -125/+101, 150.5 -117/-105, 151.5 -105/-118, 152 +101/-124, 152.5 +105/-130, 153 +111/-137
 Thu 12/17 07:30 PM | Nicholls State @ Houston Christian
   SPREAD: Nicholls State +9 (-106) / Houston Christian -9 (-112) | open Houston Christian -9.5 | move +0.5 | last line move 12:49 PM
   ALT SPREADS (Houston Christian): -11.5 +142/-171, -11 +131/-158, -10.5 +120/-144, -10 +110/-131, -9.5 -100/-117, -8.5 -123/+104, -8 -134/+113, -7.5 -146/+122
