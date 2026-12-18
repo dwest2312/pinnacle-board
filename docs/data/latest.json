@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18T11:35:41+00:00",
- "updated_ct": "Fri Dec 18, 05:35 AM CT",
+ "updated_utc": "2026-12-18T11:43:44+00:00",
+ "updated_ct": "Fri Dec 18, 05:43 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
@@ -2145,37 +2145,37 @@
      "home": -17.0,
      "away": 17.0,
      "away_price": -123,
-     "home_price": 104
+     "home_price": 103
     },
     {
      "home": -16.5,
      "away": 16.5,
      "away_price": -116,
-     "home_price": -102
+     "home_price": -103
     },
     {
      "home": -16.0,
      "away": 16.0,
-     "away_price": -113,
+     "away_price": -112,
      "home_price": -106
     },
     {
      "home": -15.0,
      "away": 15.0,
-     "away_price": -104,
-     "home_price": -110
+     "away_price": -103,
+     "home_price": -111
     },
     {
      "home": -14.5,
      "away": 14.5,
-     "away_price": -103,
+     "away_price": -102,
      "home_price": -116
     },
     {
      "home": -14.0,
      "away": 14.0,
-     "away_price": 106,
-     "home_price": -126
+     "away_price": 107,
+     "home_price": -127
     },
     {
      "home": -13.5,
