@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 09:53 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 10:01 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -8,11 +8,29 @@ AJ Barner Receptions 2.5 | O +106 / U -133 | NV over 46.0% | open 2.5 | move 0
 AJ Barner Touchdowns 0.5 | O +145 / U -184 | NV over 38.6% | open 0.5 | move 0
 Cooper Kupp Receiving Yards 15.5 | O -112 / U -112 | NV over 50.0% | open 18.5 | move -3 (last 09:03 AM)
 Cooper Kupp Receptions 1.5 | O -134 / U +107 | NV over 54.2% | open 2.5 | move -1 (last 09:03 AM)
+DeVonta Smith Receiving Yards 61.5 | O -112 / U -112 | NV over 50.0% | open 61.5 | move 0
+DeVonta Smith Receptions 5.5 | O +123 / U -155 | NV over 42.5% | open 5.5 | move 0
+DeVonta Smith Touchdowns 0.5 | O +305 / U -425 | NV over 23.4% | open 0.5 | move 0
+Elijah Moore Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
+Elijah Moore Receptions 1.5 | O +135 / U -171 | NV over 40.3% | open 1.5 | move 0
+Emanuel Wilson Receiving Yards 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
+Emanuel Wilson Receptions 0.5 | O -166 / U +131 | NV over 59.0% | open 0.5 | move 0
 Emanuel Wilson Rush Attempts 8.5 | O -124 / U -101 | NV over 52.4% | open 8.5 | move 0
-Emanuel Wilson Rushing Yards 33.5 | O -126 / U -105 | NV over 52.1% | open 30.5 | move +3 (last 09:03 AM)
+Emanuel Wilson Rushing Yards 36.5 | O -112 / U -112 | NV over 50.0% | open 30.5 | move +6 (last 10:01 AM)
+Jake Elliott Field Goals 1.5 | O +139 / U -176 | NV over 39.6% | open 1.5 | move 0
+Jason Myers Field Goals 1.5 | O -200 / U +156 | NV over 63.1% | open 1.5 | move 0
 Jaxon Smith-Njigba Receiving Yards 103.5 | O -112 / U -112 | NV over 50.0% | open 102.5 | move +1 (last 09:53 AM)
 Jaxon Smith-Njigba Receptions 6.5 | O -128 / U +102 | NV over 53.1% | open 6.5 | move 0
 Jaxon Smith-Njigba Touchdowns 0.5 | O -112 / U -112 | NV over 50.0% | open 0.5 | move 0
+Joe Milton III Interceptions 0.5 | O -207 / U +161 | NV over 63.8% | open 0.5 | move 0
+Joe Milton III Pass Attempts 29.5 | O -112 / U -112 | NV over 50.0% | open 29.5 | move 0
+Joe Milton III Pass Completions 16.5 | O -108 / U -116 | NV over 49.2% | open 16.5 | move 0
+Joe Milton III Passing Yards 171.5 | O -107 / U -117 | NV over 48.9% | open 171.5 | move 0
+Joe Milton III Rush Attempts 4.5 | O +101 / U -126 | NV over 47.2% | open 4.5 | move 0
+Joe Milton III Rushing Yards 17.5 | O +103 / U -130 | NV over 46.6% | open 17.5 | move 0
+Joe Milton III Touchdown Passes 0.5 | O -124 / U -101 | NV over 52.4% | open 0.5 | move 0
+Makai Lemon Receiving Yards 28.5 | O -112 / U -112 | NV over 50.0% | open 28.5 | move 0
+Makai Lemon Receptions 3.5 | O +117 / U -147 | NV over 43.6% | open 3.5 | move 0
 Rashid Shaheed Receiving Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 17.5 | move 0
 Rashid Shaheed Receptions 1.5 | O -134 / U +107 | NV over 54.2% | open 1.5 | move 0
 Sam Darnold Interceptions 0.5 | O -105 / U -119 | NV over 48.5% | open 0.5 | move 0
@@ -21,10 +39,20 @@ Sam Darnold Pass Completions 17.5 | O -114 / U -110 | NV over 50.4% | open 17.5 
 Sam Darnold Passing Yards 215.5 | O -112 / U -112 | NV over 50.0% | open 218.5 | move -3 (last 09:53 AM)
 Sam Darnold Rushing Yards 5.5 | O -112 / U -112 | NV over 50.0% | open 5.5 | move 0
 Sam Darnold Touchdown Passes 1.5 | O +107 / U -134 | NV over 45.8% | open 1.5 | move 0
+Saquon Barkley Receiving Yards 3.5 | O -120 / U -104 | NV over 51.7% | open 3.5 | move 0
+Saquon Barkley Receptions 0.5 | O -258 / U +198 | NV over 68.2% | open 0.5 | move 0
+Saquon Barkley Rush Attempts 12.5 | O -118 / U -106 | NV over 51.3% | open 12.5 | move 0
+Saquon Barkley Rushing Yards 47.5 | O -112 / U -112 | NV over 50.0% | open 47.5 | move 0
+Saquon Barkley Touchdowns 0.5 | O +199 / U -259 | NV over 31.7% | open 0.5 | move 0
+Tank Bigsby Rushing Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
+Tory Horton Receiving Yards 0.5 | O -100 / U -125 | NV over 47.4% | open 0.5 | move 0
 Zach Charbonnet Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 12.5 | move -1 (last 09:53 AM)
 Zach Charbonnet Receptions 2.5 | O +144 / U -183 | NV over 38.8% | open 2.5 | move 0
 Zach Charbonnet Rush Attempts 18.5 | O -105 / U -119 | NV over 48.5% | open 17.5 | move +1 (last 09:27 AM)
 Zach Charbonnet Rushing Yards 74.5 | O -107 / U -117 | NV over 48.9% | open 73.5 | move +1 (last 09:03 AM)
+Zach Charbonnet Touchdowns 0.5 | O -160 / U +127 | NV over 58.3% | open 0.5 | move 0
+Zach Ertz Receiving Yards 9.5 | O -112 / U -112 | NV over 50.0% | open 9.5 | move 0
+Zach Ertz Receptions 1.5 | O -113 / U -111 | NV over 50.2% | open 1.5 | move 0
 
 == Sat 12/19 07:20 PM | Chicago Bears @ Buffalo Bills ==
 Cairo Santos Field Goals 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
@@ -32,6 +60,7 @@ Caleb Williams Interceptions 0.5 | O +111 / U -139 | NV over 44.9% | open 0.5 | 
 Caleb Williams Pass Attempts 35.5 | O -103 / U -122 | NV over 48.0% | open 34.5 | move +1 (last 09:27 AM)
 Caleb Williams Pass Completions 21.5 | O -112 / U -112 | NV over 50.0% | open 22.5 | move -1 (last 09:27 AM)
 Caleb Williams Passing Yards 248.5 | O -112 / U -112 | NV over 50.0% | open 251.5 | move -3 (last 09:53 AM)
+Caleb Williams Rush Attempts 3.5 | O -126 / U +101 | NV over 52.8% | open 3.5 | move 0
 Caleb Williams Rushing Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 16.5 | move +1 (last 09:53 AM)
 Caleb Williams Touchdown Passes 1.5 | O -157 / U +125 | NV over 57.9% | open 1.5 | move 0
 D'Andre Swift Receiving Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 17.5 | move 0
@@ -72,6 +101,7 @@ Kyle Monangai Rushing Yards 38.5 | O -112 / U -112 | NV over 50.0% | open 40.5 |
 Luther Burden Receiving Yards 58.5 | O -112 / U -112 | NV over 50.0% | open 56.5 | move +2 (last 09:53 AM)
 Luther Burden Receptions 4.5 | O -130 / U +104 | NV over 53.6% | open 4.5 | move 0
 Luther Burden Touchdowns 0.5 | O +148 / U -189 | NV over 38.1% | open 0.5 | move 0
+Ray Davis Rushing Yards 2.5 | O -106 / U -118 | NV over 48.7% | open 2.5 | move 0
 Rome Odunze Receiving Yards 60.5 | O -112 / U -112 | NV over 50.0% | open 66.5 | move -6 (last 09:53 AM)
 Rome Odunze Receptions 4.5 | O +111 / U -140 | NV over 44.8% | open 4.5 | move 0
 Rome Odunze Touchdowns 0.5 | O +123 / U -155 | NV over 42.5% | open 0.5 | move 0
@@ -79,6 +109,7 @@ Sam Roush Receiving Yards 22.5 | O -113 / U -111 | NV over 50.2% | open 22.5 | m
 Sam Roush Receptions 2.5 | O +108 / U -136 | NV over 45.5% | open 2.5 | move 0
 Ty Johnson Receiving Yards 14.5 | O -112 / U -112 | NV over 50.0% | open 16.5 | move -2 (last 09:53 AM)
 Ty Johnson Receptions 1.5 | O -149 / U +119 | NV over 56.7% | open 1.5 | move 0
+Ty Johnson Rushing Yards 1.5 | O +109 / U -138 | NV over 45.2% | open 1.5 | move 0
 Tyler Bass Field Goals 1.5 | O -119 / U -105 | NV over 51.5% | open 1.5 | move 0
 Zavion Thomas Receiving Yards 8.5 | O -115 / U -109 | NV over 50.6% | open 8.5 | move 0
 Zavion Thomas Receptions 1.5 | O +185 / U -240 | NV over 33.2% | open 1.5 | move 0
