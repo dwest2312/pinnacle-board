@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 04:03 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 04:11 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -16,15 +16,15 @@ Elijah Moore Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | move 
 Emanuel Wilson Receiving Yards 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
 Emanuel Wilson Receptions 0.5 | O -165 / U +131 | NV over 59.0% | open 0.5 | move 0
 Emanuel Wilson Rush Attempts 8.5 | O -157 / U +125 | NV over 57.9% | open 8.5 | move 0
-Emanuel Wilson Rushing Yards 37.5 | O +104 / U -131 | NV over 46.4% | open 30.5 | move +7 (last 11:30 AM)
+Emanuel Wilson Rushing Yards 37.5 | O -102 / U -123 | NV over 47.8% | open 30.5 | move +7 (last 11:30 AM)
 Jake Elliott Field Goals 1.5 | O +139 / U -176 | NV over 39.6% | open 1.5 | move 0
 Jason Myers Field Goals 1.5 | O -200 / U +156 | NV over 63.1% | open 1.5 | move 0
-Jaxon Smith-Njigba Receiving Yards 103.5 | O -112 / U -112 | NV over 50.0% | open 102.5 | move +1 (last 09:53 AM)
+Jaxon Smith-Njigba Receiving Yards 103.5 | O -110 / U -114 | NV over 49.6% | open 102.5 | move +1 (last 09:53 AM)
 Jaxon Smith-Njigba Receptions 6.5 | O -128 / U +102 | NV over 53.1% | open 6.5 | move 0
 Jaxon Smith-Njigba Touchdowns 0.5 | O -112 / U -112 | NV over 50.0% | open 0.5 | move 0
 Joe Milton III Interceptions 0.5 | O -207 / U +161 | NV over 63.8% | open 0.5 | move 0
 Joe Milton III Pass Attempts 29.5 | O -112 / U -112 | NV over 50.0% | open 29.5 | move 0
-Joe Milton III Pass Completions 16.5 | O -110 / U -114 | NV over 49.6% | open 16.5 | move 0
+Joe Milton III Pass Completions 16.5 | O -107 / U -117 | NV over 48.9% | open 16.5 | move 0
 Joe Milton III Passing Yards 171.5 | O -107 / U -117 | NV over 48.9% | open 171.5 | move 0
 Joe Milton III Rush Attempts 4.5 | O +101 / U -126 | NV over 47.2% | open 4.5 | move 0
 Joe Milton III Rushing Yards 17.5 | O +103 / U -129 | NV over 46.7% | open 17.5 | move 0
@@ -57,7 +57,7 @@ Zach Ertz Receptions 1.5 | O +106 / U -133 | NV over 46.0% | open 1.5 | move 0
 == Sat 12/19 07:20 PM | Chicago Bears @ Buffalo Bills ==
 Cairo Santos Field Goals 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
 Caleb Williams Interceptions 0.5 | O +111 / U -139 | NV over 44.9% | open 0.5 | move 0
-Caleb Williams Pass Attempts 35.5 | O -103 / U -122 | NV over 48.0% | open 34.5 | move +1 (last 09:27 AM)
+Caleb Williams Pass Attempts 35.5 | O +104 / U -130 | NV over 46.4% | open 34.5 | move +1 (last 09:27 AM)
 Caleb Williams Pass Completions 21.5 | O +103 / U -129 | NV over 46.7% | open 22.5 | move -1 (last 09:27 AM)
 Caleb Williams Passing Yards 248.5 | O -118 / U -106 | NV over 51.3% | open 251.5 | move -3 (last 09:53 AM)
 Caleb Williams Rush Attempts 3.5 | O -126 / U +101 | NV over 52.8% | open 3.5 | move 0
@@ -121,7 +121,7 @@ Bryce Young Pass Attempts 34.5 | O -105 / U -126 | NV over 47.9% | open 34.5 | m
 Bryce Young Pass Completions 21.5 | O -128 / U -103 | NV over 52.5% | open 21.5 | move 0
 Bryce Young Passing Yards 255.5 | O -125 / U -106 | NV over 51.9% | open 255.5 | move 0
 Bryce Young Rushing Yards 2.5 | O -146 / U +112 | NV over 55.7% | open 2.5 | move 0
-Bryce Young Touchdown Passes 1.5 | O -150 / U +113 | NV over 56.1% | open 1.5 | move 0
+Bryce Young Touchdown Passes 1.5 | O -153 / U +115 | NV over 56.5% | open 1.5 | move 0
 Chase Brown Receiving Yards 28.5 | O -118 / U -112 | NV over 50.6% | open 27.5 | move +1 (last 10:58 AM)
 Chase Brown Receptions 3.5 | O -180 / U +134 | NV over 60.1% | open 3.5 | move 0
 Chase Brown Rush Attempts 13.5 | O -178 / U +133 | NV over 59.9% | open 12.5 | move +1 (last 10:58 AM)
@@ -220,7 +220,7 @@ Justice Hill Receiving Yards 16.5 | O -125 / U -106 | NV over 51.9% | open 16.5 
 Justice Hill Receptions 2.5 | O -144 / U +109 | NV over 55.2% | open 2.5 | move 0
 Mark Andrews Receiving Yards 17.5 | O -122 / U -108 | NV over 51.4% | open 17.5 | move 0
 Mark Andrews Receptions 2.5 | O -103 / U -129 | NV over 47.4% | open 2.5 | move 0
-Mason Rudolph Pass Attempts 29.5 | O -126 / U -105 | NV over 52.1% | open 29.5 | move 0
+Mason Rudolph Pass Attempts 29.5 | O -110 / U -120 | NV over 49.0% | open 29.5 | move 0
 Mason Rudolph Pass Completions 18.5 | O +102 / U -135 | NV over 46.3% | open 18.5 | move 0
 Mason Rudolph Passing Yards 203.5 | O -114 / U -114 | NV over 50.0% | open 203.5 | move 0
 Mason Rudolph Rushing Yards 5.5 | O -114 / U -114 | NV over 50.0% | open 5.5 | move 0
