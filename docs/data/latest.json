@@ -1,85 +1,10 @@
 {
- "updated_utc": "2026-12-18T14:24:40+00:00",
- "updated_ct": "Fri Dec 18, 08:24 AM CT",
+ "updated_utc": "2026-12-18T14:32:43+00:00",
+ "updated_ct": "Fri Dec 18, 08:32 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
  "games": [
-  {
-   "id": "1642023153",
-   "league": "CBB",
-   "away": "Cleveland State",
-   "home": "Oregon State",
-   "start_ct": "Thu 12/17 08:30 PM",
-   "live": false,
-   "home_spread": -22.5,
-   "away_spread": 22.5,
-   "away_spread_price": -105,
-   "home_spread_price": -111,
-   "open_home_spread": -22.0,
-   "open_away_spread_price": -105,
-   "open_home_spread_price": -114,
-   "spread_move": -0.5,
-   "spread_changes": 20,
-   "spread_last_line_move_ct": "08:36 PM",
-   "alt_spreads": [
-    {
-     "home": -23.5,
-     "away": 23.5,
-     "away_price": -127,
-     "home_price": 107
-    },
-    {
-     "home": -23.0,
-     "away": 23.0,
-     "away_price": -116,
-     "home_price": -102
-    },
-    {
-     "home": -22.0,
-     "away": 22.0,
-     "away_price": 104,
-     "home_price": -124
-    },
-    {
-     "home": -21.5,
-     "away": 21.5,
-     "away_price": 113,
-     "home_price": -135
-    }
-   ],
-   "total": 154.5,
-   "over_price": -113,
-   "under_price": -109,
-   "open_total": 157.0,
-   "open_over_price": -109,
-   "open_under_price": -114,
-   "total_move": -2.5,
-   "total_changes": 21,
-   "total_last_line_move_ct": "07:48 PM",
-   "alt_totals": [
-    {
-     "total": 154.0,
-     "over_price": -119,
-     "under_price": -104
-    },
-    {
-     "total": 155.0,
-     "over_price": -106,
-     "under_price": -114
-    },
-    {
-     "total": 155.5,
-     "over_price": -102,
-     "under_price": -121
-    },
-    {
-     "total": 156.0,
-     "over_price": 104,
-     "under_price": -128
-    }
-   ]
-  },
   {
    "id": "1641855773",
    "league": "CFB",
