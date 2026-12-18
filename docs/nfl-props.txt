@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 03:39 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 03:47 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -16,7 +16,7 @@ Elijah Moore Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | move 
 Emanuel Wilson Receiving Yards 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
 Emanuel Wilson Receptions 0.5 | O -165 / U +131 | NV over 59.0% | open 0.5 | move 0
 Emanuel Wilson Rush Attempts 8.5 | O -157 / U +125 | NV over 57.9% | open 8.5 | move 0
-Emanuel Wilson Rushing Yards 37.5 | O -113 / U -111 | NV over 50.2% | open 30.5 | move +7 (last 11:30 AM)
+Emanuel Wilson Rushing Yards 37.5 | O +104 / U -131 | NV over 46.4% | open 30.5 | move +7 (last 11:30 AM)
 Jake Elliott Field Goals 1.5 | O +139 / U -176 | NV over 39.6% | open 1.5 | move 0
 Jason Myers Field Goals 1.5 | O -200 / U +156 | NV over 63.1% | open 1.5 | move 0
 Jaxon Smith-Njigba Receiving Yards 103.5 | O -112 / U -112 | NV over 50.0% | open 102.5 | move +1 (last 09:53 AM)
@@ -206,7 +206,7 @@ Derrick Henry Rushing Yards 60.5 | O -114 / U -114 | NV over 50.0% | open 60.5 |
 Germie Bernard Receiving Yards 21.5 | O -122 / U -108 | NV over 51.4% | open 21.5 | move 0
 Germie Bernard Receptions 2.5 | O +104 / U -138 | NV over 45.8% | open 2.5 | move 0
 Ja'Kobi Lane Receiving Yards 19.5 | O -124 / U -107 | NV over 51.7% | open 19.5 | move 0
-Ja'Kobi Lane Receptions 1.5 | O +101 / U -134 | NV over 46.5% | open 1.5 | move 0
+Ja'Kobi Lane Receptions 1.5 | O -101 / U -131 | NV over 47.0% | open 1.5 | move 0
 Jacoby Brissett Pass Attempts 32.5 | O -120 / U -110 | NV over 51.0% | open 32.5 | move 0
 Jacoby Brissett Pass Completions 21.5 | O +101 / U -133 | NV over 46.6% | open 21.5 | move 0
 Jacoby Brissett Passing Yards 233.5 | O -114 / U -114 | NV over 50.0% | open 233.5 | move 0
@@ -217,7 +217,7 @@ Jaylen Warren Receptions 3.5 | O +147 / U -198 | NV over 37.9% | open 3.5 | move
 Jaylen Warren Rush Attempts 15.5 | O +109 / U -145 | NV over 44.7% | open 15.5 | move 0
 Jaylen Warren Rushing Yards 59.5 | O -115 / U -115 | NV over 50.0% | open 70.5 | move -11 (last 02:26 PM)
 Justice Hill Receiving Yards 16.5 | O -125 / U -106 | NV over 51.9% | open 16.5 | move 0
-Justice Hill Receptions 2.5 | O -138 / U +104 | NV over 54.2% | open 2.5 | move 0
+Justice Hill Receptions 2.5 | O -144 / U +109 | NV over 55.2% | open 2.5 | move 0
 Mark Andrews Receiving Yards 17.5 | O -122 / U -108 | NV over 51.4% | open 17.5 | move 0
 Mark Andrews Receptions 2.5 | O -103 / U -129 | NV over 47.4% | open 2.5 | move 0
 Mason Rudolph Pass Attempts 29.5 | O -126 / U -105 | NV over 52.1% | open 29.5 | move 0
@@ -253,7 +253,7 @@ Devaughn Vele Receiving Yards 28.5 | O -114 / U -114 | NV over 50.0% | open 28.5
 Devaughn Vele Receptions 3.5 | O +127 / U -170 | NV over 41.2% | open 3.5 | move 0
 Emeka Egbuka Receiving Yards 47.5 | O -116 / U -114 | NV over 50.2% | open 47.5 | move 0
 Emeka Egbuka Receptions 4.5 | O +112 / U -149 | NV over 44.1% | open 4.5 | move 0
-Jalen McMillan Receiving Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
+Jalen McMillan Receiving Yards 16.5 | O -110 / U -120 | NV over 49.0% | open 16.5 | move 0
 Jalen McMillan Receptions 1.5 | O +112 / U -149 | NV over 44.1% | open 1.5 | move 0
 Jordyn Tyson Receiving Yards 34.5 | O -103 / U -129 | NV over 47.4% | open 34.5 | move 0
 Jordyn Tyson Receptions 3.5 | O -106 / U -125 | NV over 48.1% | open 3.5 | move 0
@@ -466,7 +466,7 @@ Isaac TeSlaa Receptions 1.5 | O +142 / U -192 | NV over 38.6% | open 1.5 | move 
 Jahmyr Gibbs Receiving Yards 25.5 | O -115 / U -115 | NV over 50.0% | open 23.5 | move +2 (last 02:59 PM)
 Jahmyr Gibbs Receptions 3.5 | O -108 / U -122 | NV over 48.6% | open 3.5 | move 0
 Jahmyr Gibbs Rush Attempts 19.5 | O -126 / U -105 | NV over 52.1% | open 19.5 | move 0
-Jahmyr Gibbs Rushing Yards 89.5 | O -114 / U -114 | NV over 50.0% | open 87.5 | move +2 (last 02:59 PM)
+Jahmyr Gibbs Rushing Yards 89.5 | O -115 / U -115 | NV over 50.0% | open 87.5 | move +2 (last 02:59 PM)
 Jameson Williams Receiving Yards 50.5 | O -113 / U -117 | NV over 49.6% | open 50.5 | move 0
 Jameson Williams Receptions 3.5 | O -134 / U +101 | NV over 53.5% | open 3.5 | move 0
 Jared Goff Pass Attempts 32.5 | O -103 / U -129 | NV over 47.4% | open 32.5 | move 0
@@ -525,6 +525,6 @@ Rhamondre Stevenson Rushing Yards 43.5 | O -114 / U -114 | NV over 50.0% | open 
 Romeo Doubs Receiving Yards 29.5 | O -114 / U -114 | NV over 50.0% | open 29.5 | move 0
 Romeo Doubs Receptions 2.5 | O -121 / U -110 | NV over 51.1% | open 2.5 | move 0
 Travis Kelce Receiving Yards 42.5 | O -116 / U -114 | NV over 50.2% | open 42.5 | move 0
-Travis Kelce Receptions 3.5 | O -163 / U +122 | NV over 57.9% | open 3.5 | move 0
+Travis Kelce Receptions 3.5 | O -149 / U +112 | NV over 55.9% | open 3.5 | move 0
 Xavier Worthy Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
 Xavier Worthy Receptions 1.5 | O +148 / U -200 | NV over 37.7% | open 1.5 | move 0
