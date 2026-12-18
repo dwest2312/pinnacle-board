@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 18, 02:18 PM CT
+PINNACLE BOARD - updated Fri Dec 18, 02:26 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -39,10 +39,10 @@ Fri 12/18 05:30 PM | Binghamton @ Niagara
   TOTAL: 140.5 O -110 / U -110 | open 140.5 | move 0
   ALT TOTALS (O/U): 138.5 -138/+111, 139 -131/+106, 139.5 -124/+101, 140 -117/-105, 141 -104/-118, 141.5 +101/-125, 142 +107/-132, 142.5 +112/-138
 Fri 12/18 05:30 PM | New Haven @ Stony Brook
-  SPREAD: New Haven +15.5 (-109) / Stony Brook -15.5 (-107) | open Stony Brook -15.5 | move 0 | last line move 10:25 AM
-  ALT SPREADS (Stony Brook): -17.5 +133/-160, -17 +123/-147, -16.5 +113/-135, -16 +103/-123, -15 -119/+100, -14.5 -131/+110, -14 -143/+120, -13.5 -156/+130
-  TOTAL: 127.5 O -110 / U -112 | open 128 | move -0.5 | last line move 10:09 AM
-  ALT TOTALS (O/U): 126 -131/+106, 126.5 -123/+100, 127 -117/-106, 128 -103/-117, 128.5 +101/-125, 129 +107/-132, 129.5 +111/-138, 130 +117/-145
+  SPREAD: New Haven +15.5 (-108) / Stony Brook -15.5 (-108) | open Stony Brook -15.5 | move 0 | last line move 10:25 AM
+  ALT SPREADS (Stony Brook): -17.5 +131/-158, -17 +122/-146, -16.5 +112/-133, -16 +102/-121, -15 -121/+102, -14.5 -133/+111, -14 -145/+121, -13.5 -157/+131
+  TOTAL: 128 O -110 / U -110 | open 128 | move 0 | last line move 02:26 PM
+  ALT TOTALS (O/U): 126 -139/+112, 126.5 -131/+106, 127 -124/+101, 127.5 -117/-105, 128.5 -105/-117, 129 +100/-124, 129.5 +105/-130, 130 +111/-137
 Fri 12/18 06:00 PM | Northern Colorado @ College of Charleston
   SPREAD: Northern Colorado +12.5 (-114) / College of Charleston -12.5 (-104) | open College of Charleston -12.5 | move 0 | last line move 01:22 PM
   ALT SPREADS (College of Charleston): -14 +123/-148, -13.5 +114/-136, -13 +105/-125, -12 -115/-102, -11.5 -129/+108, -11 -142/+119, -10.5 -155/+129, -10 -168/+139
@@ -54,10 +54,10 @@ Fri 12/18 06:00 PM | Drake @ Davidson
   TOTAL: 137.5 O -110 / U -110 | open 137.5 | move 0
   ALT TOTALS (O/U): 135.5 -138/+111, 136 -131/+106, 136.5 -124/+101, 137 -118/-105, 138 -105/-118, 138.5 +101/-124, 139 +106/-132, 139.5 +111/-138
 Fri 12/18 06:00 PM | Campbell @ East Carolina
-  SPREAD: Campbell -1.5 (-109) / East Carolina +1.5 (-109) | open East Carolina -1 | move +2.5 | last line move 10:25 AM
-  ALT SPREADS (East Carolina): -1.5 +118/-141, -1 +111/-133, +1 -101/-115, +2 -121/+101, +2.5 -132/+111, +3 -143/+120
-  TOTAL: 149 O -113 / U -107 | open 148 | move +1 | last line move 11:54 AM
-  ALT TOTALS (O/U): 147 -142/+115, 147.5 -134/+109, 148 -127/+103, 148.5 -120/-103, 149.5 -107/-115, 150 -102/-121, 150.5 +103/-127, 151 +109/-134
+  SPREAD: Campbell -1.5 (-106) / East Carolina +1.5 (-113) | open East Carolina -1 | move +2.5 | last line move 10:25 AM
+  ALT SPREADS (East Carolina): -1.5 +115/-137, -1 +108/-129, +1 -104/-112, +2 -124/+104, +2.5 -136/+114, +3 -148/+123
+  TOTAL: 149.5 O -108 / U -114 | open 148 | move +1.5 | last line move 02:26 PM
+  ALT TOTALS (O/U): 147 -143/+115, 147.5 -135/+109, 148 -128/+104, 148.5 -121/-102, 149 -113/-107, 150 -102/-120, 150.5 +103/-127, 151 +108/-133
 Fri 12/18 06:00 PM | South Dakota State @ Eastern Kentucky
   SPREAD: South Dakota State -3 (-109) / Eastern Kentucky +3 (-107) | open Eastern Kentucky +3.5 | move -0.5 | last line move 10:09 AM
   ALT SPREADS (Eastern Kentucky): +1 +129/-154, +1.5 +122/-147, +2 +113/-134, +2.5 +103/-122, +3.5 -120/+101, +4 -132/+111, +4.5 -144/+121, +5 -156/+130
@@ -80,19 +80,19 @@ Fri 12/18 06:00 PM | William & Mary @ Richmond
   ALT TOTALS (O/U): 163 -131/+106, 163.5 -123/-100, 164 -117/-106, 165 -104/-117, 165.5 +100/-124, 166 +105/-130, 166.5 +110/-136, 167 +115/-143
 Fri 12/18 06:00 PM | Le Moyne @ St. Peter's
   SPREAD: Le Moyne +5 (-104) / St. Peter's -5 (-112) | open St. Peter's -5 | move 0 | last line move 09:37 AM
-  ALT SPREADS (St. Peter's): -7 +126/-151, -6.5 +117/-140, -6 +108/-128, -5.5 -102/-116, -4.5 -126/+106, -4 -139/+116, -3.5 -151/+126, -3 -164/+136
-  TOTAL: 133.5 O -111 / U -111 | open 130 | move +3.5 | last line move 01:54 PM
-  ALT TOTALS (O/U): 131 -148/+119, 131.5 -139/+112, 132 -132/+107, 132.5 -124/+101, 133 -117/-104, 134 -106/-116, 134.5 -101/-122, 135 +103/-128
+  ALT SPREADS (St. Peter's): -7 +126/-152, -6.5 +117/-140, -6 +108/-128, -5.5 -102/-117, -4.5 -126/+106, -4 -138/+116, -3.5 -151/+126, -3 -164/+136
+  TOTAL: 133.5 O -110 / U -112 | open 130 | move +3.5 | last line move 01:54 PM
+  ALT TOTALS (O/U): 132 -130/+105, 132.5 -123/-101, 133 -116/-106, 134 -104/-117, 134.5 +100/-124, 135 +105/-130, 135.5 +109/-135, 136 +114/-142
 Fri 12/18 06:00 PM | SIU Edwardsville @ Valparaiso
-  SPREAD: SIU Edwardsville +12.5 (-110) / Valparaiso -12.5 (-106) | open Valparaiso -12.5 | move 0
-  ALT SPREADS (Valparaiso): -14.5 +133/-160, -14 +123/-148, -13.5 +113/-135, -13 +103/-123, -12 -119/+100, -11.5 -131/+110, -11 -143/+120, -10.5 -155/+129
-  TOTAL: 139 O -109 / U -113 | open 138.5 | move +0.5 | last line move 12:42 PM
-  ALT TOTALS (O/U): 136.5 -144/+116, 137 -138/+111, 137.5 -130/+105, 138 -123/+100, 138.5 -115/-105, 139.5 -102/-121, 140 +104/-128, 140.5 +109/-135
+  SPREAD: SIU Edwardsville +12.5 (-113) / Valparaiso -12.5 (-103) | open Valparaiso -12.5 | move 0
+  ALT SPREADS (Valparaiso): -14.5 +138/-166, -14 +127/-153, -13.5 +117/-140, -13 +107/-127, -12 -115/-103, -11.5 -127/+107, -11 -138/+116, -10.5 -150/+125
+  TOTAL: 139 O -113 / U -109 | open 138.5 | move +0.5 | last line move 12:42 PM
+  ALT TOTALS (O/U): 136.5 -149/+120, 137 -142/+115, 137.5 -135/+109, 138 -128/+104, 138.5 -120/-101, 139.5 -106/-117, 140 +100/-124, 140.5 +106/-131
 Fri 12/18 06:30 PM | Mississippi Valley State @ Tulane
-  SPREAD: Mississippi Valley State +13 (-107) / Tulane -13 (-109) | open Tulane -13 | move 0
-  ALT SPREADS (Tulane): -15 +130/-156, -14.5 +121/-144, -14 +111/-132, -13.5 +101/-120, -12.5 -122/+103, -12 -134/+113, -11.5 -147/+122, -11 -159/+132
-  TOTAL: 146 O -108 / U -112 | open 146 | move 0
-  ALT TOTALS (O/U): 144 -137/+110, 144.5 -129/+105, 145 -123/-100, 145.5 -116/-106, 146.5 -103/-119, 147 +103/-127, 147.5 +108/-133, 148 +114/-141
+  SPREAD: Mississippi Valley State +12.5 (-108) / Tulane -12.5 (-108) | open Tulane -13 | move +0.5 | last line move 02:26 PM
+  ALT SPREADS (Tulane): -14.5 +131/-158, -14 +122/-146, -13.5 +112/-133, -13 +102/-121, -12 -121/+102, -11.5 -133/+112, -11 -145/+121, -10.5 -158/+131
+  TOTAL: 146 O -107 / U -113 | open 146 | move 0
+  ALT TOTALS (O/U): 144 -135/+109, 144.5 -128/+103, 145 -121/-102, 145.5 -115/-107, 146.5 -102/-121, 147 +104/-128, 147.5 +109/-135, 148 +115/-143
 Fri 12/18 06:30 PM | South Carolina State @ Wichita State
   SPREAD: South Carolina State +24.5 (-112) / Wichita State -24.5 (-106) | open Wichita State -27 | move +2.5 | last line move 01:54 PM
   ALT SPREADS (Wichita State): -25 +102/-122, -24 -116/-101, -23.5 -129/+108, -23 -141/+118
@@ -144,10 +144,10 @@ Fri 12/18 08:30 PM | Iowa State @ Missouri State
   TOTAL: 132 O -112 / U -108 | open 133.5 | move -1.5 | last line move 01:54 PM
   ALT TOTALS (O/U): 131 -125/+101, 131.5 -119/-104, 132.5 -107/-115, 133 -101/-122
 Fri 12/18 09:00 PM | New Mexico @ Cal Irvine
-  SPREAD: New Mexico -4.5 (-107) / Cal Irvine +4.5 (-111) | open Cal Irvine +4.5 | move 0
-  ALT SPREADS (Cal Irvine): +2 +143/-173, +2.5 +132/-159, +3 +122/-146, +3.5 +111/-132, +4 +101/-118, +5 -122/+102, +5.5 -133/+111, +6 -144/+120
+  SPREAD: New Mexico -4.5 (-106) / Cal Irvine +4.5 (-113) | open Cal Irvine +4.5 | move 0
+  ALT SPREADS (Cal Irvine): +2 +141/-170, +2.5 +130/-157, +3 +120/-143, +3.5 +109/-130, +4 -100/-116, +5 -124/+104, +5.5 -135/+113, +6 -146/+122
   TOTAL: 149.5 O -112 / U -108 | open 152.5 | move -3 | last line move 01:22 PM
-  ALT TOTALS (O/U): 147.5 -139/+112, 148 -133/+108, 148.5 -126/+102, 149 -120/-103, 150 -106/-116, 150.5 +100/-124, 151 +106/-131, 151.5 +111/-137
+  ALT TOTALS (O/U): 147.5 -139/+112, 148 -133/+108, 148.5 -127/+103, 149 -120/-103, 150 -106/-116, 150.5 +100/-124, 151 +106/-131, 151.5 +111/-137
 Fri 12/18 09:00 PM | Iona @ Saint Marys CA
   SPREAD: Iona +21 (-104) / Saint Marys CA -21 (-114) | open Saint Marys CA -23 | move +2 | last line move 12:10 PM
   ALT SPREADS (Saint Marys CA): -22.5 +116/-138, -22 +106/-127, -21.5 -102/-114, -20.5 -124/+104
