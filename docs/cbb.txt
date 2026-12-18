@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 18, 01:18 AM CT
+PINNACLE BOARD - updated Fri Dec 18, 01:26 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -84,10 +84,10 @@ Fri 12/18 01:00 PM | Loyola Chicago @ Florida Atlantic
   TOTAL: 149 O -112 / U -108 | open 149 | move 0
   ALT TOTALS (O/U): 147 -141/+114, 147.5 -133/+108, 148 -127/+103, 148.5 -120/-103, 149.5 -107/-115, 150 -101/-122, 150.5 +104/-128, 151 +109/-135
 Fri 12/18 03:30 PM | Colorado State @ Nevada
-  SPREAD: Colorado State +4.5 (-105) / Nevada -4.5 (-113) | open Nevada -5 | move +0.5 | last line move 08:04 PM
-  ALT SPREADS (Nevada): -7 +140/-169, -6.5 +130/-156, -6 +119/-143, -5.5 +109/-130, -5 -101/-116, -4 -124/+105, -3.5 -136/+114, -3 -147/+123
+  SPREAD: Colorado State +5 (-112) / Nevada -5 (-104) | open Nevada -5 | move 0 | last line move 01:26 AM
+  ALT SPREADS (Nevada): -7 +136/-164, -6.5 +126/-151, -6 +116/-139, -5.5 +106/-126, -4.5 -116/-102, -4 -128/+108, -3.5 -140/+117, -3 -151/+126
   TOTAL: 149.5 O -112 / U -110 | open 150.5 | move -1 | last line move 09:48 PM
-  ALT TOTALS (O/U): 148 -132/+107, 148.5 -125/+101, 149 -119/-104, 150 -105/-115, 150.5 -100/-123, 151 +105/-130, 151.5 +110/-137, 152 +116/-144
+  ALT TOTALS (O/U): 148 -132/+107, 148.5 -125/+102, 149 -119/-104, 150 -105/-115, 150.5 -101/-123, 151 +105/-130, 151.5 +110/-136, 152 +116/-144
 Fri 12/18 04:00 PM | Southern Indiana @ Vanderbilt
   SPREAD: Southern Indiana +39 (-112) / Vanderbilt -39 (-104) | open Vanderbilt -39 | move 0
   ALT SPREADS (Vanderbilt): -40 +114/-136, -39.5 +104/-124, -38.5 -116/-103, -38 -126/+106
@@ -173,5 +173,3 @@ Fri 12/18 09:00 PM | San Jose State @ Stanford
   ALT SPREADS (Stanford): -13.5 +134/-162, -13 +124/-149, -12.5 +114/-136, -12 +104/-124, -11 -118/-101, -10.5 -130/+109, -10 -142/+119, -9.5 -154/+128
   TOTAL: 144.5 O -109 / U -111 | open 143.5 | move +1 | last line move 11:17 PM
   ALT TOTALS (O/U): 142.5 -137/+111, 143 -130/+105, 143.5 -123/-100, 144 -116/-106, 145 -104/-119, 145.5 +101/-125, 146 +107/-132, 146.5 +111/-138
-
-ERRORS: CBB: HTTP Error 403: Forbidden
