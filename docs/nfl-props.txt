@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 02:02 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 02:10 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -8,13 +8,13 @@ AJ Barner Receptions 2.5 | O +106 / U -134 | NV over 45.9% | open 2.5 | move 0
 AJ Barner Touchdowns 0.5 | O +145 / U -184 | NV over 38.6% | open 0.5 | move 0
 Cooper Kupp Receiving Yards 15.5 | O -112 / U -112 | NV over 50.0% | open 18.5 | move -3 (last 09:03 AM)
 Cooper Kupp Receptions 1.5 | O -134 / U +107 | NV over 54.2% | open 2.5 | move -1 (last 09:03 AM)
-DeVonta Smith Receiving Yards 61.5 | O -112 / U -112 | NV over 50.0% | open 61.5 | move 0
+DeVonta Smith Receiving Yards 61.5 | O -111 / U -113 | NV over 49.8% | open 61.5 | move 0
 DeVonta Smith Receptions 5.5 | O +123 / U -155 | NV over 42.5% | open 5.5 | move 0
 DeVonta Smith Touchdowns 0.5 | O +271 / U -369 | NV over 25.5% | open 0.5 | move 0
 Elijah Moore Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 Elijah Moore Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | move 0
 Emanuel Wilson Receiving Yards 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
-Emanuel Wilson Receptions 0.5 | O -164 / U +129 | NV over 58.7% | open 0.5 | move 0
+Emanuel Wilson Receptions 0.5 | O -165 / U +131 | NV over 59.0% | open 0.5 | move 0
 Emanuel Wilson Rush Attempts 8.5 | O -128 / U +102 | NV over 53.1% | open 8.5 | move 0
 Emanuel Wilson Rushing Yards 37.5 | O -112 / U -112 | NV over 50.0% | open 30.5 | move +7 (last 11:30 AM)
 Jake Elliott Field Goals 1.5 | O +139 / U -176 | NV over 39.6% | open 1.5 | move 0
@@ -24,7 +24,7 @@ Jaxon Smith-Njigba Receptions 6.5 | O -128 / U +102 | NV over 53.1% | open 6.5 |
 Jaxon Smith-Njigba Touchdowns 0.5 | O -112 / U -112 | NV over 50.0% | open 0.5 | move 0
 Joe Milton III Interceptions 0.5 | O -207 / U +161 | NV over 63.8% | open 0.5 | move 0
 Joe Milton III Pass Attempts 29.5 | O -112 / U -112 | NV over 50.0% | open 29.5 | move 0
-Joe Milton III Pass Completions 16.5 | O -108 / U -116 | NV over 49.2% | open 16.5 | move 0
+Joe Milton III Pass Completions 16.5 | O -110 / U -114 | NV over 49.6% | open 16.5 | move 0
 Joe Milton III Passing Yards 171.5 | O -107 / U -117 | NV over 48.9% | open 171.5 | move 0
 Joe Milton III Rush Attempts 4.5 | O +101 / U -126 | NV over 47.2% | open 4.5 | move 0
 Joe Milton III Rushing Yards 17.5 | O +103 / U -130 | NV over 46.6% | open 17.5 | move 0
@@ -91,7 +91,7 @@ Josh Allen Touchdowns 0.5 | O -174 / U +137 | NV over 60.1% | open 0.5 | move 0
 Kalif Raymond Receiving Yards 32.5 | O -102 / U -123 | NV over 47.8% | open 31.5 | move +1 (last 09:03 AM)
 Kalif Raymond Receptions 3.5 | O +114 / U -144 | NV over 44.2% | open 3.5 | move 0
 Keon Coleman Receiving Yards 18.5 | O -112 / U -112 | NV over 50.0% | open 18.5 | move 0
-Keon Coleman Receptions 1.5 | O -107 / U -117 | NV over 48.9% | open 1.5 | move 0
+Keon Coleman Receptions 1.5 | O -108 / U -117 | NV over 49.1% | open 1.5 | move 0
 Khalil Shakir Receiving Yards 54.5 | O -110 / U -114 | NV over 49.6% | open 54.5 | move 0
 Khalil Shakir Receptions 4.5 | O +115 / U -144 | NV over 44.1% | open 4.5 | move 0
 Kyle Monangai Receiving Yards 7.5 | O -112 / U -112 | NV over 50.0% | open 7.5 | move 0
@@ -258,7 +258,7 @@ Jalen McMillan Receptions 1.5 | O +112 / U -149 | NV over 44.1% | open 1.5 | mov
 Jordyn Tyson Receiving Yards 34.5 | O -103 / U -129 | NV over 47.4% | open 34.5 | move 0
 Jordyn Tyson Receptions 3.5 | O -106 / U -125 | NV over 48.1% | open 3.5 | move 0
 Juwan Johnson Receiving Yards 23.5 | O -123 / U -107 | NV over 51.6% | open 23.5 | move 0
-Juwan Johnson Receptions 2.5 | O -118 / U -113 | NV over 50.5% | open 2.5 | move 0
+Juwan Johnson Receptions 2.5 | O -117 / U -113 | NV over 50.4% | open 2.5 | move 0
 Noah Fant Receiving Yards 5.5 | O -114 / U -114 | NV over 50.0% | open 5.5 | move 0
 Noah Fant Receptions 1.5 | O +162 / U -220 | NV over 35.7% | open 1.5 | move 0
 Sean Tucker Rush Attempts 15.5 | O -135 / U +102 | NV over 53.7% | open 15.5 | move 0
