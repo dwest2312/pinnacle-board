@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 18, 11:18 PM CT
+PINNACLE BOARD - updated Fri Dec 18, 11:26 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -334,9 +334,9 @@ Fri 12/18 07:10 PM | Chicago Bulls @ San Antonio Spurs
   ALT TOTALS (O/U): 222.5 -134/+117, 223 -128/+112, 223.5 -121/+106, 224 -115/+100, 225 -102/-110, 225.5 +102/-117, 226 +107/-123, 226.5 +112/-128, 227 +118/-135, 227.5 +122/-141
 Sat 12/19 05:10 PM | Portland Trail Blazers @ Charlotte Hornets
   SPREAD: Portland Trail Blazers -4.5 (-106) / Charlotte Hornets +4.5 (-106) | open Charlotte Hornets +4.5 | move 0 | last line move 11:02 PM
-  ALT SPREADS (Charlotte Hornets): +2 +134/-155, +2.5 +126/-145, +3 +118/-136, +3.5 +110/-126, +4 +101/-116, +5 -117/+102, +5.5 -127/+111, +6 -137/+119, +6.5 -146/+127, +7 -157/+136
-  TOTAL: 212.5 O -105 / U -109 | open 211 | move +1.5 | last line move 11:10 PM
-  ALT TOTALS (O/U): 210 -135/+116, 210.5 -128/+110, 211 -123/+105, 211.5 -117/-100, 212 -111/-105, 213 -101/-116, 213.5 +104/-121, 214 +109/-127, 214.5 +114/-133, 215 +120/-140
+  ALT SPREADS (Charlotte Hornets): +2 +134/-155, +2.5 +126/-145, +3 +118/-136, +3.5 +110/-126, +4 +102/-116, +5 -117/+102, +5.5 -127/+111, +6 -137/+119, +6.5 -146/+127, +7 -157/+136
+  TOTAL: 212 O -109 / U -107 | open 211 | move +1 | last line move 11:26 PM
+  ALT TOTALS (O/U): 210 -133/+114, 210.5 -126/+108, 211 -121/+103, 211.5 -115/-102, 212.5 -103/-111, 213 +101/-118, 213.5 +105/-123, 214 +111/-130, 214.5 +116/-135, 215 +122/-143
 Sat 12/19 06:10 PM | Orlando Magic @ Atlanta Hawks
   SPREAD: Orlando Magic +4.5 (-102) / Atlanta Hawks -4.5 (-110) | open Atlanta Hawks -4.5 | move 0
   ALT SPREADS (Atlanta Hawks): -7 +131/-151, -6.5 +122/-140, -6 +114/-131, -5.5 +106/-122, -5 -102/-112, -4 -121/+106, -3.5 -131/+114, -3 -141/+123, -2.5 -152/+131, -2 -162/+140
@@ -348,8 +348,8 @@ Sat 12/19 07:10 PM | Chicago Bulls @ Dallas Mavericks
   TOTAL: 229 O -107 / U -107 | open 229 | move 0
   ALT TOTALS (O/U): 226.5 -136/+116, 227 -130/+112, 227.5 -124/+106, 228 -119/+102, 228.5 -113/-103, 229.5 -103/-113, 230 +102/-119, 230.5 +106/-124, 231 +112/-131, 231.5 +116/-136
 Sat 12/19 08:10 PM | Los Angeles Lakers @ Denver Nuggets
-  SPREAD: Los Angeles Lakers +3.5 (-102) / Denver Nuggets -3.5 (-110) | open Denver Nuggets -3.5 | move 0
-  ALT SPREADS (Denver Nuggets): -6 +131/-151, -5.5 +122/-140, -5 +114/-131, -4.5 +106/-122, -4 -102/-112, -3 -121/+106, -2.5 -131/+114, -2 -142/+123, -1.5 -152/+132, -1 -159/+137
+  SPREAD: Los Angeles Lakers +4 (-110) / Denver Nuggets -4 (-104) | open Denver Nuggets -3.5 | move -0.5 | last line move 11:26 PM
+  ALT SPREADS (Denver Nuggets): -6 +128/-147, -5.5 +119/-137, -5 +112/-128, -4.5 +104/-119, -3.5 -113/+100, -3 -124/+108, -2.5 -134/+117, -2 -145/+126, -1.5 -155/+134, -1 -163/+140
   TOTAL: 232 O -107 / U -107 | open 231.5 | move +0.5 | last line move 10:46 PM
   ALT TOTALS (O/U): 229.5 -136/+116, 230 -131/+112, 230.5 -124/+106, 231 -119/+102, 231.5 -113/-103, 232.5 -103/-113, 233 +102/-119, 233.5 +106/-124, 234 +112/-131, 234.5 +117/-137
 
@@ -545,10 +545,10 @@ Sat 12/19 12:00 PM | Monmouth @ Pennsylvania
   TOTAL: 152.5 O -110 / U -110 | open 152.5 | move 0
   ALT TOTALS (O/U): 150.5 -138/+111, 151 -131/+106, 151.5 -124/+101, 152 -117/-105, 153 -104/-118, 153.5 +101/-125, 154 +107/-132, 154.5 +112/-138
 Sat 12/19 12:00 PM | Tennessee Tech @ The Citadel
-  SPREAD: Tennessee Tech -12.5 (-112) / The Citadel +12.5 (-106) | open The Citadel +13 | move -0.5 | last line move 09:01 PM
-  ALT SPREADS (The Citadel): +11 +122/-146, +11.5 +113/-135, +12 +104/-123, +13 -116/-100, +13.5 -131/+110, +14 -144/+120, +14.5 -157/+131, +15 -171/+141
-  TOTAL: 162.5 O -113 / U -107 | open 163 | move -0.5 | last line move 09:01 PM
-  ALT TOTALS (O/U): 160.5 -141/+114, 161 -135/+109, 161.5 -128/+103, 162 -121/-102, 163 -107/-115, 163.5 -102/-121, 164 +104/-128, 164.5 +109/-135
+  SPREAD: Tennessee Tech -12.5 (-115) / The Citadel +12.5 (-104) | open The Citadel +13 | move -0.5 | last line move 09:01 PM
+  ALT SPREADS (The Citadel): +11 +124/-149, +11.5 +115/-137, +12 +106/-126, +13 -114/-102, +13.5 -128/+107, +14 -141/+118, +14.5 -154/+128, +15 -167/+138
+  TOTAL: 163 O -108 / U -114 | open 163 | move 0 | last line move 11:26 PM
+  ALT TOTALS (O/U): 160.5 -142/+114, 161 -135/+109, 161.5 -128/+104, 162 -121/-102, 162.5 -113/-107, 163.5 -102/-121, 164 +104/-128, 164.5 +109/-134
 Sat 12/19 12:30 PM | Eastern Michigan @ Louisville
   SPREAD: Eastern Michigan +25 (-105) / Louisville -25 (-111) | open Louisville -24.5 | move -0.5 | last line move 08:45 PM
   ALT SPREADS (Louisville): -26 +107/-127, -25.5 -102/-117, -24.5 -123/+104, -24 -135/+113
@@ -575,10 +575,10 @@ Sat 12/19 01:00 PM | Kennesaw St @ South Florida
   TOTAL: 163.5 O -112 / U -110 | open 163.5 | move 0 | last line move 10:14 PM
   ALT TOTALS (O/U): 162 -132/+107, 162.5 -125/+101, 163 -118/-104, 164 -104/-116, 164.5 +100/-124, 165 +106/-131, 165.5 +111/-137, 166 +116/-144
 Sat 12/19 01:00 PM | Wright State @ Temple
-  SPREAD: Wright State +1 (-107) / Temple -1 (-109) | open Temple -1 | move 0
-  ALT SPREADS (Temple): -3 +127/-152, -2.5 +117/-140, -2 +107/-128, -1.5 -103/-116, +1 -125/+105, +1.5 -133/+112, +2 -145/+121
-  TOTAL: 151.5 O -108 / U -112 | open 149.5 | move +2 | last line move 10:46 PM
-  ALT TOTALS (O/U): 149.5 -139/+112, 150 -131/+106, 150.5 -123/-101, 151 -116/-106, 152 -104/-119, 152.5 +101/-125, 153 +106/-131, 153.5 +111/-137
+  SPREAD: Wright State +1 (-108) / Temple -1 (-108) | open Temple -1 | move 0
+  ALT SPREADS (Temple): -3 +127/-153, -2.5 +117/-140, -2 +108/-128, -1.5 -102/-116, +1 -125/+105, +1.5 -133/+111, +2 -145/+121
+  TOTAL: 151.5 O -111 / U -109 | open 149.5 | move +2 | last line move 10:46 PM
+  ALT TOTALS (O/U): 149.5 -142/+114, 150 -134/+108, 150.5 -125/+101, 151 -118/-104, 152 -106/-116, 152.5 -101/-122, 153 +104/-129, 153.5 +109/-135
 Sat 12/19 02:00 PM | Georgia Southern @ Arkansas State
   SPREAD: Georgia Southern +13.5 (-110) / Arkansas State -13.5 (-106) | open Arkansas State -13.5 | move 0
   ALT SPREADS (Arkansas State): -15.5 +133/-161, -15 +123/-148, -14.5 +114/-135, -14 +103/-123, -13 -119/+100, -12.5 -131/+110, -12 -143/+120, -11.5 -155/+129
@@ -625,10 +625,10 @@ Sat 12/19 03:00 PM | NC Greensboro @ East Tenn State
   TOTAL: 142 O -110 / U -110 | open 142 | move 0
   ALT TOTALS (O/U): 140 -138/+111, 140.5 -131/+106, 141 -125/+101, 141.5 -118/-105, 142.5 -105/-117, 143 +101/-125, 143.5 +107/-132, 144 +113/-139
 Sat 12/19 03:00 PM | Western Carolina @ Furman
-  SPREAD: Western Carolina +6.5 (-106) / Furman -6.5 (-113) | open Furman -7 | move +0.5 | last line move 11:02 PM
-  ALT SPREADS (Furman): -9 +141/-170, -8.5 +131/-157, -8 +120/-144, -7.5 +109/-130, -7 -100/-116, -6 -124/+104, -5.5 -135/+113, -5 -146/+122
-  TOTAL: 149.5 O -109 / U -111 | open 149.5 | move 0
-  ALT TOTALS (O/U): 147.5 -137/+111, 148 -131/+106, 148.5 -124/+100, 149 -117/-105, 150 -104/-118, 150.5 +101/-125, 151 +107/-132, 151.5 +112/-139
+  SPREAD: Western Carolina +6.5 (-112) / Furman -6.5 (-104) | open Furman -7 | move +0.5 | last line move 11:02 PM
+  ALT SPREADS (Furman): -8.5 +136/-164, -8 +126/-151, -7.5 +116/-138, -7 +105/-125, -6 -117/-102, -5.5 -129/+108, -5 -140/+117, -4.5 -152/+127
+  TOTAL: 149.5 O -112 / U -108 | open 149.5 | move 0
+  ALT TOTALS (O/U): 147.5 -140/+113, 148 -134/+108, 148.5 -127/+102, 149 -120/-103, 150 -107/-115, 150.5 -101/-122, 151 +104/-129, 151.5 +109/-135
 Sat 12/19 03:00 PM | Appalachian State @ Louisiana Tech
   SPREAD: Appalachian State +3.5 (-108) / Louisiana Tech -3.5 (-108) | open Louisiana Tech -3.5 | move 0
   ALT SPREADS (Louisiana Tech): -5.5 +131/-158, -5 +121/-145, -4.5 +112/-133, -4 +102/-121, -3 -121/+102, -2.5 -133/+112, -2 -145/+122, -1.5 -158/+131
