@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 19, 05:49 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 19, 05:57 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -64,7 +64,7 @@ Cairo Santos Field Goals 1.5 | O -112 / U -108 | NV over 50.4% | open 1.5 | move
 Caleb Williams Interceptions 0.5 | O +113 / U -137 | NV over 44.8% | open 0.5 | move 0
 Caleb Williams Pass Attempts 34.5 | O -112 / U -108 | NV over 50.4% | open 34.5 | move 0 (last 09:38 AM)
 Caleb Williams Pass Completions 20.5 | O -128 / U +106 | NV over 53.6% | open 21.5 | move -1 (last 09:38 AM)
-Caleb Williams Passing Yards 249.5 | O -119 / U -102 | NV over 51.8% | open 251.5 | move -2 (last 05:41 PM)
+Caleb Williams Passing Yards 249.5 | O -130 / U +108 | NV over 54.0% | open 251.5 | move -2 (last 05:41 PM)
 Caleb Williams Rush Attempts 3.5 | O -124 / U +103 | NV over 52.9% | open 3.5 | move 0
 Caleb Williams Rushing Yards 17.5 | O -109 / U -111 | NV over 49.8% | open 16.5 | move +1 (last 09:53 AM)
 Caleb Williams Touchdown Passes 1.5 | O -144 / U +119 | NV over 56.4% | open 1.5 | move 0
@@ -83,7 +83,7 @@ Dalton Kincaid Touchdowns 0.5 | O +247 / U -316 | NV over 27.5% | open 0.5 | mov
 Dawson Knox Receiving Yards 10.5 | O +104 / U -126 | NV over 46.8% | open 11.5 | move -1 (last 09:53 AM)
 Dawson Knox Receptions 1.5 | O +127 / U -154 | NV over 42.1% | open 1.5 | move 0
 Dawson Knox Touchdowns 0.5 | O +513 / U -765 | NV over 15.6% | open 0.5 | move 0
-James Cook Receiving Yards 9.5 | O -116 / U -105 | NV over 51.2% | open 8.5 | move +1 (last 09:03 AM)
+James Cook Receiving Yards 9.5 | O -117 / U -104 | NV over 51.4% | open 8.5 | move +1 (last 09:03 AM)
 James Cook Receptions 1.5 | O +102 / U -123 | NV over 47.3% | open 1.5 | move 0
 James Cook Rush Attempts 18.5 | O +100 / U -121 | NV over 47.7% | open 18.5 | move 0
 James Cook Rushing Yards 88.5 | O -113 / U -107 | NV over 50.6% | open 90.5 | move -2 (last 10:00 AM)
@@ -201,7 +201,7 @@ Josh Jacobs Rushing Yards 65.5 | O -127 / U +101 | NV over 52.9% | open 65.5 | m
 Josh Jacobs Touchdowns 0.5 | O -179 / U +141 | NV over 60.7% | open 0.5 | move 0
 Malik Willis Pass Attempts 28.5 | O -113 / U -111 | NV over 50.2% | open 28.5 | move 0
 Malik Willis Pass Completions 15.5 | O -108 / U -116 | NV over 49.2% | open 15.5 | move 0
-Malik Willis Passing Yards 175.5 | O +106 / U -134 | NV over 45.9% | open 175.5 | move 0
+Malik Willis Passing Yards 175.5 | O -111 / U -113 | NV over 49.8% | open 175.5 | move 0
 Malik Willis Rush Attempts 4.5 | O -112 / U -112 | NV over 50.0% | open 4.5 | move 0
 Malik Willis Rushing Yards 29.5 | O -100 / U -125 | NV over 47.4% | open 29.5 | move 0
 Malik Willis Touchdown Passes 0.5 | O -139 / U +111 | NV over 55.1% | open 0.5 | move 0
@@ -371,7 +371,7 @@ Baker Mayfield Passing Yards 234.5 | O -102 / U -123 | NV over 47.8% | open 234.
 Baker Mayfield Rushing Yards 14.5 | O -115 / U -109 | NV over 50.6% | open 14.5 | move 0
 Baker Mayfield Touchdown Passes 1.5 | O -112 / U -112 | NV over 50.0% | open 1.5 | move 0
 Cade Otton Receiving Yards 30.5 | O -111 / U -113 | NV over 49.8% | open 30.5 | move 0
-Cade Otton Receptions 3.5 | O +108 / U -135 | NV over 45.6% | open 3.5 | move 0
+Cade Otton Receptions 3.5 | O +114 / U -143 | NV over 44.3% | open 3.5 | move 0
 Chris Godwin Jr. Receiving Yards 22.5 | O -112 / U -112 | NV over 50.0% | open 26.5 | move -4 (last 05:00 PM)
 Chris Godwin Jr. Receptions 3.5 | O +131 / U -165 | NV over 41.0% | open 3.5 | move 0
 Chris Olave Receiving Yards 70.5 | O -102 / U -123 | NV over 47.8% | open 70.5 | move 0
@@ -384,7 +384,7 @@ Emeka Egbuka Receptions 4.5 | O +142 / U -180 | NV over 39.1% | open 4.5 | move 
 Emeka Egbuka Touchdowns 0.5 | O +163 / U -209 | NV over 36.0% | open 0.5 | move 0
 Jalen McMillan Receiving Yards 15.5 | O -112 / U -112 | NV over 50.0% | open 16.5 | move -1 (last 05:00 PM)
 Jalen McMillan Receptions 1.5 | O +115 / U -144 | NV over 44.1% | open 1.5 | move 0
-Jordyn Tyson Receiving Yards 33.5 | O -119 / U -106 | NV over 51.4% | open 34.5 | move -1 (last 05:00 PM)
+Jordyn Tyson Receiving Yards 33.5 | O -126 / U +100 | NV over 52.7% | open 34.5 | move -1 (last 05:00 PM)
 Jordyn Tyson Receptions 3.5 | O -103 / U -122 | NV over 48.0% | open 3.5 | move 0
 Josh Williams Receiving Yards 12.5 | O -116 / U -108 | NV over 50.8% | open 12.5 | move 0
 Josh Williams Receptions 1.5 | O -154 / U +122 | NV over 57.4% | open 1.5 | move 0
