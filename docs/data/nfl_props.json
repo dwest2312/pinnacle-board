@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sat Dec 19, 12:39 AM CT",
+ "updated_ct": "Sat Dec 19, 12:47 AM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -127,7 +127,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642277861",
@@ -148,7 +148,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642320219",
@@ -358,7 +358,7 @@
    "line_move": 1.0,
    "changes": 6,
    "last_line_move_ct": "09:53 AM",
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642277879",
@@ -379,7 +379,7 @@
    "line_move": 0.0,
    "changes": 5,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642320210",
@@ -400,7 +400,7 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642320111",
@@ -484,7 +484,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642416415",
@@ -715,7 +715,7 @@
    "line_move": -3.0,
    "changes": 5,
    "last_line_move_ct": "09:53 AM",
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642277969",
@@ -757,7 +757,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642356635",
@@ -841,7 +841,7 @@
    "line_move": -3.0,
    "changes": 3,
    "last_line_move_ct": "02:26 PM",
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642320213",
@@ -988,7 +988,7 @@
    "line_move": 1.0,
    "changes": 8,
    "last_line_move_ct": "09:03 AM",
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642320204",
@@ -12033,6 +12033,27 @@
    "open_under_price": -122,
    "line_move": 0.0,
    "changes": 2,
+   "last_line_move_ct": null,
+   "max_risk": 250
+  },
+  {
+   "id": "1642364530",
+   "league": "NFL",
+   "player": "Javonte Williams",
+   "stat": "Rushing Yards",
+   "away": "Dallas Cowboys",
+   "home": "Los Angeles Rams",
+   "start": "2026-12-20T21:25:00Z",
+   "start_ct": "Sun 12/20 03:25 PM",
+   "line": 62.5,
+   "over_price": -102,
+   "under_price": -130,
+   "nv_over_pct": 47.2,
+   "open_line": 62.5,
+   "open_over_price": -102,
+   "open_under_price": -130,
+   "line_move": 0.0,
+   "changes": 0,
    "last_line_move_ct": null,
    "max_risk": 250
   },
