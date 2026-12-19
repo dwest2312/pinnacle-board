@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 08:53 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 09:01 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -49,7 +49,7 @@ Tory Horton Receiving Yards 0.5 | O +103 / U -130 | NV over 46.6% | open 0.5 | m
 Zach Charbonnet Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 12.5 | move -1 (last 09:53 AM)
 Zach Charbonnet Receptions 2.5 | O +144 / U -183 | NV over 38.8% | open 2.5 | move 0
 Zach Charbonnet Rush Attempts 18.5 | O +109 / U -137 | NV over 45.3% | open 17.5 | move +1 (last 09:27 AM)
-Zach Charbonnet Rushing Yards 74.5 | O +109 / U -138 | NV over 45.2% | open 73.5 | move +1 (last 09:03 AM)
+Zach Charbonnet Rushing Yards 74.5 | O +108 / U -135 | NV over 45.6% | open 73.5 | move +1 (last 09:03 AM)
 Zach Charbonnet Touchdowns 0.5 | O -135 / U +108 | NV over 54.4% | open 0.5 | move 0
 Zach Ertz Receiving Yards 9.5 | O +107 / U -134 | NV over 45.8% | open 9.5 | move 0
 Zach Ertz Receptions 1.5 | O +106 / U -133 | NV over 46.0% | open 1.5 | move 0
@@ -80,7 +80,7 @@ James Cook Receptions 1.5 | O -110 / U -114 | NV over 49.6% | open 1.5 | move 0
 James Cook Rush Attempts 18.5 | O +101 / U -126 | NV over 47.2% | open 18.5 | move 0
 James Cook Rushing Yards 88.5 | O -112 / U -112 | NV over 50.0% | open 90.5 | move -2 (last 10:00 AM)
 James Cook Touchdowns 0.5 | O -212 / U +165 | NV over 64.3% | open 0.5 | move 0
-Josh Allen Interceptions 0.5 | O -112 / U -112 | NV over 50.0% | open 0.5 | move 0
+Josh Allen Interceptions 0.5 | O -113 / U -111 | NV over 50.2% | open 0.5 | move 0
 Josh Allen Pass Attempts 30.5 | O +104 / U -131 | NV over 46.4% | open 30.5 | move 0
 Josh Allen Pass Completions 19.5 | O -126 / U +101 | NV over 52.8% | open 20.5 | move -1 (last 09:53 AM)
 Josh Allen Passing Yards 251.5 | O -119 / U -105 | NV over 51.5% | open 255.5 | move -4 (last 10:09 AM)
@@ -276,7 +276,7 @@ J.J. McCarthy Passing Yards 219.5 | O -105 / U -126 | NV over 47.9% | open 219.5
 J.J. McCarthy Rushing Yards 12.5 | O -114 / U -116 | NV over 49.8% | open 12.5 | move 0
 J.J. McCarthy Touchdown Passes 1.5 | O +170 / U -233 | NV over 34.6% | open 1.5 | move 0
 Jameis Winston Rush Attempts 1.5 | O -154 / U +116 | NV over 56.7% | open 1.5 | move 0
-KC Concepcion Receiving Yards 44.5 | O -114 / U -114 | NV over 50.0% | open 44.5 | move 0
+KC Concepcion Receiving Yards 44.5 | O -115 / U -115 | NV over 50.0% | open 44.5 | move 0
 KC Concepcion Receptions 4.5 | O +116 / U -154 | NV over 43.3% | open 4.5 | move 0
 Malachi Fields Receiving Yards 29.5 | O -114 / U -114 | NV over 50.0% | open 33.5 | move -4 (last 05:00 PM)
 Malachi Fields Receptions 2.5 | O +120 / U -160 | NV over 42.5% | open 2.5 | move 0
@@ -601,7 +601,7 @@ Javonte Williams Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 1
 Javonte Williams Receptions 2.5 | O +106 / U -140 | NV over 45.4% | open 2.5 | move 0
 Javonte Williams Rush Attempts 17.5 | O -101 / U -131 | NV over 47.0% | open 17.5 | move 0
 Javonte Williams Rushing Yards 62.5 | O -114 / U -114 | NV over 50.0% | open 65.5 | move -3 (last 05:00 PM)
-Javonte Williams Touchdowns 0.5 | O -185 / U +138 | NV over 60.7% | open 0.5 | move 0
+Javonte Williams Touchdowns 0.5 | O -177 / U +132 | NV over 59.7% | open 0.5 | move 0
 Konata Mumpfield Receiving Yards 51.5 | O -114 / U -114 | NV over 50.0% | open 50.5 | move +1 (last 05:00 PM)
 Konata Mumpfield Receptions 3.5 | O -121 / U -109 | NV over 51.2% | open 3.5 | move 0
 Kyren Williams Receiving Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move +1 (last 05:00 PM)
@@ -609,7 +609,7 @@ Kyren Williams Receptions 2.5 | O +115 / U -153 | NV over 43.5% | open 2.5 | mov
 Kyren Williams Rush Attempts 8.5 | O -119 / U -111 | NV over 50.8% | open 8.5 | move 0
 Kyren Williams Rushing Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 37.5 | move 0
 Kyren Williams Touchdowns 0.5 | O +100 / U -132 | NV over 46.8% | open 0.5 | move 0
-Matthew Stafford Pass Attempts 30.5 | O +129 / U -173 | NV over 40.8% | open 30.5 | move 0
+Matthew Stafford Pass Attempts 30.5 | O +130 / U -174 | NV over 40.6% | open 30.5 | move 0
 Matthew Stafford Pass Completions 20.5 | O +109 / U -145 | NV over 44.7% | open 20.5 | move 0
 Matthew Stafford Passing Yards 233.5 | O -108 / U -122 | NV over 48.6% | open 233.5 | move 0
 Matthew Stafford Rushing Yards 0.5 | O +112 / U -146 | NV over 44.3% | open 0.5 | move 0
