@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 19, 07:13 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 19, 07:21 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -26,8 +26,8 @@ Joe Milton III Interceptions 0.5 | O -207 / U +161 | NV over 63.8% | open 0.5 | 
 Joe Milton III Pass Attempts 29.5 | O -112 / U -112 | NV over 50.0% | open 29.5 | move 0
 Joe Milton III Pass Completions 16.5 | O -107 / U -117 | NV over 48.9% | open 16.5 | move 0
 Joe Milton III Passing Yards 171.5 | O -107 / U -117 | NV over 48.9% | open 171.5 | move 0
-Joe Milton III Rush Attempts 4.5 | O +101 / U -126 | NV over 47.2% | open 4.5 | move 0
-Joe Milton III Rushing Yards 17.5 | O -117 / U -107 | NV over 51.1% | open 17.5 | move 0
+Joe Milton III Rush Attempts 4.5 | O -104 / U -121 | NV over 48.2% | open 4.5 | move 0
+Joe Milton III Rushing Yards 17.5 | O -122 / U -103 | NV over 52.0% | open 17.5 | move 0
 Joe Milton III Touchdown Passes 0.5 | O -124 / U -101 | NV over 52.4% | open 0.5 | move 0
 Makai Lemon Receiving Yards 28.5 | O +106 / U -133 | NV over 46.0% | open 28.5 | move 0
 Makai Lemon Receptions 3.5 | O +108 / U -136 | NV over 45.5% | open 3.5 | move 0
@@ -78,7 +78,7 @@ Dawson Knox Receptions 1.5 | O +105 / U -132 | NV over 46.2% | open 1.5 | move 0
 James Cook Receiving Yards 9.5 | O -116 / U -108 | NV over 50.8% | open 8.5 | move +1 (last 09:03 AM)
 James Cook Receptions 1.5 | O -110 / U -114 | NV over 49.6% | open 1.5 | move 0
 James Cook Rush Attempts 18.5 | O +100 / U -126 | NV over 47.3% | open 18.5 | move 0
-James Cook Rushing Yards 88.5 | O -122 / U -103 | NV over 52.0% | open 90.5 | move -2 (last 10:00 AM)
+James Cook Rushing Yards 88.5 | O -122 / U -102 | NV over 52.1% | open 90.5 | move -2 (last 10:00 AM)
 James Cook Touchdowns 0.5 | O -221 / U +172 | NV over 65.2% | open 0.5 | move 0
 Josh Allen Interceptions 0.5 | O -113 / U -111 | NV over 50.2% | open 0.5 | move 0
 Josh Allen Pass Attempts 30.5 | O +104 / U -131 | NV over 46.4% | open 30.5 | move 0
@@ -162,7 +162,7 @@ Tee Higgins Touchdowns 0.5 | O +100 / U -132 | NV over 46.8% | open 0.5 | move 0
 Tetairoa McMillan Receiving Yards 65.5 | O -114 / U -114 | NV over 50.0% | open 65.5 | move 0
 Tetairoa McMillan Receptions 4.5 | O -151 / U +114 | NV over 56.3% | open 4.5 | move 0
 Tetairoa McMillan Touchdowns 0.5 | O +125 / U -167 | NV over 41.5% | open 0.5 | move 0
-Tommy Tremble Receiving Yards 40.5 | O -118 / U -112 | NV over 50.6% | open 40.5 | move 0
+Tommy Tremble Receiving Yards 40.5 | O -119 / U -111 | NV over 50.8% | open 40.5 | move 0
 Tommy Tremble Receptions 3.5 | O -154 / U +116 | NV over 56.7% | open 3.5 | move 0
 
 == Sun 12/20 12:00 PM | Miami Dolphins @ Green Bay Packers ==
@@ -204,7 +204,7 @@ Savion Williams Rushing Yards 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 |
 
 == Sun 12/20 12:00 PM | Jacksonville Jaguars @ Houston Texans ==
 Bhayshul Tuten Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
-Bhayshul Tuten Receptions 1.5 | O -136 / U +102 | NV over 53.8% | open 1.5 | move 0
+Bhayshul Tuten Receptions 1.5 | O -137 / U +103 | NV over 54.0% | open 1.5 | move 0
 Bhayshul Tuten Rush Attempts 16.5 | O -122 / U -108 | NV over 51.4% | open 16.5 | move 0
 Bhayshul Tuten Rushing Yards 65.5 | O -114 / U -114 | NV over 50.0% | open 65.5 | move 0
 Bhayshul Tuten Touchdowns 0.5 | O +135 / U -181 | NV over 39.8% | open 0.5 | move 0
@@ -275,8 +275,8 @@ J.J. McCarthy Passing Yards 219.5 | O -105 / U -126 | NV over 47.9% | open 219.5
 J.J. McCarthy Rushing Yards 12.5 | O -114 / U -116 | NV over 49.8% | open 12.5 | move 0
 J.J. McCarthy Touchdown Passes 1.5 | O +170 / U -233 | NV over 34.6% | open 1.5 | move 0
 Jameis Winston Rush Attempts 1.5 | O -154 / U +116 | NV over 56.7% | open 1.5 | move 0
-KC Concepcion Receiving Yards 44.5 | O -115 / U -115 | NV over 50.0% | open 44.5 | move 0
-KC Concepcion Receptions 4.5 | O +116 / U -154 | NV over 43.3% | open 4.5 | move 0
+KC Concepcion Receiving Yards 44.5 | O -117 / U -113 | NV over 50.4% | open 44.5 | move 0
+KC Concepcion Receptions 4.5 | O +114 / U -152 | NV over 43.7% | open 4.5 | move 0
 Malachi Fields Receiving Yards 29.5 | O -114 / U -114 | NV over 50.0% | open 33.5 | move -4 (last 05:00 PM)
 Malachi Fields Receptions 2.5 | O +120 / U -160 | NV over 42.5% | open 2.5 | move 0
 Malik Nabers Receiving Yards 60.5 | O -114 / U -114 | NV over 50.0% | open 60.5 | move 0
@@ -342,7 +342,7 @@ Rico Dowdle Receptions 1.5 | O -110 / U -120 | NV over 49.0% | open 1.5 | move 0
 Rico Dowdle Rush Attempts 7.5 | O -122 / U -108 | NV over 51.4% | open 7.5 | move 0
 Rico Dowdle Rushing Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move +8 (last 05:00 PM)
 Zay Flowers Receiving Yards 80.5 | O -114 / U -114 | NV over 50.0% | open 76.5 | move +4 (last 05:00 PM)
-Zay Flowers Receptions 5.5 | O -137 / U +103 | NV over 54.0% | open 5.5 | move 0
+Zay Flowers Receptions 5.5 | O -138 / U +104 | NV over 54.2% | open 5.5 | move 0
 Zay Flowers Touchdowns 0.5 | O +185 / U -256 | NV over 32.8% | open 0.5 | move 0
 
 == Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers ==
