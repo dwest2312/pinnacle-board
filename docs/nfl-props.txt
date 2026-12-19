@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 19, 02:28 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 19, 02:36 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -26,7 +26,7 @@ Jaxon Smith-Njigba Receptions 6.5 | O -135 / U +111 | NV over 54.8% | open 6.5 |
 Jaxon Smith-Njigba Touchdowns 0.5 | O -130 / U +107 | NV over 53.9% | open 0.5 | move 0
 Joe Milton III Interceptions 0.5 | O -171 / U +140 | NV over 60.2% | open 0.5 | move 0
 Joe Milton III Pass Attempts 29.5 | O -112 / U -108 | NV over 50.4% | open 29.5 | move 0
-Joe Milton III Pass Completions 16.5 | O +109 / U -132 | NV over 45.7% | open 16.5 | move 0
+Joe Milton III Pass Completions 16.5 | O +107 / U -129 | NV over 46.2% | open 16.5 | move 0
 Joe Milton III Passing Yards 166.5 | O -103 / U -118 | NV over 48.4% | open 171.5 | move -5 (last 01:40 PM)
 Joe Milton III Rush Attempts 4.5 | O -103 / U -118 | NV over 48.4% | open 4.5 | move 0
 Joe Milton III Rushing Yards 17.5 | O -120 / U -101 | NV over 52.1% | open 17.5 | move 0
@@ -42,22 +42,22 @@ Sam Darnold Interceptions 0.5 | O -103 / U -117 | NV over 48.5% | open 0.5 | mov
 Sam Darnold Pass Attempts 26.5 | O -116 / U -104 | NV over 51.3% | open 27.5 | move -1 (last 12:56 PM)
 Sam Darnold Pass Completions 17.5 | O -114 / U -106 | NV over 50.9% | open 17.5 | move 0
 Sam Darnold Passing Yards 215.5 | O -106 / U -114 | NV over 49.1% | open 218.5 | move -3 (last 09:53 AM)
-Sam Darnold Rushing Yards 5.5 | O -109 / U -111 | NV over 49.8% | open 5.5 | move 0
+Sam Darnold Rushing Yards 5.5 | O -110 / U -110 | NV over 50.0% | open 5.5 | move 0
 Sam Darnold Touchdown Passes 1.5 | O +100 / U -121 | NV over 47.7% | open 1.5 | move 0
 Saquon Barkley Receiving Yards 3.5 | O -130 / U +107 | NV over 53.9% | open 3.5 | move 0
-Saquon Barkley Receptions 0.5 | O -250 / U +200 | NV over 68.2% | open 0.5 | move 0
+Saquon Barkley Receptions 0.5 | O -247 / U +198 | NV over 68.0% | open 0.5 | move 0
 Saquon Barkley Rush Attempts 12.5 | O -116 / U -104 | NV over 51.3% | open 12.5 | move 0
 Saquon Barkley Rushing Yards 44.5 | O -108 / U -112 | NV over 49.6% | open 47.5 | move -3 (last 02:26 PM)
 Saquon Barkley Touchdowns 0.5 | O +196 / U -244 | NV over 32.3% | open 0.5 | move 0
 Tank Bigsby Rushing Yards 8.5 | O -106 / U -114 | NV over 49.1% | open 8.5 | move 0
-Tory Horton Receiving Yards 0.5 | O +107 / U -130 | NV over 46.1% | open 0.5 | move 0
+Tory Horton Receiving Yards 0.5 | O +108 / U -131 | NV over 45.9% | open 0.5 | move 0
 Zach Charbonnet Receiving Yards 11.5 | O +101 / U -123 | NV over 47.4% | open 12.5 | move -1 (last 09:53 AM)
 Zach Charbonnet Receptions 2.5 | O +162 / U -200 | NV over 36.4% | open 2.5 | move 0
 Zach Charbonnet Rush Attempts 17.5 | O -110 / U -110 | NV over 50.0% | open 17.5 | move 0 (last 09:22 AM)
 Zach Charbonnet Rushing Yards 70.5 | O -114 / U -106 | NV over 50.9% | open 73.5 | move -3 (last 09:22 AM)
 Zach Charbonnet Touchdowns 0.5 | O -141 / U +116 | NV over 55.8% | open 0.5 | move 0
 Zach Ertz Receiving Yards 9.5 | O -109 / U -111 | NV over 49.8% | open 9.5 | move 0
-Zach Ertz Receptions 1.5 | O +124 / U -150 | NV over 42.7% | open 1.5 | move 0
+Zach Ertz Receptions 1.5 | O +122 / U -148 | NV over 43.0% | open 1.5 | move 0
 
 == Sat 12/19 07:20 PM | Chicago Bears @ Buffalo Bills ==
 Cairo Santos Field Goals 1.5 | O -112 / U -108 | NV over 50.4% | open 1.5 | move 0
@@ -87,17 +87,17 @@ James Cook Receiving Yards 9.5 | O -116 / U -105 | NV over 51.2% | open 8.5 | mo
 James Cook Receptions 1.5 | O +102 / U -123 | NV over 47.3% | open 1.5 | move 0
 James Cook Rush Attempts 18.5 | O +101 / U -122 | NV over 47.5% | open 18.5 | move 0
 James Cook Rushing Yards 88.5 | O -113 / U -107 | NV over 50.6% | open 90.5 | move -2 (last 10:00 AM)
-James Cook Touchdowns 0.5 | O -201 / U +164 | NV over 63.8% | open 0.5 | move 0
+James Cook Touchdowns 0.5 | O -201 / U +163 | NV over 63.7% | open 0.5 | move 0
 Josh Allen Interceptions 0.5 | O -116 / U -104 | NV over 51.3% | open 0.5 | move 0
 Josh Allen Pass Attempts 30.5 | O -110 / U -110 | NV over 50.0% | open 30.5 | move 0
 Josh Allen Pass Completions 20.5 | O -102 / U -118 | NV over 48.3% | open 20.5 | move 0 (last 09:38 AM)
 Josh Allen Passing Yards 250.5 | O -110 / U -110 | NV over 50.0% | open 255.5 | move -5 (last 09:38 AM)
 Josh Allen Rush Attempts 8.5 | O +113 / U -137 | NV over 44.8% | open 8.5 | move 0
 Josh Allen Rushing Yards 38.5 | O -111 / U -109 | NV over 50.2% | open 42.5 | move -4 (last 09:38 AM)
-Josh Allen Touchdown Passes 1.5 | O -129 / U +107 | NV over 53.8% | open 1.5 | move 0
+Josh Allen Touchdown Passes 1.5 | O -129 / U +106 | NV over 53.7% | open 1.5 | move 0
 Josh Allen Touchdowns 0.5 | O -177 / U +145 | NV over 61.0% | open 0.5 | move 0
 Kalif Raymond Receiving Yards 28.5 | O -108 / U -112 | NV over 49.6% | open 31.5 | move -3 (last 09:38 AM)
-Kalif Raymond Receptions 3.5 | O +141 / U -173 | NV over 39.6% | open 3.5 | move 0
+Kalif Raymond Receptions 3.5 | O +140 / U -171 | NV over 39.8% | open 3.5 | move 0
 Kalif Raymond Touchdowns 0.5 | O +263 / U -338 | NV over 26.3% | open 0.5 | move 0
 Keon Coleman Receiving Yards 18.5 | O -110 / U -110 | NV over 50.0% | open 18.5 | move 0
 Keon Coleman Receptions 1.5 | O -106 / U -115 | NV over 49.0% | open 1.5 | move 0
@@ -465,7 +465,7 @@ Xavier Restrepo Receptions 3.5 | O +101 / U -127 | NV over 47.1% | open 3.5 | mo
 Andy Dalton Pass Attempts 33.5 | O -101 / U -124 | NV over 47.6% | open 33.5 | move 0
 Andy Dalton Pass Completions 20.5 | O +107 / U -135 | NV over 45.7% | open 20.5 | move 0
 Andy Dalton Passing Yards 215.5 | O -105 / U -120 | NV over 48.4% | open 215.5 | move 0
-Andy Dalton Rushing Yards 0.5 | O -106 / U -118 | NV over 48.7% | open 0.5 | move 0
+Andy Dalton Rushing Yards 0.5 | O -125 / U -101 | NV over 52.5% | open 0.5 | move 0
 Andy Dalton Touchdown Passes 0.5 | O -219 / U +170 | NV over 65.0% | open 0.5 | move 0
 Antonio Williams Receiving Yards 35.5 | O +103 / U -130 | NV over 46.6% | open 35.5 | move 0
 Antonio Williams Receptions 3.5 | O +141 / U -179 | NV over 39.3% | open 3.5 | move 0
