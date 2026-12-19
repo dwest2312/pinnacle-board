@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Sat Dec 19, 02:12 PM CT
+PINNACLE BOARD - updated Sat Dec 19, 02:20 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (15 games) ==
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
   SPREAD: Seattle Seahawks -11 (-107) / Philadelphia Eagles +11 (-104) | open Philadelphia Eagles +9.5 | move +1.5 | last line move 01:40 PM
-  ALT SPREADS (Philadelphia Eagles): +9 +126/-144, +9.5 +122/-139, +10 +112/-127, +10.5 +103/-115, +11.5 -111/+100, +12 -116/+104, +12.5 -121/+108, +13 -130/+114, +13.5 -139/+122, +14 -156/+136
-  TOTAL: 39.5 O -105 / U -107 | open 39.5 | move 0 | last line move 02:47 AM
-  ALT TOTALS (O/U): 37 -150/+130, 37.5 -141/+122, 38 -131/+114, 38.5 -123/+107, 39 -114/-100, 40 +102/-117, 40.5 +110/-126, 41 +117/-135, 41.5 +125/-145, 42 +134/-155
+  ALT SPREADS (Philadelphia Eagles): +9 +127/-145, +9.5 +123/-140, +10 +112/-127, +10.5 +103/-116, +11.5 -110/-100, +12 -116/+104, +12.5 -121/+107, +13 -130/+114, +13.5 -138/+122, +14 -155/+136
+  TOTAL: 39.5 O -104 / U -108 | open 39.5 | move 0 | last line move 02:47 AM
+  ALT TOTALS (O/U): 37 -149/+129, 37.5 -140/+122, 38 -130/+113, 38.5 -122/+106, 39 -113/-101, 40 +103/-118, 40.5 +110/-127, 41 +118/-136, 41.5 +126/-146, 42 +135/-156
 Sat 12/19 07:20 PM | Chicago Bears @ Buffalo Bills
   SPREAD: Chicago Bears +3.5 (-108) / Buffalo Bills -3.5 (-102) | open Buffalo Bills -2.5 | move -1 | last line move 06:44 PM
   ALT SPREADS (Buffalo Bills): -6 +133/-153, -5.5 +124/-141, -5 +118/-134, -4.5 +112/-126, -4 +105/-117, -3 -126/+113, -2.5 -151/+133, -2 -159/+139, -1.5 -166/+144, -1 -175/+152
@@ -29,8 +29,8 @@ Sun 12/20 12:00 PM | Jacksonville Jaguars @ Houston Texans
   TOTAL: 40 O -112 / U -105 | open 47 | move -7 | last line move 01:23 PM
   ALT TOTALS (O/U): 37.5 -161/+134, 38 -150/+126, 38.5 -140/+117, 39 -131/+110, 39.5 -122/+102, 40.5 -104/-114, 41 +103/-122, 41.5 +110/-131, 42 +118/-141, 42.5 +125/-150
 Sun 12/20 12:00 PM | Cleveland Browns @ New York Giants
-  SPREAD: Cleveland Browns +3 (-108) / New York Giants -3 (-104) | open New York Giants -2.5 | move -0.5 | last line move 05:42 PM
-  ALT SPREADS (New York Giants): -5.5 +143/-168, -5 +137/-160, -4.5 +131/-153, -4 +124/-142, -3.5 +117/-133, -2.5 -128/+113, -2 -137/+119, -1.5 -143/+123, -1 -150/+129
+  SPREAD: Cleveland Browns +3 (-112) / New York Giants -3 (-100) | open New York Giants -2.5 | move -0.5 | last line move 05:42 PM
+  ALT SPREADS (New York Giants): -5.5 +147/-173, -5 +141/-165, -4.5 +135/-158, -4 +127/-147, -3.5 +120/-137, -2.5 -124/+109, -2 -132/+115, -1.5 -138/+119, -1 -146/+125
   TOTAL: 41.5 O -106 / U -110 | open 38 | move +3.5 | last line move 10:35 PM
   ALT TOTALS (O/U): 39 -152/+127, 39.5 -142/+119, 40 -133/+111, 40.5 -124/+104, 41 -115/-103, 42 +101/-120, 42.5 +108/-129, 43 +116/-138, 43.5 +124/-148, 44 +132/-159
 Sun 12/20 12:00 PM | Baltimore Ravens @ Pittsburgh Steelers
@@ -49,10 +49,10 @@ Sun 12/20 12:00 PM | Indianapolis Colts @ Tennessee Titans
   TOTAL: 48 O -108 / U -108 | open 46.5 | move +1.5 | last line move 11:36 PM
   ALT TOTALS (O/U): 45.5 -156/+130, 46 -145/+122, 46.5 -135/+114, 47 -127/+106, 47.5 -118/-101, 48.5 -101/-118, 49 +106/-126, 49.5 +113/-135, 50 +121/-145, 50.5 +129/-155
 Sun 12/20 12:00 PM | Atlanta Falcons @ Washington Commanders
-  SPREAD: Atlanta Falcons +5.5 (-106) / Washington Commanders -5.5 (-106) | open Washington Commanders -6 | move +0.5 | last line move 11:08 AM
-  ALT SPREADS (Washington Commanders): -8 +139/-162, -7.5 +129/-150, -7 +119/-138, -6.5 +107/-123, -6 +101/-115, -5 -111/-102, -4.5 -117/+102, -4 -127/+110, -3.5 -136/+117, -3 -171/+146
+  SPREAD: Atlanta Falcons +5 (-106) / Washington Commanders -5 (-107) | open Washington Commanders -6 | move +1 | last line move 02:20 PM
+  ALT SPREADS (Washington Commanders): -8 +144/-168, -7.5 +134/-156, -7 +124/-144, -6.5 +112/-128, -6 +105/-120, -5.5 -101/-111, -4.5 -113/-102, -4 -122/+105, -3.5 -130/+113, -3 -164/+140
   TOTAL: 42 O -108 / U -110 | open 40.5 | move +1.5 | last line move 04:49 AM
-  ALT TOTALS (O/U): 39 -166/+138, 39.5 -155/+129, 40 -145/+121, 40.5 -135/+113, 41 -126/+106, 41.5 -115/-101, 42.5 -100/-119, 43 +107/-127, 43.5 +114/-136, 44 +121/-145
+  ALT TOTALS (O/U): 39 -166/+138, 39.5 -155/+129, 40 -145/+121, 40.5 -135/+113, 41 -126/+106, 41.5 -115/-101, 42.5 -100/-119, 43 +107/-127, 43.5 +114/-136, 44 +122/-145
 Sun 12/20 03:05 PM | New York Jets @ Arizona Cardinals
   SPREAD: New York Jets -4.5 (-110) / Arizona Cardinals +4.5 (-104) | open Arizona Cardinals +3 | move +1.5 | last line move 01:23 PM
   ALT SPREADS (Arizona Cardinals): +3 +134/-156, +3.5 +111/-128, +4 +103/-119, +5 -110/-103, +5.5 -115/+102, +6 -125/+110, +6.5 -135/+118, +7 -155/+132, +7.5 -170/+145
