@@ -1,5 +1,5 @@
 {
- "updated_ct": "Fri Dec 18, 08:05 PM CT",
+ "updated_ct": "Fri Dec 18, 08:13 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -714,27 +714,6 @@
    "open_under_price": -172,
    "line_move": 0.0,
    "changes": 2,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642375084",
-   "league": "NBA",
-   "player": "Alex Sarr",
-   "stat": "Points",
-   "away": "New York Knicks",
-   "home": "Washington Wizards",
-   "start": "2026-12-19T00:10:00Z",
-   "start_ct": "Fri 12/18 06:10 PM",
-   "line": 9.5,
-   "over_price": -108,
-   "under_price": -122,
-   "nv_over_pct": 48.6,
-   "open_line": 9.5,
-   "open_over_price": 102,
-   "open_under_price": -136,
-   "line_move": 0.0,
-   "changes": 5,
    "last_line_move_ct": null,
    "max_risk": 250
   },
