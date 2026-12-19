@@ -1,18 +1,18 @@
-PINNACLE BOARD - updated Sat Dec 19, 07:29 AM CT
+PINNACLE BOARD - updated Sat Dec 19, 07:37 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (15 games) ==
 Sat 12/19 04:00 PM | Seattle Seahawks @ Philadelphia Eagles
-  SPREAD: Seattle Seahawks -11.5 (-104) / Philadelphia Eagles +11.5 (-109) | open Philadelphia Eagles +9.5 | move +2 | last line move 02:47 AM
-  ALT SPREADS (Philadelphia Eagles): +9 +132/-154, +9.5 +127/-148, +10 +118/-137, +10.5 +108/-123, +11 -100/-113, +12 -114/+100, +12.5 -119/+104, +13 -127/+109, +13.5 -133/+114, +14 -153/+132
-  TOTAL: 39.5 O -110 / U -106 | open 39.5 | move 0 | last line move 02:47 AM
-  ALT TOTALS (O/U): 37 -159/+132, 37.5 -149/+124, 38 -138/+116, 38.5 -129/+108, 39 -120/+101, 40 -103/-115, 40.5 +104/-124, 41 +111/-133, 41.5 +119/-142, 42 +127/-152
+  SPREAD: Seattle Seahawks -11.5 (-103) / Philadelphia Eagles +11.5 (-107) | open Philadelphia Eagles +9.5 | move +2 | last line move 02:47 AM
+  ALT SPREADS (Philadelphia Eagles): +9 +130/-148, +9.5 +125/-143, +10 +115/-131, +10.5 +106/-119, +11 -101/-110, +12 -112/+101, +12.5 -118/+105, +13 -126/+111, +13.5 -135/+118, +14 -151/+132
+  TOTAL: 39.5 O -108 / U -104 | open 39.5 | move 0 | last line move 02:47 AM
+  ALT TOTALS (O/U): 37 -156/+135, 37.5 -146/+126, 38 -136/+118, 38.5 -127/+111, 39 -118/+103, 40 -101/-113, 40.5 +106/-122, 41 +113/-130, 41.5 +121/-140, 42 +129/-149
 Sat 12/19 07:20 PM | Chicago Bears @ Buffalo Bills
-  SPREAD: Chicago Bears +3.5 (-112) / Buffalo Bills -3.5 (-101) | open Buffalo Bills -2.5 | move -1 | last line move 06:44 PM
-  ALT SPREADS (Buffalo Bills): -5.5 +124/-144, -5 +118/-137, -4.5 +112/-130, -4 +106/-121, -3 -125/+111, -2.5 -151/+132, -2 -158/+136, -1.5 -163/+139, -1 -172/+147
-  TOTAL: 55.5 O -112 / U -107 | open 54.5 | move +1 | last line move 07:21 AM
-  ALT TOTALS (O/U): 52.5 -173/+143, 53 -162/+134, 53.5 -150/+125, 54 -140/+117, 54.5 -130/+109, 55 -119/+102, 56 -104/-114, 56.5 +103/-122, 57 +110/-131, 57.5 +117/-140
+  SPREAD: Chicago Bears +3.5 (-111) / Buffalo Bills -3.5 (-101) | open Buffalo Bills -2.5 | move -1 | last line move 06:44 PM
+  ALT SPREADS (Buffalo Bills): -5.5 +126/-144, -5 +119/-136, -4.5 +113/-129, -4 +107/-120, -3 -124/+112, -2.5 -148/+132, -2 -156/+138, -1.5 -163/+142, -1 -173/+150
+  TOTAL: 55.5 O -109 / U -105 | open 54.5 | move +1 | last line move 07:21 AM
+  ALT TOTALS (O/U): 52.5 -170/+146, 53 -158/+137, 53.5 -147/+128, 54 -138/+120, 54.5 -128/+111, 55 -117/+104, 56 -102/-112, 56.5 +105/-120, 57 +112/-129, 57.5 +120/-137
 Sun 12/20 12:00 PM | Cincinnati Bengals @ Carolina Panthers
   SPREAD: Cincinnati Bengals -3.5 (-102) / Carolina Panthers +3.5 (-110) | open Carolina Panthers +3 | move +0.5 | last line move 09:19 PM
   ALT SPREADS (Carolina Panthers): +1 +151/-178, +1.5 +140/-164, +2 +135/-158, +2.5 +129/-148, +3 +110/-125, +4 -118/+104, +4.5 -126/+110, +5 -133/+115, +5.5 -139/+119, +6 -149/+128
@@ -81,8 +81,8 @@ Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs
 
 == College Football (36 games) ==
 Sat 12/19 11:00 AM | Iowa @ Tennessee
-  SPREAD: Iowa +3.5 (-106) / Tennessee -3.5 (-106) | open Tennessee -4 | move +0.5 | last line move 11:54 AM
-  ALT SPREADS (Tennessee): -5.5 +115/-134, -5 +111/-130, -4.5 +107/-125, -4 -100/-116, -3 -127/+109, -2.5 -147/+125, -2 -156/+133, -1.5 -163/+138
+  SPREAD: Iowa +4 (-112) / Tennessee -4 (-104) | open Tennessee -4 | move 0 | last line move 07:37 AM
+  ALT SPREADS (Tennessee): -5.5 +111/-130, -5 +107/-125, -4.5 +103/-120, -3.5 -110/-102, -3 -132/+113, -2.5 -152/+129, -2 -162/+137, -1.5 -169/+142
   TOTAL: 36.5 O -114 / U -106 | open 37 | move -0.5 | last line move 11:02 PM
   ALT TOTALS (O/U): 35 -132/+108, 35.5 -125/+103, 36 -120/-101, 37 -101/-115, 37.5 +107/-130, 38 +116/-142, 38.5 +124/-152, 39 +129/-158
 Sat 12/19 02:30 PM | Boise State @ Texas
@@ -283,12 +283,7 @@ Sat 12/19 08:10 PM | Los Angeles Lakers @ Denver Nuggets
   TOTAL: 232 O -107 / U -105 | open 231.5 | move +0.5 | last line move 07:29 AM
   ALT TOTALS (O/U): 229.5 -138/+118, 230 -132/+113, 230.5 -126/+107, 231 -120/+103, 231.5 -115/-102, 232.5 -104/-112, 233 +101/-118, 233.5 +105/-123, 234 +111/-129, 234.5 +115/-135
 
-== College Basketball (63 games) ==
-Fri 12/18 07:30 PM | Alabama State @ Air Force
-  SPREAD: Alabama State +11 (-110) / Air Force -11 (-108) | open Air Force -9.5 | move -1.5 | last line move 05:40 PM
-  ALT SPREADS (Air Force): -12.5 +119/-143, -12 +111/-132, -11.5 +102/-121, -10.5 -119/+102, -10 -133/+112, -9.5 -147/+123, -9 -161/+133, -8.5 -175/+144
-  TOTAL: 157.5 O -111 / U -109 | open 156 | move +1.5 | last line move 12:26 PM
-  ALT TOTALS (O/U): 155.5 -143/+115, 156 -137/+110, 156.5 -129/+105, 157 -121/-102, 158 -106/-117, 158.5 -100/-123, 159 +105/-130, 159.5 +110/-136
+== College Basketball (62 games) ==
 Fri 12/18 08:00 PM | Pepperdine @ Montana
   SPREAD: Pepperdine -2.5 (-114) / Montana +2.5 (-104) | open Montana +4 | move -1.5 | last line move 05:16 PM
   ALT SPREADS (Montana): +1 +121/-144, +1.5 +115/-137, +2 +105/-126, +3 -114/-102, +3.5 -128/+108, +4 -141/+118, +4.5 -154/+129, +5 -168/+139
