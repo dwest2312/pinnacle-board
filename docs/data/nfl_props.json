@@ -1,5 +1,5 @@
 {
- "updated_ct": "Fri Dec 18, 10:46 PM CT",
+ "updated_ct": "Fri Dec 18, 10:54 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -12034,27 +12034,6 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642364530",
-   "league": "NFL",
-   "player": "Javonte Williams",
-   "stat": "Rushing Yards",
-   "away": "Dallas Cowboys",
-   "home": "Los Angeles Rams",
-   "start": "2026-12-20T21:25:00Z",
-   "start_ct": "Sun 12/20 03:25 PM",
-   "line": 62.5,
-   "over_price": -114,
-   "under_price": -114,
-   "nv_over_pct": 50.0,
-   "open_line": 65.5,
-   "open_over_price": -114,
-   "open_under_price": -114,
-   "line_move": -3.0,
-   "changes": 4,
-   "last_line_move_ct": "05:00 PM",
    "max_risk": 250
   },
   {
