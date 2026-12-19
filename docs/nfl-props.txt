@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 11:34 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 18, 11:42 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -180,7 +180,7 @@ Jonnu Smith Receiving Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 13.5 |
 Jonnu Smith Receptions 1.5 | O -123 / U -108 | NV over 51.5% | open 1.5 | move 0
 Jordan Love Pass Attempts 33.5 | O +114 / U -152 | NV over 43.7% | open 33.5 | move 0
 Jordan Love Pass Completions 22.5 | O +106 / U -140 | NV over 45.4% | open 22.5 | move 0
-Jordan Love Passing Yards 288.5 | O -109 / U -121 | NV over 48.8% | open 288.5 | move 0
+Jordan Love Passing Yards 288.5 | O +112 / U -148 | NV over 44.1% | open 288.5 | move 0
 Jordan Love Rushing Yards 1.5 | O -110 / U -121 | NV over 48.9% | open 1.5 | move 0
 Jordan Love Touchdown Passes 2.5 | O +148 / U -200 | NV over 37.7% | open 2.5 | move 0
 Josh Jacobs Receiving Yards 17.5 | O -114 / U -116 | NV over 49.8% | open 17.5 | move 0
@@ -426,12 +426,12 @@ Gunnar Helm Receiving Yards 24.5 | O -114 / U -114 | NV over 50.0% | open 25.5 |
 Gunnar Helm Receptions 3.5 | O +124 / U -165 | NV over 41.8% | open 3.5 | move 0
 Jonathan Taylor Receiving Yards 24.5 | O -114 / U -114 | NV over 50.0% | open 24.5 | move 0
 Jonathan Taylor Receptions 3.5 | O +144 / U -194 | NV over 38.3% | open 3.5 | move 0
-Jonathan Taylor Rush Attempts 17.5 | O -108 / U -122 | NV over 48.6% | open 17.5 | move 0
+Jonathan Taylor Rush Attempts 17.5 | O +108 / U -143 | NV over 45.0% | open 17.5 | move 0
 Jonathan Taylor Rushing Yards 72.5 | O -114 / U -114 | NV over 50.0% | open 77.5 | move -5 (last 05:00 PM)
 Jonathan Taylor Touchdowns 0.5 | O -200 / U +148 | NV over 62.3% | open 0.5 | move 0
 Laquon Treadwell Receiving Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
 Laquon Treadwell Receptions 2.5 | O -113 / U -117 | NV over 49.6% | open 2.5 | move 0
-Seth McGowan Rushing Yards 20.5 | O -114 / U -114 | NV over 50.0% | open 20.5 | move 0
+Seth McGowan Rushing Yards 20.5 | O -133 / U +101 | NV over 53.4% | open 20.5 | move 0
 Tony Pollard Receiving Yards 19.5 | O -116 / U -114 | NV over 50.2% | open 19.5 | move 0
 Tony Pollard Receptions 3.5 | O +124 / U -166 | NV over 41.7% | open 3.5 | move 0
 Tony Pollard Rush Attempts 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
@@ -449,7 +449,7 @@ Andy Dalton Pass Completions 20.5 | O +105 / U -139 | NV over 45.6% | open 20.5 
 Andy Dalton Passing Yards 215.5 | O +111 / U -148 | NV over 44.3% | open 215.5 | move 0
 Andy Dalton Rushing Yards 0.5 | O -108 / U -120 | NV over 48.8% | open 0.5 | move 0
 Andy Dalton Touchdown Passes 0.5 | O -256 / U +185 | NV over 67.2% | open 0.5 | move 0
-Antonio Williams Receiving Yards 35.5 | O -114 / U -114 | NV over 50.0% | open 35.5 | move 0
+Antonio Williams Receiving Yards 35.5 | O +101 / U -133 | NV over 46.6% | open 35.5 | move 0
 Antonio Williams Receptions 3.5 | O +129 / U -172 | NV over 40.8% | open 3.5 | move 0
 Austin Ekeler Receiving Yards 10.5 | O -115 / U -115 | NV over 50.0% | open 10.5 | move 0
 Austin Ekeler Receptions 2.5 | O +118 / U -158 | NV over 42.8% | open 2.5 | move 0
@@ -693,7 +693,7 @@ Mack Hollins Receptions 2.5 | O -144 / U +108 | NV over 55.1% | open 3.5 | move 
 Noah Gray Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
 Noah Gray Receptions 1.5 | O +120 / U -160 | NV over 42.5% | open 1.5 | move 0
 Patrick Mahomes Pass Attempts 34.5 | O +134 / U -180 | NV over 39.9% | open 34.5 | move 0
-Patrick Mahomes Pass Completions 21.5 | O +138 / U -185 | NV over 39.3% | open 21.5 | move 0
+Patrick Mahomes Pass Completions 21.5 | O +120 / U -160 | NV over 42.5% | open 21.5 | move 0
 Patrick Mahomes Passing Yards 238.5 | O +121 / U -162 | NV over 42.3% | open 238.5 | move 0
 Patrick Mahomes Rushing Yards 8.5 | O -120 / U -108 | NV over 51.2% | open 8.5 | move 0
 Patrick Mahomes Touchdown Passes 1.5 | O -110 / U -120 | NV over 49.0% | open 1.5 | move 0
