@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 19, 06:25 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 19, 06:33 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -51,7 +51,7 @@ Zach Charbonnet Receptions 2.5 | O +144 / U -183 | NV over 38.8% | open 2.5 | mo
 Zach Charbonnet Rush Attempts 18.5 | O +116 / U -147 | NV over 43.8% | open 17.5 | move +1 (last 09:27 AM)
 Zach Charbonnet Rushing Yards 74.5 | O +105 / U -132 | NV over 46.2% | open 73.5 | move +1 (last 09:03 AM)
 Zach Charbonnet Touchdowns 0.5 | O -135 / U +108 | NV over 54.4% | open 0.5 | move 0
-Zach Ertz Receiving Yards 9.5 | O +103 / U -130 | NV over 46.6% | open 9.5 | move 0
+Zach Ertz Receiving Yards 9.5 | O -115 / U -109 | NV over 50.6% | open 9.5 | move 0
 Zach Ertz Receptions 1.5 | O +106 / U -133 | NV over 46.0% | open 1.5 | move 0
 
 == Sat 12/19 07:20 PM | Chicago Bears @ Buffalo Bills ==
@@ -62,7 +62,7 @@ Caleb Williams Pass Completions 21.5 | O +103 / U -129 | NV over 46.7% | open 22
 Caleb Williams Passing Yards 248.5 | O -128 / U +102 | NV over 53.1% | open 251.5 | move -3 (last 09:53 AM)
 Caleb Williams Rush Attempts 3.5 | O -126 / U +101 | NV over 52.8% | open 3.5 | move 0
 Caleb Williams Rushing Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 16.5 | move +1 (last 09:53 AM)
-Caleb Williams Touchdown Passes 1.5 | O -157 / U +125 | NV over 57.9% | open 1.5 | move 0
+Caleb Williams Touchdown Passes 1.5 | O -141 / U +112 | NV over 55.4% | open 1.5 | move 0
 D'Andre Swift Receiving Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 17.5 | move 0
 D'Andre Swift Receptions 2.5 | O +100 / U -126 | NV over 47.3% | open 2.5 | move 0
 D'Andre Swift Rush Attempts 11.5 | O +107 / U -135 | NV over 45.7% | open 11.5 | move 0
@@ -348,7 +348,7 @@ Zay Flowers Touchdowns 0.5 | O +185 / U -256 | NV over 32.8% | open 0.5 | move 0
 == Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers ==
 Audric Estime Receiving Yards 2.5 | O +102 / U -132 | NV over 46.5% | open 2.5 | move 0
 Audric Estime Receptions 0.5 | O -103 / U -129 | NV over 47.4% | open 0.5 | move 0
-Audric Estime Rushing Yards 24.5 | O -114 / U -114 | NV over 50.0% | open 24.5 | move 0
+Audric Estime Rushing Yards 24.5 | O +106 / U -140 | NV over 45.4% | open 24.5 | move 0
 Baker Mayfield Pass Attempts 31.5 | O -107 / U -123 | NV over 48.4% | open 31.5 | move 0
 Baker Mayfield Pass Completions 20.5 | O +102 / U -135 | NV over 46.3% | open 20.5 | move 0
 Baker Mayfield Passing Yards 234.5 | O -112 / U -118 | NV over 49.4% | open 234.5 | move 0
@@ -371,7 +371,7 @@ Jalen McMillan Receptions 1.5 | O +112 / U -149 | NV over 44.1% | open 1.5 | mov
 Jordyn Tyson Receiving Yards 33.5 | O -114 / U -114 | NV over 50.0% | open 34.5 | move -1 (last 05:00 PM)
 Jordyn Tyson Receptions 3.5 | O -106 / U -125 | NV over 48.1% | open 3.5 | move 0
 Josh Williams Receiving Yards 12.5 | O -116 / U -114 | NV over 50.2% | open 12.5 | move 0
-Josh Williams Receptions 1.5 | O -194 / U +144 | NV over 61.7% | open 1.5 | move 0
+Josh Williams Receptions 1.5 | O -156 / U +117 | NV over 56.9% | open 1.5 | move 0
 Josh Williams Rushing Yards 21.5 | O -114 / U -114 | NV over 50.0% | open 21.5 | move 0
 Juwan Johnson Receiving Yards 27.5 | O -114 / U -114 | NV over 50.0% | open 23.5 | move +4 (last 05:00 PM)
 Juwan Johnson Receptions 2.5 | O -147 / U +111 | NV over 55.7% | open 2.5 | move 0
@@ -493,7 +493,7 @@ Braelon Allen Receptions 1.5 | O +104 / U -137 | NV over 45.9% | open 1.5 | move
 Braelon Allen Rush Attempts 14.5 | O +109 / U -145 | NV over 44.7% | open 14.5 | move 0
 Braelon Allen Rushing Yards 59.5 | O -114 / U -114 | NV over 50.0% | open 59.5 | move 0
 Braelon Allen Touchdowns 0.5 | O +140 / U -188 | NV over 39.0% | open 0.5 | move 0
-Breece Hall Receiving Yards 22.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move 0
+Breece Hall Receiving Yards 22.5 | O +106 / U -140 | NV over 45.4% | open 22.5 | move 0
 Breece Hall Receptions 2.5 | O -149 / U +112 | NV over 55.9% | open 2.5 | move 0
 Breece Hall Rush Attempts 11.5 | O -132 / U -101 | NV over 53.1% | open 11.5 | move 0
 Breece Hall Rushing Yards 44.5 | O -132 / U -100 | NV over 53.2% | open 44.5 | move 0
@@ -562,7 +562,7 @@ Jonah Coleman Receptions 1.5 | O +114 / U -151 | NV over 43.7% | open 1.5 | move
 Jonah Coleman Rush Attempts 17.5 | O -108 / U -122 | NV over 48.6% | open 17.5 | move 0
 Jonah Coleman Rushing Yards 71.5 | O -114 / U -114 | NV over 50.0% | open 71.5 | move 0
 Jonah Coleman Touchdowns 0.5 | O -160 / U +120 | NV over 57.5% | open 0.5 | move 0
-Michael Mayer Receiving Yards 26.5 | O -114 / U -114 | NV over 50.0% | open 25.5 | move +1 (last 05:00 PM)
+Michael Mayer Receiving Yards 26.5 | O +106 / U -140 | NV over 45.4% | open 25.5 | move +1 (last 05:00 PM)
 Michael Mayer Receptions 2.5 | O -145 / U +109 | NV over 55.3% | open 2.5 | move 0
 Mike Washington Rush Attempts 7.5 | O -133 / U +100 | NV over 53.3% | open 7.5 | move 0
 Mike Washington Rushing Yards 27.5 | O -114 / U -114 | NV over 50.0% | open 28.5 | move -1 (last 05:00 PM)
