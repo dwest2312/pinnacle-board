@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 01:19 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 01:27 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -208,7 +208,7 @@ Xavier Hutchinson Receptions 2.5 | O -168 / U +133 | NV over 59.4% | open 2.5 | 
 Cam Skattebo Receiving Yards 6.5 | O -112 / U -112 | NV over 50.0% | open 6.5 | move 0
 Cam Skattebo Receptions 1.5 | O +157 / U -201 | NV over 36.8% | open 1.5 | move 0
 Cam Skattebo Rush Attempts 13.5 | O -127 / U +101 | NV over 52.9% | open 13.5 | move 0
-Cam Skattebo Rushing Yards 51.5 | O -112 / U -112 | NV over 50.0% | open 51.5 | move 0
+Cam Skattebo Rushing Yards 51.5 | O -111 / U -113 | NV over 49.8% | open 51.5 | move 0
 Cam Skattebo Touchdowns 0.5 | O +143 / U -182 | NV over 38.9% | open 0.5 | move 0
 Denzel Boston Receiving Yards 34.5 | O +103 / U -130 | NV over 46.6% | open 34.5 | move 0
 Denzel Boston Receptions 2.5 | O +101 / U -126 | NV over 47.2% | open 2.5 | move 0
@@ -219,7 +219,7 @@ Dylan Sampson Rushing Yards 23.5 | O -138 / U +110 | NV over 54.9% | open 23.5 |
 Harold Fannin Jr. Receiving Yards 49.5 | O -112 / U -112 | NV over 50.0% | open 49.5 | move 0
 Harold Fannin Jr. Receptions 4.5 | O -122 / U -103 | NV over 52.0% | open 4.5 | move 0
 Harold Fannin Jr. Touchdowns 0.5 | O +249 / U -335 | NV over 27.1% | open 0.5 | move 0
-Isaiah Likely Receiving Yards 49.5 | O -128 / U +102 | NV over 53.1% | open 49.5 | move 0
+Isaiah Likely Receiving Yards 49.5 | O -129 / U +103 | NV over 53.3% | open 49.5 | move 0
 Isaiah Likely Receptions 4.5 | O +100 / U -126 | NV over 47.3% | open 4.5 | move 0
 Isaiah Likely Touchdowns 0.5 | O +189 / U -245 | NV over 32.8% | open 0.5 | move 0
 J.J. McCarthy Pass Attempts 30.5 | O -112 / U -112 | NV over 50.0% | open 30.5 | move 0
@@ -275,8 +275,8 @@ Jaylen Warren Rushing Yards 59.5 | O -112 / U -112 | NV over 50.0% | open 70.5 |
 Jaylen Warren Touchdowns 0.5 | O +107 / U -135 | NV over 45.7% | open 0.5 | move 0
 Josh Cuevas Receiving Yards 12.5 | O -112 / U -112 | NV over 50.0% | open 12.5 | move 0
 Josh Cuevas Receptions 1.5 | O +101 / U -126 | NV over 47.2% | open 1.5 | move 0
-Justice Hill Receiving Yards 18.5 | O -112 / U -112 | NV over 50.0% | open 16.5 | move +2 (last 05:00 PM)
-Justice Hill Receptions 2.5 | O -138 / U +110 | NV over 54.9% | open 2.5 | move 0
+Justice Hill Receiving Yards 18.5 | O -127 / U +101 | NV over 52.9% | open 16.5 | move +2 (last 05:00 PM)
+Justice Hill Receptions 2.5 | O -152 / U +120 | NV over 57.0% | open 2.5 | move 0
 Mark Andrews Receiving Yards 17.5 | O -119 / U -105 | NV over 51.5% | open 17.5 | move 0
 Mark Andrews Receptions 2.5 | O +117 / U -147 | NV over 43.6% | open 2.5 | move 0
 Mason Rudolph Pass Attempts 29.5 | O -107 / U -117 | NV over 48.9% | open 29.5 | move 0
@@ -295,7 +295,7 @@ Rico Dowdle Receptions 1.5 | O -125 / U -100 | NV over 52.6% | open 1.5 | move 0
 Rico Dowdle Rush Attempts 7.5 | O -115 / U -109 | NV over 50.6% | open 7.5 | move 0
 Rico Dowdle Rushing Yards 28.5 | O -112 / U -112 | NV over 50.0% | open 22.5 | move +6 (last 01:40 PM)
 Zay Flowers Receiving Yards 80.5 | O -109 / U -115 | NV over 49.4% | open 76.5 | move +4 (last 05:00 PM)
-Zay Flowers Receptions 5.5 | O -137 / U +109 | NV over 54.7% | open 5.5 | move 0
+Zay Flowers Receptions 5.5 | O -140 / U +111 | NV over 55.2% | open 5.5 | move 0
 Zay Flowers Touchdowns 0.5 | O +189 / U -245 | NV over 32.8% | open 0.5 | move 0
 
 == Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers ==
@@ -398,16 +398,16 @@ Xavier Restrepo Receptions 3.5 | O +101 / U -127 | NV over 47.1% | open 3.5 | mo
 == Sun 12/20 12:00 PM | Atlanta Falcons @ Washington Commanders ==
 Andy Dalton Pass Attempts 33.5 | O -101 / U -124 | NV over 47.6% | open 33.5 | move 0
 Andy Dalton Pass Completions 20.5 | O +106 / U -134 | NV over 45.9% | open 20.5 | move 0
-Andy Dalton Passing Yards 215.5 | O -105 / U -120 | NV over 48.4% | open 215.5 | move 0
+Andy Dalton Passing Yards 215.5 | O +113 / U -142 | NV over 44.4% | open 215.5 | move 0
 Andy Dalton Rushing Yards 0.5 | O -125 / U -100 | NV over 52.6% | open 0.5 | move 0
 Andy Dalton Touchdown Passes 0.5 | O -219 / U +170 | NV over 65.0% | open 0.5 | move 0
-Antonio Williams Receiving Yards 35.5 | O +103 / U -130 | NV over 46.6% | open 35.5 | move 0
+Antonio Williams Receiving Yards 35.5 | O +104 / U -131 | NV over 46.4% | open 35.5 | move 0
 Antonio Williams Receptions 3.5 | O +141 / U -179 | NV over 39.3% | open 3.5 | move 0
 Austin Ekeler Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 10.5 | move 0
 Austin Ekeler Receptions 2.5 | O +124 / U -156 | NV over 42.3% | open 2.5 | move 0
 Austin Ekeler Rushing Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 17.5 | move 0
 Bijan Robinson Receiving Yards 25.5 | O -127 / U +101 | NV over 52.9% | open 25.5 | move 0
-Bijan Robinson Receptions 3.5 | O -123 / U -102 | NV over 52.2% | open 3.5 | move 0
+Bijan Robinson Receptions 3.5 | O -104 / U -120 | NV over 48.3% | open 3.5 | move 0
 Bijan Robinson Rush Attempts 18.5 | O -103 / U -122 | NV over 48.0% | open 18.5 | move 0
 Bijan Robinson Rushing Yards 80.5 | O +107 / U -134 | NV over 45.8% | open 80.5 | move 0
 Bijan Robinson Touchdowns 0.5 | O -136 / U +108 | NV over 54.5% | open 0.5 | move 0
