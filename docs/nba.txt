@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Sun Dec 20, 01:07 PM CT
+PINNACLE BOARD - updated Sun Dec 20, 01:15 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NBA (10 games) ==
 Sun 12/20 02:10 PM | Washington Wizards @ Brooklyn Nets
-  SPREAD: Washington Wizards +2.5 (-110) / Brooklyn Nets -2.5 (-102) | open Brooklyn Nets -3 | move +0.5 | last line move 11:39 AM
-  ALT SPREADS (Brooklyn Nets): -5 +139/-165, -4.5 +130/-153, -4 +122/-143, -3.5 +113/-133, -3 +105/-122, -2 -113/-103, -1.5 -123/+105, -1 -129/+110
-  TOTAL: 222 O -109 / U -109 | open 223.5 | move -1.5 | last line move 12:27 PM
-  ALT TOTALS (O/U): 220 -133/+111, 220.5 -126/+106, 221 -120/+101, 221.5 -114/-104, 222.5 -102/-112, 223 +101/-120, 223.5 +106/-126, 224 +111/-133, 224.5 +116/-139, 225 +122/-146
+  SPREAD: Washington Wizards +1 (-106) / Brooklyn Nets -1 (-104) | open Brooklyn Nets -3 | move +2 | last line move 01:15 PM
+  ALT SPREADS (Brooklyn Nets): -3.5 +135/-156, -3 +126/-145, -2.5 +117/-135, -2 +109/-125, -1.5 +100/-115, +1 -118/+103, +1.5 -125/+109, +2 -134/+117
+  TOTAL: 224 O -104 / U -109 | open 223.5 | move +0.5 | last line move 01:15 PM
+  ALT TOTALS (O/U): 221.5 -134/+115, 222 -129/+110, 222.5 -122/+105, 223 -117/-100, 223.5 -111/-105, 224.5 -101/-116, 225 +104/-122, 225.5 +109/-127, 226 +115/-134, 226.5 +120/-140
 Sun 12/20 02:40 PM | Houston Rockets @ Toronto Raptors
   SPREAD: Houston Rockets -8.5 (-108) / Toronto Raptors +8.5 (-102) | open Toronto Raptors +7.5 | move +1 | last line move 10:43 AM
   ALT SPREADS (Toronto Raptors): +6 +141/-160, +6.5 +132/-149, +7 +123/-139, +7.5 +114/-129, +8 +106/-119, +9 -112/-100, +9.5 -122/+108, +10 -131/+116, +10.5 -140/+124, +11 -151/+133
@@ -29,10 +29,10 @@ Sun 12/20 05:10 PM | Sacramento Kings @ Miami Heat
   TOTAL: 233 O -105 / U -109 | open 232.5 | move +0.5 | last line move 12:11 PM
   ALT TOTALS (O/U): 230 -141/+122, 230.5 -134/+116, 231 -128/+111, 231.5 -122/+106, 232 -115/+102, 232.5 -111/-103, 233.5 -100/-114, 234 +105/-120, 234.5 +110/-126
 Sun 12/20 06:10 PM | Oklahoma City Thunder @ Atlanta Hawks
-  SPREAD: Oklahoma City Thunder -1 (-104) / Atlanta Hawks +1 (-106) | open Atlanta Hawks +1 | move 0 | last line move 12:11 PM
-  ALT SPREADS (Atlanta Hawks): -2 +118/-133, -1.5 +110/-124, -1 +104/-117, +1.5 -114/+101, +2 -123/+110, +2.5 -133/+118, +3 -143/+127, +3.5 -154/+136
-  TOTAL: 229 O -108 / U -106 | open 224.5 | move +4.5 | last line move 12:43 PM
-  ALT TOTALS (O/U): 226 -147/+127, 226.5 -138/+120, 227 -132/+115, 227.5 -125/+109, 228 -119/+104, 228.5 -112/-101, 229.5 -102/-112, 230 +103/-118, 230.5 +108/-123, 231 +113/-130
+  SPREAD: Oklahoma City Thunder -1 (-107) / Atlanta Hawks +1 (-103) | open Atlanta Hawks +1 | move 0 | last line move 12:11 PM
+  ALT SPREADS (Atlanta Hawks): -2 +122/-137, -1.5 +113/-128, -1 +108/-121, +1.5 -110/-102, +2 -120/+106, +2.5 -129/+115, +3 -139/+123, +3.5 -149/+132
+  TOTAL: 229 O -107 / U -107 | open 224.5 | move +4.5 | last line move 12:43 PM
+  ALT TOTALS (O/U): 226 -146/+127, 226.5 -138/+120, 227 -131/+114, 227.5 -124/+108, 228 -118/+103, 228.5 -111/-101, 229.5 -102/-112, 230 +103/-118, 230.5 +108/-124, 231 +114/-131
 Sun 12/20 06:10 PM | San Antonio Spurs @ New Orleans Pelicans
   SPREAD: San Antonio Spurs -10 (-109) / New Orleans Pelicans +10 (-102) | open New Orleans Pelicans +10.5 | move -0.5 | last line move 01:19 AM
   ALT SPREADS (New Orleans Pelicans): +7.5 +142/-161, +8 +132/-150, +8.5 +124/-140, +9 +115/-129, +9.5 +106/-120, +10.5 -112/-101, +11 -121/+108, +11.5 -130/+116, +12 -140/+124, +12.5 -150/+132
@@ -49,7 +49,7 @@ Sun 12/20 07:10 PM | Golden State Warriors @ Milwaukee Bucks
   TOTAL: 233 O -109 / U -109 | open 232.5 | move +0.5 | last line move 12:59 PM
   ALT TOTALS (O/U): 231 -132/+111, 231.5 -126/+106, 232 -120/+101, 232.5 -114/-104, 233.5 -102/-112, 234 +101/-120, 234.5 +105/-125, 235 +111/-132, 235.5 +115/-138, 236 +121/-145
 Sun 12/20 09:10 PM | Indiana Pacers @ Los Angeles Clippers
-  SPREAD: Indiana Pacers -5 (-106) / Los Angeles Clippers +5 (-106) | open Los Angeles Clippers +4 | move +1 | last line move 08:42 AM
-  ALT SPREADS (Los Angeles Clippers): +2.5 +135/-156, +3 +126/-145, +3.5 +118/-136, +4 +110/-126, +4.5 +101/-116, +5.5 -117/+102, +6 -127/+111, +6.5 -137/+119, +7 -146/+127, +7.5 -157/+136
-  TOTAL: 223.5 O -109 / U -107 | open 224 | move -0.5 | last line move 11:31 AM
-  ALT TOTALS (O/U): 221.5 -132/+113, 222 -126/+108, 222.5 -120/+103, 223 -115/-102, 224 -103/-111, 224.5 +101/-118, 225 +106/-124, 225.5 +110/-129, 226 +116/-136, 226.5 +121/-142
+  SPREAD: Indiana Pacers -5 (-107) / Los Angeles Clippers +5 (-105) | open Los Angeles Clippers +4 | move +1 | last line move 08:42 AM
+  ALT SPREADS (Los Angeles Clippers): +2.5 +136/-158, +3 +127/-147, +3.5 +119/-137, +4 +111/-127, +4.5 +102/-117, +5.5 -116/+101, +6 -126/+110, +6.5 -135/+118, +7 -145/+126, +7.5 -156/+135
+  TOTAL: 224.5 O -105 / U -111 | open 224 | move +0.5 | last line move 01:15 PM
+  ALT TOTALS (O/U): 221.5 -140/+120, 222 -134/+115, 222.5 -128/+109, 223 -122/+105, 223.5 -116/-100, 224 -110/-104, 225 -101/-116, 225.5 +104/-121, 226 +109/-128, 226.5 +114/-133
