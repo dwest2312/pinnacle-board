@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 05:53 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 06:01 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -27,10 +27,10 @@ Joe Burrow Pass Attempts 37.5 | O -103 / U -122 | NV over 48.0% | open 37.5 | mo
 Joe Burrow Pass Completions 26.5 | O -110 / U -114 | NV over 49.6% | open 26.5 | move 0
 Joe Burrow Passing Yards 302.5 | O -124 / U -101 | NV over 52.4% | open 302.5 | move 0
 Joe Burrow Rushing Yards 9.5 | O -112 / U -112 | NV over 50.0% | open 9.5 | move 0
-Joe Burrow Touchdown Passes 2.5 | O +101 / U -127 | NV over 47.1% | open 2.5 | move 0
+Joe Burrow Touchdown Passes 2.5 | O -100 / U -125 | NV over 47.4% | open 2.5 | move 0
 John Metchie III Receiving Yards 4.5 | O -116 / U -108 | NV over 50.8% | open 4.5 | move 0
 John Metchie III Receptions 1.5 | O +173 / U -223 | NV over 34.7% | open 1.5 | move 0
-Jonathon Brooks Receiving Yards 6.5 | O -130 / U +103 | NV over 53.4% | open 6.5 | move 0
+Jonathon Brooks Receiving Yards 6.5 | O -129 / U +103 | NV over 53.3% | open 6.5 | move 0
 Jonathon Brooks Receptions 1.5 | O +144 / U -183 | NV over 38.8% | open 1.5 | move 0
 Jonathon Brooks Rushing Yards 12.5 | O -121 / U -104 | NV over 51.8% | open 11.5 | move +1 (last 05:00 PM)
 Mike Gesicki Receiving Yards 23.5 | O -112 / U -112 | NV over 50.0% | open 24.5 | move -1 (last 05:00 PM)
@@ -62,7 +62,7 @@ Jordan Love Pass Attempts 32.5 | O +106 / U -134 | NV over 45.9% | open 33.5 | m
 Jordan Love Pass Completions 22.5 | O +100 / U -126 | NV over 47.3% | open 22.5 | move 0
 Jordan Love Passing Yards 283.5 | O -108 / U -116 | NV over 49.2% | open 288.5 | move -5 (last 01:40 PM)
 Jordan Love Rushing Yards 1.5 | O -112 / U -112 | NV over 50.0% | open 1.5 | move 0
-Jordan Love Touchdown Passes 2.5 | O +151 / U -193 | NV over 37.7% | open 2.5 | move 0
+Jordan Love Touchdown Passes 2.5 | O +151 / U -192 | NV over 37.7% | open 2.5 | move 0
 Josh Jacobs Receiving Yards 17.5 | O -111 / U -113 | NV over 49.8% | open 17.5 | move 0
 Josh Jacobs Receptions 3.5 | O +137 / U -174 | NV over 39.9% | open 3.5 | move 0
 Josh Jacobs Rush Attempts 18.5 | O -106 / U -118 | NV over 48.7% | open 17.5 | move +1 (last 06:20 PM)
@@ -192,7 +192,7 @@ Derrick Henry Rush Attempts 15.5 | O -118 / U -106 | NV over 51.3% | open 15.5 |
 Derrick Henry Rushing Yards 57.5 | O -112 / U -112 | NV over 50.0% | open 60.5 | move -3 (last 01:40 PM)
 Derrick Henry Touchdowns 0.5 | O -122 / U -103 | NV over 52.0% | open 0.5 | move 0
 Germie Bernard Receiving Yards 21.5 | O +109 / U -137 | NV over 45.3% | open 21.5 | move 0
-Germie Bernard Receptions 2.5 | O +112 / U -141 | NV over 44.6% | open 2.5 | move 0
+Germie Bernard Receptions 2.5 | O +113 / U -143 | NV over 44.4% | open 2.5 | move 0
 Ja'Kobi Lane Receiving Yards 19.5 | O -120 / U -104 | NV over 51.7% | open 19.5 | move 0
 Ja'Kobi Lane Receptions 1.5 | O -102 / U -123 | NV over 47.8% | open 1.5 | move 0
 Jacoby Brissett Pass Attempts 32.5 | O -117 / U -107 | NV over 51.1% | open 32.5 | move 0
@@ -231,7 +231,7 @@ Zay Flowers Receptions 5.5 | O -140 / U +111 | NV over 55.2% | open 5.5 | move 0
 Zay Flowers Touchdowns 0.5 | O +189 / U -245 | NV over 32.8% | open 0.5 | move 0
 
 == Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers ==
-Audric Estime Receiving Yards 2.5 | O +117 / U -148 | NV over 43.6% | open 2.5 | move 0
+Audric Estime Receiving Yards 2.5 | O +118 / U -148 | NV over 43.5% | open 2.5 | move 0
 Audric Estime Receptions 0.5 | O +106 / U -133 | NV over 46.0% | open 0.5 | move 0
 Audric Estime Rushing Yards 24.5 | O +108 / U -136 | NV over 45.5% | open 24.5 | move 0
 Baker Mayfield Pass Attempts 31.5 | O +120 / U -151 | NV over 43.0% | open 31.5 | move 0
@@ -252,7 +252,7 @@ Emeka Egbuka Receiving Yards 45.5 | O +112 / U -141 | NV over 44.6% | open 47.5 
 Emeka Egbuka Receptions 4.5 | O +142 / U -180 | NV over 39.1% | open 4.5 | move 0
 Emeka Egbuka Touchdowns 0.5 | O +163 / U -209 | NV over 36.0% | open 0.5 | move 0
 Jalen McMillan Receiving Yards 15.5 | O -112 / U -112 | NV over 50.0% | open 16.5 | move -1 (last 05:00 PM)
-Jalen McMillan Receptions 1.5 | O +115 / U -144 | NV over 44.1% | open 1.5 | move 0
+Jalen McMillan Receptions 1.5 | O +114 / U -144 | NV over 44.2% | open 1.5 | move 0
 Jordyn Tyson Receiving Yards 33.5 | O -117 / U -107 | NV over 51.1% | open 34.5 | move -1 (last 05:00 PM)
 Jordyn Tyson Receptions 3.5 | O -103 / U -122 | NV over 48.0% | open 3.5 | move 0
 Josh Williams Receiving Yards 12.5 | O -131 / U +104 | NV over 53.6% | open 12.5 | move 0
@@ -355,7 +355,7 @@ Jacory Croskey-Merritt Rushing Yards 60.5 | O -115 / U -109 | NV over 50.6% | op
 Jacory Croskey-Merritt Touchdowns 0.5 | O -136 / U +108 | NV over 54.5% | open 0.5 | move 0
 Jahan Dotson Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 25.5 | move -1 (last 05:00 PM)
 Jahan Dotson Receptions 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
-Jayden Daniels Pass Attempts 30.5 | O +138 / U -175 | NV over 39.8% | open 30.5 | move 0
+Jayden Daniels Pass Attempts 30.5 | O +137 / U -174 | NV over 39.9% | open 30.5 | move 0
 Jayden Daniels Pass Completions 20.5 | O -105 / U -119 | NV over 48.5% | open 20.5 | move 0
 Jayden Daniels Passing Yards 215.5 | O -103 / U -122 | NV over 48.0% | open 215.5 | move 0
 Jayden Daniels Rush Attempts 5.5 | O +106 / U -133 | NV over 46.0% | open 5.5 | move 0
@@ -520,7 +520,7 @@ Isaac TeSlaa Receptions 1.5 | O +177 / U -228 | NV over 34.2% | open 1.5 | move 
 Jahmyr Gibbs Receiving Yards 24.5 | O -137 / U +109 | NV over 54.7% | open 23.5 | move +1 (last 05:00 PM)
 Jahmyr Gibbs Receptions 3.5 | O -130 / U +104 | NV over 53.6% | open 3.5 | move 0
 Jahmyr Gibbs Rush Attempts 20.5 | O -105 / U -119 | NV over 48.5% | open 19.5 | move +1 (last 05:00 PM)
-Jahmyr Gibbs Rushing Yards 90.5 | O +106 / U -133 | NV over 46.0% | open 87.5 | move +3 (last 05:00 PM)
+Jahmyr Gibbs Rushing Yards 90.5 | O +108 / U -136 | NV over 45.5% | open 87.5 | move +3 (last 05:00 PM)
 Jahmyr Gibbs Touchdowns 0.5 | O -172 / U +135 | NV over 59.8% | open 0.5 | move 0
 Jameson Williams Receiving Yards 50.5 | O -103 / U -122 | NV over 48.0% | open 50.5 | move 0
 Jameson Williams Receptions 3.5 | O -108 / U -117 | NV over 49.1% | open 3.5 | move 0
