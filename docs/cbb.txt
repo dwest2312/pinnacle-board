@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 20, 01:32 PM CT
+PINNACLE BOARD - updated Sun Dec 20, 01:40 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -168,3 +168,5 @@ Sun 12/20 09:00 PM | Cal Irvine @ Hawaii
   ALT SPREADS (Hawaii): -3.5 +126/-151, -3 +117/-140, -2.5 +108/-128, -2 -102/-116, -1 -121/+102, +1 -137/+115, +1.5 -145/+122
   TOTAL: 140.5 O -112 / U -108 | open 141.5 | move -1 | last line move 01:32 PM
   ALT TOTALS (O/U): 138.5 -139/+112, 139 -133/+107, 139.5 -126/+102, 140 -119/-103, 141 -107/-115, 141.5 -102/-121, 142 +105/-129, 142.5 +111/-137
+
+ERRORS: CBB: HTTP Error 403: Forbidden
