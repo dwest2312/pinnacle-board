@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 11:15 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 11:23 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -42,6 +42,7 @@ Mike Gesicki Receiving Yards 20.5 | O -111 / U -109 | NV over 50.2% | open 24.5 
 Mike Gesicki Receptions 1.5 | O -135 / U +111 | NV over 54.8% | open 1.5 | move 0
 Mitchell Evans Receiving Yards 17.5 | O -114 / U -106 | NV over 50.9% | open 17.5 | move 0
 Mitchell Evans Receptions 2.5 | O +180 / U -224 | NV over 34.1% | open 2.5 | move 0
+Samaje Perine Rushing Yards 18.5 | O -109 / U -111 | NV over 49.8% | open 18.5 | move 0
 Tee Higgins Receiving Yards 72.5 | O -118 / U -102 | NV over 51.7% | open 72.5 | move 0
 Tee Higgins Receptions 4.5 | O -149 / U +122 | NV over 57.1% | open 4.5 | move 0
 Tee Higgins Touchdowns 0.5 | O +110 / U -133 | NV over 45.5% | open 0.5 | move 0
@@ -101,7 +102,7 @@ Savion Williams Rushing Yards 8.5 | O -112 / U -108 | NV over 50.4% | open 8.5 |
 == Sun 12/20 12:00 PM | Jacksonville Jaguars @ Houston Texans ==
 Bhayshul Tuten Receiving Yards 10.5 | O -110 / U -110 | NV over 50.0% | open 10.5 | move 0
 Bhayshul Tuten Receptions 1.5 | O -110 / U -110 | NV over 50.0% | open 1.5 | move 0
-Bhayshul Tuten Rush Attempts 16.5 | O +115 / U -140 | NV over 44.4% | open 16.5 | move 0
+Bhayshul Tuten Rush Attempts 15.5 | O +103 / U -125 | NV over 47.0% | open 16.5 | move -1 (last 11:23 AM)
 Bhayshul Tuten Rushing Yards 57.5 | O -110 / U -110 | NV over 50.0% | open 65.5 | move -8 (last 11:15 AM)
 Bhayshul Tuten Touchdowns 0.5 | O +140 / U -171 | NV over 39.8% | open 0.5 | move 0
 Brenton Strange Receiving Yards 23.5 | O -110 / U -110 | NV over 50.0% | open 21.5 | move +2 (last 08:42 AM)
@@ -622,7 +623,7 @@ Rhamondre Stevenson Rushing Yards 45.5 | O +106 / U -140 | NV over 45.4% | open 
 Rhamondre Stevenson Touchdowns 0.5 | O +186 / U -231 | NV over 33.4% | open 0.5 | move 0
 Romeo Doubs Receiving Yards 28.5 | O +109 / U -132 | NV over 45.7% | open 29.5 | move -1 (last 05:00 PM)
 Romeo Doubs Receptions 2.5 | O +107 / U -129 | NV over 46.2% | open 2.5 | move 0
-Tommy DeVito Passing Yards 167.5 | O +107 / U -129 | NV over 46.2% | open 177.5 | move -10 (last 01:56 PM)
+Tommy DeVito Passing Yards 161.5 | O -110 / U -110 | NV over 50.0% | open 177.5 | move -16 (last 11:23 AM)
 Tommy DeVito Rushing Yards 15.5 | O -110 / U -110 | NV over 50.0% | open 15.5 | move 0
 Tommy DeVito Touchdown Passes 0.5 | O -117 / U -103 | NV over 51.5% | open 0.5 | move 0
 Travis Kelce Receiving Yards 41.5 | O -108 / U -112 | NV over 49.6% | open 42.5 | move -1 (last 05:00 PM)
