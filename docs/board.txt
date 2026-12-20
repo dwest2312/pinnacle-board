@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 19, 11:03 PM CT
+PINNACLE BOARD - updated Sat Dec 19, 11:11 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -45,9 +45,9 @@ Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers
   ALT TOTALS (O/U): 40 -159/+132, 40.5 -149/+124, 41 -139/+116, 41.5 -130/+109, 42 -121/+101, 43 -103/-115, 43.5 +104/-124, 44 +111/-132, 44.5 +119/-142, 45 +126/-152
 Sun 12/20 12:00 PM | Indianapolis Colts @ Tennessee Titans
   SPREAD: Indianapolis Colts -1 (+102) / Tennessee Titans +1 (-114) | open Tennessee Titans -1.5 | move +2.5 | last line move 07:58 PM
-  ALT SPREADS (Tennessee Titans): -2 +114/-133, -1.5 +109/-125, -1 +103/-117, +1.5 -123/+108, +2 -130/+114, +2.5 -137/+118, +3 -175/+149, +3.5 -205/+172
-  TOTAL: 48 O -108 / U -108 | open 46.5 | move +1.5 | last line move 11:36 PM
-  ALT TOTALS (O/U): 45.5 -155/+129, 46 -145/+121, 46.5 -135/+113, 47 -127/+106, 47.5 -118/-101, 48.5 -101/-118, 49 +106/-127, 49.5 +114/-135, 50 +122/-145, 50.5 +129/-156
+  ALT SPREADS (Tennessee Titans): -2 +115/-133, -1.5 +109/-125, -1 +103/-117, +1.5 -122/+108, +2 -130/+113, +2.5 -137/+118, +3 -175/+149, +3.5 -205/+172
+  TOTAL: 48 O -110 / U -106 | open 46.5 | move +1.5 | last line move 11:36 PM
+  ALT TOTALS (O/U): 45.5 -158/+132, 46 -148/+124, 46.5 -138/+115, 47 -129/+108, 47.5 -120/+101, 48.5 -103/-116, 49 +105/-124, 49.5 +112/-133, 50 +119/-143, 50.5 +127/-153
 Sun 12/20 12:00 PM | Atlanta Falcons @ Washington Commanders
   SPREAD: Atlanta Falcons +5 (-106) / Washington Commanders -5 (-107) | open Washington Commanders -6 | move +1 | last line move 02:20 PM
   ALT SPREADS (Washington Commanders): -8 +144/-168, -7.5 +134/-156, -7 +124/-144, -6.5 +112/-128, -6 +105/-120, -5.5 -101/-111, -4.5 -113/-102, -4 -122/+105, -3.5 -130/+113, -3 -164/+140
@@ -137,7 +137,7 @@ Wed 12/23 04:30 PM | UTSA @ Air Force
   ALT TOTALS (O/U): 52.5 -135/+107, 53 -131/+104, 53.5 -127/+101, 54 -120/-105, 55 -104/-121, 55.5 +104/-131, 56 +109/-137, 56.5 +113/-143
 Wed 12/23 06:30 PM | Stanford @ Oregon State
   SPREAD: Stanford +1.5 (-107) / Oregon State -1.5 (-113) | open Oregon State -2 | move +0.5 | last line move 04:05 PM
-  ALT SPREADS (Oregon State): -3 +116/-142, -2.5 -102/-119, -2 -107/-113, -1 -119/+102, +1 -136/+112, +1.5 -143/+117
+  ALT SPREADS (Oregon State): -3 +117/-142, -2.5 -101/-120, -2 -107/-114, -1 -118/+101, +1 -135/+111, +1.5 -142/+117
   TOTAL: 65 O -109 / U -111 | open 65.5 | move -0.5 | last line move 07:41 PM
   ALT TOTALS (O/U): 63 -138/+109, 63.5 -130/+103, 64 -125/-100, 64.5 -120/-105, 65.5 -103/-121, 66 +102/-128, 66.5 +107/-135, 67 +111/-141
 Wed 12/23 08:00 PM | Liberty @ New Mexico
@@ -736,9 +736,9 @@ Sun 12/20 01:00 PM | Niagara @ Duquesne
   ALT TOTALS (O/U): 139.5 -138/+111, 140 -131/+106, 140.5 -124/+101, 141 -117/-105, 142 -104/-118, 142.5 +101/-125, 143 +107/-132, 143.5 +112/-138
 Sun 12/20 01:00 PM | Idaho State @ North Dakota State
   SPREAD: Idaho State +7.5 (-106) / North Dakota State -7.5 (-110) | open North Dakota State -7 | move -0.5 | last line move 09:34 PM
-  ALT SPREADS (North Dakota State): -9.5 +129/-154, -9 +119/-142, -8.5 +109/-130, -8 -100/-119, -7 -124/+104, -6.5 -136/+114, -6 -148/+124, -5.5 -161/+134
-  TOTAL: 153.5 O -108 / U -114 | open 152.5 | move +1 | last line move 09:50 PM
-  ALT TOTALS (O/U): 151 -143/+115, 151.5 -135/+109, 152 -129/+104, 152.5 -121/-102, 153 -114/-107, 154 -102/-121, 154.5 +103/-127, 155 +108/-134
+  ALT SPREADS (North Dakota State): -9.5 +129/-155, -9 +119/-143, -8.5 +110/-131, -8 +100/-119, -7 -123/+104, -6.5 -136/+114, -6 -148/+124, -5.5 -161/+133
+  TOTAL: 153.5 O -112 / U -110 | open 152.5 | move +1 | last line move 09:50 PM
+  ALT TOTALS (O/U): 151 -147/+119, 151.5 -139/+112, 152 -133/+107, 152.5 -125/+101, 153 -117/-103, 154 -106/-117, 154.5 -100/-123, 155 +105/-130
 Sun 12/20 03:00 PM | Northern Kentucky @ Harvard
   SPREAD: Northern Kentucky +6.5 (-109) / Harvard -6.5 (-107) | open Harvard -6.5 | move 0
   ALT SPREADS (Harvard): -8.5 +132/-159, -8 +122/-146, -7.5 +112/-134, -7 +102/-122, -6 -120/+101, -5.5 -132/+111, -5 -144/+121, -4.5 -157/+130
