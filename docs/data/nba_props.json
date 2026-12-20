@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 20, 05:41 PM CT",
+ "updated_ct": "Sun Dec 20, 05:49 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -5254,6 +5254,27 @@
    "max_risk": 250
   },
   {
+   "id": "1642491777",
+   "league": "NBA",
+   "player": "John Collins",
+   "stat": "Rebounds",
+   "away": "Detroit Pistons",
+   "home": "Boston Celtics",
+   "start": "2026-12-21T01:10:00Z",
+   "start_ct": "Sun 12/20 07:10 PM",
+   "line": 5.5,
+   "over_price": -117,
+   "under_price": -113,
+   "nv_over_pct": 50.4,
+   "open_line": 5.5,
+   "open_over_price": -117,
+   "open_under_price": -113,
+   "line_move": 0.0,
+   "changes": 0,
+   "last_line_move_ct": null,
+   "max_risk": 250
+  },
+  {
    "id": "1642491771",
    "league": "NBA",
    "player": "John Collins",
@@ -5767,14 +5788,14 @@
    "start": "2026-12-21T01:10:00Z",
    "start_ct": "Sun 12/20 07:10 PM",
    "line": 1.5,
-   "over_price": 103,
-   "under_price": -137,
-   "nv_over_pct": 46.0,
+   "over_price": -106,
+   "under_price": -125,
+   "nv_over_pct": 48.1,
    "open_line": 1.5,
    "open_over_price": 105,
    "open_under_price": -140,
    "line_move": 0.0,
-   "changes": 1,
+   "changes": 2,
    "last_line_move_ct": null,
    "max_risk": 250
   },
