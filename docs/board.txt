@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 20, 01:03 AM CT
+PINNACLE BOARD - updated Sun Dec 20, 01:11 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -271,7 +271,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52.5 O -111 / U -113 | open 52 | move +0.5 | last line move 11:38 AM
   ALT TOTALS (O/U): 50 -155/+122, 50.5 -148/+117, 51 -138/+109, 51.5 -127/+101, 52 -117/-104, 53 -107/-117, 53.5 -104/-121, 54 +102/-128
 
-== NBA (9 games) ==
+== NBA (14 games) ==
 Sat 12/19 05:10 PM | Portland Trail Blazers @ Charlotte Hornets
   SPREAD: Portland Trail Blazers -3.5 (-104) / Charlotte Hornets +3.5 (-106) | open Charlotte Hornets +4.5 | move -1 | last line move 05:09 PM
   ALT SPREADS (Charlotte Hornets): +1 +132/-149, +1.5 +127/-143, +2 +118/-133, +2.5 +110/-124, +3 +102/-114, +4 -117/+104, +4.5 -127/+112, +5 -136/+121, +5.5 -146/+129, +6 -157/+138
@@ -292,6 +292,11 @@ Sat 12/19 08:10 PM | Los Angeles Lakers @ Denver Nuggets
   ALT SPREADS (Denver Nuggets): -9 +135/-153, -8.5 +126/-143, -8 +118/-133, -7.5 +110/-124, -7 +102/-114, -6 -117/+104, -5.5 -127/+113, -5 -137/+121, -4.5 -146/+129, -4 -157/+139
   TOTAL: 233.5 O -105 / U -109 | open 231.5 | move +2 | last line move 08:06 PM
   ALT TOTALS (O/U): 230.5 -141/+123, 231 -135/+118, 231.5 -128/+112, 232 -122/+107, 232.5 -115/+102, 233 -110/-104, 234 +100/-115, 234.5 +105/-120, 235 +110/-126
+Sun 12/20 02:10 PM | Washington Wizards @ Brooklyn Nets
+  SPREAD: Washington Wizards +3 (-103) / Brooklyn Nets -3 (-111) | open Brooklyn Nets -3 | move 0
+  ALT SPREADS (Brooklyn Nets): -6 +143/-165, -5.5 +133/-154, -5 +124/-143, -4.5 +116/-133, -4 +107/-123, -3.5 -101/-111, -2.5 -120/+105, -2 -129/+113, -1.5 -139/+120, -1 -145/+126
+  TOTAL: 223.5 O -107 / U -107 | open 223.5 | move 0
+  ALT TOTALS (O/U): 221 -138/+118, 221.5 -131/+112, 222 -125/+107, 222.5 -119/+102, 223 -114/-103, 224 -103/-113, 224.5 +101/-118, 225 +106/-124, 225.5 +111/-130, 226 +117/-137
 Sun 12/20 02:40 PM | Houston Rockets @ Toronto Raptors
   SPREAD: Houston Rockets -7.5 (-104) / Toronto Raptors +7.5 (-111) | open Toronto Raptors +7.5 | move 0 | last line move 12:07 AM
   ALT SPREADS (Toronto Raptors): +4.5 +143/-166, +5 +134/-154, +5.5 +125/-144, +6 +116/-133, +6.5 +107/-123, +7 -101/-112, +8 -120/+104, +8.5 -129/+112, +9 -138/+120, +9.5 -148/+129
@@ -312,11 +317,31 @@ Sun 12/20 05:10 PM | Sacramento Kings @ Miami Heat
   ALT SPREADS (Miami Heat): -16 +135/-156, -15.5 +126/-145, -15 +118/-135, -14.5 +110/-126, -14 +101/-116, -13 -117/+102, -12.5 -127/+111, -12 -137/+119, -11.5 -147/+127, -11 -158/+136
   TOTAL: 234 O -108 / U -108 | open 232.5 | move +1.5 | last line move 11:19 PM
   ALT TOTALS (O/U): 231 -145/+123, 231.5 -137/+117, 232 -132/+112, 232.5 -125/+107, 233 -120/+102, 233.5 -113/-102, 234.5 -103/-113, 235 +102/-119, 235.5 +106/-124, 236 +112/-131
+Sun 12/20 06:10 PM | Oklahoma City Thunder @ Atlanta Hawks
+  SPREAD: Oklahoma City Thunder -1 (-107) / Atlanta Hawks +1 (-105) | open Atlanta Hawks +1 | move 0
+  ALT SPREADS (Atlanta Hawks): -2 +120/-138, -1.5 +112/-128, -1 +106/-121, +1.5 -112/-102, +2 -121/+106, +2.5 -131/+114, +3 -141/+122, +3.5 -151/+131
+  TOTAL: 224.5 O -107 / U -107 | open 224.5 | move 0
+  ALT TOTALS (O/U): 222 -137/+117, 222.5 -130/+111, 223 -124/+106, 223.5 -118/+101, 224 -113/-103, 225 -103/-113, 225.5 +101/-118, 226 +107/-125, 226.5 +111/-130, 227 +117/-137
 Sun 12/20 06:10 PM | San Antonio Spurs @ New Orleans Pelicans
   SPREAD: San Antonio Spurs -10.5 (-102) / New Orleans Pelicans +10.5 (-111) | open New Orleans Pelicans +10.5 | move 0
   ALT SPREADS (New Orleans Pelicans): +8 +130/-150, +8.5 +121/-140, +9 +114/-130, +9.5 +106/-121, +10 -102/-112, +11 -122/+106, +11.5 -132/+115, +12 -142/+123, +12.5 -153/+132, +13 -164/+142
   TOTAL: 226 O -107 / U -107 | open 226 | move 0 | last line move 12:55 AM
   ALT TOTALS (O/U): 223.5 -137/+117, 224 -131/+112, 224.5 -125/+107, 225 -119/+102, 225.5 -113/-103, 226.5 -103/-114, 227 +102/-119, 227.5 +107/-125, 228 +112/-131, 228.5 +117/-137
+Sun 12/20 07:10 PM | Detroit Pistons @ Boston Celtics
+  SPREAD: Detroit Pistons +7 (-104) / Boston Celtics -7 (-108) | open Boston Celtics -7 | move 0
+  ALT SPREADS (Boston Celtics): -9.5 +133/-153, -9 +124/-143, -8.5 +116/-133, -8 +108/-124, -7.5 -100/-114, -6.5 -119/+104, -6 -129/+113, -5.5 -139/+121, -5 -149/+129, -4.5 -161/+139
+  TOTAL: 213 O -111 / U -106 | open 213 | move 0
+  ALT TOTALS (O/U): 210 -147/+125, 210.5 -139/+119, 211 -134/+114, 211.5 -127/+109, 212 -122/+104, 212.5 -115/+100, 213.5 -105/-111, 214 -100/-116, 214.5 +104/-122, 215 +109/-128
+Sun 12/20 07:10 PM | Golden State Warriors @ Milwaukee Bucks
+  SPREAD: Golden State Warriors -5.5 (-105) / Milwaukee Bucks +5.5 (-107) | open Milwaukee Bucks +5.5 | move 0
+  ALT SPREADS (Milwaukee Bucks): +3 +134/-155, +3.5 +125/-144, +4 +117/-135, +4.5 +109/-125, +5 +101/-116, +6 -118/+103, +6.5 -128/+111, +7 -137/+120, +7.5 -147/+128, +8 -158/+137
+  TOTAL: 232.5 O -108 / U -106 | open 232.5 | move 0
+  ALT TOTALS (O/U): 230 -137/+117, 230.5 -131/+112, 231 -125/+107, 231.5 -119/+102, 232 -114/-102, 233 -104/-112, 233.5 +101/-118, 234 +106/-124, 234.5 +110/-129, 235 +116/-136
+Sun 12/20 09:10 PM | Indiana Pacers @ Los Angeles Clippers
+  SPREAD: Indiana Pacers -4 (-109) / Los Angeles Clippers +4 (-105) | open Los Angeles Clippers +4 | move 0
+  ALT SPREADS (Los Angeles Clippers): +2 +126/-146, +2.5 +119/-137, +3 +111/-127, +3.5 +103/-118, +4.5 -113/+101, +5 -124/+109, +5.5 -135/+117, +6 -145/+126, +6.5 -156/+135, +7 -168/+145
+  TOTAL: 224 O -105 / U -109 | open 224 | move 0
+  ALT TOTALS (O/U): 221.5 -134/+114, 222 -128/+109, 222.5 -122/+104, 223 -116/-100, 223.5 -111/-105, 224.5 -101/-115, 225 +104/-121, 225.5 +108/-127, 226 +114/-133, 226.5 +119/-139
 
 == College Basketball (74 games) ==
 Sat 12/19 01:30 PM | Lafayette @ Penn State
@@ -670,10 +695,10 @@ Sun 12/20 06:00 PM | San Diego @ Arizona State
   TOTAL: 141 O -110 / U -110 | open 141 | move 0
   ALT TOTALS (O/U): 139 -138/+112, 139.5 -131/+106, 140 -124/+101, 140.5 -117/-105, 141.5 -105/-118, 142 +101/-124, 142.5 +106/-130, 143 +111/-138
 Sun 12/20 06:00 PM | Kent State @ Nebraska Omaha
-  SPREAD: Kent State -10 (-104) / Nebraska Omaha +10 (-112) | open Nebraska Omaha +10 | move 0
-  ALT SPREADS (Nebraska Omaha): +8 +126/-151, +8.5 +117/-139, +9 +107/-128, +9.5 -102/-116, +10.5 -126/+106, +11 -139/+116, +11.5 -152/+126, +12 -165/+136
+  SPREAD: Kent State -9.5 (-108) / Nebraska Omaha +9.5 (-108) | open Nebraska Omaha +10 | move -0.5 | last line move 01:11 AM
+  ALT SPREADS (Nebraska Omaha): +7.5 +131/-158, +8 +122/-146, +8.5 +112/-133, +9 +102/-121, +10 -121/+102, +10.5 -133/+112, +11 -145/+121, +11.5 -158/+131
   TOTAL: 145 O -109 / U -111 | open 145 | move 0
-  ALT TOTALS (O/U): 143 -138/+111, 143.5 -131/+106, 144 -124/+101, 144.5 -117/-105, 145.5 -104/-118, 146 +101/-125, 146.5 +107/-132, 147 +112/-139
+  ALT TOTALS (O/U): 143 -137/+111, 143.5 -130/+105, 144 -123/-100, 144.5 -117/-106, 145.5 -104/-119, 146 +102/-126, 146.5 +107/-132, 147 +113/-140
 Sun 12/20 06:30 PM | Illinois @ Missouri
   SPREAD: Illinois -20 (-114) / Missouri +20 (-104) | open Missouri +20 | move 0 | last line move 11:35 PM
   ALT SPREADS (Missouri): +19.5 +105/-125, +20.5 -113/-103, +21 -126/+106, +21.5 -137/+115
