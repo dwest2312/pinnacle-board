@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 11:31 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 11:39 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -35,8 +35,6 @@ Joe Burrow Pass Completions 26.5 | O -108 / U -112 | NV over 49.6% | open 26.5 |
 Joe Burrow Passing Yards 305.5 | O -110 / U -110 | NV over 50.0% | open 302.5 | move +3 (last 08:58 AM)
 Joe Burrow Rushing Yards 9.5 | O -110 / U -110 | NV over 50.0% | open 9.5 | move 0
 Joe Burrow Touchdown Passes 2.5 | O -110 / U -110 | NV over 50.0% | open 2.5 | move 0
-John Metchie III Receiving Yards 4.5 | O -116 / U -108 | NV over 50.8% | open 4.5 | move 0
-John Metchie III Receptions 1.5 | O +173 / U -223 | NV over 34.7% | open 1.5 | move 0
 Jonathon Brooks Receiving Yards 6.5 | O -114 / U -106 | NV over 50.9% | open 6.5 | move 0
 Jonathon Brooks Receptions 1.5 | O +146 / U -178 | NV over 38.8% | open 1.5 | move 0
 Jonathon Brooks Rushing Yards 12.5 | O -119 / U -102 | NV over 51.8% | open 11.5 | move +1 (last 05:00 PM)
@@ -97,8 +95,6 @@ Malik Willis Touchdown Passes 0.5 | O -141 / U +116 | NV over 55.8% | open 0.5 |
 Matthew Golden Receiving Yards 83.5 | O -108 / U -112 | NV over 49.6% | open 85.5 | move -2 (last 05:00 PM)
 Matthew Golden Receptions 5.5 | O +102 / U -123 | NV over 47.3% | open 5.5 | move 0
 Matthew Golden Touchdowns 0.5 | O -134 / U +110 | NV over 54.6% | open 0.5 | move 0
-Ollie Gordon II Rush Attempts 14.5 | O -112 / U -112 | NV over 50.0% | open 14.5 | move 0
-Ollie Gordon II Rushing Yards 60.5 | O +110 / U -138 | NV over 45.1% | open 60.5 | move 0
 Savion Williams Receiving Yards 23.5 | O -122 / U +101 | NV over 52.5% | open 22.5 | move +1 (last 08:42 AM)
 Savion Williams Receptions 2.5 | O +112 / U -136 | NV over 45.0% | open 2.5 | move 0
 Savion Williams Rushing Yards 8.5 | O -112 / U -108 | NV over 50.4% | open 8.5 | move 0
@@ -130,8 +126,6 @@ Josh Cameron Receiving Yards 12.5 | O -126 / U +104 | NV over 53.2% | open 12.5 
 Josh Cameron Receptions 1.5 | O +109 / U -132 | NV over 45.7% | open 1.5 | move 0
 Kayshon Boutte Receiving Yards 13.5 | O -110 / U -110 | NV over 50.0% | open 13.5 | move 0
 Kayshon Boutte Receptions 1.5 | O +174 / U -216 | NV over 34.8% | open 1.5 | move 0
-Marlin Klein Receiving Yards 10.5 | O -108 / U -116 | NV over 49.2% | open 10.5 | move 0
-Marlin Klein Receptions 1.5 | O +130 / U -165 | NV over 41.1% | open 1.5 | move 0
 Marvin Harrison Jr. Receiving Yards 27.5 | O -130 / U +107 | NV over 53.9% | open 28.5 | move -1 (last 08:42 AM)
 Marvin Harrison Jr. Receptions 2.5 | O -142 / U +117 | NV over 56.0% | open 2.5 | move 0
 Nico Collins Receiving Yards 66.5 | O -113 / U -107 | NV over 50.6% | open 66.5 | move 0
@@ -258,8 +252,6 @@ Zay Flowers Receptions 5.5 | O -137 / U +113 | NV over 55.2% | open 5.5 | move 0
 Zay Flowers Touchdowns 0.5 | O +224 / U -283 | NV over 29.5% | open 0.5 | move 0
 
 == Sun 12/20 12:00 PM | New Orleans Saints @ Tampa Bay Buccaneers ==
-Audric Estime Receiving Yards 2.5 | O +118 / U -148 | NV over 43.5% | open 2.5 | move 0
-Audric Estime Receptions 0.5 | O +106 / U -133 | NV over 46.0% | open 0.5 | move 0
 Audric Estime Rushing Yards 22.5 | O -110 / U -110 | NV over 50.0% | open 24.5 | move -2 (last 08:42 AM)
 Baker Mayfield Interceptions 0.5 | O +102 / U -123 | NV over 47.3% | open 0.5 | move 0
 Baker Mayfield Pass Attempts 31.5 | O +122 / U -149 | NV over 42.9% | open 31.5 | move 0
@@ -611,7 +603,6 @@ T.J. Hockenson Touchdowns 0.5 | O +162 / U -200 | NV over 36.4% | open 0.5 | mov
 Will Reichard Field Goals 1.5 | O -163 / U +133 | NV over 59.1% | open 1.5 | move 0
 
 == Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs ==
-Corey Kiner Rushing Yards 17.5 | O +114 / U -144 | NV over 44.2% | open 17.5 | move 0
 Cyrus Allen Receiving Yards 19.5 | O -110 / U -110 | NV over 50.0% | open 20.5 | move -1 (last 05:00 PM)
 Cyrus Allen Receptions 1.5 | O +116 / U -141 | NV over 44.2% | open 1.5 | move 0
 DeMario Douglas Receiving Yards 23.5 | O +106 / U -128 | NV over 46.4% | open 21.5 | move +2 (last 11:30 AM)
