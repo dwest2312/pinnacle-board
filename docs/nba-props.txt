@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Sun Dec 20, 10:02 AM CT
+PINNACLE NBA PLAYER PROPS - updated Sun Dec 20, 10:10 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -27,7 +27,7 @@ Julius Randle Points 23.5 | O -103 / U -129 | NV over 47.4% | open 23.5 | move 0
 Julius Randle Pts & Rebs & Asts 34.5 | O -114 / U -114 | NV over 50.0% | open 34.5 | move 0
 Julius Randle Rebounds 6.5 | O -132 / U +100 | NV over 53.2% | open 6.5 | move 0
 Julius Randle Threes Made 1.5 | O -125 / U -106 | NV over 51.9% | open 1.5 | move 0
-Kyshawn George Assists 4.5 | O +136 / U -182 | NV over 39.6% | open 4.5 | move 0
+Kyshawn George Assists 4.5 | O +111 / U -147 | NV over 44.3% | open 4.5 | move 0
 Kyshawn George Points 15.5 | O -114 / U -114 | NV over 50.0% | open 15.5 | move 0
 Kyshawn George Rebounds 4.5 | O -135 / U +102 | NV over 53.7% | open 4.5 | move 0
 Kyshawn George Threes Made 1.5 | O -210 / U +154 | NV over 63.2% | open 1.5 | move 0
@@ -40,7 +40,7 @@ Trae Young Points 17.5 | O +102 / U -136 | NV over 46.2% | open 17.5 | move 0
 Trae Young Pts & Rebs & Asts 28.5 | O -108 / U -122 | NV over 48.6% | open 28.5 | move 0
 Trae Young Rebounds 2.5 | O -102 / U -130 | NV over 47.2% | open 2.5 | move 0
 Trae Young Threes Made 2.5 | O +148 / U -200 | NV over 37.7% | open 2.5 | move 0
-Trey Murphy III Assists 2.5 | O -118 / U -112 | NV over 50.6% | open 2.5 | move 0
+Trey Murphy III Assists 2.5 | O -121 / U -109 | NV over 51.2% | open 2.5 | move 0
 Trey Murphy III Points 17.5 | O +102 / U -136 | NV over 46.2% | open 17.5 | move 0
 Trey Murphy III Pts & Rebs & Asts 24.5 | O -114 / U -114 | NV over 50.0% | open 24.5 | move 0
 Trey Murphy III Rebounds 4.5 | O -128 / U -104 | NV over 52.4% | open 4.5 | move 0
@@ -64,7 +64,7 @@ Fred VanVleet Points 10.5 | O -102 / U -130 | NV over 47.2% | open 10.5 | move 0
 Fred VanVleet Threes Made 1.5 | O -169 / U +127 | NV over 58.8% | open 1.5 | move 0
 Immanuel Quickley Assists 7.5 | O -100 / U -132 | NV over 46.8% | open 7.5 | move 0
 Immanuel Quickley Points 19.5 | O -122 / U -109 | NV over 51.3% | open 19.5 | move 0
-Immanuel Quickley Pts & Rebs & Asts 31.5 | O -122 / U -108 | NV over 51.4% | open 31.5 | move 0
+Immanuel Quickley Pts & Rebs & Asts 31.5 | O -107 / U -124 | NV over 48.3% | open 31.5 | move 0
 Immanuel Quickley Rebounds 4.5 | O +134 / U -180 | NV over 39.9% | open 4.5 | move 0
 Immanuel Quickley Threes Made 2.5 | O -128 / U -104 | NV over 52.4% | open 2.5 | move 0
 Jabari Smith Jr. Points 13.5 | O -110 / U -120 | NV over 49.0% | open 13.5 | move 0
@@ -204,11 +204,11 @@ Pelle Larsson Points 10.5 | O -121 / U -106 | NV over 51.6% | open 10.5 | move 0
 Precious Achiuwa Points 10.5 | O -113 / U -117 | NV over 49.6% | open 10.5 | move 0
 Precious Achiuwa Rebounds 7.5 | O +103 / U -137 | NV over 46.0% | open 7.5 | move 0
 Zach LaVine Points 17.5 | O -104 / U -127 | NV over 47.7% | open 17.5 | move 0
-Zach LaVine Rebounds 3.5 | O +121 / U -160 | NV over 42.4% | open 3.5 | move 0
+Zach LaVine Rebounds 3.5 | O +121 / U -161 | NV over 42.3% | open 3.5 | move 0
 Zach LaVine Threes Made 2.5 | O +107 / U -140 | NV over 45.3% | open 2.5 | move 0
 
 == Sun 12/20 06:10 PM | Oklahoma City Thunder @ Atlanta Hawks ==
-Aday Mara Points 12.5 | O -108 / U -122 | NV over 48.6% | open 12.5 | move 0
+Aday Mara Points 12.5 | O -101 / U -132 | NV over 46.9% | open 12.5 | move 0
 Aday Mara Rebounds 7.5 | O -154 / U +116 | NV over 56.7% | open 7.5 | move 0
 Bennett Stirtz Points 10.5 | O +104 / U -138 | NV over 45.8% | open 10.5 | move 0
 Bennett Stirtz Threes Made 1.5 | O -192 / U +142 | NV over 61.4% | open 1.5 | move 0
@@ -271,7 +271,7 @@ Julian Champagnie Threes Made 2.5 | O -106 / U -125 | NV over 48.1% | open 2.5 |
 Michael Porter Jr. Points 17.5 | O -127 / U -104 | NV over 52.3% | open 17.5 | move 0
 Michael Porter Jr. Rebounds 6.5 | O +107 / U -141 | NV over 45.2% | open 6.5 | move 0
 Michael Porter Jr. Threes Made 2.5 | O -138 / U +104 | NV over 54.2% | open 2.5 | move 0
-Stephon Castle Assists 7.5 | O -150 / U +113 | NV over 56.1% | open 7.5 | move 0
+Stephon Castle Assists 7.5 | O -129 / U -102 | NV over 52.7% | open 7.5 | move 0
 Stephon Castle Points 17.5 | O -102 / U -130 | NV over 47.2% | open 17.5 | move 0
 Stephon Castle Pts & Rebs & Asts 30.5 | O -128 / U -104 | NV over 52.4% | open 30.5 | move 0
 Stephon Castle Rebounds 5.5 | O -108 / U -122 | NV over 48.6% | open 5.5 | move 0
@@ -283,7 +283,7 @@ Victor Wembanyama Rebounds 12.5 | O -109 / U -121 | NV over 48.8% | open 12.5 | 
 Victor Wembanyama Threes Made 1.5 | O -192 / U +142 | NV over 61.4% | open 1.5 | move 0
 Yves Missi Points 4.5 | O -110 / U -120 | NV over 49.0% | open 4.5 | move 0
 Yves Missi Rebounds 6.5 | O +112 / U -148 | NV over 44.1% | open 6.5 | move 0
-Zion Williamson Assists 3.5 | O +132 / U -177 | NV over 40.3% | open 3.5 | move 0
+Zion Williamson Assists 3.5 | O +130 / U -173 | NV over 40.7% | open 3.5 | move 0
 Zion Williamson Points 20.5 | O -126 / U -105 | NV over 52.1% | open 20.5 | move 0
 Zion Williamson Pts & Rebs & Asts 29.5 | O -120 / U -110 | NV over 51.0% | open 29.5 | move 0
 Zion Williamson Rebounds 5.5 | O -136 / U +102 | NV over 53.8% | open 5.5 | move 0
@@ -304,7 +304,7 @@ Derrick White Threes Made 2.5 | O +148 / U -200 | NV over 37.7% | open 2.5 | mov
 Duncan Robinson Points 13.5 | O +104 / U -138 | NV over 45.8% | open 13.5 | move 0
 Duncan Robinson Threes Made 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
 Isaiah Joe Points 14.5 | O +114 / U -151 | NV over 43.7% | open 14.5 | move 0
-Isaiah Joe Threes Made 3.5 | O +140 / U -188 | NV over 39.0% | open 3.5 | move 0
+Isaiah Joe Threes Made 3.5 | O +142 / U -192 | NV over 38.6% | open 3.5 | move 0
 Jalen Duren Points 9.5 | O -112 / U -118 | NV over 49.4% | open 9.5 | move 0
 Jalen Duren Rebounds 6.5 | O -108 / U -122 | NV over 48.6% | open 6.5 | move 0
 Jayson Tatum Assists 5.5 | O -152 / U +114 | NV over 56.3% | open 5.5 | move 0
@@ -312,8 +312,8 @@ Jayson Tatum Points 26.5 | O -102 / U -130 | NV over 47.2% | open 26.5 | move 0
 Jayson Tatum Pts & Rebs & Asts 41.5 | O -108 / U -122 | NV over 48.6% | open 41.5 | move 0
 Jayson Tatum Rebounds 7.5 | O -126 / U -105 | NV over 52.1% | open 7.5 | move 0
 Jayson Tatum Threes Made 2.5 | O -140 / U +106 | NV over 54.6% | open 2.5 | move 0
-John Collins Points 11.5 | O -140 / U +105 | NV over 54.5% | open 11.5 | move 0
-John Collins Rebounds 5.5 | O -106 / U -125 | NV over 48.1% | open 5.5 | move 0
+John Collins Points 11.5 | O -112 / U -118 | NV over 49.4% | open 11.5 | move 0
+John Collins Rebounds 5.5 | O +116 / U -154 | NV over 43.3% | open 5.5 | move 0
 John Collins Threes Made 1.5 | O +112 / U -148 | NV over 44.1% | open 1.5 | move 0
 Neemias Queta Points 9.5 | O -114 / U -114 | NV over 50.0% | open 9.5 | move 0
 Neemias Queta Rebounds 7.5 | O -100 / U -132 | NV over 46.8% | open 7.5 | move 0
@@ -371,7 +371,7 @@ Brandon Ingram Threes Made 1.5 | O -112 / U -118 | NV over 49.4% | open 1.5 | mo
 Brook Lopez Points 11.5 | O +100 / U -132 | NV over 46.8% | open 11.5 | move 0
 Brook Lopez Rebounds 4.5 | O -122 / U -109 | NV over 51.3% | open 4.5 | move 0
 Brook Lopez Threes Made 1.5 | O +104 / U -138 | NV over 45.8% | open 1.5 | move 0
-Darius Garland Assists 7.5 | O +111 / U -147 | NV over 44.3% | open 7.5 | move 0
+Darius Garland Assists 7.5 | O +117 / U -156 | NV over 43.1% | open 7.5 | move 0
 Darius Garland Points 20.5 | O -108 / U -122 | NV over 48.6% | open 20.5 | move 0
 Darius Garland Pts & Rebs & Asts 30.5 | O -112 / U -118 | NV over 49.4% | open 30.5 | move 0
 Darius Garland Rebounds 2.5 | O +104 / U -137 | NV over 45.9% | open 2.5 | move 0
