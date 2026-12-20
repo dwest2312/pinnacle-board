@@ -1,11 +1,11 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 04:49 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 04:57 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Sun 12/20 12:00 PM | Cincinnati Bengals @ Carolina Panthers ==
 Andrei Iosivas Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 13.5 | move -3 (last 05:00 PM)
 Andrei Iosivas Receptions 1.5 | O +157 / U -201 | NV over 36.8% | open 1.5 | move 0
-Bryce Young Pass Attempts 34.5 | O -104 / U -120 | NV over 48.3% | open 34.5 | move 0
+Bryce Young Pass Attempts 34.5 | O -106 / U -118 | NV over 48.7% | open 34.5 | move 0
 Bryce Young Pass Completions 21.5 | O -125 / U -100 | NV over 52.6% | open 21.5 | move 0
 Bryce Young Passing Yards 255.5 | O -122 / U -103 | NV over 52.0% | open 255.5 | move 0
 Bryce Young Rushing Yards 2.5 | O -152 / U +120 | NV over 57.0% | open 2.5 | move 0
@@ -60,7 +60,7 @@ Jonnu Smith Receiving Yards 15.5 | O -112 / U -112 | NV over 50.0% | open 13.5 |
 Jonnu Smith Receptions 1.5 | O -120 / U -105 | NV over 51.6% | open 1.5 | move 0
 Jordan Love Pass Attempts 32.5 | O +106 / U -134 | NV over 45.9% | open 33.5 | move -1 (last 01:40 PM)
 Jordan Love Pass Completions 22.5 | O +100 / U -126 | NV over 47.3% | open 22.5 | move 0
-Jordan Love Passing Yards 283.5 | O -112 / U -112 | NV over 50.0% | open 288.5 | move -5 (last 01:40 PM)
+Jordan Love Passing Yards 283.5 | O -108 / U -116 | NV over 49.2% | open 288.5 | move -5 (last 01:40 PM)
 Jordan Love Rushing Yards 1.5 | O -112 / U -112 | NV over 50.0% | open 1.5 | move 0
 Jordan Love Touchdown Passes 2.5 | O +151 / U -193 | NV over 37.7% | open 2.5 | move 0
 Josh Jacobs Receiving Yards 17.5 | O -111 / U -113 | NV over 49.8% | open 17.5 | move 0
@@ -78,7 +78,7 @@ Matthew Golden Receiving Yards 83.5 | O -110 / U -114 | NV over 49.6% | open 85.
 Matthew Golden Receptions 5.5 | O +101 / U -127 | NV over 47.1% | open 5.5 | move 0
 Matthew Golden Touchdowns 0.5 | O -125 / U -100 | NV over 52.6% | open 0.5 | move 0
 Ollie Gordon II Rush Attempts 14.5 | O -117 / U -107 | NV over 51.1% | open 14.5 | move 0
-Ollie Gordon II Rushing Yards 60.5 | O -103 / U -122 | NV over 48.0% | open 60.5 | move 0
+Ollie Gordon II Rushing Yards 60.5 | O +110 / U -138 | NV over 45.1% | open 60.5 | move 0
 Savion Williams Receiving Yards 22.5 | O -121 / U -104 | NV over 51.8% | open 22.5 | move 0
 Savion Williams Receptions 2.5 | O +116 / U -146 | NV over 43.8% | open 2.5 | move 0
 Savion Williams Rushing Yards 8.5 | O -126 / U +100 | NV over 52.7% | open 8.5 | move 0
@@ -355,7 +355,7 @@ Jacory Croskey-Merritt Rushing Yards 60.5 | O -115 / U -109 | NV over 50.6% | op
 Jacory Croskey-Merritt Touchdowns 0.5 | O -136 / U +108 | NV over 54.5% | open 0.5 | move 0
 Jahan Dotson Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 25.5 | move -1 (last 05:00 PM)
 Jahan Dotson Receptions 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
-Jayden Daniels Pass Attempts 30.5 | O +141 / U -179 | NV over 39.3% | open 30.5 | move 0
+Jayden Daniels Pass Attempts 30.5 | O +140 / U -178 | NV over 39.4% | open 30.5 | move 0
 Jayden Daniels Pass Completions 20.5 | O -105 / U -119 | NV over 48.5% | open 20.5 | move 0
 Jayden Daniels Passing Yards 215.5 | O -103 / U -122 | NV over 48.0% | open 215.5 | move 0
 Jayden Daniels Rush Attempts 5.5 | O +106 / U -133 | NV over 46.0% | open 5.5 | move 0
@@ -425,7 +425,7 @@ Bo Nix Pass Completions 21.5 | O -122 / U -103 | NV over 52.0% | open 21.5 | mov
 Bo Nix Passing Yards 235.5 | O +111 / U -139 | NV over 44.9% | open 235.5 | move 0
 Bo Nix Rushing Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
 Bo Nix Touchdown Passes 1.5 | O -146 / U +116 | NV over 56.2% | open 1.5 | move 0
-Brock Bowers Receiving Yards 62.5 | O -112 / U -112 | NV over 50.0% | open 61.5 | move +1 (last 01:40 PM)
+Brock Bowers Receiving Yards 62.5 | O -116 / U -108 | NV over 50.8% | open 61.5 | move +1 (last 01:40 PM)
 Brock Bowers Receptions 5.5 | O +109 / U -137 | NV over 45.3% | open 5.5 | move 0
 Brock Bowers Touchdowns 0.5 | O +141 / U -179 | NV over 39.3% | open 0.5 | move 0
 Courtland Sutton Receiving Yards 21.5 | O -112 / U -112 | NV over 50.0% | open 21.5 | move 0
