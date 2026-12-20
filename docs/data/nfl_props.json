@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 20, 09:14 AM CT",
+ "updated_ct": "Sun Dec 20, 09:22 AM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -8780,6 +8780,27 @@
    "changes": 1,
    "last_line_move_ct": "09:14 AM",
    "max_risk": 1000
+  },
+  {
+   "id": "1642493902",
+   "league": "NFL",
+   "player": "Tyler Allgeier",
+   "stat": "Touchdowns",
+   "away": "New York Jets",
+   "home": "Arizona Cardinals",
+   "start": "2026-12-20T21:05:00Z",
+   "start_ct": "Sun 12/20 03:05 PM",
+   "line": 0.5,
+   "over_price": 130,
+   "under_price": -174,
+   "nv_over_pct": 40.6,
+   "open_line": 0.5,
+   "open_over_price": 130,
+   "open_under_price": -174,
+   "line_move": 0.0,
+   "changes": 0,
+   "last_line_move_ct": null,
+   "max_risk": 250
   },
   {
    "id": "1642432716",
