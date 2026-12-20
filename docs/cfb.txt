@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 20, 01:40 PM CT
+PINNACLE BOARD - updated Sun Dec 20, 01:48 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -155,9 +155,9 @@ Fri 01/01 03:00 PM | BYU @ Georgia
   ALT TOTALS (O/U): 47.5 -146/+115, 48 -135/+108, 48.5 -124/-101, 49 -118/-106, 50 -108/-117, 50.5 -103/-122, 51 +106/-134, 51.5 +114/-145
 Fri 01/01 07:00 PM | Texas @ Wake Forest
   SPREAD: Texas -3.5 (-101) / Wake Forest +3.5 (-111) | open Wake Forest +3.5 | move 0 | last line move 01:27 AM
-  ALT SPREADS (Wake Forest): +1.5 +130/-153, +2 +124/-146, +2.5 +118/-138, +3 +103/-120, +4 -120/+103, +4.5 -127/+108, +5 -133/+113, +5.5 -138/+118
-  TOTAL: 51.5 O -111 / U -109 | open 51.5 | move 0
-  ALT TOTALS (O/U): 49.5 -145/+114, 50 -139/+110, 50.5 -133/+106, 51 -123/-102, 52 -106/-119, 52.5 +100/-126, 53 +104/-131, 53.5 +108/-135
+  ALT SPREADS (Wake Forest): +1.5 +130/-153, +2 +124/-146, +2.5 +118/-138, +3 +103/-120, +4 -120/+103, +4.5 -127/+109, +5 -133/+114, +5.5 -138/+118
+  TOTAL: 51.5 O -109 / U -111 | open 51.5 | move 0
+  ALT TOTALS (O/U): 49.5 -143/+113, 50 -138/+109, 50.5 -131/+104, 51 -121/-104, 52 -104/-120, 52.5 +102/-128, 53 +106/-133, 53.5 +109/-137
 Sat 01/02 11:00 AM | Oklahoma @ Wisconsin
   SPREAD: Oklahoma -3 (-100) / Wisconsin +3 (-116) | open Wisconsin +3.5 | move -0.5 | last line move 07:33 PM
   ALT SPREADS (Wisconsin): +1 +119/-145, +1.5 +111/-135, +2 +105/-128, +2.5 -101/-120, +3.5 -138/+114, +4 -149/+122, +4.5 -158/+129, +5 -165/+134
@@ -178,5 +178,3 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   ALT SPREADS (LSU): -9 +119/-145, -8.5 +115/-140, -8 +109/-133, -7.5 +103/-124, -6.5 -125/+103, -6 -133/+109, -5.5 -140/+115, -5 -147/+120
   TOTAL: 52.5 O -111 / U -113 | open 52 | move +0.5 | last line move 11:38 AM
   ALT TOTALS (O/U): 50 -155/+122, 50.5 -148/+117, 51 -138/+109, 51.5 -127/+101, 52 -117/-104, 53 -107/-117, 53.5 -104/-121, 54 +102/-128
-
-ERRORS: CBB: HTTP Error 403: Forbidden
