@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 03:20 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 03:28 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -87,7 +87,7 @@ Savion Williams Rushing Yards 8.5 | O -126 / U +100 | NV over 52.7% | open 8.5 |
 Bhayshul Tuten Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 10.5 | move 0
 Bhayshul Tuten Receptions 1.5 | O -133 / U +106 | NV over 54.0% | open 1.5 | move 0
 Bhayshul Tuten Rush Attempts 16.5 | O +108 / U -136 | NV over 45.5% | open 16.5 | move 0
-Bhayshul Tuten Rushing Yards 65.5 | O -105 / U -119 | NV over 48.5% | open 65.5 | move 0
+Bhayshul Tuten Rushing Yards 65.5 | O -105 / U -120 | NV over 48.4% | open 65.5 | move 0
 Bhayshul Tuten Touchdowns 0.5 | O +138 / U -175 | NV over 39.8% | open 0.5 | move 0
 Brenton Strange Receiving Yards 21.5 | O -131 / U +104 | NV over 53.6% | open 21.5 | move 0
 Brenton Strange Receptions 2.5 | O -143 / U +114 | NV over 55.7% | open 2.5 | move 0
@@ -458,7 +458,7 @@ RJ Harvey Receiving Yards 26.5 | O -117 / U -107 | NV over 51.1% | open 24.5 | m
 RJ Harvey Receptions 3.5 | O -132 / U +105 | NV over 53.8% | open 3.5 | move 0
 RJ Harvey Rushing Yards 15.5 | O -110 / U -114 | NV over 49.6% | open 15.5 | move 0
 Tre Tucker Receiving Yards 28.5 | O -112 / U -112 | NV over 50.0% | open 28.5 | move 0
-Tre Tucker Receptions 2.5 | O +126 / U -159 | NV over 41.9% | open 2.5 | move 0
+Tre Tucker Receptions 2.5 | O +122 / U -154 | NV over 42.6% | open 2.5 | move 0
 
 == Sun 12/20 03:25 PM | Dallas Cowboys @ Los Angeles Rams ==
 Blake Corum Receiving Yards 12.5 | O -112 / U -112 | NV over 50.0% | open 12.5 | move 0
@@ -484,7 +484,7 @@ George Pickens Touchdowns 0.5 | O +133 / U -168 | NV over 40.6% | open 0.5 | mov
 Javonte Williams Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 10.5 | move 0
 Javonte Williams Receptions 2.5 | O +108 / U -136 | NV over 45.5% | open 2.5 | move 0
 Javonte Williams Rush Attempts 17.5 | O +115 / U -144 | NV over 44.1% | open 17.5 | move 0
-Javonte Williams Rushing Yards 62.5 | O +102 / U -128 | NV over 46.9% | open 62.5 | move 0
+Javonte Williams Rushing Yards 62.5 | O +102 / U -129 | NV over 46.8% | open 62.5 | move 0
 Javonte Williams Touchdowns 0.5 | O -164 / U +130 | NV over 58.8% | open 0.5 | move 0
 Konata Mumpfield Receiving Yards 51.5 | O -112 / U -112 | NV over 50.0% | open 50.5 | move +1 (last 05:00 PM)
 Konata Mumpfield Receptions 3.5 | O -118 / U -106 | NV over 51.3% | open 3.5 | move 0
@@ -549,7 +549,7 @@ Sam LaPorta Receptions 3.5 | O -106 / U -118 | NV over 48.7% | open 3.5 | move 0
 Sam LaPorta Touchdowns 0.5 | O +335 / U -478 | NV over 21.8% | open 0.5 | move 0
 T.J. Hockenson Receiving Yards 43.5 | O -117 / U -108 | NV over 50.9% | open 43.5 | move 0
 T.J. Hockenson Receptions 4.5 | O +101 / U -126 | NV over 47.2% | open 4.5 | move 0
-T.J. Hockenson Touchdowns 0.5 | O +158 / U -202 | NV over 36.7% | open 0.5 | move 0
+T.J. Hockenson Touchdowns 0.5 | O +160 / U -205 | NV over 36.4% | open 0.5 | move 0
 
 == Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs ==
 Corey Kiner Rushing Yards 17.5 | O +114 / U -144 | NV over 44.2% | open 17.5 | move 0
