@@ -1,13 +1,8 @@
-PINNACLE BOARD - updated Sun Dec 20, 01:43 AM CT
+PINNACLE BOARD - updated Sun Dec 20, 01:52 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== College Basketball (72 games) ==
-Sat 12/19 01:47 PM | Kentucky @ North Carolina
-  SPREAD: Kentucky -1.5 (-109) / North Carolina +1.5 (-105) | open North Carolina +1 | move +0.5 | last line move 12:03 PM
-  ALT SPREADS (North Carolina): -1.5 +123/-141, -1 +116/-133, +1 +103/-115, +2 -116/+101, +2.5 -127/+110, +3 -138/+120
-  TOTAL: 151.5 O -110 / U -108 | open 150 | move +1.5 | last line move 10:51 AM
-  ALT TOTALS (O/U): 150 -132/+111, 150.5 -124/+104, 151 -117/-101, 152 -104/-113, 152.5 +101/-120, 153 +106/-126, 153.5 +111/-132, 154 +116/-139
+== College Basketball (71 games) ==
 Sat 12/19 02:00 PM | Georgia Southern @ Arkansas State
   SPREAD: Georgia Southern +14 (-106) / Arkansas State -14 (-111) | open Arkansas State -13.5 | move -0.5 | last line move 01:23 PM
   ALT SPREADS (Arkansas State): -16 +128/-154, -15.5 +119/-142, -15 +109/-130, -14.5 -101/-118, -13.5 -124/+104, -13 -136/+114, -12.5 -149/+124, -12 -162/+134
@@ -363,3 +358,5 @@ Sun 12/20 09:00 PM | Cal Irvine @ Hawaii
   ALT SPREADS (Hawaii): -2 +119/-142, -1.5 +109/-130, -1 +103/-123, +1.5 -118/-101, +2 -131/+110, +2.5 -143/+120, +3 -155/+129
   TOTAL: 141.5 O -113 / U -109 | open 141.5 | move 0
   ALT TOTALS (O/U): 140 -134/+108, 140.5 -127/+103, 141 -120/-103, 142 -106/-114, 142.5 -101/-122, 143 +104/-129, 143.5 +109/-135, 144 +115/-143
+
+ERRORS: CFB: HTTP Error 403: Forbidden
