@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 20, 04:37 PM CT",
+ "updated_ct": "Sun Dec 20, 04:45 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -6199,27 +6199,6 @@
    "max_risk": 500
   },
   {
-   "id": "1642433321",
-   "league": "NFL",
-   "player": "Anthony Richardson",
-   "stat": "Touchdowns",
-   "away": "Indianapolis Colts",
-   "home": "Tennessee Titans",
-   "start": "2026-12-20T18:00:00Z",
-   "start_ct": "Sun 12/20 12:00 PM",
-   "line": 0.5,
-   "over_price": 140,
-   "under_price": -170,
-   "nv_over_pct": 39.8,
-   "open_line": 0.5,
-   "open_over_price": 150,
-   "open_under_price": -203,
-   "line_move": 0.0,
-   "changes": 8,
-   "last_line_move_ct": null,
-   "max_risk": 500
-  },
-  {
    "id": "1642433005",
    "league": "NFL",
    "player": "Ashton Dulin",
@@ -11374,14 +11353,14 @@
    "start": "2026-12-21T01:20:00Z",
    "start_ct": "Sun 12/20 07:20 PM",
    "line": 0.5,
-   "over_price": 243,
-   "under_price": -310,
-   "nv_over_pct": 27.8,
+   "over_price": 245,
+   "under_price": -313,
+   "nv_over_pct": 27.7,
    "open_line": 0.5,
    "open_over_price": 235,
    "open_under_price": -337,
    "line_move": 0.0,
-   "changes": 4,
+   "changes": 5,
    "last_line_move_ct": null,
    "max_risk": 1000
   },
