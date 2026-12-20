@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 20, 08:18 AM CT
+PINNACLE BOARD - updated Sun Dec 20, 08:26 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -29,15 +29,15 @@ Sun 12/20 12:00 PM | Delaware @ Bryant
   TOTAL: 136 O -113 / U -109 | open 136 | move 0
   ALT TOTALS (O/U): 134 -142/+113, 134.5 -135/+107, 135 -128/+102, 135.5 -121/-104, 136.5 -108/-117, 137 -102/-123, 137.5 +103/-130, 138 +109/-137
 Sun 12/20 12:00 PM | Houston @ Florida State
-  SPREAD: Houston -12.5 (-109) / Florida State +12.5 (-107) | open Florida State +12.5 | move 0
-  ALT SPREADS (Florida State): +10.5 +133/-160, +11 +123/-147, +11.5 +113/-135, +12 +103/-123, +13 -119/+100, +13.5 -131/+110, +14 -143/+120, +14.5 -155/+129
+  SPREAD: Houston -12.5 (-110) / Florida State +12.5 (-106) | open Florida State +12.5 | move 0
+  ALT SPREADS (Florida State): +10.5 +133/-160, +11 +123/-148, +11.5 +113/-135, +12 +103/-123, +13 -119/+100, +13.5 -131/+110, +14 -143/+120, +14.5 -155/+129
   TOTAL: 148.5 O -110 / U -110 | open 150 | move -1.5 | last line move 07:37 AM
-  ALT TOTALS (O/U): 146.5 -135/+109, 147 -129/+104, 147.5 -123/-101, 148 -117/-106, 149 -104/-118, 149.5 +101/-125, 150 +108/-134, 150.5 +114/-142
+  ALT TOTALS (O/U): 146.5 -135/+109, 147 -129/+105, 147.5 -123/-100, 148 -117/-105, 149 -105/-118, 149.5 +101/-125, 150 +108/-134, 150.5 +114/-142
 Sun 12/20 12:00 PM | Manhattan @ New Hampshire
   SPREAD: Manhattan +1.5 (-110) / New Hampshire -1.5 (-108) | open New Hampshire -1.5 | move 0
-  ALT SPREADS (New Hampshire): -3.5 +131/-161, -3 +121/-148, -2.5 +112/-136, -2 +102/-123, -1 -117/-104, +1 -132/+109, +1.5 -140/+115
-  TOTAL: 143.5 O -110 / U -112 | open 143.5 | move 0
-  ALT TOTALS (O/U): 141.5 -138/+110, 142 -132/+105, 142.5 -124/-101, 143 -118/-107, 144 -105/-120, 144.5 +101/-127, 145 +106/-134, 145.5 +111/-140
+  ALT SPREADS (New Hampshire): -3.5 +131/-161, -3 +122/-149, -2.5 +112/-136, -2 +102/-124, -1 -116/-104, +1 -132/+108, +1.5 -139/+115
+  TOTAL: 142.5 O -111 / U -111 | open 143.5 | move -1 | last line move 08:26 AM
+  ALT TOTALS (O/U): 140.5 -137/+109, 141 -131/+104, 141.5 -124/-101, 142 -118/-106, 143 -106/-118, 143.5 -101/-125, 144 +105/-132, 144.5 +110/-139
 Sun 12/20 12:00 PM | Northwestern @ Oklahoma State
   SPREAD: Northwestern +15.5 (-112) / Oklahoma State -15.5 (-104) | open Oklahoma State -15.5 | move 0 | last line move 11:35 PM
   ALT SPREADS (Oklahoma State): -17.5 +136/-165, -17 +126/-152, -16.5 +116/-139, -16 +106/-126, -15 -116/-102, -14.5 -128/+107, -14 -140/+117, -13.5 -151/+126
@@ -69,10 +69,10 @@ Sun 12/20 01:00 PM | Central Connecticut @ Fordham
   TOTAL: 135.5 O -110 / U -115 | open 135.5 | move 0
   ALT TOTALS (O/U): 133 -145/+115, 133.5 -138/+109, 134 -131/+104, 134.5 -124/-102, 135 -115/-107, 136 -104/-121, 136.5 +102/-128, 137 +107/-135
 Sun 12/20 01:00 PM | Gardner Webb @ Georgia
-  SPREAD: Gardner Webb +30.5 (-107) / Georgia -30.5 (-111) | open Georgia -30.5 | move 0
-  ALT SPREADS (Georgia): -31.5 +107/-130, -31 -102/-119, -30 -123/+102, -29.5 -135/+111
-  TOTAL: 152.5 O -113 / U -109 | open 152.5 | move 0
-  ALT TOTALS (O/U): 151.5 -128/+102, 152 -121/-104, 153 -108/-116, 153.5 -102/-123
+  SPREAD: Gardner Webb +30.5 (-114) / Georgia -30.5 (-104) | open Georgia -30.5 | move 0
+  ALT SPREADS (Georgia): -31.5 +114/-138, -31 +104/-127, -30 -116/-105, -29.5 -126/+104
+  TOTAL: 152 O -112 / U -112 | open 152.5 | move -0.5 | last line move 08:26 AM
+  ALT TOTALS (O/U): 151.5 -119/-105, 152.5 -105/-118, 153 -100/-125, 153.5 +105/-132
 Sun 12/20 01:00 PM | Alcorn State @ Minnesota
   SPREAD: Alcorn State +35.5 (-104) / Minnesota -35.5 (-114) | open Minnesota -35.5 | move 0
   ALT SPREADS (Minnesota): -36.5 +104/-127, -36 -104/-116, -35 -126/+104, -34.5 -138/+114
@@ -84,40 +84,40 @@ Sun 12/20 01:00 PM | Idaho State @ North Dakota State
   TOTAL: 153.5 O -113 / U -109 | open 152.5 | move +1 | last line move 07:53 AM
   ALT TOTALS (O/U): 152 -134/+109, 152.5 -127/+103, 153 -120/-103, 154 -106/-114, 154.5 -101/-122, 155 +104/-129, 155.5 +109/-135, 156 +114/-142
 Sun 12/20 01:00 PM | Vermont @ Robert Morris
-  SPREAD: Vermont -1 (-113) / Robert Morris +1 (-107) | open Robert Morris +1 | move 0
-  ALT SPREADS (Robert Morris): -2 +121/-147, -1.5 +111/-135, -1 +105/-128, +1.5 -114/-105, +2 -127/+105, +2.5 -140/+115, +3 -153/+125, +3.5 -166/+135
-  TOTAL: 133 O -115 / U -109 | open 133 | move 0
-  ALT TOTALS (O/U): 131.5 -136/+108, 132 -129/+103, 132.5 -122/-103, 133.5 -108/-114, 134 -103/-122, 134.5 +102/-129, 135 +108/-136, 135.5 +113/-142
+  SPREAD: Vermont -1 (-112) / Robert Morris +1 (-108) | open Robert Morris +1 | move 0
+  ALT SPREADS (Robert Morris): -2 +119/-145, -1.5 +110/-134, -1 +104/-126, +1.5 -115/-103, +2 -129/+106, +2.5 -142/+117, +3 -155/+127, +3.5 -168/+137
+  TOTAL: 133.5 O -111 / U -111 | open 133 | move +0.5 | last line move 08:26 AM
+  ALT TOTALS (O/U): 131.5 -140/+111, 132 -134/+106, 132.5 -126/+100, 133 -119/-105, 134 -106/-118, 134.5 -101/-125, 135 +105/-132, 135.5 +110/-138
 Sun 12/20 02:00 PM | Southern @ California
   SPREAD: Southern +23.5 (-107) / California -23.5 (-111) | open California -23.5 | move 0
-  ALT SPREADS (California): -24.5 +107/-129, -24 -102/-119, -23 -124/+102, -22.5 -135/+111
-  TOTAL: 155.5 O -111 / U -111 | open 155.5 | move 0
-  ALT TOTALS (O/U): 154.5 -125/-100, 155 -119/-106, 156 -106/-119, 156.5 -100/-126
+  ALT SPREADS (California): -24.5 +107/-130, -24 -102/-119, -23 -123/+101, -22.5 -134/+111
+  TOTAL: 156 O -109 / U -115 | open 155.5 | move +0.5 | last line move 08:26 AM
+  ALT TOTALS (O/U): 154.5 -130/+103, 155 -123/-102, 155.5 -114/-108, 156.5 -103/-122
 Sun 12/20 02:00 PM | Jackson State @ Saint Louis
-  SPREAD: Jackson State +31.5 (-110) / Saint Louis -31.5 (-108) | open Saint Louis -31.5 | move 0
-  ALT SPREADS (Saint Louis): -32.5 +110/-133, -32 +101/-122, -31 -120/-101, -30.5 -131/+108
-  TOTAL: 158.5 O -110 / U -112 | open 158.5 | move 0
-  ALT TOTALS (O/U): 157.5 -124/-101, 158 -118/-107, 159 -105/-120, 159.5 +101/-127
+  SPREAD: Jackson State +31 (-108) / Saint Louis -31 (-112) | open Saint Louis -31.5 | move +0.5 | last line move 08:26 AM
+  ALT SPREADS (Saint Louis): -32.5 +117/-143, -32 +107/-130, -31.5 -101/-117, -30.5 -123/+101
+  TOTAL: 158.5 O -109 / U -113 | open 158.5 | move 0
+  ALT TOTALS (O/U): 157.5 -123/-102, 158 -116/-108, 159 -104/-121, 159.5 +102/-128
 Sun 12/20 02:00 PM | Connecticut @ Virginia
-  SPREAD: Connecticut -3.5 (-108) / Virginia +3.5 (-110) | open Virginia +3.5 | move 0
-  ALT SPREADS (Virginia): +1.5 +128/-157, +2 +119/-145, +2.5 +109/-133, +3 -100/-121, +4 -124/+102, +4.5 -136/+112, +5 -149/+122, +5.5 -161/+132
+  SPREAD: Connecticut -3.5 (-107) / Virginia +3.5 (-109) | open Virginia +3.5 | move 0
+  ALT SPREADS (Virginia): +1.5 +130/-156, +2 +120/-143, +2.5 +110/-131, +3 +101/-120, +4 -123/+103, +4.5 -135/+113, +5 -147/+123, +5.5 -160/+133
   TOTAL: 142.5 O -111 / U -111 | open 143.5 | move -1 | last line move 07:37 AM
   ALT TOTALS (O/U): 140 -143/+115, 140.5 -136/+110, 141 -130/+105, 141.5 -123/+100, 142 -116/-104, 143 -105/-117, 143.5 +101/-124, 144 +107/-132
 Sun 12/20 03:00 PM | Northern Kentucky @ Harvard
-  SPREAD: Northern Kentucky +6.5 (-108) / Harvard -6.5 (-108) | open Harvard -6.5 | move 0
-  ALT SPREADS (Harvard): -8.5 +132/-158, -8 +122/-146, -7.5 +112/-134, -7 +102/-122, -6 -121/+101, -5.5 -133/+111, -5 -145/+121, -4.5 -157/+131
-  TOTAL: 138.5 O -109 / U -111 | open 138.5 | move 0 | last line move 02:08 AM
-  ALT TOTALS (O/U): 136.5 -135/+109, 137 -129/+105, 137.5 -123/-101, 138 -116/-106, 139 -104/-119, 139.5 +102/-126, 140 +108/-133, 140.5 +113/-139
+  SPREAD: Northern Kentucky +7.5 (-113) / Harvard -7.5 (-103) | open Harvard -6.5 | move -1 | last line move 08:26 AM
+  ALT SPREADS (Harvard): -9.5 +137/-165, -9 +127/-152, -8.5 +117/-139, -8 +106/-126, -7 -116/-103, -6.5 -127/+107, -6 -139/+116, -5.5 -151/+126
+  TOTAL: 138.5 O -112 / U -108 | open 138.5 | move 0 | last line move 02:08 AM
+  ALT TOTALS (O/U): 136.5 -139/+112, 137 -133/+107, 137.5 -126/+102, 138 -119/-103, 139 -106/-116, 139.5 -100/-123, 140 +105/-130, 140.5 +110/-136
 Sun 12/20 03:00 PM | Fairleigh Dickinson @ Nebraska
   SPREAD: Fairleigh Dickinson +33.5 (-108) / Nebraska -33.5 (-110) | open Nebraska -33.5 | move 0
   ALT SPREADS (Nebraska): -34.5 +108/-131, -34 -101/-120, -33 -122/+101, -32.5 -134/+110
   TOTAL: 149.5 O -111 / U -111 | open 149.5 | move 0
   ALT TOTALS (O/U): 148.5 -125/-100, 149 -119/-106, 150 -106/-119, 150.5 -100/-126
 Sun 12/20 03:00 PM | Bethune Cookman @ North Texas
-  SPREAD: Bethune Cookman +11 (-106) / North Texas -11 (-112) | open North Texas -11 | move 0
-  ALT SPREADS (North Texas): -13 +126/-154, -12.5 +117/-142, -12 +107/-130, -11.5 -102/-119, -10.5 -126/+104, -10 -139/+114, -9.5 -151/+124, -9 -164/+134
-  TOTAL: 143 O -111 / U -111 | open 143 | move 0
-  ALT TOTALS (O/U): 141 -140/+111, 141.5 -132/+105, 142 -126/+100, 142.5 -119/-106, 143.5 -106/-119, 144 +100/-126, 144.5 +105/-132, 145 +111/-140
+  SPREAD: Bethune Cookman +11 (-111) / North Texas -11 (-107) | open North Texas -11 | move 0
+  ALT SPREADS (North Texas): -13 +133/-163, -12.5 +123/-150, -12 +113/-137, -11.5 +103/-125, -10.5 -120/-101, -10 -132/+108, -9.5 -144/+118, -9 -156/+127
+  TOTAL: 143 O -110 / U -112 | open 143 | move 0
+  ALT TOTALS (O/U): 141 -139/+110, 141.5 -132/+105, 142 -125/-100, 142.5 -118/-106, 143.5 -105/-119, 144 +101/-126, 144.5 +106/-133, 145 +111/-141
 Sun 12/20 03:00 PM | Marist @ Tennessee
   SPREAD: Marist +29 (-114) / Tennessee -29 (-104) | open Tennessee -28.5 | move -0.5 | last line move 05:29 AM
   ALT SPREADS (Tennessee): -29.5 +104/-124, -28.5 -114/-103, -28 -126/+106, -27.5 -138/+116
@@ -149,15 +149,15 @@ Sun 12/20 06:00 PM | San Diego @ Arizona State
   TOTAL: 141 O -110 / U -110 | open 141 | move 0
   ALT TOTALS (O/U): 139 -138/+112, 139.5 -131/+106, 140 -124/+101, 140.5 -117/-105, 141.5 -105/-118, 142 +101/-124, 142.5 +106/-130, 143 +111/-138
 Sun 12/20 06:00 PM | Kent State @ Nebraska Omaha
-  SPREAD: Kent State -9.5 (-107) / Nebraska Omaha +9.5 (-109) | open Nebraska Omaha +10 | move -0.5 | last line move 01:11 AM
-  ALT SPREADS (Nebraska Omaha): +7.5 +130/-157, +8 +121/-144, +8.5 +111/-132, +9 +101/-120, +10 -122/+102, +10.5 -134/+112, +11 -146/+122, +11.5 -159/+132
-  TOTAL: 144.5 O -108 / U -114 | open 145 | move -0.5 | last line move 07:53 AM
-  ALT TOTALS (O/U): 143 -128/+104, 143.5 -121/-102, 144 -115/-107, 145 -101/-120, 145.5 +104/-128, 146 +110/-136, 146.5 +115/-142, 147 +121/-150
+  SPREAD: Kent State -10 (-108) / Nebraska Omaha +10 (-108) | open Nebraska Omaha +10 | move 0 | last line move 08:26 AM
+  ALT SPREADS (Nebraska Omaha): +8 +132/-158, +8.5 +122/-146, +9 +112/-134, +9.5 +102/-121, +10.5 -121/+101, +11 -133/+111, +11.5 -145/+121, +12 -157/+131
+  TOTAL: 144.5 O -109 / U -113 | open 145 | move -0.5 | last line move 07:53 AM
+  ALT TOTALS (O/U): 143 -129/+105, 143.5 -122/-101, 144 -116/-106, 145 -102/-119, 145.5 +103/-127, 146 +108/-134, 146.5 +114/-141, 147 +120/-149
 Sun 12/20 06:30 PM | Illinois @ Missouri
-  SPREAD: Illinois -20.5 (-104) / Missouri +20.5 (-112) | open Missouri +20 | move +0.5 | last line move 04:41 AM
-  ALT SPREADS (Missouri): +19.5 +106/-126, +20 -103/-115, +21 -125/+105, +21.5 -136/+114
-  TOTAL: 170.5 O -111 / U -109 | open 168 | move +2.5 | last line move 04:41 AM
-  ALT TOTALS (O/U): 169.5 -125/+101, 170 -118/-104, 171 -106/-116, 171.5 -101/-122
+  SPREAD: Illinois -19.5 (-109) / Missouri +19.5 (-107) | open Missouri +20 | move -0.5 | last line move 08:26 AM
+  ALT SPREADS (Missouri): +18.5 +111/-132, +19 +102/-121, +20 -119/-100, +20.5 -130/+109
+  TOTAL: 170.5 O -108 / U -112 | open 168 | move +2.5 | last line move 04:41 AM
+  ALT TOTALS (O/U): 169.5 -122/-101, 170 -116/-106, 171 -104/-119, 171.5 +101/-125
 Sun 12/20 07:30 PM | Nevada @ Loyola Chicago
   SPREAD: Nevada -8 (-104) / Loyola Chicago +8 (-115) | open Loyola Chicago +8.5 | move -0.5 | last line move 10:39 PM
   ALT SPREADS (Loyola Chicago): +5.5 +138/-167, +6 +128/-154, +6.5 +118/-141, +7 +107/-128, +7.5 -102/-114, +8.5 -126/+106, +9 -137/+115, +9.5 -149/+124
@@ -169,7 +169,7 @@ Sun 12/20 08:00 PM | Howard @ UTEP
   TOTAL: 141 O -111 / U -111 | open 141 | move 0
   ALT TOTALS (O/U): 139 -140/+111, 139.5 -132/+105, 140 -126/-100, 140.5 -119/-106, 141.5 -106/-119, 142 +100/-126, 142.5 +105/-133, 143 +111/-140
 Sun 12/20 09:00 PM | Cal Irvine @ Hawaii
-  SPREAD: Cal Irvine -1 (-102) / Hawaii +1 (-114) | open Hawaii +1 | move 0 | last line move 11:35 PM
-  ALT SPREADS (Hawaii): -2 +114/-136, -1.5 +105/-125, -1 -101/-117, +1.5 -124/+104, +2 -136/+114, +2.5 -150/+125, +3 -163/+135
+  SPREAD: Cal Irvine +1.5 (-110) / Hawaii -1.5 (-107) | open Hawaii +1 | move -2.5 | last line move 08:26 AM
+  ALT SPREADS (Hawaii): -3.5 +133/-160, -3 +123/-148, -2.5 +113/-135, -2 +103/-123, -1 -115/-103, +1 -130/+109, +1.5 -138/+115
   TOTAL: 142.5 O -109 / U -111 | open 141.5 | move +1 | last line move 07:53 AM
   ALT TOTALS (O/U): 140.5 -138/+112, 141 -132/+107, 141.5 -124/+101, 142 -117/-105, 143 -104/-118, 143.5 +101/-124, 144 +106/-131, 144.5 +111/-137
