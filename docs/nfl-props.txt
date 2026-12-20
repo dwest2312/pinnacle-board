@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 05:05 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 20, 05:13 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -12,7 +12,7 @@ Bryce Young Rushing Yards 2.5 | O -152 / U +120 | NV over 57.0% | open 2.5 | mov
 Bryce Young Touchdown Passes 1.5 | O -148 / U +118 | NV over 56.5% | open 1.5 | move 0
 Chuba Hubbard Receiving Yards 20.5 | O -102 / U -123 | NV over 47.8% | open 20.5 | move 0
 Chuba Hubbard Receptions 2.5 | O -149 / U +119 | NV over 56.7% | open 2.5 | move 0
-Chuba Hubbard Rush Attempts 18.5 | O -101 / U -124 | NV over 47.6% | open 18.5 | move 0
+Chuba Hubbard Rush Attempts 18.5 | O +101 / U -126 | NV over 47.2% | open 18.5 | move 0
 Chuba Hubbard Rushing Yards 80.5 | O -112 / U -112 | NV over 50.0% | open 80.5 | move 0
 Chuba Hubbard Touchdowns 0.5 | O -249 / U +192 | NV over 67.6% | open 0.5 | move 0
 Ja'Marr Chase Receiving Yards 94.5 | O -112 / U -112 | NV over 50.0% | open 94.5 | move 0
@@ -72,7 +72,7 @@ Malik Willis Pass Attempts 28.5 | O -113 / U -111 | NV over 50.2% | open 28.5 | 
 Malik Willis Pass Completions 15.5 | O -108 / U -116 | NV over 49.2% | open 15.5 | move 0
 Malik Willis Passing Yards 175.5 | O -111 / U -113 | NV over 49.8% | open 175.5 | move 0
 Malik Willis Rush Attempts 4.5 | O -112 / U -112 | NV over 50.0% | open 4.5 | move 0
-Malik Willis Rushing Yards 29.5 | O +103 / U -129 | NV over 46.7% | open 29.5 | move 0
+Malik Willis Rushing Yards 29.5 | O +102 / U -129 | NV over 46.8% | open 29.5 | move 0
 Malik Willis Touchdown Passes 0.5 | O -134 / U +107 | NV over 54.2% | open 0.5 | move 0
 Matthew Golden Receiving Yards 83.5 | O -110 / U -114 | NV over 49.6% | open 85.5 | move -2 (last 05:00 PM)
 Matthew Golden Receptions 5.5 | O +101 / U -127 | NV over 47.1% | open 5.5 | move 0
@@ -121,7 +121,7 @@ Parker Washington Receptions 3.5 | O -129 / U +102 | NV over 53.2% | open 3.5 | 
 Parker Washington Touchdowns 0.5 | O +305 / U -425 | NV over 23.4% | open 0.5 | move 0
 Quinn Ewers Pass Attempts 28.5 | O -126 / U -100 | NV over 52.7% | open 28.5 | move 0
 Quinn Ewers Pass Completions 16.5 | O -125 / U -100 | NV over 52.6% | open 16.5 | move 0
-Quinn Ewers Passing Yards 182.5 | O -112 / U -112 | NV over 50.0% | open 182.5 | move 0
+Quinn Ewers Passing Yards 182.5 | O -108 / U -116 | NV over 49.2% | open 182.5 | move 0
 Quinn Ewers Rushing Yards 6.5 | O -112 / U -112 | NV over 50.0% | open 6.5 | move 0
 Quinn Ewers Touchdown Passes 0.5 | O -217 / U +169 | NV over 64.8% | open 0.5 | move 0
 Tank Dell Receiving Yards 31.5 | O -110 / U -114 | NV over 49.6% | open 31.5 | move 0
@@ -236,7 +236,7 @@ Audric Estime Receptions 0.5 | O +106 / U -133 | NV over 46.0% | open 0.5 | move
 Audric Estime Rushing Yards 24.5 | O +108 / U -136 | NV over 45.5% | open 24.5 | move 0
 Baker Mayfield Pass Attempts 31.5 | O +120 / U -151 | NV over 43.0% | open 31.5 | move 0
 Baker Mayfield Pass Completions 20.5 | O +115 / U -145 | NV over 44.0% | open 20.5 | move 0
-Baker Mayfield Passing Yards 234.5 | O -102 / U -123 | NV over 47.8% | open 234.5 | move 0
+Baker Mayfield Passing Yards 234.5 | O +101 / U -127 | NV over 47.1% | open 234.5 | move 0
 Baker Mayfield Rushing Yards 14.5 | O -115 / U -109 | NV over 50.6% | open 14.5 | move 0
 Baker Mayfield Touchdown Passes 1.5 | O -112 / U -112 | NV over 50.0% | open 1.5 | move 0
 Cade Otton Receiving Yards 30.5 | O -116 / U -108 | NV over 50.8% | open 30.5 | move 0
@@ -281,7 +281,7 @@ Travis Etienne Jr. Touchdowns 0.5 | O +167 / U -215 | NV over 35.4% | open 0.5 |
 == Sun 12/20 12:00 PM | Indianapolis Colts @ Tennessee Titans ==
 Anthony Gould Receiving Yards 29.5 | O -113 / U -111 | NV over 50.2% | open 28.5 | move +1 (last 05:00 PM)
 Anthony Gould Receptions 2.5 | O +104 / U -130 | NV over 46.4% | open 2.5 | move 0
-Anthony Richardson Pass Attempts 28.5 | O -100 / U -125 | NV over 47.4% | open 28.5 | move 0
+Anthony Richardson Pass Attempts 28.5 | O +103 / U -129 | NV over 46.7% | open 28.5 | move 0
 Anthony Richardson Pass Completions 17.5 | O +111 / U -139 | NV over 44.9% | open 17.5 | move 0
 Anthony Richardson Passing Yards 199.5 | O -114 / U -110 | NV over 50.4% | open 199.5 | move 0
 Anthony Richardson Rush Attempts 8.5 | O -134 / U +107 | NV over 54.2% | open 8.5 | move 0
@@ -318,7 +318,7 @@ Laquon Treadwell Receptions 2.5 | O +115 / U -144 | NV over 44.1% | open 2.5 | m
 Seth McGowan Rushing Yards 20.5 | O -142 / U +113 | NV over 55.6% | open 20.5 | move 0
 Tony Pollard Receiving Yards 19.5 | O -113 / U -111 | NV over 50.2% | open 19.5 | move 0
 Tony Pollard Receptions 3.5 | O +127 / U -160 | NV over 41.7% | open 3.5 | move 0
-Tony Pollard Rush Attempts 19.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move 0
+Tony Pollard Rush Attempts 19.5 | O -115 / U -109 | NV over 50.6% | open 19.5 | move 0
 Tony Pollard Rushing Yards 76.5 | O -121 / U -103 | NV over 51.9% | open 75.5 | move +1 (last 05:00 PM)
 Tony Pollard Touchdowns 0.5 | O -183 / U +144 | NV over 61.2% | open 0.5 | move 0
 Tyler Warren Receiving Yards 37.5 | O -119 / U -106 | NV over 51.4% | open 37.5 | move 0
@@ -355,7 +355,7 @@ Jacory Croskey-Merritt Rushing Yards 60.5 | O -115 / U -109 | NV over 50.6% | op
 Jacory Croskey-Merritt Touchdowns 0.5 | O -136 / U +108 | NV over 54.5% | open 0.5 | move 0
 Jahan Dotson Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 25.5 | move -1 (last 05:00 PM)
 Jahan Dotson Receptions 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
-Jayden Daniels Pass Attempts 30.5 | O +140 / U -178 | NV over 39.4% | open 30.5 | move 0
+Jayden Daniels Pass Attempts 30.5 | O +139 / U -177 | NV over 39.6% | open 30.5 | move 0
 Jayden Daniels Pass Completions 20.5 | O -105 / U -119 | NV over 48.5% | open 20.5 | move 0
 Jayden Daniels Passing Yards 215.5 | O -103 / U -122 | NV over 48.0% | open 215.5 | move 0
 Jayden Daniels Rush Attempts 5.5 | O +106 / U -133 | NV over 46.0% | open 5.5 | move 0
