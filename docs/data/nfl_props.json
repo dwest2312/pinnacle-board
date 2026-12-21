@@ -1,5 +1,5 @@
 {
- "updated_ct": "Mon Dec 21, 01:04 AM CT",
+ "updated_ct": "Mon Dec 21, 01:12 AM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -737,27 +737,6 @@
    "changes": 5,
    "last_line_move_ct": null,
    "max_risk": 5000
-  },
-  {
-   "id": "1642496540",
-   "league": "NFL",
-   "player": "Kirk Cousins",
-   "stat": "Interceptions",
-   "away": "Detroit Lions",
-   "home": "Minnesota Vikings",
-   "start": "2026-12-21T01:20:00Z",
-   "start_ct": "Sun 12/20 07:20 PM",
-   "line": 0.5,
-   "over_price": -150,
-   "under_price": 123,
-   "nv_over_pct": 57.2,
-   "open_line": 0.5,
-   "open_over_price": -149,
-   "open_under_price": 122,
-   "line_move": 0.0,
-   "changes": 1,
-   "last_line_move_ct": null,
-   "max_risk": 3000
   },
   {
    "id": "1642364764",
