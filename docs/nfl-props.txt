@@ -1,28 +1,28 @@
-PINNACLE NFL PLAYER PROPS - updated Mon Dec 21, 11:16 AM CT
+PINNACLE NFL PLAYER PROPS - updated Mon Dec 21, 11:24 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs ==
 Cyrus Allen Receiving Yards 19.5 | O -109 / U -111 | NV over 49.8% | open 20.5 | move -1 (last 05:00 PM)
-Cyrus Allen Receptions 1.5 | O +125 / U -153 | NV over 42.4% | open 1.5 | move 0
+Cyrus Allen Receptions 1.5 | O +124 / U -150 | NV over 42.7% | open 1.5 | move 0
 Cyrus Allen Touchdowns 0.5 | O +596 / U -1253 | NV over 13.4% | open 0.5 | move 0
 DeMario Douglas Receiving Yards 23.5 | O -104 / U -116 | NV over 48.7% | open 21.5 | move +2 (last 11:30 AM)
 DeMario Douglas Receptions 2.5 | O +117 / U -141 | NV over 44.1% | open 2.5 | move 0
 DeMario Douglas Touchdowns 0.5 | O +800 / U -2319 | NV over 10.4% | open 0.5 | move 0
-Eli Raridon Receiving Yards 18.5 | O +103 / U -124 | NV over 47.1% | open 19.5 | move -1 (last 05:00 PM)
-Eli Raridon Receptions 1.5 | O -158 / U +130 | NV over 58.5% | open 2.5 | move -1 (last 09:31 AM)
+Eli Raridon Receiving Yards 16.5 | O -115 / U -105 | NV over 51.1% | open 19.5 | move -3 (last 11:24 AM)
+Eli Raridon Receptions 1.5 | O -168 / U +138 | NV over 59.9% | open 2.5 | move -1 (last 09:31 AM)
 Eli Raridon Touchdowns 0.5 | O +700 / U -1711 | NV over 11.7% | open 0.5 | move 0
 Emmett Johnson Receiving Yards 12.5 | O -109 / U -111 | NV over 49.8% | open 13.5 | move -1 (last 10:51 AM)
 Emmett Johnson Receptions 1.5 | O -121 / U -100 | NV over 52.3% | open 1.5 | move 0
 Emmett Johnson Rushing Yards 14.5 | O -116 / U -104 | NV over 51.3% | open 13.5 | move +1 (last 09:31 AM)
 Emmett Johnson Touchdowns 0.5 | O +500 / U -932 | NV over 15.6% | open 0.5 | move 0
-Hunter Henry Receiving Yards 26.5 | O -111 / U -109 | NV over 50.2% | open 29.5 | move -3 (last 05:00 PM)
-Hunter Henry Receptions 2.5 | O -130 / U +107 | NV over 53.9% | open 3.5 | move -1 (last 05:00 PM)
+Hunter Henry Receiving Yards 26.5 | O -113 / U -107 | NV over 50.6% | open 29.5 | move -3 (last 05:00 PM)
+Hunter Henry Receptions 2.5 | O -130 / U +108 | NV over 54.0% | open 3.5 | move -1 (last 05:00 PM)
 Hunter Henry Touchdowns 0.5 | O +700 / U -1711 | NV over 11.7% | open 0.5 | move 0
 Josh Downs Receiving Yards 41.5 | O -110 / U -110 | NV over 50.0% | open 41.5 | move 0
 Josh Downs Receptions 4.5 | O +152 / U -186 | NV over 37.9% | open 4.5 | move 0
 Josh Downs Touchdowns 0.5 | O +225 / U -298 | NV over 29.1% | open 0.5 | move 0
-Kenneth Walker III Receiving Yards 16.5 | O -110 / U -110 | NV over 50.0% | open 16.5 | move 0
+Kenneth Walker III Receiving Yards 16.5 | O -111 / U -109 | NV over 50.2% | open 16.5 | move 0
 Kenneth Walker III Receptions 2.5 | O -127 / U +105 | NV over 53.4% | open 2.5 | move 0
 Kenneth Walker III Rush Attempts 19.5 | O -108 / U -112 | NV over 49.6% | open 19.5 | move 0
 Kenneth Walker III Rushing Yards 87.5 | O -109 / U -111 | NV over 49.8% | open 87.5 | move 0
@@ -34,7 +34,7 @@ Noah Gray Receiving Yards 10.5 | O -121 / U +100 | NV over 52.3% | open 10.5 | m
 Noah Gray Receptions 1.5 | O +123 / U -149 | NV over 42.8% | open 1.5 | move 0
 Noah Gray Touchdowns 0.5 | O +650 / U -1473 | NV over 12.5% | open 0.5 | move 0
 Patrick Mahomes Interceptions 0.5 | O -103 / U -118 | NV over 48.4% | open 0.5 | move 0
-Patrick Mahomes Pass Attempts 33.5 | O +114 / U -138 | NV over 44.6% | open 34.5 | move -1 (last 11:31 AM)
+Patrick Mahomes Pass Attempts 31.5 | O -110 / U -110 | NV over 50.0% | open 34.5 | move -3 (last 11:24 AM)
 Patrick Mahomes Pass Completions 20.5 | O -120 / U -101 | NV over 52.1% | open 21.5 | move -1 (last 09:39 AM)
 Patrick Mahomes Passing Yards 226.5 | O -110 / U -110 | NV over 50.0% | open 238.5 | move -12 (last 09:39 AM)
 Patrick Mahomes Rushing Yards 7.5 | O -124 / U +102 | NV over 52.8% | open 8.5 | move -1 (last 08:50 AM)
@@ -42,7 +42,7 @@ Patrick Mahomes Touchdown Passes 1.5 | O -109 / U -111 | NV over 49.8% | open 1.
 Patrick Mahomes Touchdowns 0.5 | O +700 / U -1711 | NV over 11.7% | open 0.5 | move 0
 Rashee Rice Receiving Yards 34.5 | O -115 / U -105 | NV over 51.1% | open 35.5 | move -1 (last 05:00 PM)
 Rashee Rice Receptions 3.5 | O +125 / U -152 | NV over 42.4% | open 3.5 | move 0
-Rashee Rice Touchdowns 0.5 | O +259 / U -350 | NV over 26.4% | open 0.5 | move 0
+Rashee Rice Touchdowns 0.5 | O +262 / U -355 | NV over 26.1% | open 0.5 | move 0
 Rhamondre Stevenson Receiving Yards 18.5 | O -110 / U -110 | NV over 50.0% | open 18.5 | move 0
 Rhamondre Stevenson Receptions 3.5 | O +133 / U -162 | NV over 41.0% | open 3.5 | move 0
 Rhamondre Stevenson Rush Attempts 14.5 | O +106 / U -140 | NV over 45.4% | open 14.5 | move 0
