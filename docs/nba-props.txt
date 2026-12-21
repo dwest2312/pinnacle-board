@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Mon Dec 21, 11:24 AM CT
+PINNACLE NBA PLAYER PROPS - updated Mon Dec 21, 11:32 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -16,7 +16,7 @@ Coby White Threes Made 2.5 | O -130 / U -102 | NV over 52.8% | open 2.5 | move 0
 Grayson Allen Points 13.5 | O -106 / U -125 | NV over 48.1% | open 13.5 | move 0
 Grayson Allen Threes Made 2.5 | O -112 / U -118 | NV over 49.4% | open 2.5 | move 0
 Jaylen Brown Assists 2.5 | O -139 / U +105 | NV over 54.4% | open 2.5 | move 0
-Jaylen Brown Points 18.5 | O -125 / U -106 | NV over 51.9% | open 17.5 | move +1 (last 11:24 AM)
+Jaylen Brown Points 18.5 | O -115 / U -115 | NV over 50.0% | open 17.5 | move +1 (last 11:24 AM)
 Jaylen Brown Pts & Rebs & Asts 26.5 | O -128 / U -103 | NV over 52.5% | open 25.5 | move +1 (last 11:24 AM)
 Jaylen Brown Rebounds 4.5 | O -155 / U +116 | NV over 56.8% | open 4.5 | move 0
 LeBron James Assists 6.5 | O +114 / U -151 | NV over 43.7% | open 6.5 | move 0
@@ -56,10 +56,10 @@ James Harden Points 17.5 | O -130 / U -102 | NV over 52.8% | open 18.5 | move -1
 James Harden Pts & Rebs & Asts 29.5 | O -108 / U -122 | NV over 48.6% | open 29.5 | move 0
 James Harden Rebounds 4.5 | O +102 / U -136 | NV over 46.2% | open 4.5 | move 0
 James Harden Threes Made 2.5 | O -128 / U -103 | NV over 52.5% | open 2.5 | move 0
-Jarrett Allen Points 12.5 | O -112 / U -118 | NV over 49.4% | open 13.5 | move -1 (last 09:07 AM)
+Jarrett Allen Points 12.5 | O -113 / U -118 | NV over 49.5% | open 13.5 | move -1 (last 09:07 AM)
 Jarrett Allen Rebounds 7.5 | O -138 / U +104 | NV over 54.2% | open 7.5 | move 0
 Jose Alvarado Points 7.5 | O -149 / U +112 | NV over 55.9% | open 7.5 | move 0
-Josh Hart Assists 5.5 | O -136 / U +103 | NV over 53.9% | open 5.5 | move 0
+Josh Hart Assists 5.5 | O -137 / U +103 | NV over 54.0% | open 5.5 | move 0
 Josh Hart Points 10.5 | O -132 / U -100 | NV over 53.2% | open 10.5 | move 0
 Josh Hart Rebounds 7.5 | O +113 / U -150 | NV over 43.9% | open 7.5 | move 0
 Josh Hart Threes Made 1.5 | O +102 / U -135 | NV over 46.3% | open 1.5 | move 0
@@ -68,8 +68,8 @@ Karl-Anthony Towns Points 23.5 | O -110 / U -120 | NV over 49.0% | open 24.5 | m
 Karl-Anthony Towns Pts & Rebs & Asts 40.5 | O -111 / U -119 | NV over 49.2% | open 40.5 | move 0
 Karl-Anthony Towns Rebounds 13.5 | O +137 / U -184 | NV over 39.4% | open 13.5 | move 0
 Karl-Anthony Towns Threes Made 1.5 | O -151 / U +114 | NV over 56.3% | open 1.5 | move 0
-Mikal Bridges Points 14.5 | O -129 / U -102 | NV over 52.7% | open 15.5 | move -1 (last 09:07 AM)
-Mikal Bridges Rebounds 3.5 | O -112 / U -118 | NV over 49.4% | open 3.5 | move 0
+Mikal Bridges Points 14.5 | O -130 / U -102 | NV over 52.8% | open 15.5 | move -1 (last 09:07 AM)
+Mikal Bridges Rebounds 3.5 | O -108 / U -122 | NV over 48.6% | open 3.5 | move 0
 OG Anunoby Points 19.5 | O -126 / U -105 | NV over 52.1% | open 19.5 | move 0
 OG Anunoby Rebounds 5.5 | O -100 / U -132 | NV over 46.8% | open 5.5 | move 0
 OG Anunoby Threes Made 2.5 | O +119 / U -159 | NV over 42.7% | open 2.5 | move 0
@@ -78,7 +78,7 @@ Peyton Watson Threes Made 1.5 | O +132 / U -178 | NV over 40.2% | open 1.5 | mov
 Sam Merrill Points 9.5 | O +105 / U -139 | NV over 45.6% | open 9.5 | move 0
 Sam Merrill Threes Made 2.5 | O +136 / U -183 | NV over 39.6% | open 2.5 | move 0
 Tyler Kolek Points 9.5 | O -118 / U -112 | NV over 50.6% | open 9.5 | move 0
-Tyler Kolek Rebounds 3.5 | O +123 / U -164 | NV over 41.9% | open 3.5 | move 0
+Tyler Kolek Rebounds 3.5 | O +124 / U -166 | NV over 41.7% | open 3.5 | move 0
 
 == Mon 12/21 06:10 PM | Sacramento Kings @ Orlando Magic ==
 Anthony Black Assists 4.5 | O -106 / U -125 | NV over 48.1% | open 4.5 | move 0
@@ -136,7 +136,7 @@ Donovan Clingan Points 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move
 Donovan Clingan Rebounds 10.5 | O -130 / U -102 | NV over 52.8% | open 10.5 | move 0
 Donovan Clingan Threes Made 0.5 | O -128 / U -104 | NV over 52.4% | open 0.5 | move 0
 Ja Morant Assists 6.5 | O -104 / U -128 | NV over 47.6% | open 6.5 | move 0
-Ja Morant Points 19.5 | O -114 / U -116 | NV over 49.8% | open 19.5 | move 0
+Ja Morant Points 19.5 | O -115 / U -115 | NV over 50.0% | open 19.5 | move 0
 Ja Morant Pts & Rebs & Asts 29.5 | O -115 / U -115 | NV over 50.0% | open 29.5 | move 0
 Ja Morant Rebounds 3.5 | O +118 / U -158 | NV over 42.8% | open 3.5 | move 0
 Ja Morant Threes Made 1.5 | O -112 / U -118 | NV over 49.4% | open 1.5 | move 0
@@ -176,7 +176,7 @@ Giannis Antetokounmpo Rebounds 12.5 | O -103 / U -128 | NV over 47.5% | open 12.
 Isaac Okoro Points 9.5 | O -102 / U -130 | NV over 47.2% | open 9.5 | move 0
 Isaac Okoro Threes Made 1.5 | O +132 / U -178 | NV over 40.2% | open 1.5 | move 0
 Josh Giddey Assists 7.5 | O -140 / U +106 | NV over 54.6% | open 7.5 | move 0
-Josh Giddey Points 11.5 | O -107 / U -123 | NV over 48.4% | open 10.5 | move +1 (last 09:07 AM)
+Josh Giddey Points 11.5 | O -104 / U -127 | NV over 47.7% | open 10.5 | move +1 (last 09:07 AM)
 Josh Giddey Pts & Rebs & Asts 25.5 | O -128 / U -103 | NV over 52.5% | open 25.5 | move 0
 Josh Giddey Rebounds 6.5 | O -125 / U -106 | NV over 51.9% | open 6.5 | move 0
 Josh Giddey Threes Made 1.5 | O +118 / U -158 | NV over 42.8% | open 1.5 | move 0
@@ -186,12 +186,12 @@ Matas Buzelis Points 15.5 | O -112 / U -118 | NV over 49.4% | open 15.5 | move 0
 Matas Buzelis Rebounds 4.5 | O -160 / U +120 | NV over 57.5% | open 4.5 | move 0
 Matas Buzelis Threes Made 2.5 | O +142 / U -192 | NV over 38.6% | open 2.5 | move 0
 Nic Claxton Points 9.5 | O -110 / U -120 | NV over 49.0% | open 9.5 | move 0
-Nic Claxton Rebounds 6.5 | O +116 / U -154 | NV over 43.3% | open 6.5 | move 0
+Nic Claxton Rebounds 6.5 | O +125 / U -167 | NV over 41.5% | open 6.5 | move 0
 Norman Powell Assists 2.5 | O +124 / U -166 | NV over 41.7% | open 2.5 | move 0
 Norman Powell Points 22.5 | O +108 / U -144 | NV over 44.9% | open 22.5 | move 0
 Norman Powell Pts & Rebs & Asts 27.5 | O -114 / U -116 | NV over 49.8% | open 27.5 | move 0
 Norman Powell Rebounds 2.5 | O -148 / U +112 | NV over 55.9% | open 2.5 | move 0
-Norman Powell Threes Made 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
+Norman Powell Threes Made 2.5 | O -130 / U -102 | NV over 52.8% | open 2.5 | move 0
 Pelle Larsson Points 11.5 | O -104 / U -128 | NV over 47.6% | open 10.5 | move +1 (last 09:07 AM)
 Pelle Larsson Rebounds 3.5 | O +132 / U -178 | NV over 40.2% | open 3.5 | move 0
 Tre Jones Assists 4.5 | O -110 / U -120 | NV over 49.0% | open 4.5 | move 0
@@ -266,7 +266,7 @@ Michael Porter Jr. Threes Made 2.5 | O -152 / U +114 | NV over 56.3% | open 2.5 
 Zach Edey Points 10.5 | O -105 / U -126 | NV over 47.9% | open 10.5 | move 0
 Zach Edey Rebounds 7.5 | O -135 / U +102 | NV over 53.7% | open 7.5 | move 0
 Zion Williamson Assists 3.5 | O +136 / U -183 | NV over 39.6% | open 3.5 | move 0
-Zion Williamson Points 21.5 | O -102 / U -130 | NV over 47.2% | open 21.5 | move 0
+Zion Williamson Points 21.5 | O -105 / U -126 | NV over 47.9% | open 21.5 | move 0
 Zion Williamson Pts & Rebs & Asts 30.5 | O -112 / U -118 | NV over 49.4% | open 30.5 | move 0
 Zion Williamson Rebounds 5.5 | O +102 / U -135 | NV over 46.3% | open 5.5 | move 0
 
@@ -316,13 +316,13 @@ Austin Reaves Threes Made 2.5 | O -130 / U -101 | NV over 52.9% | open 2.5 | mov
 Ivica Zubac Points 13.5 | O -110 / U -120 | NV over 49.0% | open 13.5 | move 0
 Ivica Zubac Rebounds 11.5 | O +109 / U -145 | NV over 44.7% | open 11.5 | move 0
 Luka Doncic Assists 7.5 | O +110 / U -146 | NV over 44.5% | open 7.5 | move 0
-Luka Doncic Points 33.5 | O -108 / U -122 | NV over 48.6% | open 33.5 | move 0
+Luka Doncic Points 33.5 | O -109 / U -122 | NV over 48.7% | open 33.5 | move 0
 Luka Doncic Pts & Rebs & Asts 47.5 | O -118 / U -112 | NV over 50.6% | open 47.5 | move 0
 Luka Doncic Rebounds 6.5 | O -121 / U -109 | NV over 51.2% | open 6.5 | move 0
 Luka Doncic Threes Made 4.5 | O -108 / U -122 | NV over 48.6% | open 4.5 | move 0
 Matisse Thybulle Points 5.5 | O -108 / U -123 | NV over 48.5% | open 5.5 | move 0
 Pascal Siakam Assists 3.5 | O +102 / U -136 | NV over 46.2% | open 3.5 | move 0
-Pascal Siakam Points 22.5 | O +105 / U -139 | NV over 45.6% | open 22.5 | move 0
+Pascal Siakam Points 22.5 | O +114 / U -151 | NV over 43.7% | open 22.5 | move 0
 Pascal Siakam Pts & Rebs & Asts 31.5 | O -114 / U -116 | NV over 49.8% | open 31.5 | move 0
 Pascal Siakam Rebounds 5.5 | O -103 / U -129 | NV over 47.4% | open 5.5 | move 0
 Pascal Siakam Threes Made 1.5 | O -154 / U +116 | NV over 56.7% | open 1.5 | move 0
