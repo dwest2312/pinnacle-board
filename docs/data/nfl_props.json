@@ -1,5 +1,5 @@
 {
- "updated_ct": "Mon Dec 21, 09:47 AM CT",
+ "updated_ct": "Mon Dec 21, 09:55 AM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -286,16 +286,16 @@
    "start": "2026-12-22T01:15:00Z",
    "start_ct": "Mon 12/21 07:15 PM",
    "line": 0.5,
-   "over_price": 254,
-   "under_price": -343,
-   "nv_over_pct": 26.7,
+   "over_price": 225,
+   "under_price": -298,
+   "nv_over_pct": 29.1,
    "open_line": 0.5,
    "open_over_price": 250,
    "open_under_price": -363,
    "line_move": 0.0,
-   "changes": 3,
+   "changes": 4,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642364653",
@@ -392,15 +392,15 @@
    "start_ct": "Mon 12/21 07:15 PM",
    "line": 0.5,
    "over_price": -164,
-   "under_price": 129,
-   "nv_over_pct": 58.7,
+   "under_price": 130,
+   "nv_over_pct": 58.8,
    "open_line": 0.5,
    "open_over_price": -165,
    "open_under_price": 124,
    "line_move": 0.0,
-   "changes": 7,
+   "changes": 8,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642364677",
@@ -664,16 +664,16 @@
    "start": "2026-12-22T01:15:00Z",
    "start_ct": "Mon 12/21 07:15 PM",
    "line": 0.5,
-   "over_price": 275,
-   "under_price": -376,
-   "nv_over_pct": 25.2,
+   "over_price": 250,
+   "under_price": -336,
+   "nv_over_pct": 27.0,
    "open_line": 0.5,
    "open_over_price": 270,
    "open_under_price": -399,
    "line_move": 0.0,
-   "changes": 3,
+   "changes": 4,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642364791",
@@ -778,7 +778,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642364803",
@@ -1000,16 +1000,16 @@
    "start": "2026-12-22T01:15:00Z",
    "start_ct": "Mon 12/21 07:15 PM",
    "line": 0.5,
-   "over_price": 219,
-   "under_price": -289,
-   "nv_over_pct": 29.7,
+   "over_price": 200,
+   "under_price": -261,
+   "nv_over_pct": 31.6,
    "open_line": 0.5,
    "open_over_price": 230,
    "open_under_price": -329,
    "line_move": 0.0,
-   "changes": 9,
+   "changes": 10,
    "last_line_move_ct": null,
-   "max_risk": 1000
+   "max_risk": 500
   },
   {
    "id": "1642364827",
