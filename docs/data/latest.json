@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21T13:46:54+00:00",
- "updated_ct": "Mon Dec 21, 07:46 AM CT",
+ "updated_utc": "2026-12-21T13:54:57+00:00",
+ "updated_ct": "Mon Dec 21, 07:54 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
@@ -446,54 +446,54 @@
     }
    ],
    "total": 51.0,
-   "over_price": -108,
-   "under_price": -108,
+   "over_price": -106,
+   "under_price": -110,
    "open_total": 53.0,
    "open_over_price": -107,
    "open_under_price": -109,
    "total_move": -2.0,
-   "total_changes": 16,
+   "total_changes": 17,
    "total_last_line_move_ct": "07:22 AM",
    "alt_totals": [
     {
      "total": 49.0,
-     "over_price": -139,
-     "under_price": 114
+     "over_price": -136,
+     "under_price": 112
     },
     {
      "total": 49.5,
-     "over_price": -131,
-     "under_price": 108
+     "over_price": -129,
+     "under_price": 106
     },
     {
      "total": 50.0,
-     "over_price": -126,
-     "under_price": 104
+     "over_price": -123,
+     "under_price": 102
     },
     {
      "total": 50.5,
-     "over_price": -121,
-     "under_price": -100
+     "over_price": -118,
+     "under_price": -103
     },
     {
      "total": 51.5,
-     "over_price": -101,
-     "under_price": -120
+     "over_price": 101,
+     "under_price": -122
     },
     {
      "total": 52.0,
-     "over_price": 105,
-     "under_price": -128
+     "over_price": 108,
+     "under_price": -131
     },
     {
      "total": 52.5,
-     "over_price": 111,
-     "under_price": -135
+     "over_price": 114,
+     "under_price": -138
     },
     {
      "total": 53.0,
-     "over_price": 115,
-     "under_price": -141
+     "over_price": 118,
+     "under_price": -144
     }
    ]
   },
@@ -7589,58 +7589,52 @@
    "home": "Pittsburgh Steelers",
    "start_ct": "Sun 12/27 12:00 PM",
    "live": false,
-   "home_spread": 1.5,
-   "away_spread": -1.5,
-   "away_spread_price": -109,
-   "home_spread_price": -104,
+   "home_spread": 2.0,
+   "away_spread": -2.0,
+   "away_spread_price": -106,
+   "home_spread_price": -108,
    "open_home_spread": 1.5,
    "open_away_spread_price": -108,
    "open_home_spread_price": -105,
-   "spread_move": 0.0,
-   "spread_changes": 1,
-   "spread_last_line_move_ct": null,
+   "spread_move": 0.5,
+   "spread_changes": 2,
+   "spread_last_line_move_ct": "07:54 AM",
    "alt_spreads": [
-    {
-     "home": -1.5,
-     "away": 1.5,
-     "away_price": -141,
-     "home_price": 123
-    },
     {
      "home": -1.0,
      "away": 1.0,
-     "away_price": -133,
-     "home_price": 117
+     "away_price": -135,
+     "home_price": 119
     },
     {
      "home": 1.0,
      "away": -1.0,
-     "away_price": -116,
-     "home_price": 103
+     "away_price": -118,
+     "home_price": 105
     },
     {
-     "home": 2.0,
-     "away": -2.0,
-     "away_price": -104,
-     "home_price": -110
+     "home": 1.5,
+     "away": -1.5,
+     "away_price": -111,
+     "home_price": -103
     },
     {
      "home": 2.5,
      "away": -2.5,
-     "away_price": 101,
-     "home_price": -117
+     "away_price": -100,
+     "home_price": -115
     },
     {
      "home": 3.0,
      "away": -3.0,
-     "away_price": 122,
-     "home_price": -142
+     "away_price": 121,
+     "home_price": -141
     },
     {
      "home": 3.5,
      "away": -3.5,
-     "away_price": 143,
-     "home_price": -167
+     "away_price": 141,
+     "home_price": -166
     }
    ],
    "total": 43.5,
