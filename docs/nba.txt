@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Mon Dec 21, 04:45 PM CT
+PINNACLE BOARD - updated Mon Dec 21, 04:53 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NBA (10 games) ==
 Mon 12/21 06:10 PM | Philadelphia 76ers @ Charlotte Hornets
-  SPREAD: Philadelphia 76ers -1.5 (-105) / Charlotte Hornets +1.5 (-105) | open Charlotte Hornets +1.5 | move 0 | last line move 08:35 AM
-  ALT SPREADS (Charlotte Hornets): -1.5 +117/-132, -1 +111/-125, +1 -100/-112, +2 -116/+103, +2.5 -125/+111, +3 -135/+120, +3.5 -145/+128, +4 -155/+137
-  TOTAL: 214 O -106 / U -106 | open 212 | move +2 | last line move 02:37 PM
-  ALT TOTALS (O/U): 211.5 -135/+118, 212 -130/+113, 212.5 -123/+108, 213 -118/+103, 213.5 -113/-102, 214.5 -102/-112, 215 +103/-118, 215.5 +108/-124, 216 +114/-130, 216.5 +118/-136
+  SPREAD: Philadelphia 76ers -1.5 (-106) / Charlotte Hornets +1.5 (-104) | open Charlotte Hornets +1.5 | move 0 | last line move 08:35 AM
+  ALT SPREADS (Charlotte Hornets): -1.5 +118/-133, -1 +112/-126, +1 +101/-113, +2 -114/+102, +2.5 -124/+110, +3 -133/+118, +3.5 -143/+127, +4 -154/+136
+  TOTAL: 214 O -107 / U -105 | open 212 | move +2 | last line move 02:37 PM
+  ALT TOTALS (O/U): 211.5 -136/+118, 212 -130/+114, 212.5 -124/+108, 213 -119/+104, 213.5 -113/-101, 214.5 -102/-112, 215 +103/-118, 215.5 +107/-123, 216 +113/-130, 216.5 +118/-136
 Mon 12/21 06:10 PM | New York Knicks @ Cleveland Cavaliers
   SPREAD: New York Knicks +1.5 (-106) / Cleveland Cavaliers -1.5 (-104) | open Cleveland Cavaliers -2.5 | move +1 | last line move 07:06 AM
   ALT SPREADS (Cleveland Cavaliers): -4 +138/-157, -3.5 +129/-146, -3 +121/-136, -2.5 +112/-126, -2 +104/-117, -1 -111/-101, +1 -124/+110, +1.5 -130/+116
@@ -19,10 +19,10 @@ Mon 12/21 06:10 PM | Sacramento Kings @ Orlando Magic
   TOTAL: 217 O -106 / U -106 | open 218 | move -1 | last line move 04:05 PM
   ALT TOTALS (O/U): 214.5 -138/+120, 215 -132/+115, 215.5 -125/+109, 216 -119/+104, 216.5 -113/-102, 217.5 -102/-113, 218 +103/-118, 218.5 +108/-124, 219 +113/-130, 219.5 +118/-135
 Mon 12/21 06:40 PM | Portland Trail Blazers @ Brooklyn Nets
-  SPREAD: Portland Trail Blazers -10 (-102) / Brooklyn Nets +10 (-110) | open Brooklyn Nets +6.5 | move +3.5 | last line move 04:37 PM
-  ALT SPREADS (Brooklyn Nets): +7 +144/-163, +7.5 +134/-152, +8 +125/-142, +8.5 +117/-131, +9 +108/-121, +9.5 -100/-110, +10.5 -119/+106, +11 -128/+114, +11.5 -138/+122, +12 -148/+131
-  TOTAL: 220.5 O -105 / U -109 | open 221.5 | move -1 | last line move 03:49 PM
-  ALT TOTALS (O/U): 217.5 -141/+123, 218 -136/+118, 218.5 -129/+112, 219 -122/+107, 219.5 -116/+101, 220 -109/-103, 221 -100/-114, 221.5 +105/-120, 222 +110/-126, 222.5 +114/-131
+  SPREAD: Portland Trail Blazers -9.5 (-105) / Brooklyn Nets +9.5 (-105) | open Brooklyn Nets +6.5 | move +3 | last line move 04:53 PM
+  ALT SPREADS (Brooklyn Nets): +7 +138/-156, +7.5 +128/-145, +8 +120/-135, +8.5 +112/-126, +9 +103/-116, +10 -115/+102, +10.5 -125/+111, +11 -134/+119, +11.5 -144/+127, +12 -155/+137
+  TOTAL: 220.5 O -106 / U -108 | open 221.5 | move -1 | last line move 03:49 PM
+  ALT TOTALS (O/U): 217.5 -143/+124, 218 -137/+119, 218.5 -130/+113, 219 -124/+108, 219.5 -117/+102, 220 -110/-102, 221 -101/-113, 221.5 +104/-119, 222 +109/-125, 222.5 +113/-130
 Mon 12/21 06:40 PM | Chicago Bulls @ Miami Heat
   SPREAD: Chicago Bulls +7.5 (-102) / Miami Heat -7.5 (-108) | open Miami Heat -8 | move +0.5 | last line move 02:37 PM
   ALT SPREADS (Miami Heat): -10 +133/-151, -9.5 +125/-141, -9 +116/-131, -8.5 +108/-122, -8 +100/-113, -7 -119/+106, -6.5 -129/+114, -6 -139/+123, -5.5 -149/+131, -5 -160/+141
@@ -50,6 +50,6 @@ Mon 12/21 09:10 PM | Indiana Pacers @ Los Angeles Lakers
   ALT TOTALS (O/U): 227 -140/+122, 227.5 -133/+116, 228 -127/+111, 228.5 -121/+106, 229 -116/+101, 229.5 -109/-103, 230.5 -100/-114, 231 +105/-120, 231.5 +110/-126, 232 +116/-133
 Mon 12/21 09:40 PM | Denver Nuggets @ Los Angeles Clippers
   SPREAD: Denver Nuggets -11 (-102) / Los Angeles Clippers +11 (-108) | open Los Angeles Clippers +9 | move +2 | last line move 03:09 PM
-  ALT SPREADS (Los Angeles Clippers): +8.5 +133/-151, +9 +124/-140, +9.5 +116/-131, +10 +108/-122, +10.5 +100/-112, +11.5 -119/+106, +12 -129/+114, +12.5 -139/+123, +13 -149/+131, +13.5 -160/+141
-  TOTAL: 232 O -106 / U -106 | open 230 | move +2 | last line move 03:09 PM
-  ALT TOTALS (O/U): 229.5 -136/+118, 230 -130/+113, 230.5 -124/+108, 231 -118/+103, 231.5 -113/-102, 232.5 -102/-113, 233 +104/-119, 233.5 +110/-126, 234 +116/-133, 234.5 +121/-139
+  ALT SPREADS (Los Angeles Clippers): +8.5 +134/-151, +9 +125/-141, +9.5 +117/-131, +10 +108/-122, +10.5 +100/-113, +11.5 -119/+105, +12 -128/+114, +12.5 -138/+123, +13 -148/+131, +13.5 -160/+141
+  TOTAL: 232 O -104 / U -108 | open 230 | move +2 | last line move 03:09 PM
+  ALT TOTALS (O/U): 229.5 -133/+116, 230 -128/+111, 230.5 -122/+106, 231 -116/+101, 231.5 -111/-103, 232.5 +100/-115, 233 +106/-121, 233.5 +111/-128, 234 +118/-135, 234.5 +123/-141
