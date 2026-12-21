@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 20, 07:18 PM CT",
+ "updated_ct": "Sun Dec 20, 07:26 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -882,27 +882,6 @@
    "open_under_price": 146,
    "line_move": 0.0,
    "changes": 0,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642493538",
-   "league": "NBA",
-   "player": "Andrew Wiggins",
-   "stat": "Points",
-   "away": "Sacramento Kings",
-   "home": "Miami Heat",
-   "start": "2026-12-20T23:10:00Z",
-   "start_ct": "Sun 12/20 05:10 PM",
-   "line": 7.5,
-   "over_price": 109,
-   "under_price": -145,
-   "nv_over_pct": 44.7,
-   "open_line": 7.5,
-   "open_over_price": -108,
-   "open_under_price": -118,
-   "line_move": 0.0,
-   "changes": 1,
    "last_line_move_ct": null,
    "max_risk": 250
   },
