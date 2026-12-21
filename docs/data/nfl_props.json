@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 20, 10:39 PM CT",
+ "updated_ct": "Sun Dec 20, 10:47 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -611,27 +611,6 @@
    "changes": 9,
    "last_line_move_ct": null,
    "max_risk": 5000
-  },
-  {
-   "id": "1642433360",
-   "league": "NFL",
-   "player": "Jordan Addison",
-   "stat": "Touchdowns",
-   "away": "Detroit Lions",
-   "home": "Minnesota Vikings",
-   "start": "2026-12-21T01:20:00Z",
-   "start_ct": "Sun 12/20 07:20 PM",
-   "line": 0.5,
-   "over_price": 227,
-   "under_price": -287,
-   "nv_over_pct": 29.2,
-   "open_line": 0.5,
-   "open_over_price": 220,
-   "open_under_price": -312,
-   "line_move": 0.0,
-   "changes": 2,
-   "last_line_move_ct": null,
-   "max_risk": 1000
   },
   {
    "id": "1642493523",
@@ -1525,14 +1504,14 @@
    "start": "2026-12-22T01:15:00Z",
    "start_ct": "Mon 12/21 07:15 PM",
    "line": 10.5,
-   "over_price": -118,
-   "under_price": -103,
-   "nv_over_pct": 51.6,
+   "over_price": -120,
+   "under_price": -101,
+   "nv_over_pct": 52.1,
    "open_line": 10.5,
    "open_over_price": -114,
    "open_under_price": -114,
    "line_move": 0.0,
-   "changes": 3,
+   "changes": 4,
    "last_line_move_ct": null,
    "max_risk": 500
   },
