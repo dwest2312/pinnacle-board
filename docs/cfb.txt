@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 21, 05:34 PM CT
+PINNACLE BOARD - updated Mon Dec 21, 05:42 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -19,10 +19,10 @@ Tue 12/22 12:30 PM | Delaware @ Miami Ohio
   TOTAL: 55.5 O -111 / U -111 | open 55.5 | move 0
   ALT TOTALS (O/U): 54 -136/+110, 54.5 -129/+104, 55 -120/-103, 56 -105/-113, 56.5 -103/-120, 57 +102/-126, 57.5 +107/-132, 58 +115/-142
 Tue 12/22 04:00 PM | Toledo @ Georgia Southern
-  SPREAD: Toledo +11 (-109) / Georgia Southern -11 (-107) | open Georgia Southern -7.5 | move -3.5 | last line move 04:13 PM
-  ALT SPREADS (Georgia Southern): -13 +104/-126, -12.5 +101/-122, -12 -102/-119, -11.5 -105/-115, -10.5 -114/-106, -10 -122/+101, -9.5 -130/+107, -9 -134/+110
+  SPREAD: Toledo +11 (-107) / Georgia Southern -11 (-109) | open Georgia Southern -7.5 | move -3.5 | last line move 04:13 PM
+  ALT SPREADS (Georgia Southern): -13 +103/-125, -12.5 -101/-120, -12 -103/-117, -11.5 -106/-114, -10.5 -116/-105, -10 -124/+102, -9.5 -132/+109, -9 -135/+111
   TOTAL: 52.5 O -109 / U -113 | open 51 | move +1.5 | last line move 01:57 PM
-  ALT TOTALS (O/U): 51.5 -125/+101, 52 -117/-106, 53 -105/-117, 53.5 +100/-119, 54 +104/-129, 54.5 +109/-135, 55 +120/-149, 55.5 +128/-160
+  ALT TOTALS (O/U): 51.5 -125/+101, 52 -117/-106, 53 -105/-117, 53.5 +100/-119, 54 +104/-129, 54.5 +110/-136, 55 +120/-149, 55.5 +128/-160
 Tue 12/22 07:30 PM | Arizona State @ Washington
   SPREAD: Arizona State +10 (-113) / Washington -10 (-107) | open Washington -5.5 | move -4.5 | last line move 09:35 PM
   ALT SPREADS (Washington): -11 +105/-127, -10.5 +100/-122, -9.5 -115/-105, -9 -116/-101, -8.5 -121/-100, -8 -128/+106, -7.5 -135/+111, -7 -154/+126
@@ -119,10 +119,10 @@ Wed 12/30 02:00 PM | Penn State @ Kentucky
   TOTAL: 45 O -110 / U -110 | open 46.5 | move -1.5 | last line move 01:45 PM
   ALT TOTALS (O/U): 43 -152/+120, 43.5 -142/+113, 44 -132/+105, 44.5 -121/-104, 45.5 -104/-121, 46 -100/-126, 46.5 +103/-130, 47 +110/-139
 Wed 12/30 06:30 PM | Miami Florida @ Utah
-  SPREAD: Miami Florida -1 (-111) / Utah +1 (-109) | open Utah +1.5 | move -0.5 | last line move 05:17 PM
-  ALT SPREADS (Utah): -2 +114/-139, -1.5 +109/-132, -1 +103/-125, +1.5 -113/-103, +2 -121/+100, +2.5 -127/+105, +3 -150/+123, +3.5 -170/+138
-  TOTAL: 59.5 O -107 / U -109 | open 59.5 | move 0
-  ALT TOTALS (O/U): 57.5 -140/+115, 58 -132/+109, 58.5 -123/+102, 59 -116/-104, 60 -105/-115, 60.5 -102/-119, 61 +104/-127, 61.5 +110/-134
+  SPREAD: Miami Florida -1 (-112) / Utah +1 (-108) | open Utah +1.5 | move -0.5 | last line move 05:17 PM
+  ALT SPREADS (Utah): -2 +115/-140, -1.5 +109/-133, -1 +104/-126, +1.5 -112/-104, +2 -120/-101, +2.5 -126/+104, +3 -148/+122, +3.5 -169/+137
+  TOTAL: 59.5 O -106 / U -110 | open 59.5 | move 0
+  ALT TOTALS (O/U): 57.5 -139/+114, 58 -131/+108, 58.5 -122/+101, 59 -115/-105, 60 -104/-116, 60.5 -101/-120, 61 +105/-128, 61.5 +111/-135
 Thu 12/31 11:00 AM | Florida @ Nebraska
   SPREAD: Florida -2.5 (-112) / Nebraska +2.5 (-104) | open Nebraska +3 | move -0.5 | last line move 07:22 PM
   ALT SPREADS (Nebraska): +1 +110/-133, +1.5 +103/-125, +2 -101/-120, +3 -125/+103, +3.5 -144/+118, +4 -155/+126, +4.5 -163/+132
@@ -144,8 +144,8 @@ Thu 12/31 06:30 PM | Baylor @ Missouri
   TOTAL: 42 O -110 / U -110 | open 42 | move 0
   ALT TOTALS (O/U): 40 -153/+120, 40.5 -142/+112, 41 -129/+103, 41.5 -116/-108, 42.5 -107/-117, 43 -101/-124, 43.5 +104/-131, 44 +112/-142
 Fri 01/01 11:00 AM | Iowa @ Notre Dame
-  SPREAD: Iowa +9 (-106) / Notre Dame -9 (-106) | open Notre Dame -10 | move +1 | last line move 03:48 PM
-  ALT SPREADS (Notre Dame): -11 +116/-136, -10.5 +111/-129, -10 +103/-120, -9.5 -105/-111, -8.5 -111/-105, -8 -118/+101, -7.5 -125/+107, -7 -142/+121
+  SPREAD: Iowa +9.5 (-109) / Notre Dame -9.5 (-107) | open Notre Dame -10 | move +0.5 | last line move 05:42 PM
+  ALT SPREADS (Notre Dame): -11 +115/-134, -10.5 +109/-128, -10 +102/-118, -9 -108/-104, -8 -119/+102, -7.5 -126/+108, -7 -144/+123
   TOTAL: 43.5 O -112 / U -112 | open 43 | move +0.5 | last line move 03:16 PM
   ALT TOTALS (O/U): 42 -129/+103, 42.5 -124/-101, 43 -118/-106, 44 -100/-121, 44.5 +106/-134, 45 +115/-145, 45.5 +122/-155, 46 +127/-162
 Fri 01/01 03:00 PM | BYU @ Georgia
