@@ -1,5 +1,5 @@
 {
- "updated_ct": "Mon Dec 21, 12:56 AM CT",
+ "updated_ct": "Mon Dec 21, 01:04 AM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -739,27 +739,6 @@
    "max_risk": 5000
   },
   {
-   "id": "1642433345",
-   "league": "NFL",
-   "player": "Justin Jefferson",
-   "stat": "Touchdowns",
-   "away": "Detroit Lions",
-   "home": "Minnesota Vikings",
-   "start": "2026-12-21T01:20:00Z",
-   "start_ct": "Sun 12/20 07:20 PM",
-   "line": 0.5,
-   "over_price": -138,
-   "under_price": 114,
-   "nv_over_pct": 55.4,
-   "open_line": 0.5,
-   "open_over_price": -150,
-   "open_under_price": 113,
-   "line_move": 0.0,
-   "changes": 3,
-   "last_line_move_ct": null,
-   "max_risk": 2000
-  },
-  {
    "id": "1642496540",
    "league": "NFL",
    "player": "Kirk Cousins",
@@ -989,27 +968,6 @@
    "changes": 6,
    "last_line_move_ct": null,
    "max_risk": 5000
-  },
-  {
-   "id": "1642433354",
-   "league": "NFL",
-   "player": "T.J. Hockenson",
-   "stat": "Touchdowns",
-   "away": "Detroit Lions",
-   "home": "Minnesota Vikings",
-   "start": "2026-12-21T01:20:00Z",
-   "start_ct": "Sun 12/20 07:20 PM",
-   "line": 0.5,
-   "over_price": 174,
-   "under_price": -215,
-   "nv_over_pct": 34.8,
-   "open_line": 0.5,
-   "open_over_price": 155,
-   "open_under_price": -210,
-   "line_move": 0.0,
-   "changes": 10,
-   "last_line_move_ct": null,
-   "max_risk": 1000
   },
   {
    "id": "1642496462",
