@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 20, 07:09 PM CT
+PINNACLE BOARD - updated Sun Dec 20, 07:18 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -59,10 +59,10 @@ Sun 12/20 03:25 PM | Dallas Cowboys @ Los Angeles Rams
   TOTAL: 51.5 O -110 / U -102 | open 51 | move +0.5 | last line move 03:16 PM
   ALT TOTALS (O/U): 49 -158/+137, 49.5 -148/+128, 50 -138/+120, 50.5 -129/+112, 51 -120/+104, 52 -103/-112, 52.5 +105/-120, 53 +112/-128, 53.5 +120/-138, 54 +127/-147
 Sun 12/20 07:20 PM | Detroit Lions @ Minnesota Vikings
-  SPREAD: Detroit Lions +3.5 (-102) / Minnesota Vikings -3.5 (-110) | open Minnesota Vikings -3 | move -0.5 | last line move 07:01 PM
-  ALT SPREADS (Minnesota Vikings): -6.5 +139/-159, -6 +129/-148, -5.5 +120/-137, -5 +115/-129, -4.5 +110/-122, -4 -100/-110, -3 -134/+119, -2.5 -160/+139, -2 -169/+147, -1.5 -173/+150
-  TOTAL: 47 O -105 / U -107 | open 46 | move +1 | last line move 06:29 PM
-  ALT TOTALS (O/U): 44.5 -151/+131, 45 -141/+123, 45.5 -131/+114, 46 -123/+107, 46.5 -114/-100, 47.5 +102/-117, 48 +109/-126, 48.5 +117/-134, 49 +125/-144, 49.5 +133/-154
+  SPREAD: Detroit Lions +4 (-109) / Minnesota Vikings -4 (-101) | open Minnesota Vikings -3 | move -1 | last line move 07:18 PM
+  ALT SPREADS (Minnesota Vikings): -6.5 +137/-157, -6 +128/-146, -5.5 +119/-136, -5 +114/-128, -4.5 +109/-121, -3.5 -111/-101, -3 -135/+120, -2.5 -161/+140, -2 -170/+148, -1.5 -174/+151
+  TOTAL: 47.5 O -104 / U -110 | open 46 | move +1.5 | last line move 07:18 PM
+  ALT TOTALS (O/U): 44.5 -161/+139, 45 -151/+131, 45.5 -140/+122, 46 -131/+114, 46.5 -122/+106, 47 -112/-101, 48 +103/-118, 48.5 +110/-126, 49 +118/-135, 49.5 +125/-144
 Mon 12/21 07:15 PM | New England Patriots @ Kansas City Chiefs
   SPREAD: New England Patriots +10.5 (-103) / Kansas City Chiefs -10.5 (-109) | open Kansas City Chiefs -10.5 | move 0
   ALT SPREADS (Kansas City Chiefs): -13 +122/-142, -12.5 +116/-134, -12 +112/-130, -11.5 +108/-124, -11 -100/-113, -10 -120/+106, -9.5 -132/+115, -9 -138/+119, -8.5 -142/+122, -8 -154/+132
@@ -79,10 +79,10 @@ Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
   TOTAL: 48.5 O -107 / U -107 | open 48.5 | move 0
   ALT TOTALS (O/U): 46 -154/+130, 46.5 -144/+122, 47 -134/+114, 47.5 -125/+107, 48 -116/-100, 49 +100/-117, 49.5 +108/-126, 50 +115/-134, 50.5 +123/-144, 51 +131/-154
 Fri 12/25 03:30 PM | Buffalo Bills @ Denver Broncos
-  SPREAD: Buffalo Bills -3 (-115) / Denver Broncos +3 (+102) | open Denver Broncos +3.5 | move -0.5 | last line move 07:01 PM
-  ALT SPREADS (Denver Broncos): +1 +145/-170, +1.5 +134/-156, +2 +128/-149, +2.5 +121/-140, +3.5 -119/+106, +4 -128/+112, +4.5 -135/+118, +5 -143/+123, +5.5 -148/+127, +6 -159/+136
+  SPREAD: Buffalo Bills -3 (-110) / Denver Broncos +3 (-103) | open Denver Broncos +3.5 | move -0.5 | last line move 07:01 PM
+  ALT SPREADS (Denver Broncos): +1 +140/-164, +1.5 +129/-150, +2 +124/-144, +2.5 +117/-134, +3.5 -125/+111, +4 -134/+118, +4.5 -142/+123, +5 -149/+128, +5.5 -155/+133, +6 -166/+142
   TOTAL: 49.5 O -106 / U -110 | open 49.5 | move 0
-  ALT TOTALS (O/U): 46.5 -163/+138, 47 -153/+130, 47.5 -142/+121, 48 -133/+113, 48.5 -123/+106, 49 -113/-101, 50 +102/-118, 50.5 +108/-127, 51 +116/-136, 51.5 +124/-145
+  ALT TOTALS (O/U): 46.5 -164/+138, 47 -153/+130, 47.5 -142/+121, 48 -133/+114, 48.5 -124/+106, 49 -113/-101, 50 +101/-118, 50.5 +108/-127, 51 +116/-136, 51.5 +124/-145
 Fri 12/25 07:15 PM | Los Angeles Rams @ Seattle Seahawks
   SPREAD: Los Angeles Rams +5 (-106) / Seattle Seahawks -5 (-106) | open Seattle Seahawks -5 | move 0
   ALT SPREADS (Seattle Seahawks): -7.5 +136/-159, -7 +125/-146, -6.5 +112/-130, -6 +105/-121, -5.5 -102/-112, -4.5 -111/-102, -4 -120/+104, -3.5 -128/+111, -3 -160/+137, -2.5 -186/+158
@@ -105,9 +105,9 @@ Sun 12/27 12:00 PM | Los Angeles Chargers @ Miami Dolphins
   ALT TOTALS (O/U): 39 -157/+133, 39.5 -147/+125, 40 -137/+117, 40.5 -128/+109, 41 -119/+102, 42 -102/-114, 42.5 +105/-123, 43 +112/-131, 43.5 +120/-141, 44 +128/-151
 Sun 12/27 12:00 PM | Carolina Panthers @ Pittsburgh Steelers
   SPREAD: Carolina Panthers -1.5 (-108) / Pittsburgh Steelers +1.5 (-105) | open Pittsburgh Steelers +1.5 | move 0
-  ALT SPREADS (Pittsburgh Steelers): -1.5 +124/-143, -1 +119/-135, +1 +102/-115, +2 -111/-104, +2.5 -116/+101, +3 -143/+123, +3.5 -169/+144
-  TOTAL: 43 O -108 / U -106 | open 43 | move 0
-  ALT TOTALS (O/U): 40.5 -156/+132, 41 -145/+124, 41.5 -135/+116, 42 -127/+108, 42.5 -118/+101, 43.5 -101/-116, 44 +106/-124, 44.5 +113/-133, 45 +121/-143, 45.5 +129/-152
+  ALT SPREADS (Pittsburgh Steelers): -1.5 +124/-143, -1 +119/-135, +1 +102/-115, +2 -110/-104, +2.5 -116/+101, +3 -143/+123, +3.5 -168/+144
+  TOTAL: 43 O -110 / U -104 | open 43 | move 0
+  ALT TOTALS (O/U): 40.5 -159/+135, 41 -149/+126, 41.5 -138/+118, 42 -129/+111, 42.5 -120/+103, 43.5 -103/-113, 44 +104/-122, 44.5 +111/-130, 45 +119/-140, 45.5 +127/-149
 Sun 12/27 03:05 PM | Tennessee Titans @ Las Vegas Raiders
   SPREAD: Tennessee Titans +2.5 (-105) / Las Vegas Raiders -2.5 (-107) | open Las Vegas Raiders -2.5 | move 0
   ALT SPREADS (Las Vegas Raiders): -5 +156/-184, -4.5 +148/-174, -4 +142/-166, -3.5 +133/-154, -3 +114/-129, -2 -113/-101, -1.5 -119/+104, -1 -128/+110
@@ -115,6 +115,6 @@ Sun 12/27 03:05 PM | Tennessee Titans @ Las Vegas Raiders
   ALT TOTALS (O/U): 49 -157/+133, 49.5 -147/+125, 50 -137/+117, 50.5 -128/+109, 51 -119/+102, 52 -102/-114, 52.5 +105/-123, 53 +112/-132, 53.5 +120/-141, 54 +128/-151
 Sun 12/27 07:20 PM | Jacksonville Jaguars @ Dallas Cowboys
   SPREAD: Jacksonville Jaguars -4 (-106) / Dallas Cowboys +4 (-107) | open Dallas Cowboys +3.5 | move +0.5 | last line move 07:01 PM
-  ALT SPREADS (Dallas Cowboys): +1 +168/-199, +1.5 +155/-182, +2 +149/-175, +2.5 +141/-164, +3 +121/-138, +3.5 -100/-112, +4.5 -115/+100, +5 -121/+104, +5.5 -126/+109, +6 -134/+116
+  ALT SPREADS (Dallas Cowboys): +1 +168/-199, +1.5 +155/-183, +2 +149/-175, +2.5 +141/-164, +3 +121/-138, +3.5 -100/-112, +4.5 -115/+100, +5 -121/+104, +5.5 -126/+109, +6 -134/+116
   TOTAL: 54 O -105 / U -109 | open 54 | move 0
-  ALT TOTALS (O/U): 51.5 -151/+129, 52 -142/+121, 52.5 -132/+113, 53 -123/+106, 53.5 -115/-102, 54.5 +102/-119, 55 +109/-128, 55.5 +116/-136, 56 +125/-147, 56.5 +133/-157
+  ALT TOTALS (O/U): 51.5 -151/+129, 52 -142/+121, 52.5 -132/+113, 53 -123/+106, 53.5 -115/-102, 54.5 +102/-118, 55 +109/-127, 55.5 +116/-136, 56 +125/-146, 56.5 +133/-156
