@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Tue Dec 22, 12:04 PM CT
+PINNACLE NBA PLAYER PROPS - updated Tue Dec 22, 12:12 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -14,7 +14,7 @@ Allen Graves Points 8.5 | O -122 / U -108 | NV over 51.4% | open 8.5 | move 0
 Allen Graves Rebounds 5.5 | O -137 / U +103 | NV over 54.0% | open 5.5 | move 0
 Allen Graves Threes Made 1.5 | O +178 / U -245 | NV over 33.6% | open 1.5 | move 0
 Anthony Davis Assists 2.5 | O +110 / U -146 | NV over 44.5% | open 2.5 | move 0
-Anthony Davis Points 23.5 | O -112 / U -118 | NV over 49.4% | open 23.5 | move 0
+Anthony Davis Points 23.5 | O -113 / U -117 | NV over 49.6% | open 23.5 | move 0
 Anthony Davis Pts & Rebs & Asts 37.5 | O -108 / U -122 | NV over 48.6% | open 37.5 | move 0
 Anthony Davis Rebounds 10.5 | O -142 / U +107 | NV over 54.8% | open 10.5 | move 0
 Anthony Davis Threes Made 0.5 | O +116 / U -154 | NV over 43.3% | open 0.5 | move 0
@@ -40,7 +40,7 @@ Kyshawn George Threes Made 1.5 | O -180 / U +134 | NV over 60.1% | open 1.5 | mo
 RJ Barrett Assists 4.5 | O -112 / U -119 | NV over 49.3% | open 4.5 | move 0
 RJ Barrett Points 22.5 | O -116 / U -114 | NV over 50.2% | open 22.5 | move 0
 RJ Barrett Pts & Rebs & Asts 34.5 | O -104 / U -128 | NV over 47.6% | open 34.5 | move 0
-RJ Barrett Rebounds 6.5 | O -128 / U -103 | NV over 52.5% | open 6.5 | move 0
+RJ Barrett Rebounds 6.5 | O -129 / U -102 | NV over 52.7% | open 6.5 | move 0
 RJ Barrett Threes Made 1.5 | O -136 / U +102 | NV over 53.8% | open 1.5 | move 0
 Trae Young Assists 8.5 | O +118 / U -157 | NV over 42.9% | open 8.5 | move 0
 Trae Young Points 17.5 | O +103 / U -136 | NV over 46.1% | open 17.5 | move 0
@@ -97,14 +97,14 @@ Brandin Podziemski Pts & Rebs & Asts 24.5 | O -127 / U -104 | NV over 52.3% | op
 Brandin Podziemski Rebounds 5.5 | O +118 / U -158 | NV over 42.8% | open 5.5 | move 0
 Brandin Podziemski Threes Made 2.5 | O +104 / U -138 | NV over 45.8% | open 2.5 | move 0
 Caleb Martin Points 7.5 | O -104 / U -128 | NV over 47.6% | open 7.5 | move 0
-Cooper Flagg Assists 8.5 | O -100 / U -132 | NV over 46.8% | open 8.5 | move 0
+Cooper Flagg Assists 8.5 | O -101 / U -131 | NV over 47.0% | open 8.5 | move 0
 Cooper Flagg Points 27.5 | O -122 / U -108 | NV over 51.4% | open 27.5 | move 0
 Cooper Flagg Pts & Rebs & Asts 44.5 | O -112 / U -118 | NV over 49.4% | open 44.5 | move 0
 Cooper Flagg Rebounds 7.5 | O +116 / U -154 | NV over 43.3% | open 7.5 | move 0
 Cooper Flagg Threes Made 1.5 | O -118 / U -112 | NV over 50.6% | open 1.5 | move 0
 Daniel Gafford Points 10.5 | O -108 / U -123 | NV over 48.5% | open 10.5 | move 0
 Daniel Gafford Rebounds 6.5 | O -124 / U -107 | NV over 51.7% | open 6.5 | move 0
-Draymond Green Assists 5.5 | O -124 / U -107 | NV over 51.7% | open 5.5 | move 0
+Draymond Green Assists 5.5 | O -140 / U +106 | NV over 54.6% | open 5.5 | move 0
 Draymond Green Points 5.5 | O -103 / U -129 | NV over 47.4% | open 5.5 | move 0
 Draymond Green Rebounds 4.5 | O -132 / U +100 | NV over 53.2% | open 4.5 | move 0
 Draymond Green Threes Made 0.5 | O -154 / U +116 | NV over 56.7% | open 0.5 | move 0
@@ -126,6 +126,6 @@ Yaxel Lendeborg Points 18.5 | O -137 / U +103 | NV over 54.0% | open 18.5 | move
 Yaxel Lendeborg Pts & Rebs & Asts 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
 Yaxel Lendeborg Rebounds 6.5 | O -146 / U +110 | NV over 55.5% | open 6.5 | move 0
 Yaxel Lendeborg Threes Made 1.5 | O -158 / U +118 | NV over 57.2% | open 1.5 | move 0
-Zaccharie Risacher Points 10.5 | O -157 / U +118 | NV over 57.1% | open 10.5 | move 0
+Zaccharie Risacher Points 10.5 | O -128 / U -104 | NV over 52.4% | open 10.5 | move 0
 Zaccharie Risacher Rebounds 4.5 | O -108 / U -122 | NV over 48.6% | open 4.5 | move 0
 Zaccharie Risacher Threes Made 1.5 | O +110 / U -146 | NV over 44.5% | open 1.5 | move 0
