@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Tue Dec 22, 11:08 AM CT
+PINNACLE NBA PLAYER PROPS - updated Tue Dec 22, 11:16 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -11,12 +11,12 @@ Alex Sarr Points 10.5 | O -102 / U -130 | NV over 47.2% | open 10.5 | move 0
 Alex Sarr Rebounds 5.5 | O -144 / U +108 | NV over 55.1% | open 5.5 | move 0
 Alex Sarr Threes Made 1.5 | O +182 / U -250 | NV over 33.2% | open 1.5 | move 0
 Allen Graves Points 8.5 | O -122 / U -108 | NV over 51.4% | open 8.5 | move 0
-Allen Graves Rebounds 5.5 | O -135 / U +102 | NV over 53.7% | open 5.5 | move 0
+Allen Graves Rebounds 5.5 | O -137 / U +103 | NV over 54.0% | open 5.5 | move 0
 Allen Graves Threes Made 1.5 | O +178 / U -245 | NV over 33.6% | open 1.5 | move 0
 Anthony Davis Assists 2.5 | O +110 / U -146 | NV over 44.5% | open 2.5 | move 0
 Anthony Davis Points 23.5 | O -112 / U -118 | NV over 49.4% | open 23.5 | move 0
 Anthony Davis Pts & Rebs & Asts 37.5 | O -108 / U -122 | NV over 48.6% | open 37.5 | move 0
-Anthony Davis Rebounds 10.5 | O -136 / U +103 | NV over 53.9% | open 10.5 | move 0
+Anthony Davis Rebounds 10.5 | O -142 / U +107 | NV over 54.8% | open 10.5 | move 0
 Anthony Davis Threes Made 0.5 | O +116 / U -154 | NV over 43.3% | open 0.5 | move 0
 Collin Murray-Boyles Points 13.5 | O -118 / U -112 | NV over 50.6% | open 13.5 | move 0
 Collin Murray-Boyles Rebounds 6.5 | O +107 / U -142 | NV over 45.2% | open 6.5 | move 0
@@ -40,7 +40,7 @@ Kyshawn George Threes Made 1.5 | O -180 / U +134 | NV over 60.1% | open 1.5 | mo
 RJ Barrett Assists 4.5 | O -112 / U -118 | NV over 49.4% | open 4.5 | move 0
 RJ Barrett Points 22.5 | O -116 / U -114 | NV over 50.2% | open 22.5 | move 0
 RJ Barrett Pts & Rebs & Asts 34.5 | O -104 / U -128 | NV over 47.6% | open 34.5 | move 0
-RJ Barrett Rebounds 6.5 | O -114 / U -116 | NV over 49.8% | open 6.5 | move 0
+RJ Barrett Rebounds 6.5 | O -127 / U -104 | NV over 52.3% | open 6.5 | move 0
 RJ Barrett Threes Made 1.5 | O -136 / U +102 | NV over 53.8% | open 1.5 | move 0
 Trae Young Assists 8.5 | O +118 / U -157 | NV over 42.9% | open 8.5 | move 0
 Trae Young Points 17.5 | O +102 / U -136 | NV over 46.2% | open 17.5 | move 0
@@ -58,7 +58,7 @@ Ausar Thompson Rebounds 8.5 | O +127 / U -170 | NV over 41.2% | open 8.5 | move 
 Bennett Stirtz Points 10.5 | O -102 / U -130 | NV over 47.2% | open 10.5 | move 0
 Bennett Stirtz Threes Made 1.5 | O -192 / U +142 | NV over 61.4% | open 1.5 | move 0
 Daniss Jenkins Assists 4.5 | O -118 / U -112 | NV over 50.6% | open 4.5 | move 0
-Daniss Jenkins Points 14.5 | O -135 / U +102 | NV over 53.7% | open 14.5 | move 0
+Daniss Jenkins Points 14.5 | O -142 / U +107 | NV over 54.8% | open 14.5 | move 0
 Daniss Jenkins Rebounds 3.5 | O +118 / U -158 | NV over 42.8% | open 3.5 | move 0
 Daniss Jenkins Threes Made 2.5 | O +122 / U -163 | NV over 42.1% | open 2.5 | move 0
 Duncan Robinson Points 13.5 | O -122 / U -108 | NV over 51.4% | open 13.5 | move 0
@@ -114,7 +114,7 @@ Naji Marshall Points 11.5 | O -102 / U -130 | NV over 47.2% | open 11.5 | move 0
 Naji Marshall Rebounds 2.5 | O -162 / U +122 | NV over 57.9% | open 2.5 | move 0
 Naji Marshall Threes Made 0.5 | O -220 / U +162 | NV over 64.3% | open 0.5 | move 0
 Santi Aldama Points 10.5 | O -153 / U +115 | NV over 56.5% | open 10.5 | move 0
-Santi Aldama Rebounds 5.5 | O +122 / U -163 | NV over 42.1% | open 5.5 | move 0
+Santi Aldama Rebounds 5.5 | O +134 / U -180 | NV over 39.9% | open 5.5 | move 0
 Santi Aldama Threes Made 1.5 | O +110 / U -146 | NV over 44.5% | open 1.5 | move 0
 Stephen Curry Assists 4.5 | O -106 / U -125 | NV over 48.1% | open 4.5 | move 0
 Stephen Curry Points 25.5 | O -101 / U -131 | NV over 47.0% | open 25.5 | move 0
@@ -126,6 +126,6 @@ Yaxel Lendeborg Points 18.5 | O -123 / U -107 | NV over 51.6% | open 18.5 | move
 Yaxel Lendeborg Pts & Rebs & Asts 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
 Yaxel Lendeborg Rebounds 6.5 | O -146 / U +110 | NV over 55.5% | open 6.5 | move 0
 Yaxel Lendeborg Threes Made 1.5 | O -158 / U +118 | NV over 57.2% | open 1.5 | move 0
-Zaccharie Risacher Points 10.5 | O -137 / U +104 | NV over 54.1% | open 10.5 | move 0
+Zaccharie Risacher Points 10.5 | O -157 / U +118 | NV over 57.1% | open 10.5 | move 0
 Zaccharie Risacher Rebounds 4.5 | O -108 / U -122 | NV over 48.6% | open 4.5 | move 0
 Zaccharie Risacher Threes Made 1.5 | O +110 / U -146 | NV over 44.5% | open 1.5 | move 0
