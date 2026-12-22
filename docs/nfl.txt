@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Tue Dec 22, 09:39 AM CT
+PINNACLE BOARD - updated Tue Dec 22, 09:47 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (14 games) ==
 Thu 12/24 07:15 PM | Houston Texans @ Philadelphia Eagles
   SPREAD: Houston Texans -7 (-111) / Philadelphia Eagles +7 (-102) | open Philadelphia Eagles +7.5 | move -0.5 | last line move 03:09 PM
-  ALT SPREADS (Philadelphia Eagles): +5 +130/-152, +5.5 +124/-144, +6 +117/-135, +6.5 +109/-125, +7.5 -115/+102, +8 -124/+109, +8.5 -132/+115, +9 -138/+119, +9.5 -142/+122, +10 -160/+137
-  TOTAL: 36 O -109 / U -107 | open 37 | move -1 | last line move 11:11 PM
-  ALT TOTALS (O/U): 34 -144/+123, 34.5 -135/+115, 35 -126/+108, 35.5 -118/+101, 36.5 -100/-114, 37 +107/-124, 37.5 +114/-134, 38 +122/-143, 38.5 +131/-154, 39 +139/-165
+  ALT SPREADS (Philadelphia Eagles): +5 +131/-153, +5.5 +124/-145, +6 +117/-136, +6.5 +109/-125, +7.5 -114/+101, +8 -123/+108, +8.5 -131/+114, +9 -137/+118, +9.5 -141/+121, +10 -159/+136
+  TOTAL: 36.5 O -109 / U -105 | open 37 | move -0.5 | last line move 09:47 AM
+  ALT TOTALS (O/U): 34 -157/+133, 34.5 -146/+125, 35 -136/+116, 35.5 -127/+109, 36 -119/+102, 37 -102/-115, 37.5 +106/-123, 38 +113/-132, 38.5 +121/-142, 39 +129/-151
 Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
   SPREAD: Green Bay Packers +3.5 (-106) / Chicago Bears -3.5 (-106) | open Chicago Bears -4.5 | move +1 | last line move 10:35 AM
   ALT SPREADS (Chicago Bears): -6 +131/-153, -5.5 +122/-141, -5 +116/-135, -4.5 +111/-128, -4 +103/-117, -3 -128/+113, -2.5 -155/+134, -2 -164/+140, -1.5 -170/+145, -1 -186/+157
@@ -34,8 +34,8 @@ Sat 12/26 07:00 PM | Washington Commanders @ Minnesota Vikings
   TOTAL: 42 O -111 / U -105 | open 41.5 | move +0.5 | last line move 08:19 AM
   ALT TOTALS (O/U): 39 -171/+145, 39.5 -160/+136, 40 -149/+127, 40.5 -139/+119, 41 -129/+110, 41.5 -118/+103, 42.5 -103/-113, 43 +104/-121, 43.5 +111/-130, 44 +118/-139
 Sun 12/27 12:00 PM | Tampa Bay Buccaneers @ Atlanta Falcons
-  SPREAD: Tampa Bay Buccaneers -3 (-102) / Atlanta Falcons +3 (-110) | open Atlanta Falcons +2.5 | move +0.5 | last line move 08:30 PM
-  ALT SPREADS (Atlanta Falcons): +1 +127/-147, +1.5 +120/-139, +2 +116/-133, +2.5 +110/-125, +3.5 -134/+118, +4 -145/+126, +4.5 -154/+132, +5 -162/+139, +5.5 -170/+145
+  SPREAD: Tampa Bay Buccaneers -3 (+102) / Atlanta Falcons +3 (-114) | open Atlanta Falcons +2.5 | move +0.5 | last line move 08:30 PM
+  ALT SPREADS (Atlanta Falcons): +1 +122/-142, +1.5 +116/-135, +2 +112/-128, +2.5 +106/-121, +3.5 -139/+122, +4 -150/+130, +4.5 -159/+136, +5 -168/+143, +5.5 -176/+150
   TOTAL: 42.5 O -108 / U -106 | open 42.5 | move 0
   ALT TOTALS (O/U): 40 -155/+132, 40.5 -145/+124, 41 -135/+115, 41.5 -126/+108, 42 -118/+101, 43 -101/-116, 43.5 +106/-124, 44 +114/-133, 44.5 +122/-143, 45 +130/-153
 Sun 12/27 12:00 PM | Cleveland Browns @ Baltimore Ravens
