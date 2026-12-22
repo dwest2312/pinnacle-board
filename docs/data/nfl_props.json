@@ -1,5 +1,5 @@
 {
- "updated_ct": "Mon Dec 21, 11:44 PM CT",
+ "updated_ct": "Mon Dec 21, 11:52 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -170,27 +170,6 @@
    "changes": 10,
    "last_line_move_ct": "09:31 AM",
    "max_risk": 1000
-  },
-  {
-   "id": "1642512771",
-   "league": "NFL",
-   "player": "Eli Raridon",
-   "stat": "Touchdowns",
-   "away": "New England Patriots",
-   "home": "Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "start_ct": "Mon 12/21 07:15 PM",
-   "line": 0.5,
-   "over_price": 582,
-   "under_price": -1202,
-   "nv_over_pct": 13.7,
-   "open_line": 0.5,
-   "open_over_price": 700,
-   "open_under_price": -1711,
-   "line_move": 0.0,
-   "changes": 2,
-   "last_line_move_ct": null,
-   "max_risk": 250
   },
   {
    "id": "1642364548",
@@ -485,27 +464,6 @@
    "changes": 4,
    "last_line_move_ct": null,
    "max_risk": 3000
-  },
-  {
-   "id": "1642433369",
-   "league": "NFL",
-   "player": "Kenneth Walker III",
-   "stat": "Touchdowns",
-   "away": "New England Patriots",
-   "home": "Kansas City Chiefs",
-   "start": "2026-12-22T01:15:00Z",
-   "start_ct": "Mon 12/21 07:15 PM",
-   "line": 0.5,
-   "over_price": -176,
-   "under_price": 139,
-   "nv_over_pct": 60.4,
-   "open_line": 0.5,
-   "open_over_price": -165,
-   "open_under_price": 124,
-   "line_move": 0.0,
-   "changes": 17,
-   "last_line_move_ct": null,
-   "max_risk": 1000
   },
   {
    "id": "1642364677",
