@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22T14:11:13+00:00",
- "updated_ct": "Tue Dec 22, 08:11 AM CT",
+ "updated_utc": "2026-12-22T14:19:16+00:00",
+ "updated_ct": "Tue Dec 22, 08:19 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
@@ -720,6 +720,200 @@
    ]
   },
   {
+   "id": "1642269473",
+   "league": "CBB",
+   "away": "Alabama A&M",
+   "home": "NC State",
+   "start_ct": "Tue 12/22 12:00 PM",
+   "live": false,
+   "home_spread": -29.0,
+   "away_spread": 29.0,
+   "away_spread_price": -105,
+   "home_spread_price": -115,
+   "open_home_spread": -29.0,
+   "open_away_spread_price": -105,
+   "open_home_spread_price": -115,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -30.5,
+     "away": 30.5,
+     "away_price": -139,
+     "home_price": 114
+    },
+    {
+     "home": -30.0,
+     "away": 30.0,
+     "away_price": -127,
+     "home_price": 105
+    },
+    {
+     "home": -29.5,
+     "away": 29.5,
+     "away_price": -115,
+     "home_price": -104
+    },
+    {
+     "home": -28.5,
+     "away": 28.5,
+     "away_price": 104,
+     "home_price": -126
+    }
+   ],
+   "total": 147.5,
+   "over_price": -115,
+   "under_price": -109,
+   "open_total": 147.5,
+   "open_over_price": -115,
+   "open_under_price": -109,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 147.0,
+     "over_price": -122,
+     "under_price": -103
+    },
+    {
+     "total": 148.0,
+     "over_price": -108,
+     "under_price": -114
+    },
+    {
+     "total": 148.5,
+     "over_price": -103,
+     "under_price": -122
+    },
+    {
+     "total": 149.0,
+     "over_price": 103,
+     "under_price": -129
+    }
+   ]
+  },
+  {
+   "id": "1642265606",
+   "league": "CBB",
+   "away": "Fairfield",
+   "home": "New Hampshire",
+   "start_ct": "Tue 12/22 12:00 PM",
+   "live": false,
+   "home_spread": 4.5,
+   "away_spread": -4.5,
+   "away_spread_price": -109,
+   "home_spread_price": -109,
+   "open_home_spread": 4.5,
+   "open_away_spread_price": -109,
+   "open_home_spread_price": -109,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": 2.5,
+     "away": -2.5,
+     "away_price": -159,
+     "home_price": 130
+    },
+    {
+     "home": 3.0,
+     "away": -3.0,
+     "away_price": -146,
+     "home_price": 120
+    },
+    {
+     "home": 3.5,
+     "away": -3.5,
+     "away_price": -134,
+     "home_price": 110
+    },
+    {
+     "home": 4.0,
+     "away": -4.0,
+     "away_price": -122,
+     "home_price": 101
+    },
+    {
+     "home": 5.0,
+     "away": -5.0,
+     "away_price": 101,
+     "home_price": -122
+    },
+    {
+     "home": 5.5,
+     "away": -5.5,
+     "away_price": 111,
+     "home_price": -135
+    },
+    {
+     "home": 6.0,
+     "away": -6.0,
+     "away_price": 121,
+     "home_price": -147
+    },
+    {
+     "home": 6.5,
+     "away": -6.5,
+     "away_price": 130,
+     "home_price": -160
+    }
+   ],
+   "total": 135.5,
+   "over_price": -111,
+   "under_price": -111,
+   "open_total": 135.5,
+   "open_over_price": -111,
+   "open_under_price": -111,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 133.5,
+     "over_price": -139,
+     "under_price": 110
+    },
+    {
+     "total": 134.0,
+     "over_price": -133,
+     "under_price": 105
+    },
+    {
+     "total": 134.5,
+     "over_price": -125,
+     "under_price": -100
+    },
+    {
+     "total": 135.0,
+     "over_price": -119,
+     "under_price": -106
+    },
+    {
+     "total": 136.0,
+     "over_price": -106,
+     "under_price": -119
+    },
+    {
+     "total": 136.5,
+     "over_price": -100,
+     "under_price": -126
+    },
+    {
+     "total": 137.0,
+     "over_price": 105,
+     "under_price": -133
+    },
+    {
+     "total": 137.5,
+     "over_price": 110,
+     "under_price": -139
+    }
+   ]
+  },
+  {
    "id": "1641857837",
    "league": "CFB",
    "away": "Delaware",
@@ -728,107 +922,226 @@
    "live": false,
    "home_spread": 2.5,
    "away_spread": -2.5,
-   "away_spread_price": -108,
-   "home_spread_price": -104,
+   "away_spread_price": -110,
+   "home_spread_price": -102,
    "open_home_spread": 2.5,
    "open_away_spread_price": -116,
    "open_home_spread_price": -101,
    "spread_move": 0.0,
-   "spread_changes": 16,
+   "spread_changes": 17,
    "spread_last_line_move_ct": "01:15 PM",
    "alt_spreads": [
     {
      "home": 1.0,
      "away": -1.0,
-     "away_price": -129,
-     "home_price": 110
+     "away_price": -131,
+     "home_price": 112
     },
     {
      "home": 1.5,
      "away": -1.5,
-     "away_price": -122,
-     "home_price": 104
+     "away_price": -123,
+     "home_price": 105
     },
     {
      "home": 2.0,
      "away": -2.0,
-     "away_price": -116,
-     "home_price": -101
+     "away_price": -118,
+     "home_price": 101
     },
     {
      "home": 3.0,
      "away": -3.0,
-     "away_price": 105,
-     "home_price": -123
+     "away_price": 104,
+     "home_price": -121
     },
     {
      "home": 3.5,
      "away": -3.5,
-     "away_price": 120,
-     "home_price": -141
+     "away_price": 119,
+     "home_price": -139
     },
     {
      "home": 4.0,
      "away": -4.0,
-     "away_price": 128,
-     "home_price": -150
+     "away_price": 126,
+     "home_price": -149
     },
     {
      "home": 4.5,
      "away": -4.5,
-     "away_price": 133,
-     "home_price": -157
+     "away_price": 132,
+     "home_price": -156
     }
    ],
-   "total": 57.0,
-   "over_price": -109,
-   "under_price": -107,
+   "total": 57.5,
+   "over_price": -111,
+   "under_price": -109,
    "open_total": 55.5,
    "open_over_price": -109,
    "open_under_price": -111,
-   "total_move": 1.5,
-   "total_changes": 8,
-   "total_last_line_move_ct": "07:47 AM",
+   "total_move": 2.0,
+   "total_changes": 9,
+   "total_last_line_move_ct": "08:19 AM",
    "alt_totals": [
     {
      "total": 55.0,
-     "over_price": -136,
-     "under_price": 112
+     "over_price": -145,
+     "under_price": 119
     },
     {
      "total": 55.5,
-     "over_price": -126,
-     "under_price": 104
+     "over_price": -134,
+     "under_price": 110
     },
     {
      "total": 56.0,
-     "over_price": -121,
-     "under_price": 100
+     "over_price": -129,
+     "under_price": 107
     },
     {
      "total": 56.5,
-     "over_price": -117,
-     "under_price": -104
+     "over_price": -124,
+     "under_price": 102
     },
     {
-     "total": 57.5,
-     "over_price": -105,
-     "under_price": -115
+     "total": 57.0,
+     "over_price": -115,
+     "under_price": -101
     },
     {
      "total": 58.0,
-     "over_price": 102,
-     "under_price": -124
+     "over_price": -103,
+     "under_price": -117
     },
     {
      "total": 58.5,
-     "over_price": 109,
-     "under_price": -132
+     "over_price": 103,
+     "under_price": -125
     },
     {
      "total": 59.0,
-     "over_price": 117,
-     "under_price": -143
+     "over_price": 111,
+     "under_price": -135
+    }
+   ]
+  },
+  {
+   "id": "1642265626",
+   "league": "CBB",
+   "away": "Colgate",
+   "home": "Clemson",
+   "start_ct": "Tue 12/22 01:00 PM",
+   "live": false,
+   "home_spread": -14.5,
+   "away_spread": 14.5,
+   "away_spread_price": -105,
+   "home_spread_price": -113,
+   "open_home_spread": -14.5,
+   "open_away_spread_price": -105,
+   "open_home_spread_price": -113,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -16.5,
+     "away": 16.5,
+     "away_price": -154,
+     "home_price": 126
+    },
+    {
+     "home": -16.0,
+     "away": 16.0,
+     "away_price": -142,
+     "home_price": 116
+    },
+    {
+     "home": -15.5,
+     "away": 15.5,
+     "away_price": -130,
+     "home_price": 107
+    },
+    {
+     "home": -15.0,
+     "away": 15.0,
+     "away_price": -118,
+     "home_price": -102
+    },
+    {
+     "home": -14.0,
+     "away": 14.0,
+     "away_price": 104,
+     "home_price": -126
+    },
+    {
+     "home": -13.5,
+     "away": 13.5,
+     "away_price": 114,
+     "home_price": -139
+    },
+    {
+     "home": -13.0,
+     "away": 13.0,
+     "away_price": 124,
+     "home_price": -152
+    },
+    {
+     "home": -12.5,
+     "away": 12.5,
+     "away_price": 134,
+     "home_price": -165
+    }
+   ],
+   "total": 137.5,
+   "over_price": -109,
+   "under_price": -115,
+   "open_total": 137.5,
+   "open_over_price": -109,
+   "open_under_price": -115,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 134.5,
+     "over_price": -152,
+     "under_price": 120
+    },
+    {
+     "total": 135.0,
+     "over_price": -145,
+     "under_price": 115
+    },
+    {
+     "total": 135.5,
+     "over_price": -137,
+     "under_price": 109
+    },
+    {
+     "total": 136.0,
+     "over_price": -130,
+     "under_price": 103
+    },
+    {
+     "total": 136.5,
+     "over_price": -122,
+     "under_price": -101
+    },
+    {
+     "total": 137.0,
+     "over_price": -116,
+     "under_price": -108
+    },
+    {
+     "total": 138.0,
+     "over_price": -103,
+     "under_price": -122
+    },
+    {
+     "total": 138.5,
+     "over_price": 102,
+     "under_price": -128
     }
    ]
   },
@@ -952,6 +1265,125 @@
    ]
   },
   {
+   "id": "1642269500",
+   "league": "CBB",
+   "away": "Texas Southern",
+   "home": "Rice",
+   "start_ct": "Tue 12/22 01:00 PM",
+   "live": false,
+   "home_spread": -14.5,
+   "away_spread": 14.5,
+   "away_spread_price": -107,
+   "home_spread_price": -111,
+   "open_home_spread": -14.5,
+   "open_away_spread_price": -107,
+   "open_home_spread_price": -111,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -16.5,
+     "away": 16.5,
+     "away_price": -157,
+     "home_price": 128
+    },
+    {
+     "home": -16.0,
+     "away": 16.0,
+     "away_price": -145,
+     "home_price": 119
+    },
+    {
+     "home": -15.5,
+     "away": 15.5,
+     "away_price": -132,
+     "home_price": 109
+    },
+    {
+     "home": -15.0,
+     "away": 15.0,
+     "away_price": -120,
+     "home_price": -101
+    },
+    {
+     "home": -14.0,
+     "away": 14.0,
+     "away_price": 102,
+     "home_price": -124
+    },
+    {
+     "home": -13.5,
+     "away": 13.5,
+     "away_price": 112,
+     "home_price": -136
+    },
+    {
+     "home": -13.0,
+     "away": 13.0,
+     "away_price": 122,
+     "home_price": -149
+    },
+    {
+     "home": -12.5,
+     "away": 12.5,
+     "away_price": 132,
+     "home_price": -162
+    }
+   ],
+   "total": 154.5,
+   "over_price": -108,
+   "under_price": -114,
+   "open_total": 154.5,
+   "open_over_price": -108,
+   "open_under_price": -114,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 152.5,
+     "over_price": -136,
+     "under_price": 108
+    },
+    {
+     "total": 153.0,
+     "over_price": -130,
+     "under_price": 103
+    },
+    {
+     "total": 153.5,
+     "over_price": -123,
+     "under_price": -102
+    },
+    {
+     "total": 154.0,
+     "over_price": -116,
+     "under_price": -108
+    },
+    {
+     "total": 155.0,
+     "over_price": -103,
+     "under_price": -122
+    },
+    {
+     "total": 155.5,
+     "over_price": 102,
+     "under_price": -129
+    },
+    {
+     "total": 156.0,
+     "over_price": 108,
+     "under_price": -136
+    },
+    {
+     "total": 156.5,
+     "over_price": 113,
+     "under_price": -143
+    }
+   ]
+  },
+  {
    "id": "1642265635",
    "league": "CBB",
    "away": "North Dakota",
@@ -1023,6 +1455,244 @@
      "total": 151.5,
      "over_price": 102,
      "under_price": -125
+    }
+   ]
+  },
+  {
+   "id": "1642271787",
+   "league": "CBB",
+   "away": "Coppin State",
+   "home": "James Madison",
+   "start_ct": "Tue 12/22 02:00 PM",
+   "live": false,
+   "home_spread": -18.5,
+   "away_spread": 18.5,
+   "away_spread_price": -107,
+   "home_spread_price": -111,
+   "open_home_spread": -18.5,
+   "open_away_spread_price": -107,
+   "open_home_spread_price": -111,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -20.5,
+     "away": 20.5,
+     "away_price": -156,
+     "home_price": 127
+    },
+    {
+     "home": -20.0,
+     "away": 20.0,
+     "away_price": -144,
+     "home_price": 118
+    },
+    {
+     "home": -19.5,
+     "away": 19.5,
+     "away_price": -132,
+     "home_price": 108
+    },
+    {
+     "home": -19.0,
+     "away": 19.0,
+     "away_price": -120,
+     "home_price": -101
+    },
+    {
+     "home": -18.0,
+     "away": 18.0,
+     "away_price": 103,
+     "home_price": -125
+    },
+    {
+     "home": -17.5,
+     "away": 17.5,
+     "away_price": 113,
+     "home_price": -137
+    },
+    {
+     "home": -17.0,
+     "away": 17.0,
+     "away_price": 123,
+     "home_price": -150
+    },
+    {
+     "home": -16.5,
+     "away": 16.5,
+     "away_price": 132,
+     "home_price": -163
+    }
+   ],
+   "total": 139.0,
+   "over_price": -114,
+   "under_price": -110,
+   "open_total": 139.0,
+   "open_over_price": -114,
+   "open_under_price": -110,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 136.5,
+     "over_price": -150,
+     "under_price": 118
+    },
+    {
+     "total": 137.0,
+     "over_price": -143,
+     "under_price": 113
+    },
+    {
+     "total": 137.5,
+     "over_price": -135,
+     "under_price": 107
+    },
+    {
+     "total": 138.0,
+     "over_price": -128,
+     "under_price": 102
+    },
+    {
+     "total": 138.5,
+     "over_price": -120,
+     "under_price": -103
+    },
+    {
+     "total": 139.5,
+     "over_price": -108,
+     "under_price": -117
+    },
+    {
+     "total": 140.0,
+     "over_price": -102,
+     "under_price": -123
+    },
+    {
+     "total": 140.5,
+     "over_price": 103,
+     "under_price": -130
+    }
+   ]
+  },
+  {
+   "id": "1642269513",
+   "league": "CBB",
+   "away": "Jackson State",
+   "home": "Louisiana Tech",
+   "start_ct": "Tue 12/22 02:00 PM",
+   "live": false,
+   "home_spread": -14.0,
+   "away_spread": 14.0,
+   "away_spread_price": -111,
+   "home_spread_price": -107,
+   "open_home_spread": -14.0,
+   "open_away_spread_price": -111,
+   "open_home_spread_price": -107,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -16.0,
+     "away": 16.0,
+     "away_price": -163,
+     "home_price": 132
+    },
+    {
+     "home": -15.5,
+     "away": 15.5,
+     "away_price": -150,
+     "home_price": 123
+    },
+    {
+     "home": -15.0,
+     "away": 15.0,
+     "away_price": -137,
+     "home_price": 113
+    },
+    {
+     "home": -14.5,
+     "away": 14.5,
+     "away_price": -125,
+     "home_price": 103
+    },
+    {
+     "home": -13.5,
+     "away": 13.5,
+     "away_price": -101,
+     "home_price": -120
+    },
+    {
+     "home": -13.0,
+     "away": 13.0,
+     "away_price": 109,
+     "home_price": -132
+    },
+    {
+     "home": -12.5,
+     "away": 12.5,
+     "away_price": 118,
+     "home_price": -144
+    },
+    {
+     "home": -12.0,
+     "away": 12.0,
+     "away_price": 127,
+     "home_price": -156
+    }
+   ],
+   "total": 136.0,
+   "over_price": -110,
+   "under_price": -112,
+   "open_total": 136.0,
+   "open_over_price": -110,
+   "open_under_price": -112,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 134.0,
+     "over_price": -139,
+     "under_price": 110
+    },
+    {
+     "total": 134.5,
+     "over_price": -131,
+     "under_price": 104
+    },
+    {
+     "total": 135.0,
+     "over_price": -125,
+     "under_price": -101
+    },
+    {
+     "total": 135.5,
+     "over_price": -118,
+     "under_price": -107
+    },
+    {
+     "total": 136.5,
+     "over_price": -105,
+     "under_price": -119
+    },
+    {
+     "total": 137.0,
+     "over_price": 101,
+     "under_price": -126
+    },
+    {
+     "total": 137.5,
+     "over_price": 106,
+     "under_price": -133
+    },
+    {
+     "total": 138.0,
+     "over_price": 111,
+     "under_price": -140
     }
    ]
   },
@@ -1221,6 +1891,81 @@
    ]
   },
   {
+   "id": "1642265644",
+   "league": "CBB",
+   "away": "Mississippi Valley State",
+   "home": "Ohio State",
+   "start_ct": "Tue 12/22 03:00 PM",
+   "live": false,
+   "home_spread": -34.5,
+   "away_spread": 34.5,
+   "away_spread_price": -104,
+   "home_spread_price": -114,
+   "open_home_spread": -34.5,
+   "open_away_spread_price": -104,
+   "open_home_spread_price": -114,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -35.5,
+     "away": 35.5,
+     "away_price": -126,
+     "home_price": 104
+    },
+    {
+     "home": -35.0,
+     "away": 35.0,
+     "away_price": -116,
+     "home_price": -105
+    },
+    {
+     "home": -34.0,
+     "away": 34.0,
+     "away_price": 104,
+     "home_price": -127
+    },
+    {
+     "home": -33.5,
+     "away": 33.5,
+     "away_price": 114,
+     "home_price": -138
+    }
+   ],
+   "total": 151.0,
+   "over_price": -114,
+   "under_price": -110,
+   "open_total": 151.0,
+   "open_over_price": -114,
+   "open_under_price": -110,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 150.5,
+     "over_price": -120,
+     "under_price": -104
+    },
+    {
+     "total": 151.5,
+     "over_price": -107,
+     "under_price": -116
+    },
+    {
+     "total": 152.0,
+     "over_price": -101,
+     "under_price": -124
+    },
+    {
+     "total": 152.5,
+     "over_price": 104,
+     "under_price": -131
+    }
+   ]
+  },
+  {
    "id": "1642269522",
    "league": "CBB",
    "away": "Cal State Bakersfield",
@@ -1340,6 +2085,156 @@
    ]
   },
   {
+   "id": "1642265646",
+   "league": "CBB",
+   "away": "North Carolina Central",
+   "home": "South Carolina",
+   "start_ct": "Tue 12/22 03:00 PM",
+   "live": false,
+   "home_spread": -27.5,
+   "away_spread": 27.5,
+   "away_spread_price": -112,
+   "home_spread_price": -106,
+   "open_home_spread": -27.5,
+   "open_away_spread_price": -112,
+   "open_home_spread_price": -106,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -28.5,
+     "away": 28.5,
+     "away_price": -136,
+     "home_price": 112
+    },
+    {
+     "home": -28.0,
+     "away": 28.0,
+     "away_price": -124,
+     "home_price": 103
+    },
+    {
+     "home": -27.0,
+     "away": 27.0,
+     "away_price": -103,
+     "home_price": -118
+    },
+    {
+     "home": -26.5,
+     "away": 26.5,
+     "away_price": 106,
+     "home_price": -129
+    }
+   ],
+   "total": 136.5,
+   "over_price": -110,
+   "under_price": -112,
+   "open_total": 136.5,
+   "open_over_price": -110,
+   "open_under_price": -112,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 135.5,
+     "over_price": -124,
+     "under_price": -101
+    },
+    {
+     "total": 136.0,
+     "over_price": -117,
+     "under_price": -107
+    },
+    {
+     "total": 137.0,
+     "over_price": -104,
+     "under_price": -120
+    },
+    {
+     "total": 137.5,
+     "over_price": 101,
+     "under_price": -127
+    }
+   ]
+  },
+  {
+   "id": "1642265645",
+   "league": "CBB",
+   "away": "Binghamton",
+   "home": "Syracuse",
+   "start_ct": "Tue 12/22 03:00 PM",
+   "live": false,
+   "home_spread": -29.5,
+   "away_spread": 29.5,
+   "away_spread_price": -113,
+   "home_spread_price": -105,
+   "open_home_spread": -29.5,
+   "open_away_spread_price": -113,
+   "open_home_spread_price": -105,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -30.5,
+     "away": 30.5,
+     "away_price": -137,
+     "home_price": 113
+    },
+    {
+     "home": -30.0,
+     "away": 30.0,
+     "away_price": -126,
+     "home_price": 104
+    },
+    {
+     "home": -29.0,
+     "away": 29.0,
+     "away_price": -104,
+     "home_price": -116
+    },
+    {
+     "home": -28.5,
+     "away": 28.5,
+     "away_price": 105,
+     "home_price": -127
+    }
+   ],
+   "total": 140.5,
+   "over_price": -109,
+   "under_price": -113,
+   "open_total": 140.5,
+   "open_over_price": -109,
+   "open_under_price": -113,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 139.5,
+     "over_price": -123,
+     "under_price": -102
+    },
+    {
+     "total": 140.0,
+     "over_price": -117,
+     "under_price": -108
+    },
+    {
+     "total": 141.0,
+     "over_price": -104,
+     "under_price": -121
+    },
+    {
+     "total": 141.5,
+     "over_price": 101,
+     "under_price": -127
+    }
+   ]
+  },
+  {
    "id": "1642271798",
    "league": "CBB",
    "away": "Cal Riverside",
@@ -1411,6 +2306,125 @@
      "total": 155.0,
      "over_price": 101,
      "under_price": -125
+    }
+   ]
+  },
+  {
+   "id": "1642269523",
+   "league": "CBB",
+   "away": "Presbyterian",
+   "home": "Wake Forest",
+   "start_ct": "Tue 12/22 03:00 PM",
+   "live": false,
+   "home_spread": -18.5,
+   "away_spread": 18.5,
+   "away_spread_price": -107,
+   "home_spread_price": -111,
+   "open_home_spread": -18.5,
+   "open_away_spread_price": -107,
+   "open_home_spread_price": -111,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -20.5,
+     "away": 20.5,
+     "away_price": -157,
+     "home_price": 128
+    },
+    {
+     "home": -20.0,
+     "away": 20.0,
+     "away_price": -145,
+     "home_price": 119
+    },
+    {
+     "home": -19.5,
+     "away": 19.5,
+     "away_price": -132,
+     "home_price": 109
+    },
+    {
+     "home": -19.0,
+     "away": 19.0,
+     "away_price": -120,
+     "home_price": -101
+    },
+    {
+     "home": -18.0,
+     "away": 18.0,
+     "away_price": 102,
+     "home_price": -124
+    },
+    {
+     "home": -17.5,
+     "away": 17.5,
+     "away_price": 112,
+     "home_price": -136
+    },
+    {
+     "home": -17.0,
+     "away": 17.0,
+     "away_price": 122,
+     "home_price": -149
+    },
+    {
+     "home": -16.5,
+     "away": 16.5,
+     "away_price": 132,
+     "home_price": -162
+    }
+   ],
+   "total": 149.0,
+   "over_price": -113,
+   "under_price": -111,
+   "open_total": 149.0,
+   "open_over_price": -113,
+   "open_under_price": -111,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 146.5,
+     "over_price": -148,
+     "under_price": 117
+    },
+    {
+     "total": 147.0,
+     "over_price": -141,
+     "under_price": 112
+    },
+    {
+     "total": 147.5,
+     "over_price": -133,
+     "under_price": 106
+    },
+    {
+     "total": 148.0,
+     "over_price": -127,
+     "under_price": 101
+    },
+    {
+     "total": 148.5,
+     "over_price": -118,
+     "under_price": -104
+    },
+    {
+     "total": 149.5,
+     "over_price": -107,
+     "under_price": -117
+    },
+    {
+     "total": 150.0,
+     "over_price": -101,
+     "under_price": -124
+    },
+    {
+     "total": 150.5,
+     "over_price": 104,
+     "under_price": -130
     }
    ]
   },
@@ -1879,6 +2893,200 @@
    ]
   },
   {
+   "id": "1642277528",
+   "league": "CBB",
+   "away": "Norfolk State",
+   "home": "Drexel",
+   "start_ct": "Tue 12/22 05:00 PM",
+   "live": false,
+   "home_spread": -8.5,
+   "away_spread": 8.5,
+   "away_spread_price": -115,
+   "home_spread_price": -105,
+   "open_home_spread": -8.5,
+   "open_away_spread_price": -115,
+   "open_home_spread_price": -105,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -10.0,
+     "away": 10.0,
+     "away_price": -150,
+     "home_price": 123
+    },
+    {
+     "home": -9.5,
+     "away": 9.5,
+     "away_price": -138,
+     "home_price": 114
+    },
+    {
+     "home": -9.0,
+     "away": 9.0,
+     "away_price": -127,
+     "home_price": 104
+    },
+    {
+     "home": -8.0,
+     "away": 8.0,
+     "away_price": -103,
+     "home_price": -116
+    },
+    {
+     "home": -7.5,
+     "away": 7.5,
+     "away_price": 107,
+     "home_price": -130
+    },
+    {
+     "home": -7.0,
+     "away": 7.0,
+     "away_price": 117,
+     "home_price": -143
+    },
+    {
+     "home": -6.5,
+     "away": 6.5,
+     "away_price": 127,
+     "home_price": -156
+    },
+    {
+     "home": -6.0,
+     "away": 6.0,
+     "away_price": 138,
+     "home_price": -170
+    }
+   ],
+   "total": 138.5,
+   "over_price": -112,
+   "under_price": -110,
+   "open_total": 138.5,
+   "open_over_price": -112,
+   "open_under_price": -110,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 136.5,
+     "over_price": -141,
+     "under_price": 112
+    },
+    {
+     "total": 137.0,
+     "over_price": -135,
+     "under_price": 107
+    },
+    {
+     "total": 137.5,
+     "over_price": -128,
+     "under_price": 102
+    },
+    {
+     "total": 138.0,
+     "over_price": -121,
+     "under_price": -104
+    },
+    {
+     "total": 139.0,
+     "over_price": -107,
+     "under_price": -117
+    },
+    {
+     "total": 139.5,
+     "over_price": -101,
+     "under_price": -124
+    },
+    {
+     "total": 140.0,
+     "over_price": 104,
+     "under_price": -131
+    },
+    {
+     "total": 140.5,
+     "over_price": 109,
+     "under_price": -138
+    }
+   ]
+  },
+  {
+   "id": "1642275734",
+   "league": "CBB",
+   "away": "Bethune Cookman",
+   "home": "Florida State",
+   "start_ct": "Tue 12/22 05:00 PM",
+   "live": false,
+   "home_spread": -21.5,
+   "away_spread": 21.5,
+   "away_spread_price": -108,
+   "home_spread_price": -110,
+   "open_home_spread": -21.5,
+   "open_away_spread_price": -108,
+   "open_home_spread_price": -110,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -22.5,
+     "away": 22.5,
+     "away_price": -130,
+     "home_price": 107
+    },
+    {
+     "home": -22.0,
+     "away": 22.0,
+     "away_price": -119,
+     "home_price": -101
+    },
+    {
+     "home": -21.0,
+     "away": 21.0,
+     "away_price": 101,
+     "home_price": -123
+    },
+    {
+     "home": -20.5,
+     "away": 20.5,
+     "away_price": 110,
+     "home_price": -134
+    }
+   ],
+   "total": 158.0,
+   "over_price": -114,
+   "under_price": -110,
+   "open_total": 158.0,
+   "open_over_price": -114,
+   "open_under_price": -110,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 156.5,
+     "over_price": -135,
+     "under_price": 107
+    },
+    {
+     "total": 157.0,
+     "over_price": -128,
+     "under_price": 102
+    },
+    {
+     "total": 157.5,
+     "over_price": -120,
+     "under_price": -103
+    },
+    {
+     "total": 158.5,
+     "over_price": -108,
+     "under_price": -117
+    }
+   ]
+  },
+  {
    "id": "1642275730",
    "league": "CBB",
    "away": "Indiana State",
@@ -2223,6 +3431,125 @@
    ]
   },
   {
+   "id": "1642277529",
+   "league": "CBB",
+   "away": "American",
+   "home": "Pennsylvania",
+   "start_ct": "Tue 12/22 05:00 PM",
+   "live": false,
+   "home_spread": -4.5,
+   "away_spread": 4.5,
+   "away_spread_price": -104,
+   "home_spread_price": -114,
+   "open_home_spread": -4.5,
+   "open_away_spread_price": -104,
+   "open_home_spread_price": -114,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -6.5,
+     "away": 6.5,
+     "away_price": -152,
+     "home_price": 124
+    },
+    {
+     "home": -6.0,
+     "away": 6.0,
+     "away_price": -140,
+     "home_price": 115
+    },
+    {
+     "home": -5.5,
+     "away": 5.5,
+     "away_price": -128,
+     "home_price": 106
+    },
+    {
+     "home": -5.0,
+     "away": 5.0,
+     "away_price": -117,
+     "home_price": -104
+    },
+    {
+     "home": -4.0,
+     "away": 4.0,
+     "away_price": 106,
+     "home_price": -128
+    },
+    {
+     "home": -3.5,
+     "away": 3.5,
+     "away_price": 116,
+     "home_price": -141
+    },
+    {
+     "home": -3.0,
+     "away": 3.0,
+     "away_price": 126,
+     "home_price": -154
+    },
+    {
+     "home": -2.5,
+     "away": 2.5,
+     "away_price": 136,
+     "home_price": -167
+    }
+   ],
+   "total": 148.5,
+   "over_price": -112,
+   "under_price": -110,
+   "open_total": 148.5,
+   "open_over_price": -112,
+   "open_under_price": -110,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 146.5,
+     "over_price": -140,
+     "under_price": 111
+    },
+    {
+     "total": 147.0,
+     "over_price": -134,
+     "under_price": 106
+    },
+    {
+     "total": 147.5,
+     "over_price": -126,
+     "under_price": 101
+    },
+    {
+     "total": 148.0,
+     "over_price": -119,
+     "under_price": -105
+    },
+    {
+     "total": 149.0,
+     "over_price": -106,
+     "under_price": -118
+    },
+    {
+     "total": 149.5,
+     "over_price": -101,
+     "under_price": -125
+    },
+    {
+     "total": 150.0,
+     "over_price": 105,
+     "under_price": -132
+    },
+    {
+     "total": 150.5,
+     "over_price": 110,
+     "under_price": -138
+    }
+   ]
+  },
+  {
    "id": "1642277527",
    "league": "CBB",
    "away": "Buffalo",
@@ -2338,6 +3665,81 @@
      "total": 147.0,
      "over_price": 115,
      "under_price": -143
+    }
+   ]
+  },
+  {
+   "id": "1642275732",
+   "league": "CBB",
+   "away": "Long Island",
+   "home": "San Diego State",
+   "start_ct": "Tue 12/22 05:00 PM",
+   "live": false,
+   "home_spread": -28.5,
+   "away_spread": 28.5,
+   "away_spread_price": -111,
+   "home_spread_price": -107,
+   "open_home_spread": -28.5,
+   "open_away_spread_price": -111,
+   "open_home_spread_price": -107,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -29.5,
+     "away": 29.5,
+     "away_price": -135,
+     "home_price": 111
+    },
+    {
+     "home": -29.0,
+     "away": 29.0,
+     "away_price": -123,
+     "home_price": 102
+    },
+    {
+     "home": -28.0,
+     "away": 28.0,
+     "away_price": -102,
+     "home_price": -119
+    },
+    {
+     "home": -27.5,
+     "away": 27.5,
+     "away_price": 107,
+     "home_price": -130
+    }
+   ],
+   "total": 145.0,
+   "over_price": -113,
+   "under_price": -111,
+   "open_total": 145.0,
+   "open_over_price": -113,
+   "open_under_price": -111,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 143.5,
+     "over_price": -134,
+     "under_price": 106
+    },
+    {
+     "total": 144.0,
+     "over_price": -127,
+     "under_price": 101
+    },
+    {
+     "total": 144.5,
+     "over_price": -119,
+     "under_price": -104
+    },
+    {
+     "total": 145.5,
+     "over_price": -107,
+     "under_price": -118
     }
    ]
   },
@@ -2633,6 +4035,81 @@
      "total": 156.0,
      "over_price": 101,
      "under_price": -125
+    }
+   ]
+  },
+  {
+   "id": "1642271834",
+   "league": "CBB",
+   "away": "Stonehill",
+   "home": "Boston College",
+   "start_ct": "Tue 12/22 06:00 PM",
+   "live": false,
+   "home_spread": -23.5,
+   "away_spread": 23.5,
+   "away_spread_price": -110,
+   "home_spread_price": -108,
+   "open_home_spread": -23.5,
+   "open_away_spread_price": -110,
+   "open_home_spread_price": -108,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -24.5,
+     "away": 24.5,
+     "away_price": -134,
+     "home_price": 110
+    },
+    {
+     "home": -24.0,
+     "away": 24.0,
+     "away_price": -123,
+     "home_price": 101
+    },
+    {
+     "home": -23.0,
+     "away": 23.0,
+     "away_price": -101,
+     "home_price": -119
+    },
+    {
+     "home": -22.5,
+     "away": 22.5,
+     "away_price": 107,
+     "home_price": -130
+    }
+   ],
+   "total": 133.0,
+   "over_price": -111,
+   "under_price": -113,
+   "open_total": 133.0,
+   "open_over_price": -111,
+   "open_under_price": -113,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 132.5,
+     "over_price": -117,
+     "under_price": -107
+    },
+    {
+     "total": 133.5,
+     "over_price": -103,
+     "under_price": -119
+    },
+    {
+     "total": 134.0,
+     "over_price": 102,
+     "under_price": -128
+    },
+    {
+     "total": 134.5,
+     "over_price": 107,
+     "under_price": -134
     }
    ]
   },
@@ -3307,6 +4784,319 @@
    ]
   },
   {
+   "id": "1642277539",
+   "league": "CBB",
+   "away": "Bryant",
+   "home": "George Mason",
+   "start_ct": "Tue 12/22 06:00 PM",
+   "live": false,
+   "home_spread": -18.5,
+   "away_spread": 18.5,
+   "away_spread_price": -104,
+   "home_spread_price": -114,
+   "open_home_spread": -18.5,
+   "open_away_spread_price": -104,
+   "open_home_spread_price": -114,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -20.5,
+     "away": 20.5,
+     "away_price": -152,
+     "home_price": 124
+    },
+    {
+     "home": -20.0,
+     "away": 20.0,
+     "away_price": -140,
+     "home_price": 115
+    },
+    {
+     "home": -19.5,
+     "away": 19.5,
+     "away_price": -128,
+     "home_price": 106
+    },
+    {
+     "home": -19.0,
+     "away": 19.0,
+     "away_price": -117,
+     "home_price": -104
+    },
+    {
+     "home": -18.0,
+     "away": 18.0,
+     "away_price": 106,
+     "home_price": -128
+    },
+    {
+     "home": -17.5,
+     "away": 17.5,
+     "away_price": 116,
+     "home_price": -141
+    },
+    {
+     "home": -17.0,
+     "away": 17.0,
+     "away_price": 126,
+     "home_price": -154
+    },
+    {
+     "home": -16.5,
+     "away": 16.5,
+     "away_price": 136,
+     "home_price": -167
+    }
+   ],
+   "total": 132.5,
+   "over_price": -112,
+   "under_price": -110,
+   "open_total": 132.5,
+   "open_over_price": -112,
+   "open_under_price": -110,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 130.5,
+     "over_price": -140,
+     "under_price": 111
+    },
+    {
+     "total": 131.0,
+     "over_price": -134,
+     "under_price": 106
+    },
+    {
+     "total": 131.5,
+     "over_price": -126,
+     "under_price": 101
+    },
+    {
+     "total": 132.0,
+     "over_price": -120,
+     "under_price": -105
+    },
+    {
+     "total": 133.0,
+     "over_price": -106,
+     "under_price": -118
+    },
+    {
+     "total": 133.5,
+     "over_price": -101,
+     "under_price": -125
+    },
+    {
+     "total": 134.0,
+     "over_price": 105,
+     "under_price": -132
+    },
+    {
+     "total": 134.5,
+     "over_price": 110,
+     "under_price": -138
+    }
+   ]
+  },
+  {
+   "id": "1642277543",
+   "league": "CBB",
+   "away": "Longwood",
+   "home": "Georgia Tech",
+   "start_ct": "Tue 12/22 06:00 PM",
+   "live": false,
+   "home_spread": -10.5,
+   "away_spread": 10.5,
+   "away_spread_price": -112,
+   "home_spread_price": -106,
+   "open_home_spread": -10.5,
+   "open_away_spread_price": -112,
+   "open_home_spread_price": -106,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -12.5,
+     "away": 12.5,
+     "away_price": -164,
+     "home_price": 133
+    },
+    {
+     "home": -12.0,
+     "away": 12.0,
+     "away_price": -151,
+     "home_price": 124
+    },
+    {
+     "home": -11.5,
+     "away": 11.5,
+     "away_price": -138,
+     "home_price": 114
+    },
+    {
+     "home": -11.0,
+     "away": 11.0,
+     "away_price": -126,
+     "home_price": 104
+    },
+    {
+     "home": -10.0,
+     "away": 10.0,
+     "away_price": -102,
+     "home_price": -119
+    },
+    {
+     "home": -9.5,
+     "away": 9.5,
+     "away_price": 108,
+     "home_price": -131
+    },
+    {
+     "home": -9.0,
+     "away": 9.0,
+     "away_price": 117,
+     "home_price": -143
+    },
+    {
+     "home": -8.5,
+     "away": 8.5,
+     "away_price": 126,
+     "home_price": -155
+    }
+   ],
+   "total": 165.5,
+   "over_price": -111,
+   "under_price": -111,
+   "open_total": 165.5,
+   "open_over_price": -111,
+   "open_under_price": -111,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 163.5,
+     "over_price": -139,
+     "under_price": 110
+    },
+    {
+     "total": 164.0,
+     "over_price": -132,
+     "under_price": 105
+    },
+    {
+     "total": 164.5,
+     "over_price": -125,
+     "under_price": -100
+    },
+    {
+     "total": 165.0,
+     "over_price": -118,
+     "under_price": -106
+    },
+    {
+     "total": 166.0,
+     "over_price": -105,
+     "under_price": -119
+    },
+    {
+     "total": 166.5,
+     "over_price": 100,
+     "under_price": -126
+    },
+    {
+     "total": 167.0,
+     "over_price": 106,
+     "under_price": -133
+    },
+    {
+     "total": 167.5,
+     "over_price": 111,
+     "under_price": -140
+    }
+   ]
+  },
+  {
+   "id": "1642371496",
+   "league": "CBB",
+   "away": "Fairleigh Dickinson",
+   "home": "Indiana",
+   "start_ct": "Tue 12/22 06:00 PM",
+   "live": false,
+   "home_spread": -36.0,
+   "away_spread": 36.0,
+   "away_spread_price": -110,
+   "home_spread_price": -108,
+   "open_home_spread": -36.0,
+   "open_away_spread_price": -110,
+   "open_home_spread_price": -108,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -37.0,
+     "away": 37.0,
+     "away_price": -133,
+     "home_price": 110
+    },
+    {
+     "home": -36.5,
+     "away": 36.5,
+     "away_price": -122,
+     "home_price": 101
+    },
+    {
+     "home": -35.5,
+     "away": 35.5,
+     "away_price": -101,
+     "home_price": -120
+    },
+    {
+     "home": -35.0,
+     "away": 35.0,
+     "away_price": 108,
+     "home_price": -131
+    }
+   ],
+   "total": 150.5,
+   "over_price": -111,
+   "under_price": -111,
+   "open_total": 150.5,
+   "open_over_price": -111,
+   "open_under_price": -111,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 149.5,
+     "over_price": -125,
+     "under_price": -100
+    },
+    {
+     "total": 150.0,
+     "over_price": -119,
+     "under_price": -106
+    },
+    {
+     "total": 151.0,
+     "over_price": -106,
+     "under_price": -119
+    },
+    {
+     "total": 151.5,
+     "over_price": -100,
+     "under_price": -126
+    }
+   ]
+  },
+  {
    "id": "1642362406",
    "league": "CBB",
    "away": "Wright State",
@@ -3654,6 +5444,119 @@
      "total": 148.5,
      "over_price": 113,
      "under_price": -140
+    }
+   ]
+  },
+  {
+   "id": "1642271837",
+   "league": "CBB",
+   "away": "Elon",
+   "home": "Radford",
+   "start_ct": "Tue 12/22 06:00 PM",
+   "live": false,
+   "home_spread": 1.5,
+   "away_spread": -1.5,
+   "away_spread_price": -112,
+   "home_spread_price": -106,
+   "open_home_spread": 1.5,
+   "open_away_spread_price": -112,
+   "open_home_spread_price": -106,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -1.5,
+     "away": 1.5,
+     "away_price": -145,
+     "home_price": 119
+    },
+    {
+     "home": -1.0,
+     "away": 1.0,
+     "away_price": -137,
+     "home_price": 113
+    },
+    {
+     "home": 1.0,
+     "away": -1.0,
+     "away_price": -121,
+     "home_price": -100
+    },
+    {
+     "home": 2.0,
+     "away": -2.0,
+     "away_price": -102,
+     "home_price": -119
+    },
+    {
+     "home": 2.5,
+     "away": -2.5,
+     "away_price": 108,
+     "home_price": -131
+    },
+    {
+     "home": 3.0,
+     "away": -3.0,
+     "away_price": 117,
+     "home_price": -143
+    },
+    {
+     "home": 3.5,
+     "away": -3.5,
+     "away_price": 127,
+     "home_price": -155
+    }
+   ],
+   "total": 144.0,
+   "over_price": -113,
+   "under_price": -111,
+   "open_total": 144.0,
+   "open_over_price": -113,
+   "open_under_price": -111,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 141.5,
+     "over_price": -147,
+     "under_price": 116
+    },
+    {
+     "total": 142.0,
+     "over_price": -141,
+     "under_price": 111
+    },
+    {
+     "total": 142.5,
+     "over_price": -133,
+     "under_price": 106
+    },
+    {
+     "total": 143.0,
+     "over_price": -126,
+     "under_price": 100
+    },
+    {
+     "total": 143.5,
+     "over_price": -118,
+     "under_price": -105
+    },
+    {
+     "total": 144.5,
+     "over_price": -107,
+     "under_price": -118
+    },
+    {
+     "total": 145.0,
+     "over_price": -101,
+     "under_price": -124
+    },
+    {
+     "total": 145.5,
+     "over_price": 103,
+     "under_price": -130
     }
    ]
   },
@@ -4219,6 +6122,81 @@
    ]
   },
   {
+   "id": "1642277553",
+   "league": "CBB",
+   "away": "Chicago State",
+   "home": "Missouri",
+   "start_ct": "Tue 12/22 07:00 PM",
+   "live": false,
+   "home_spread": -30.0,
+   "away_spread": 30.0,
+   "away_spread_price": -109,
+   "home_spread_price": -111,
+   "open_home_spread": -30.0,
+   "open_away_spread_price": -109,
+   "open_home_spread_price": -111,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -31.5,
+     "away": 31.5,
+     "away_price": -144,
+     "home_price": 118
+    },
+    {
+     "home": -31.0,
+     "away": 31.0,
+     "away_price": -132,
+     "home_price": 109
+    },
+    {
+     "home": -30.5,
+     "away": 30.5,
+     "away_price": -119,
+     "home_price": -100
+    },
+    {
+     "home": -29.5,
+     "away": 29.5,
+     "away_price": 100,
+     "home_price": -121
+    }
+   ],
+   "total": 144.5,
+   "over_price": -108,
+   "under_price": -114,
+   "open_total": 144.5,
+   "open_over_price": -108,
+   "open_under_price": -114,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 143.5,
+     "over_price": -122,
+     "under_price": -103
+    },
+    {
+     "total": 144.0,
+     "over_price": -116,
+     "under_price": -108
+    },
+    {
+     "total": 145.0,
+     "over_price": -103,
+     "under_price": -122
+    },
+    {
+     "total": 145.5,
+     "over_price": 102,
+     "under_price": -129
+    }
+   ]
+  },
+  {
    "id": "1642271849",
    "league": "CBB",
    "away": "St. Thomas",
@@ -4538,6 +6516,81 @@
      "total": 221.0,
      "over_price": 111,
      "under_price": -127
+    }
+   ]
+  },
+  {
+   "id": "1642271858",
+   "league": "CBB",
+   "away": "Lehigh",
+   "home": "Auburn",
+   "start_ct": "Tue 12/22 07:30 PM",
+   "live": false,
+   "home_spread": -31.5,
+   "away_spread": 31.5,
+   "away_spread_price": -110,
+   "home_spread_price": -108,
+   "open_home_spread": -31.5,
+   "open_away_spread_price": -110,
+   "open_home_spread_price": -108,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -32.5,
+     "away": 32.5,
+     "away_price": -134,
+     "home_price": 110
+    },
+    {
+     "home": -32.0,
+     "away": 32.0,
+     "away_price": -123,
+     "home_price": 101
+    },
+    {
+     "home": -31.0,
+     "away": 31.0,
+     "away_price": -101,
+     "home_price": -120
+    },
+    {
+     "home": -30.5,
+     "away": 30.5,
+     "away_price": 108,
+     "home_price": -131
+    }
+   ],
+   "total": 147.5,
+   "over_price": -111,
+   "under_price": -111,
+   "open_total": 147.5,
+   "open_over_price": -111,
+   "open_under_price": -111,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 146.5,
+     "over_price": -125,
+     "under_price": -100
+    },
+    {
+     "total": 147.0,
+     "over_price": -119,
+     "under_price": -106
+    },
+    {
+     "total": 148.0,
+     "over_price": -106,
+     "under_price": -119
+    },
+    {
+     "total": 148.5,
+     "over_price": -100,
+     "under_price": -126
     }
    ]
   },
@@ -6098,6 +8151,81 @@
    ]
   },
   {
+   "id": "1642277591",
+   "league": "CBB",
+   "away": "Alabama State",
+   "home": "Hawaii",
+   "start_ct": "Tue 12/22 10:59 PM",
+   "live": false,
+   "home_spread": -23.5,
+   "away_spread": 23.5,
+   "away_spread_price": -110,
+   "home_spread_price": -108,
+   "open_home_spread": -23.5,
+   "open_away_spread_price": -110,
+   "open_home_spread_price": -108,
+   "spread_move": 0.0,
+   "spread_changes": 0,
+   "spread_last_line_move_ct": null,
+   "alt_spreads": [
+    {
+     "home": -24.5,
+     "away": 24.5,
+     "away_price": -134,
+     "home_price": 110
+    },
+    {
+     "home": -24.0,
+     "away": 24.0,
+     "away_price": -123,
+     "home_price": 101
+    },
+    {
+     "home": -23.0,
+     "away": 23.0,
+     "away_price": -101,
+     "home_price": -120
+    },
+    {
+     "home": -22.5,
+     "away": 22.5,
+     "away_price": 108,
+     "home_price": -130
+    }
+   ],
+   "total": 136.0,
+   "over_price": -113,
+   "under_price": -111,
+   "open_total": 136.0,
+   "open_over_price": -113,
+   "open_under_price": -111,
+   "total_move": 0.0,
+   "total_changes": 0,
+   "total_last_line_move_ct": null,
+   "alt_totals": [
+    {
+     "total": 134.5,
+     "over_price": -134,
+     "under_price": 106
+    },
+    {
+     "total": 135.0,
+     "over_price": -127,
+     "under_price": 101
+    },
+    {
+     "total": 135.5,
+     "over_price": -119,
+     "under_price": -104
+    },
+    {
+     "total": 136.5,
+     "over_price": -107,
+     "under_price": -118
+    }
+   ]
+  },
+  {
    "id": "1641857839",
    "league": "CFB",
    "away": "UL Lafayette",
@@ -6225,62 +8353,62 @@
    "live": false,
    "home_spread": -10.0,
    "away_spread": 10.0,
-   "away_spread_price": -106,
-   "home_spread_price": -110,
+   "away_spread_price": -105,
+   "home_spread_price": -111,
    "open_home_spread": -8.0,
    "open_away_spread_price": -111,
    "open_home_spread_price": -109,
    "spread_move": -2.0,
-   "spread_changes": 6,
+   "spread_changes": 7,
    "spread_last_line_move_ct": "06:05 PM",
    "alt_spreads": [
     {
      "home": -12.0,
      "away": 12.0,
-     "away_price": -134,
-     "home_price": 110
+     "away_price": -133,
+     "home_price": 109
     },
     {
      "home": -11.5,
      "away": 11.5,
-     "away_price": -129,
-     "home_price": 107
+     "away_price": -128,
+     "home_price": 106
     },
     {
      "home": -11.0,
      "away": 11.0,
-     "away_price": -123,
-     "home_price": 102
+     "away_price": -122,
+     "home_price": 101
     },
     {
      "home": -10.5,
      "away": 10.5,
-     "away_price": -117,
-     "home_price": -103
+     "away_price": -116,
+     "home_price": -104
     },
     {
      "home": -9.5,
      "away": 9.5,
-     "away_price": -100,
-     "home_price": -121
+     "away_price": 101,
+     "home_price": -122
     },
     {
      "home": -9.0,
      "away": 9.0,
-     "away_price": 102,
-     "home_price": -124
+     "away_price": 104,
+     "home_price": -125
     },
     {
      "home": -8.5,
      "away": 8.5,
-     "away_price": 105,
-     "home_price": -127
+     "away_price": 106,
+     "home_price": -129
     },
     {
      "home": -8.0,
      "away": 8.0,
-     "away_price": 112,
-     "home_price": -136
+     "away_price": 113,
+     "home_price": -137
     }
    ],
    "total": 54.5,
@@ -6301,7 +8429,7 @@
     {
      "total": 53.0,
      "over_price": -129,
-     "under_price": 104
+     "under_price": 105
     },
     {
      "total": 53.5,
@@ -6311,7 +8439,7 @@
     {
      "total": 54.0,
      "over_price": -118,
-     "under_price": -105
+     "under_price": -104
     },
     {
      "total": 55.0,
@@ -6331,7 +8459,7 @@
     {
      "total": 56.5,
      "over_price": 115,
-     "under_price": -143
+     "under_price": -142
     }
    ]
   },
@@ -6576,62 +8704,62 @@
    "live": false,
    "home_spread": 2.0,
    "away_spread": -2.0,
-   "away_spread_price": -110,
-   "home_spread_price": -110,
+   "away_spread_price": -112,
+   "home_spread_price": -108,
    "open_home_spread": 2.5,
    "open_away_spread_price": -113,
    "open_home_spread_price": -104,
    "spread_move": -0.5,
-   "spread_changes": 5,
+   "spread_changes": 6,
    "spread_last_line_move_ct": "08:06 PM",
    "alt_spreads": [
     {
      "home": -1.0,
      "away": 1.0,
-     "away_price": -139,
-     "home_price": 114
+     "away_price": -140,
+     "home_price": 115
     },
     {
      "home": 1.0,
      "away": -1.0,
-     "away_price": -123,
-     "home_price": 102
+     "away_price": -125,
+     "home_price": 103
     },
     {
      "home": 1.5,
      "away": -1.5,
-     "away_price": -116,
-     "home_price": -104
+     "away_price": -117,
+     "home_price": -103
     },
     {
      "home": 2.5,
      "away": -2.5,
-     "away_price": -103,
-     "home_price": -113
+     "away_price": -104,
+     "home_price": -112
     },
     {
      "home": 3.0,
      "away": -3.0,
-     "away_price": 110,
-     "home_price": -134
+     "away_price": 109,
+     "home_price": -133
     },
     {
      "home": 3.5,
      "away": -3.5,
-     "away_price": 125,
-     "home_price": -152
+     "away_price": 123,
+     "home_price": -151
     },
     {
      "home": 4.0,
      "away": -4.0,
-     "away_price": 133,
-     "home_price": -163
+     "away_price": 131,
+     "home_price": -161
     },
     {
      "home": 4.5,
      "away": -4.5,
-     "away_price": 138,
-     "home_price": -170
+     "away_price": 137,
+     "home_price": -169
     }
    ],
    "total": 46.5,
@@ -6695,56 +8823,56 @@
    "live": false,
    "home_spread": -2.5,
    "away_spread": 2.5,
-   "away_spread_price": -106,
-   "home_spread_price": -110,
+   "away_spread_price": -104,
+   "home_spread_price": -112,
    "open_home_spread": -2.0,
    "open_away_spread_price": -107,
    "open_home_spread_price": -113,
    "spread_move": -0.5,
-   "spread_changes": 3,
+   "spread_changes": 4,
    "spread_last_line_move_ct": "08:06 PM",
    "alt_spreads": [
     {
      "home": -4.5,
      "away": 4.5,
-     "away_price": -162,
-     "home_price": 132
+     "away_price": -160,
+     "home_price": 130
     },
     {
      "home": -4.0,
      "away": 4.0,
-     "away_price": -155,
-     "home_price": 126
+     "away_price": -152,
+     "home_price": 124
     },
     {
      "home": -3.5,
      "away": 3.5,
-     "away_price": -145,
-     "home_price": 119
+     "away_price": -143,
+     "home_price": 117
     },
     {
      "home": -3.0,
      "away": 3.0,
-     "away_price": -126,
-     "home_price": 104
+     "away_price": -124,
+     "home_price": 102
     },
     {
      "home": -2.0,
      "away": 2.0,
-     "away_price": -102,
-     "home_price": -118
+     "away_price": -101,
+     "home_price": -120
     },
     {
      "home": -1.5,
      "away": 1.5,
-     "away_price": 102,
-     "home_price": -124
+     "away_price": 104,
+     "home_price": -126
     },
     {
      "home": -1.0,
      "away": 1.0,
-     "away_price": 109,
-     "home_price": -132
+     "away_price": 111,
+     "home_price": -135
     }
    ],
    "total": 51.0,
@@ -7133,18 +9261,18 @@
      "home": 4.0,
      "away": -4.0,
      "away_price": 117,
-     "home_price": -135
+     "home_price": -134
     },
     {
      "home": 4.5,
      "away": -4.5,
-     "away_price": 124,
+     "away_price": 123,
      "home_price": -144
     },
     {
      "home": 5.0,
      "away": -5.0,
-     "away_price": 130,
+     "away_price": 129,
      "home_price": -151
     },
     {
@@ -7154,65 +9282,65 @@
      "home_price": -158
     }
    ],
-   "total": 51.5,
-   "over_price": -105,
-   "under_price": -109,
+   "total": 52.0,
+   "over_price": -110,
+   "under_price": -106,
    "open_total": 49.5,
    "open_over_price": -106,
    "open_under_price": -110,
-   "total_move": 2.0,
-   "total_changes": 15,
-   "total_last_line_move_ct": "11:11 PM",
+   "total_move": 2.5,
+   "total_changes": 16,
+   "total_last_line_move_ct": "08:19 AM",
    "alt_totals": [
     {
      "total": 49.0,
-     "over_price": -150,
-     "under_price": 128
+     "over_price": -170,
+     "under_price": 143
     },
     {
      "total": 49.5,
-     "over_price": -141,
-     "under_price": 120
+     "over_price": -159,
+     "under_price": 135
     },
     {
      "total": 50.0,
-     "over_price": -131,
-     "under_price": 112
+     "over_price": -148,
+     "under_price": 126
     },
     {
      "total": 50.5,
-     "over_price": -123,
-     "under_price": 105
+     "over_price": -138,
+     "under_price": 118
     },
     {
      "total": 51.0,
-     "over_price": -114,
-     "under_price": -102
+     "over_price": -128,
+     "under_price": 110
     },
     {
-     "total": 52.0,
-     "over_price": 102,
-     "under_price": -119
+     "total": 51.5,
+     "over_price": -117,
+     "under_price": 103
     },
     {
      "total": 52.5,
-     "over_price": 110,
-     "under_price": -128
+     "over_price": -102,
+     "under_price": -114
     },
     {
      "total": 53.0,
-     "over_price": 117,
-     "under_price": -137
+     "over_price": 104,
+     "under_price": -122
     },
     {
      "total": 53.5,
-     "over_price": 125,
-     "under_price": -147
+     "over_price": 112,
+     "under_price": -131
     },
     {
      "total": 54.0,
-     "over_price": 134,
-     "under_price": -158
+     "over_price": 119,
+     "under_price": -140
     }
    ]
   },
@@ -7237,38 +9365,38 @@
     {
      "home": -6.5,
      "away": 6.5,
-     "away_price": -163,
-     "home_price": 140
+     "away_price": -162,
+     "home_price": 139
     },
     {
      "home": -6.0,
      "away": 6.0,
-     "away_price": -154,
+     "away_price": -153,
      "home_price": 133
     },
     {
      "home": -5.5,
      "away": 5.5,
-     "away_price": -141,
+     "away_price": -140,
      "home_price": 123
     },
     {
      "home": -5.0,
      "away": 5.0,
-     "away_price": -135,
+     "away_price": -134,
      "home_price": 119
     },
     {
      "home": -4.5,
      "away": 4.5,
-     "away_price": -127,
-     "home_price": 112
+     "away_price": -126,
+     "home_price": 111
     },
     {
      "home": -4.0,
      "away": 4.0,
-     "away_price": -119,
-     "home_price": 104
+     "away_price": -118,
+     "home_price": 103
     },
     {
      "home": -3.0,
@@ -7283,65 +9411,65 @@
      "home_price": -150
     }
    ],
-   "total": 40.0,
-   "over_price": -112,
-   "under_price": -104,
+   "total": 40.5,
+   "over_price": -109,
+   "under_price": -105,
    "open_total": 40.5,
    "open_over_price": -106,
    "open_under_price": -108,
-   "total_move": -0.5,
-   "total_changes": 2,
-   "total_last_line_move_ct": "09:23 AM",
+   "total_move": 0.0,
+   "total_changes": 3,
+   "total_last_line_move_ct": "08:19 AM",
    "alt_totals": [
     {
      "total": 38.0,
+     "over_price": -158,
+     "under_price": 134
+    },
+    {
+     "total": 38.5,
      "over_price": -147,
      "under_price": 125
     },
     {
-     "total": 38.5,
-     "over_price": -138,
-     "under_price": 118
-    },
-    {
      "total": 39.0,
-     "over_price": -129,
-     "under_price": 110
+     "over_price": -137,
+     "under_price": 117
     },
     {
      "total": 39.5,
-     "over_price": -120,
-     "under_price": 103
+     "over_price": -128,
+     "under_price": 110
     },
     {
-     "total": 40.5,
-     "over_price": -103,
-     "under_price": -112
+     "total": 40.0,
+     "over_price": -119,
+     "under_price": 102
     },
     {
      "total": 41.0,
-     "over_price": 104,
-     "under_price": -122
+     "over_price": -102,
+     "under_price": -114
     },
     {
      "total": 41.5,
+     "over_price": 105,
+     "under_price": -123
+    },
+    {
+     "total": 42.0,
      "over_price": 112,
      "under_price": -131
     },
     {
-     "total": 42.0,
-     "over_price": 119,
-     "under_price": -140
-    },
-    {
      "total": 42.5,
-     "over_price": 128,
-     "under_price": -150
+     "over_price": 120,
+     "under_price": -141
     },
     {
      "total": 43.0,
-     "over_price": 136,
-     "under_price": -161
+     "over_price": 128,
+     "under_price": -150
     }
    ]
   },
@@ -8096,32 +10224,32 @@
     {
      "home": -9.5,
      "away": 9.5,
-     "away_price": -147,
+     "away_price": -146,
      "home_price": 126
     },
     {
      "home": -9.0,
      "away": 9.0,
-     "away_price": -143,
-     "home_price": 123
+     "away_price": -142,
+     "home_price": 122
     },
     {
      "home": -8.5,
      "away": 8.5,
-     "away_price": -137,
-     "home_price": 118
+     "away_price": -136,
+     "home_price": 117
     },
     {
      "home": -8.0,
      "away": 8.0,
-     "away_price": -129,
-     "home_price": 112
+     "away_price": -128,
+     "home_price": 111
     },
     {
      "home": -7.5,
      "away": 7.5,
      "away_price": -119,
-     "home_price": 105
+     "home_price": 104
     },
     {
      "home": -6.5,
@@ -8139,7 +10267,7 @@
      "home": -5.5,
      "away": 5.5,
      "away_price": 116,
-     "home_price": -134
+     "home_price": -135
     },
     {
      "home": -5.0,
@@ -8154,65 +10282,65 @@
      "home_price": -148
     }
    ],
-   "total": 41.5,
-   "over_price": -107,
-   "under_price": -107,
+   "total": 42.0,
+   "over_price": -111,
+   "under_price": -105,
    "open_total": 41.5,
    "open_over_price": -107,
    "open_under_price": -107,
-   "total_move": 0.0,
-   "total_changes": 0,
-   "total_last_line_move_ct": null,
+   "total_move": 0.5,
+   "total_changes": 1,
+   "total_last_line_move_ct": "08:19 AM",
    "alt_totals": [
     {
      "total": 39.0,
-     "over_price": -154,
-     "under_price": 130
+     "over_price": -171,
+     "under_price": 145
     },
     {
      "total": 39.5,
-     "over_price": -144,
-     "under_price": 122
+     "over_price": -160,
+     "under_price": 136
     },
     {
      "total": 40.0,
-     "over_price": -134,
-     "under_price": 114
+     "over_price": -149,
+     "under_price": 127
     },
     {
      "total": 40.5,
-     "over_price": -125,
-     "under_price": 107
+     "over_price": -139,
+     "under_price": 119
     },
     {
      "total": 41.0,
-     "over_price": -116,
-     "under_price": -100
+     "over_price": -129,
+     "under_price": 110
     },
     {
-     "total": 42.0,
-     "over_price": 100,
-     "under_price": -117
+     "total": 41.5,
+     "over_price": -118,
+     "under_price": 103
     },
     {
      "total": 42.5,
-     "over_price": 107,
-     "under_price": -126
+     "over_price": -103,
+     "under_price": -113
     },
     {
      "total": 43.0,
-     "over_price": 115,
-     "under_price": -134
+     "over_price": 104,
+     "under_price": -121
     },
     {
      "total": 43.5,
-     "over_price": 123,
-     "under_price": -144
+     "over_price": 111,
+     "under_price": -130
     },
     {
      "total": 44.0,
-     "over_price": 131,
-     "under_price": -154
+     "over_price": 118,
+     "under_price": -139
     }
    ]
   },
@@ -9059,7 +11187,7 @@
     {
      "home": 4.0,
      "away": -4.0,
-     "away_price": -102,
+     "away_price": -101,
      "home_price": -112
     },
     {
@@ -9087,65 +11215,65 @@
      "home_price": -144
     }
    ],
-   "total": 54.0,
-   "over_price": -106,
-   "under_price": -108,
+   "total": 54.5,
+   "over_price": -109,
+   "under_price": -107,
    "open_total": 54.0,
    "open_over_price": -105,
    "open_under_price": -109,
-   "total_move": 0.0,
-   "total_changes": 1,
-   "total_last_line_move_ct": null,
+   "total_move": 0.5,
+   "total_changes": 2,
+   "total_last_line_move_ct": "08:19 AM",
    "alt_totals": [
     {
      "total": 51.5,
-     "over_price": -153,
-     "under_price": 130
+     "over_price": -169,
+     "under_price": 143
     },
     {
      "total": 52.0,
-     "over_price": -143,
-     "under_price": 122
+     "over_price": -158,
+     "under_price": 134
     },
     {
      "total": 52.5,
-     "over_price": -133,
-     "under_price": 114
+     "over_price": -147,
+     "under_price": 125
     },
     {
      "total": 53.0,
-     "over_price": -124,
-     "under_price": 107
+     "over_price": -137,
+     "under_price": 117
     },
     {
      "total": 53.5,
-     "over_price": -116,
-     "under_price": -101
+     "over_price": -128,
+     "under_price": 109
     },
     {
-     "total": 54.5,
-     "over_price": 101,
-     "under_price": -118
+     "total": 54.0,
+     "over_price": -117,
+     "under_price": 102
     },
     {
      "total": 55.0,
-     "over_price": 108,
-     "under_price": -126
+     "over_price": -102,
+     "under_price": -114
     },
     {
      "total": 55.5,
-     "over_price": 115,
-     "under_price": -135
+     "over_price": 105,
+     "under_price": -122
     },
     {
      "total": 56.0,
-     "over_price": 124,
-     "under_price": -145
+     "over_price": 112,
+     "under_price": -131
     },
     {
      "total": 56.5,
-     "over_price": 132,
-     "under_price": -155
+     "over_price": 120,
+     "under_price": -140
     }
    ]
   },
@@ -9158,62 +11286,62 @@
    "live": false,
    "home_spread": -2.0,
    "away_spread": 2.0,
-   "away_spread_price": -107,
-   "home_spread_price": -113,
+   "away_spread_price": -109,
+   "home_spread_price": -111,
    "open_home_spread": -3.5,
    "open_away_spread_price": -110,
    "open_home_spread_price": -106,
    "spread_move": 1.5,
-   "spread_changes": 8,
+   "spread_changes": 9,
    "spread_last_line_move_ct": "09:38 AM",
    "alt_spreads": [
     {
      "home": -4.5,
      "away": 4.5,
-     "away_price": -167,
-     "home_price": 136
+     "away_price": -169,
+     "home_price": 137
     },
     {
      "home": -4.0,
      "away": 4.0,
-     "away_price": -160,
-     "home_price": 131
+     "away_price": -162,
+     "home_price": 132
     },
     {
      "home": -3.5,
      "away": 3.5,
-     "away_price": -151,
-     "home_price": 123
+     "away_price": -153,
+     "home_price": 125
     },
     {
      "home": -3.0,
      "away": 3.0,
-     "away_price": -132,
-     "home_price": 109
+     "away_price": -134,
+     "home_price": 110
     },
     {
      "home": -2.5,
      "away": 2.5,
-     "away_price": -111,
-     "home_price": -105
+     "away_price": -113,
+     "home_price": -103
     },
     {
      "home": -1.5,
      "away": 1.5,
-     "away_price": -102,
-     "home_price": -119
+     "away_price": -103,
+     "home_price": -118
     },
     {
      "home": -1.0,
      "away": 1.0,
-     "away_price": 105,
-     "home_price": -127
+     "away_price": 104,
+     "home_price": -126
     },
     {
      "home": 1.0,
      "away": -1.0,
-     "away_price": 119,
-     "home_price": -145
+     "away_price": 117,
+     "home_price": -143
     }
    ],
    "total": 49.5,
@@ -9277,62 +11405,62 @@
    "live": false,
    "home_spread": -4.5,
    "away_spread": 4.5,
-   "away_spread_price": -110,
-   "home_spread_price": -110,
+   "away_spread_price": -108,
+   "home_spread_price": -112,
    "open_home_spread": -5.0,
    "open_away_spread_price": -109,
    "open_home_spread_price": -111,
    "spread_move": 0.5,
-   "spread_changes": 1,
+   "spread_changes": 2,
    "spread_last_line_move_ct": "01:51 AM",
    "alt_spreads": [
     {
      "home": -7.5,
      "away": 7.5,
-     "away_price": -169,
-     "home_price": 137
+     "away_price": -166,
+     "home_price": 135
     },
     {
      "home": -7.0,
      "away": 7.0,
-     "away_price": -154,
-     "home_price": 126
+     "away_price": -151,
+     "home_price": 124
     },
     {
      "home": -6.5,
      "away": 6.5,
-     "away_price": -135,
-     "home_price": 111
+     "away_price": -133,
+     "home_price": 110
     },
     {
      "home": -6.0,
      "away": 6.0,
-     "away_price": -128,
-     "home_price": 106
+     "away_price": -126,
+     "home_price": 104
     },
     {
      "home": -5.5,
      "away": 5.5,
-     "away_price": -118,
-     "home_price": 101
+     "away_price": -116,
+     "home_price": -100
     },
     {
      "home": -5.0,
      "away": 5.0,
-     "away_price": -115,
-     "home_price": -105
+     "away_price": -113,
+     "home_price": -107
     },
     {
      "home": -4.0,
      "away": 4.0,
-     "away_price": -104,
-     "home_price": -116
+     "away_price": -102,
+     "home_price": -118
     },
     {
      "home": -3.5,
      "away": 3.5,
-     "away_price": 101,
-     "home_price": -123
+     "away_price": 103,
+     "home_price": -125
     }
    ],
    "total": 51.0,
@@ -9347,7 +11475,7 @@
    "alt_totals": [
     {
      "total": 49.0,
-     "over_price": -138,
+     "over_price": -137,
      "under_price": 109
     },
     {
@@ -9382,7 +11510,7 @@
     },
     {
      "total": 53.0,
-     "over_price": 115,
+     "over_price": 116,
      "under_price": -146
     }
    ]
