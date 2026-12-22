@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 22, 01:36 AM CT
+PINNACLE BOARD - updated Tue Dec 22, 01:44 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -21,8 +21,8 @@ Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
 Fri 12/25 03:30 PM | Buffalo Bills @ Denver Broncos
   SPREAD: Buffalo Bills -3 (-110) / Denver Broncos +3 (-102) | open Denver Broncos +3.5 | move -0.5 | last line move 07:01 PM
   ALT SPREADS (Denver Broncos): +1 +136/-159, +1.5 +129/-151, +2 +123/-142, +2.5 +118/-134, +3.5 -126/+111, +4 -135/+117, +4.5 -144/+124, +5 -151/+130, +5.5 -158/+135
-  TOTAL: 51.5 O -103 / U -111 | open 49.5 | move +2 | last line move 11:11 PM
-  ALT TOTALS (O/U): 49 -148/+126, 49.5 -139/+118, 50 -129/+111, 50.5 -121/+104, 51 -113/-104, 52 +104/-121, 52.5 +111/-130, 53 +119/-139, 53.5 +127/-150, 54 +135/-160
+  TOTAL: 51.5 O -105 / U -109 | open 49.5 | move +2 | last line move 11:11 PM
+  ALT TOTALS (O/U): 49 -150/+128, 49.5 -141/+120, 50 -131/+112, 50.5 -123/+105, 51 -114/-102, 52 +102/-119, 52.5 +110/-128, 53 +117/-137, 53.5 +125/-147, 54 +134/-158
 Fri 12/25 07:15 PM | Los Angeles Rams @ Seattle Seahawks
   SPREAD: Los Angeles Rams +3.5 (-110) / Seattle Seahawks -3.5 (-105) | open Seattle Seahawks -5 | move +1.5 | last line move 09:39 AM
   ALT SPREADS (Seattle Seahawks): -6.5 +140/-163, -6 +133/-154, -5.5 +123/-141, -5 +119/-135, -4.5 +112/-127, -4 +104/-119, -3 -125/+108, -2.5 -150/+129
@@ -82,9 +82,9 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
 == College Football (33 games) ==
 Tue 12/22 12:30 PM | Delaware @ Miami Ohio
   SPREAD: Delaware -2.5 (-112) / Miami Ohio +2.5 (-104) | open Miami Ohio +2.5 | move 0 | last line move 01:15 PM
-  ALT SPREADS (Miami Ohio): +1 +109/-133, +1.5 +103/-125, +2 -101/-120, +3 -123/+102, +3.5 -142/+116, +4 -151/+124, +4.5 -158/+129
-  TOTAL: 56.5 O -110 / U -112 | open 55.5 | move +1 | last line move 11:27 PM
-  ALT TOTALS (O/U): 54 -145/+117, 54.5 -137/+111, 55 -128/+104, 55.5 -118/-104, 56 -112/-106, 57 -105/-118, 57.5 +100/-124, 58 +108/-133
+  ALT SPREADS (Miami Ohio): +1 +110/-133, +1.5 +104/-126, +2 -101/-120, +3 -123/+102, +3.5 -141/+116, +4 -151/+123, +4.5 -158/+129
+  TOTAL: 56.5 O -112 / U -110 | open 55.5 | move +1 | last line move 11:27 PM
+  ALT TOTALS (O/U): 54 -148/+119, 54.5 -140/+113, 55 -131/+106, 55.5 -121/-102, 56 -115/-104, 57 -107/-116, 57.5 -101/-122, 58 +106/-131
 Tue 12/22 04:00 PM | Toledo @ Georgia Southern
   SPREAD: Toledo +11 (-108) / Georgia Southern -11 (-108) | open Georgia Southern -7.5 | move -3.5 | last line move 04:13 PM
   ALT SPREADS (Georgia Southern): -13 +104/-126, -12.5 +100/-121, -12 -102/-118, -11.5 -105/-115, -10.5 -115/-105, -10 -123/+102, -9.5 -132/+109, -9 -135/+111
@@ -558,10 +558,10 @@ Tue 12/22 03:00 PM | Stony Brook @ Brown
   TOTAL: 137.5 O -109 / U -113 | open 137.5 | move 0
   ALT TOTALS (O/U): 136 -128/+104, 136.5 -121/-102, 137 -115/-107, 138 -101/-119, 138.5 +103/-127, 139 +109/-135, 139.5 +114/-142, 140 +121/-150
 Tue 12/22 03:00 PM | Southern Miss @ Mississippi
-  SPREAD: Southern Miss +27.5 (-113) / Mississippi -27.5 (-104) | open Mississippi -28 | move +0.5 | last line move 09:59 PM
-  ALT SPREADS (Mississippi): -28.5 +114/-137, -28 +105/-125, -27 -115/-103, -26.5 -126/+106
-  TOTAL: 148.5 O -108 / U -112 | open 149.5 | move -1 | last line move 09:59 PM
-  ALT TOTALS (O/U): 147.5 -121/-102, 148 -115/-107, 149 -102/-121, 149.5 +103/-128
+  SPREAD: Southern Miss +28 (-114) / Mississippi -28 (-104) | open Mississippi -28 | move 0 | last line move 01:44 AM
+  ALT SPREADS (Mississippi): -28.5 +105/-125, -27.5 -113/-103, -27 -126/+106, -26.5 -138/+115
+  TOTAL: 148.5 O -111 / U -109 | open 149.5 | move -1 | last line move 09:59 PM
+  ALT TOTALS (O/U): 147.5 -124/+101, 148 -118/-105, 149 -105/-117, 149.5 +101/-125
 Tue 12/22 03:00 PM | Cal State Bakersfield @ San Diego
   SPREAD: Cal State Bakersfield +9 (-113) / San Diego -9 (-103) | open San Diego -9 | move 0
   ALT SPREADS (San Diego): -11 +138/-166, -10.5 +128/-153, -10 +117/-140, -9.5 +107/-127, -8.5 -115/-103, -8 -127/+106, -7.5 -138/+116, -7 -150/+125
@@ -653,10 +653,10 @@ Tue 12/22 06:00 PM | Furman @ East Tenn State
   TOTAL: 147.5 O -114 / U -108 | open 146.5 | move +1 | last line move 11:11 PM
   ALT TOTALS (O/U): 145 -150/+121, 145.5 -142/+115, 146 -135/+109, 146.5 -128/+103, 147 -120/-101, 148 -107/-115, 148.5 -102/-121, 149 +103/-128
 Tue 12/22 06:00 PM | UC Santa Barbara @ Fresno State
-  SPREAD: UC Santa Barbara -6.5 (-114) / Fresno State +6.5 (-104) | open Fresno State +7 | move -0.5 | last line move 12:24 AM
-  ALT SPREADS (Fresno State): +5 +124/-148, +5.5 +115/-137, +6 +105/-125, +7 -115/-102, +7.5 -129/+108, +8 -142/+118, +8.5 -155/+129, +9 -168/+139
+  SPREAD: UC Santa Barbara -6 (-112) / Fresno State +6 (-105) | open Fresno State +7 | move -1 | last line move 01:44 AM
+  ALT SPREADS (Fresno State): +4 +135/-163, +4.5 +125/-150, +5 +115/-138, +5.5 +105/-125, +6.5 -117/-101, +7 -129/+108, +7.5 -141/+118, +8 -152/+127
   TOTAL: 144.5 O -111 / U -109 | open 144.5 | move 0
-  ALT TOTALS (O/U): 142.5 -140/+113, 143 -133/+108, 143.5 -126/+102, 144 -119/-103, 145 -106/-116, 145.5 -101/-123, 146 +105/-130, 146.5 +110/-136
+  ALT TOTALS (O/U): 142.5 -139/+112, 143 -132/+107, 143.5 -125/+101, 144 -118/-104, 145 -106/-117, 145.5 +100/-123, 146 +106/-131, 146.5 +111/-137
 Tue 12/22 06:00 PM | Wright State @ Miami Ohio
   SPREAD: Wright State +4 (-108) / Miami Ohio -4 (-108) | open Miami Ohio -4 | move 0
   ALT SPREADS (Miami Ohio): -6 +131/-157, -5.5 +121/-145, -5 +111/-133, -4.5 +101/-121, -3.5 -121/+102, -3 -134/+112, -2.5 -146/+122, -2 -158/+132
@@ -668,10 +668,10 @@ Tue 12/22 06:00 PM | St. Joseph's @ Penn State
   TOTAL: 149 O -111 / U -111 | open 148.5 | move +0.5 | last line move 12:08 AM
   ALT TOTALS (O/U): 146.5 -144/+116, 147 -138/+111, 147.5 -131/+106, 148 -125/+101, 148.5 -117/-104, 149.5 -105/-118, 150 +101/-124, 150.5 +106/-131
 Tue 12/22 06:00 PM | Temple @ Princeton
-  SPREAD: Temple -1 (-105) / Princeton +1 (-113) | open Princeton -1 | move +2 | last line move 11:44 PM
-  ALT SPREADS (Princeton): -2 +119/-142, -1.5 +108/-128, -1 +102/-119, +1.5 -120/+101, +2 -131/+110, +2.5 -142/+119
+  SPREAD: Temple +1 (-113) / Princeton -1 (-103) | open Princeton -1 | move 0 | last line move 01:44 AM
+  ALT SPREADS (Princeton): -3 +134/-161, -2.5 +123/-148, -2 +113/-135, -1.5 +103/-122, +1 -119/-100, +1.5 -126/+106, +2 -138/+115
   TOTAL: 146.5 O -107 / U -113 | open 146.5 | move 0
-  ALT TOTALS (O/U): 144.5 -136/+110, 145 -129/+105, 145.5 -122/-101, 146 -115/-107, 147 -103/-120, 147.5 +103/-127, 148 +108/-134, 148.5 +113/-140
+  ALT TOTALS (O/U): 144.5 -136/+110, 145 -130/+105, 145.5 -122/-101, 146 -115/-107, 147 -103/-120, 147.5 +103/-127, 148 +108/-134, 148.5 +113/-140
 Tue 12/22 06:30 PM | UC San Diego @ San Jose State
   SPREAD: UC San Diego +7.5 (-105) / San Jose State -7.5 (-114) | open San Jose State -8 | move +0.5 | last line move 11:27 PM
   ALT SPREADS (San Jose State): -10 +140/-169, -9.5 +129/-155, -9 +119/-142, -8.5 +108/-129, -8 -101/-115, -7 -125/+105, -6.5 -136/+114, -6 -148/+123
@@ -708,10 +708,10 @@ Tue 12/22 07:30 PM | Oklahoma @ SMU
   TOTAL: 147 O -112 / U -108 | open 148.5 | move -1.5 | last line move 09:27 PM
   ALT TOTALS (O/U): 145 -138/+112, 145.5 -131/+106, 146 -126/+102, 146.5 -119/-103, 147.5 -108/-115, 148 -101/-122, 148.5 +104/-128, 149 +110/-136
 Tue 12/22 07:30 PM | Creighton @ Xavier
-  SPREAD: Creighton +4.5 (-112) / Xavier -4.5 (-104) | open Xavier -4 | move -0.5 | last line move 01:28 AM
-  ALT SPREADS (Xavier): -6.5 +137/-165, -6 +126/-152, -5.5 +116/-139, -5 +106/-126, -4 -116/-102, -3.5 -128/+107, -3 -139/+117, -2.5 -151/+126
+  SPREAD: Creighton +4 (-113) / Xavier -4 (-104) | open Xavier -4 | move 0 | last line move 01:44 AM
+  ALT SPREADS (Xavier): -6 +137/-165, -5.5 +127/-152, -5 +116/-139, -4.5 +106/-126, -3.5 -116/-102, -3 -128/+107, -2.5 -139/+117, -2 -151/+126
   TOTAL: 160 O -108 / U -112 | open 160 | move 0
-  ALT TOTALS (O/U): 158 -137/+111, 158.5 -130/+105, 159 -123/-101, 159.5 -115/-107, 160.5 -103/-120, 161 +102/-126, 161.5 +107/-133, 162 +113/-140
+  ALT TOTALS (O/U): 158 -137/+111, 158.5 -129/+105, 159 -122/-101, 159.5 -115/-107, 160.5 -103/-120, 161 +103/-127, 161.5 +108/-133, 162 +113/-140
 Tue 12/22 08:00 PM | La Salle @ BYU
   SPREAD: La Salle +28 (-106) / BYU -28 (-110) | open BYU -28 | move 0
   ALT SPREADS (BYU): -29 +108/-128, -28.5 -101/-118, -27.5 -122/+103, -27 -134/+112
