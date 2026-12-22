@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Tue Dec 22, 01:20 AM CT
+PINNACLE BOARD - updated Tue Dec 22, 01:28 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (11 games) ==
+== NBA (13 games) ==
 Mon 12/21 06:10 PM | Philadelphia 76ers @ Charlotte Hornets
   SPREAD: Philadelphia 76ers -1 (-109) / Charlotte Hornets +1 (-103) | open Charlotte Hornets +1.5 | move -0.5 | last line move 06:06 PM
   ALT SPREADS (Charlotte Hornets): -2 +122/-137, -1.5 +113/-128, -1 +108/-122, +1.5 -108/-102, +2 -119/+106, +2.5 -129/+114, +3 -139/+123, +3.5 -149/+132, +4 -160/+141
@@ -58,3 +58,13 @@ Tue 12/22 06:10 PM | Toronto Raptors @ Washington Wizards
   ALT SPREADS (Washington Wizards): -3.5 +135/-156, -3 +125/-144, -2.5 +117/-134, -2 +109/-125, -1.5 +100/-115, +1 -118/+103, +1.5 -125/+109, +2 -134/+117
   TOTAL: 221 O -106 / U -110 | open 219 | move +2 | last line move 10:39 PM
   ALT TOTALS (O/U): 218 -143/+122, 218.5 -135/+116, 219 -130/+111, 219.5 -123/+106, 220 -118/+101, 220.5 -111/-103, 221.5 -102/-115, 222 +104/-121, 222.5 +108/-127, 223 +114/-133
+Tue 12/22 07:10 PM | Detroit Pistons @ Oklahoma City Thunder
+  SPREAD: Detroit Pistons +2.5 (-106) / Oklahoma City Thunder -2.5 (-106) | open Oklahoma City Thunder -2.5 | move 0
+  ALT SPREADS (Oklahoma City Thunder): -5 +136/-158, -4.5 +127/-147, -4 +119/-137, -3.5 +111/-127, -3 +102/-117, -2 -116/+101, -1.5 -126/+110, -1 -132/+115
+  TOTAL: 219 O -107 / U -109 | open 219 | move 0
+  ALT TOTALS (O/U): 216 -143/+122, 216.5 -135/+116, 217 -130/+111, 217.5 -123/+106, 218 -118/+101, 218.5 -111/-103, 219.5 -102/-114, 220 +103/-120, 220.5 +107/-125, 221 +113/-132
+Tue 12/22 09:40 PM | Dallas Mavericks @ Golden State Warriors
+  SPREAD: Dallas Mavericks +3.5 (-107) / Golden State Warriors -3.5 (-105) | open Golden State Warriors -3.5 | move 0
+  ALT SPREADS (Golden State Warriors): -6 +137/-158, -5.5 +128/-147, -5 +119/-137, -4.5 +111/-127, -4 +103/-118, -3 -116/+101, -2.5 -125/+109, -2 -135/+117, -1.5 -145/+126, -1 -151/+131
+  TOTAL: 227.5 O -107 / U -107 | open 227.5 | move 0
+  ALT TOTALS (O/U): 225 -136/+116, 225.5 -130/+111, 226 -124/+106, 226.5 -118/+101, 227 -113/-103, 228 -103/-113, 228.5 +102/-118, 229 +106/-124, 229.5 +111/-130, 230 +117/-137
