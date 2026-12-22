@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 22, 12:12 PM CT
+PINNACLE BOARD - updated Tue Dec 22, 12:21 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -10,9 +10,9 @@ Thu 12/24 07:15 PM | Houston Texans @ Philadelphia Eagles
   ALT TOTALS (O/U): 34 -157/+133, 34.5 -146/+125, 35 -136/+116, 35.5 -127/+109, 36 -119/+102, 37 -102/-115, 37.5 +106/-123, 38 +113/-132, 38.5 +121/-142, 39 +129/-151
 Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
   SPREAD: Green Bay Packers +3.5 (-106) / Chicago Bears -3.5 (-106) | open Chicago Bears -4.5 | move +1 | last line move 10:35 AM
-  ALT SPREADS (Chicago Bears): -6 +131/-153, -5.5 +122/-141, -5 +116/-135, -4.5 +111/-128, -4 +103/-117, -3 -128/+113, -2.5 -155/+134, -2 -164/+140, -1.5 -169/+144, -1 -186/+157
-  TOTAL: 49 O -104 / U -112 | open 48.5 | move +0.5 | last line move 12:04 PM
-  ALT TOTALS (O/U): 46 -160/+136, 46.5 -150/+127, 47 -140/+119, 47.5 -130/+111, 48 -121/+104, 48.5 -111/-103, 49.5 +103/-121, 50 +110/-129, 50.5 +118/-138, 51 +126/-148
+  ALT SPREADS (Chicago Bears): -6 +130/-152, -5.5 +121/-140, -5 +115/-134, -4.5 +111/-127, -4 +102/-116, -3 -129/+114, -2.5 -156/+135, -2 -165/+141, -1.5 -171/+145, -1 -187/+158
+  TOTAL: 48.5 O -111 / U -103 | open 48.5 | move 0 | last line move 12:21 PM
+  ALT TOTALS (O/U): 46 -160/+135, 46.5 -149/+127, 47 -139/+119, 47.5 -130/+111, 48 -121/+104, 49 -104/-113, 49.5 +104/-121, 50 +111/-129, 50.5 +118/-139, 51 +126/-148
 Fri 12/25 03:30 PM | Buffalo Bills @ Denver Broncos
   SPREAD: Buffalo Bills -3 (-110) / Denver Broncos +3 (-102) | open Denver Broncos +3.5 | move -0.5 | last line move 07:01 PM
   ALT SPREADS (Denver Broncos): +1 +136/-159, +1.5 +129/-151, +2 +123/-142, +2.5 +118/-134, +3.5 -126/+111, +4 -134/+117, +4.5 -144/+123, +5 -151/+129, +5.5 -158/+135
@@ -30,9 +30,9 @@ Sat 12/26 03:30 PM | Cincinnati Bengals @ Indianapolis Colts
   ALT TOTALS (O/U): 51 -153/+130, 51.5 -143/+122, 52 -133/+114, 52.5 -125/+107, 53 -116/-101, 54 +101/-117, 54.5 +108/-126, 55 +115/-135, 55.5 +123/-145, 56 +131/-155
 Sat 12/26 07:00 PM | Washington Commanders @ Minnesota Vikings
   SPREAD: Washington Commanders +7 (-107) / Minnesota Vikings -7 (-105) | open Minnesota Vikings -7 | move 0 | last line move 02:37 PM
-  ALT SPREADS (Minnesota Vikings): -9.5 +126/-146, -9 +122/-142, -8.5 +117/-136, -8 +111/-128, -7.5 +104/-119, -6.5 -117/+103, -6 -126/+110, -5.5 -135/+116, -5 -142/+122, -4.5 -148/+127
-  TOTAL: 42 O -111 / U -105 | open 41.5 | move +0.5 | last line move 08:19 AM
-  ALT TOTALS (O/U): 39 -171/+145, 39.5 -160/+136, 40 -149/+127, 40.5 -139/+119, 41 -129/+110, 41.5 -118/+103, 42.5 -103/-113, 43 +104/-121, 43.5 +111/-130, 44 +118/-139
+  ALT SPREADS (Minnesota Vikings): -9.5 +125/-146, -9 +122/-142, -8.5 +117/-136, -8 +111/-128, -7.5 +104/-118, -6.5 -117/+103, -6 -126/+110, -5.5 -135/+116, -5 -142/+122, -4.5 -148/+127
+  TOTAL: 42 O -112 / U -104 | open 41.5 | move +0.5 | last line move 08:19 AM
+  ALT TOTALS (O/U): 39 -173/+146, 39.5 -162/+137, 40 -151/+128, 40.5 -141/+120, 41 -131/+112, 41.5 -120/+104, 42.5 -104/-112, 43 +103/-120, 43.5 +110/-128, 44 +117/-137
 Sun 12/27 12:00 PM | Tampa Bay Buccaneers @ Atlanta Falcons
   SPREAD: Tampa Bay Buccaneers -3 (+101) / Atlanta Falcons +3 (-114) | open Atlanta Falcons +2.5 | move +0.5 | last line move 08:30 PM
   ALT SPREADS (Atlanta Falcons): +1 +123/-143, +1.5 +117/-135, +2 +112/-129, +2.5 +107/-121, +3.5 -138/+121, +4 -150/+130, +4.5 -158/+136, +5 -167/+143, +5.5 -175/+149
@@ -76,8 +76,8 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
 
 == College Football (33 games) ==
 Tue 12/22 12:30 PM | Delaware @ Miami Ohio
-  SPREAD: Delaware -4 (-107) / Miami Ohio +4 (-109) | open Miami Ohio +2.5 | move +1.5 | last line move 12:04 PM
-  ALT SPREADS (Miami Ohio): +1.5 +142/-168, +2 +138/-163, +2.5 +131/-154, +3 +115/-134, +3.5 -101/-112, +4.5 -116/-100, +5 -122/+105, +5.5 -128/+110
+  SPREAD: Delaware -4 (-109) / Miami Ohio +4 (-107) | open Miami Ohio +2.5 | move +1.5 | last line move 12:04 PM
+  ALT SPREADS (Miami Ohio): +1.5 +145/-172, +2 +141/-167, +2.5 +134/-158, +3 +117/-138, +3.5 +101/-114, +4.5 -114/-102, +5 -120/+103, +5.5 -126/+108
   TOTAL: 58.5 O -108 / U -108 | open 55.5 | move +3 | last line move 11:32 AM
   ALT TOTALS (O/U): 56.5 -141/+116, 57 -135/+111, 57.5 -127/+105, 58 -118/-102, 59 -102/-119, 59.5 +105/-128, 60 +110/-133, 60.5 +113/-138
 Tue 12/22 04:00 PM | Toledo @ Georgia Southern
