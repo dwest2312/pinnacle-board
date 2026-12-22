@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Mon Dec 21, 09:51 PM CT
+PINNACLE BOARD - updated Mon Dec 21, 09:59 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (10 games) ==
+== NBA (11 games) ==
 Mon 12/21 06:10 PM | Philadelphia 76ers @ Charlotte Hornets
   SPREAD: Philadelphia 76ers -1 (-109) / Charlotte Hornets +1 (-103) | open Charlotte Hornets +1.5 | move -0.5 | last line move 06:06 PM
   ALT SPREADS (Charlotte Hornets): -2 +122/-137, -1.5 +113/-128, -1 +108/-122, +1.5 -108/-102, +2 -119/+106, +2.5 -129/+114, +3 -139/+123, +3.5 -149/+132, +4 -160/+141
@@ -53,3 +53,8 @@ Mon 12/21 09:40 PM | Denver Nuggets @ Los Angeles Clippers
   ALT SPREADS (Los Angeles Clippers): +7.5 +138/-157, +8 +129/-146, +8.5 +121/-136, +9 +112/-126, +9.5 +104/-117, +10.5 -114/+102, +11 -124/+110, +11.5 -134/+118, +12 -143/+127, +12.5 -154/+136
   TOTAL: 231 O -107 / U -105 | open 230 | move +1 | last line move 09:43 PM
   ALT TOTALS (O/U): 228.5 -137/+119, 229 -131/+114, 229.5 -125/+109, 230 -119/+104, 230.5 -113/-101, 231.5 -103/-111, 232 +102/-117, 232.5 +107/-123, 233 +113/-130, 233.5 +119/-137
+Tue 12/22 06:10 PM | Toronto Raptors @ Washington Wizards
+  SPREAD: Toronto Raptors -1 (-106) / Washington Wizards +1 (-106) | open Washington Wizards +1 | move 0
+  ALT SPREADS (Washington Wizards): -2 +118/-136, -1.5 +110/-126, -1 +105/-120, +1.5 -113/-101, +2 -123/+107, +2.5 -133/+116, +3 -143/+124, +3.5 -154/+133
+  TOTAL: 219 O -107 / U -107 | open 219 | move 0
+  ALT TOTALS (O/U): 216.5 -136/+116, 217 -131/+112, 217.5 -124/+106, 218 -119/+102, 218.5 -113/-103, 219.5 -103/-113, 220 +102/-119, 220.5 +107/-124, 221 +112/-131, 221.5 +117/-137

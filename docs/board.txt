@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 21, 09:51 PM CT
+PINNACLE BOARD - updated Mon Dec 21, 09:59 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -256,7 +256,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52.5 O -111 / U -113 | open 52 | move +0.5 | last line move 11:38 AM
   ALT TOTALS (O/U): 50 -155/+122, 50.5 -148/+117, 51 -138/+109, 51.5 -127/+101, 52 -117/-104, 53 -107/-117, 53.5 -104/-121, 54 +102/-128
 
-== NBA (10 games) ==
+== NBA (11 games) ==
 Mon 12/21 06:10 PM | Philadelphia 76ers @ Charlotte Hornets
   SPREAD: Philadelphia 76ers -1 (-109) / Charlotte Hornets +1 (-103) | open Charlotte Hornets +1.5 | move -0.5 | last line move 06:06 PM
   ALT SPREADS (Charlotte Hornets): -2 +122/-137, -1.5 +113/-128, -1 +108/-122, +1.5 -108/-102, +2 -119/+106, +2.5 -129/+114, +3 -139/+123, +3.5 -149/+132, +4 -160/+141
@@ -307,6 +307,11 @@ Mon 12/21 09:40 PM | Denver Nuggets @ Los Angeles Clippers
   ALT SPREADS (Los Angeles Clippers): +7.5 +138/-157, +8 +129/-146, +8.5 +121/-136, +9 +112/-126, +9.5 +104/-117, +10.5 -114/+102, +11 -124/+110, +11.5 -134/+118, +12 -143/+127, +12.5 -154/+136
   TOTAL: 231 O -107 / U -105 | open 230 | move +1 | last line move 09:43 PM
   ALT TOTALS (O/U): 228.5 -137/+119, 229 -131/+114, 229.5 -125/+109, 230 -119/+104, 230.5 -113/-101, 231.5 -103/-111, 232 +102/-117, 232.5 +107/-123, 233 +113/-130, 233.5 +119/-137
+Tue 12/22 06:10 PM | Toronto Raptors @ Washington Wizards
+  SPREAD: Toronto Raptors -1 (-106) / Washington Wizards +1 (-106) | open Washington Wizards +1 | move 0
+  ALT SPREADS (Washington Wizards): -2 +118/-136, -1.5 +110/-126, -1 +105/-120, +1.5 -113/-101, +2 -123/+107, +2.5 -133/+116, +3 -143/+124, +3.5 -154/+133
+  TOTAL: 219 O -107 / U -107 | open 219 | move 0
+  ALT TOTALS (O/U): 216.5 -136/+116, 217 -131/+112, 217.5 -124/+106, 218 -119/+102, 218.5 -113/-103, 219.5 -103/-113, 220 +102/-119, 220.5 +107/-124, 221 +112/-131, 221.5 +117/-137
 
 == College Basketball (96 games) ==
 Mon 12/21 11:00 AM | New Orleans @ Incarnate Word
@@ -583,10 +588,10 @@ Tue 12/22 03:00 PM | Stony Brook @ Brown
   TOTAL: 137.5 O -109 / U -113 | open 137.5 | move 0
   ALT TOTALS (O/U): 136 -128/+104, 136.5 -121/-102, 137 -115/-107, 138 -101/-119, 138.5 +103/-127, 139 +109/-135, 139.5 +114/-142, 140 +120/-150
 Tue 12/22 03:00 PM | Southern Miss @ Mississippi
-  SPREAD: Southern Miss +28 (-112) / Mississippi -28 (-104) | open Mississippi -28 | move 0
-  ALT SPREADS (Mississippi): -29 +114/-136, -28.5 +105/-125, -27.5 -116/-103, -27 -126/+106
-  TOTAL: 149.5 O -109 / U -111 | open 149.5 | move 0
-  ALT TOTALS (O/U): 148.5 -123/-100, 149 -116/-106, 150 -104/-119, 150.5 +102/-126
+  SPREAD: Southern Miss +27.5 (-106) / Mississippi -27.5 (-112) | open Mississippi -28 | move +0.5 | last line move 09:59 PM
+  ALT SPREADS (Mississippi): -29 +117/-140, -28.5 +108/-128, -28 -101/-116, -27 -122/+103
+  TOTAL: 148.5 O -110 / U -110 | open 149.5 | move -1 | last line move 09:59 PM
+  ALT TOTALS (O/U): 147.5 -124/+100, 148 -117/-105, 149 -104/-118, 149.5 +101/-125
 Tue 12/22 03:00 PM | Cal State Bakersfield @ San Diego
   SPREAD: Cal State Bakersfield +9 (-111) / San Diego -9 (-105) | open San Diego -9 | move 0
   ALT SPREADS (San Diego): -11 +134/-162, -10.5 +125/-149, -10 +114/-137, -9.5 +104/-124, -8.5 -118/-101, -8 -130/+109, -7.5 -142/+119, -7 -154/+128
@@ -598,25 +603,25 @@ Tue 12/22 03:00 PM | Cal Riverside @ UCLA
   TOTAL: 154.5 O -111 / U -111 | open 154.5 | move 0
   ALT TOTALS (O/U): 154 -117/-105, 155 -103/-117, 155.5 +102/-125, 156 +107/-133
 Tue 12/22 04:00 PM | Portland @ Long Beach State
-  SPREAD: Portland +1 (-114) / Long Beach State -1 (-102) | open Long Beach State -1 | move 0
-  ALT SPREADS (Long Beach State): -3 +135/-162, -2.5 +124/-149, -2 +114/-136, -1.5 +104/-123, +1 -118/-101, +1.5 -125/+105, +2 -136/+114
+  SPREAD: Portland +1 (-108) / Long Beach State -1 (-108) | open Long Beach State -1 | move 0
+  ALT SPREADS (Long Beach State): -3 +128/-153, -2.5 +118/-141, -2 +108/-129, -1.5 -102/-117, +1 -124/+104, +1.5 -132/+111, +2 -144/+121
   TOTAL: 147 O -109 / U -113 | open 147 | move 0
   ALT TOTALS (O/U): 144.5 -142/+114, 145 -136/+110, 145.5 -129/+104, 146 -123/-101, 146.5 -115/-105, 147.5 -103/-119, 148 +103/-127, 148.5 +109/-135
 Tue 12/22 05:00 PM | Northeastern @ California
-  SPREAD: Northeastern +16.5 (-111) / California -16.5 (-107) | open California -16.5 | move 0
-  ALT SPREADS (California): -18.5 +132/-162, -18 +122/-149, -17.5 +112/-136, -17 +102/-124, -16 -120/-101, -15.5 -132/+109, -15 -145/+119, -14.5 -157/+128
-  TOTAL: 153.5 O -110 / U -112 | open 153.5 | move 0
-  ALT TOTALS (O/U): 151.5 -138/+110, 152 -132/+105, 152.5 -124/-101, 153 -118/-107, 154 -105/-120, 154.5 +101/-127, 155 +106/-134, 155.5 +111/-140
+  SPREAD: Northeastern +17 (-114) / California -17 (-106) | open California -16.5 | move -0.5 | last line move 09:59 PM
+  ALT SPREADS (California): -18.5 +121/-148, -18 +112/-137, -17.5 +103/-125, -16.5 -117/-102, -16 -131/+108, -15.5 -144/+118, -15 -158/+129, -14.5 -172/+139
+  TOTAL: 153.5 O -111 / U -111 | open 153.5 | move 0
+  ALT TOTALS (O/U): 151.5 -140/+111, 152 -133/+106, 152.5 -126/+100, 153 -119/-106, 154 -106/-119, 154.5 -100/-125, 155 +105/-132, 155.5 +110/-139
 Tue 12/22 05:00 PM | North Carolina A&T @ Charlotte U
   SPREAD: North Carolina A&T +15 (-113) / Charlotte U -15 (-105) | open Charlotte U -15 | move 0
   ALT SPREADS (Charlotte U): -17 +135/-166, -16.5 +125/-153, -16 +115/-140, -15.5 +105/-127, -14.5 -118/-103, -14 -129/+107, -13.5 -141/+116, -13 -153/+125
   TOTAL: 143 O -109 / U -113 | open 143 | move 0
   ALT TOTALS (O/U): 141 -138/+109, 141.5 -131/+104, 142 -124/-101, 142.5 -117/-107, 143.5 -104/-120, 144 +101/-128, 144.5 +107/-134, 145 +112/-142
 Tue 12/22 05:00 PM | Indiana State @ Kansas
-  SPREAD: Indiana State +31.5 (-115) / Kansas -31.5 (-105) | open Kansas -31.5 | move 0
-  ALT SPREADS (Kansas): -32 +104/-126, -31 -115/-104, -30.5 -127/+105, -30 -139/+114
-  TOTAL: 154.5 O -111 / U -111 | open 154.5 | move 0
-  ALT TOTALS (O/U): 153.5 -125/-100, 154 -119/-106, 155 -106/-119, 155.5 -100/-126
+  SPREAD: Indiana State +31.5 (-112) / Kansas -31.5 (-108) | open Kansas -31.5 | move 0
+  ALT SPREADS (Kansas): -32 +101/-123, -31 -117/-101, -30.5 -130/+108, -30 -143/+117
+  TOTAL: 154.5 O -112 / U -110 | open 154.5 | move 0
+  ALT TOTALS (O/U): 153.5 -126/+101, 154 -120/-105, 155 -106/-118, 155.5 -101/-125
 Tue 12/22 05:00 PM | UL - Lafayette @ LSU
   SPREAD: UL - Lafayette +27.5 (-105) / LSU -27.5 (-113) | open LSU -28 | move +0.5 | last line move 09:27 PM
   ALT SPREADS (LSU): -28.5 +105/-127, -28 -104/-117, -27 -126/+104, -26.5 -137/+113
@@ -633,10 +638,10 @@ Tue 12/22 05:00 PM | Oakland @ Michigan State
   TOTAL: 149 O -110 / U -114 | open 149 | move 0
   ALT TOTALS (O/U): 147.5 -130/+103, 148 -123/-102, 148.5 -115/-107, 149.5 -104/-121
 Tue 12/22 05:00 PM | Buffalo @ Rhode Island
-  SPREAD: Buffalo +7 (-112) / Rhode Island -7 (-106) | open Rhode Island -7 | move 0
-  ALT SPREADS (Rhode Island): -9 +133/-164, -8.5 +124/-151, -8 +114/-138, -7.5 +104/-126, -6.5 -119/-102, -6 -131/+108, -5.5 -143/+117, -5 -155/+126
+  SPREAD: Buffalo +7 (-115) / Rhode Island -7 (-104) | open Rhode Island -7 | move 0
+  ALT SPREADS (Rhode Island): -9 +137/-168, -8.5 +126/-155, -8 +116/-142, -7.5 +106/-129, -6.5 -116/-104, -6 -128/+105, -5.5 -139/+114, -5 -151/+124
   TOTAL: 144.5 O -114 / U -110 | open 144.5 | move 0
-  ALT TOTALS (O/U): 143 -135/+107, 143.5 -128/+102, 144 -121/-104, 145 -107/-115, 145.5 -102/-123, 146 +104/-130, 146.5 +109/-137, 147 +114/-144
+  ALT TOTALS (O/U): 143 -135/+107, 143.5 -128/+102, 144 -121/-104, 145 -107/-115, 145.5 -102/-123, 146 +104/-130, 146.5 +109/-137, 147 +114/-145
 Tue 12/22 05:00 PM | Western Carolina @ Wofford
   SPREAD: Western Carolina +1.5 (-111) / Wofford -1.5 (-107) | open Wofford -1.5 | move 0
   ALT SPREADS (Wofford): -3.5 +133/-163, -3 +123/-150, -2.5 +113/-138, -2 +103/-125, -1 -115/-105, +1 -130/+107, +1.5 -138/+113
@@ -703,10 +708,10 @@ Tue 12/22 06:30 PM | UC San Diego @ San Jose State
   TOTAL: 151.5 O -115 / U -109 | open 151.5 | move 0
   ALT TOTALS (O/U): 149 -151/+119, 149.5 -143/+113, 150 -137/+108, 150.5 -129/+103, 151 -121/-102, 152 -108/-116, 152.5 -103/-122, 153 +103/-129
 Tue 12/22 06:30 PM | Mercer @ Tennessee Tech
-  SPREAD: Mercer +13 (-115) / Tennessee Tech -13 (-105) | open Tennessee Tech -12 | move -1 | last line move 09:43 PM
-  ALT SPREADS (Tennessee Tech): -14.5 +122/-150, -14 +113/-138, -13.5 +104/-126, -12.5 -116/-103, -12 -130/+107, -11.5 -143/+117, -11 -156/+128, -10.5 -170/+138
+  SPREAD: Mercer +13 (-108) / Tennessee Tech -13 (-110) | open Tennessee Tech -12 | move -1 | last line move 09:43 PM
+  ALT SPREADS (Tennessee Tech): -15 +129/-158, -14.5 +119/-145, -14 +110/-133, -13.5 -100/-121, -12.5 -123/+102, -12 -136/+112, -11.5 -148/+121, -11 -161/+131
   TOTAL: 178.5 O -110 / U -114 | open 178 | move +0.5 | last line move 09:43 PM
-  ALT TOTALS (O/U): 177 -129/+103, 177.5 -122/-103, 178 -116/-108, 179 -103/-120, 179.5 +102/-128, 180 +107/-135, 180.5 +112/-142, 181 +118/-150
+  ALT TOTALS (O/U): 177 -130/+103, 177.5 -123/-102, 178 -116/-108, 179 -103/-119, 179.5 +101/-127, 180 +107/-135, 180.5 +112/-141, 181 +118/-149
 Tue 12/22 07:00 PM | Canisius @ DePaul
   SPREAD: Canisius +36 (-113) / DePaul -36 (-107) | open DePaul -35.5 | move -0.5 | last line move 09:27 PM
   ALT SPREADS (DePaul): -36.5 +102/-123, -35.5 -117/-102, -35 -130/+107, -34.5 -142/+116
@@ -723,20 +728,20 @@ Tue 12/22 07:00 PM | St. Thomas @ Stanford
   TOTAL: 143.5 O -110 / U -112 | open 143.5 | move 0
   ALT TOTALS (O/U): 141.5 -139/+110, 142 -132/+105, 142.5 -125/-101, 143 -118/-106, 144 -105/-119, 144.5 +100/-126, 145 +106/-133, 145.5 +111/-140
 Tue 12/22 07:00 PM | IPFW @ Wisconsin
-  SPREAD: IPFW +25.5 (-109) / Wisconsin -25.5 (-109) | open Wisconsin -25.5 | move 0
-  ALT SPREADS (Wisconsin): -26.5 +109/-132, -26 -100/-121, -25 -121/+100, -24.5 -133/+109
-  TOTAL: 142.5 O -110 / U -114 | open 142.5 | move 0
-  ALT TOTALS (O/U): 141 -131/+104, 141.5 -124/-102, 142 -116/-107, 143 -104/-121
+  SPREAD: IPFW +26 (-115) / Wisconsin -26 (-105) | open Wisconsin -25.5 | move -0.5 | last line move 09:59 PM
+  ALT SPREADS (Wisconsin): -26.5 +104/-126, -25.5 -115/-104, -25 -127/+105, -24.5 -139/+114
+  TOTAL: 142.5 O -111 / U -113 | open 142.5 | move 0
+  ALT TOTALS (O/U): 141 -133/+105, 141.5 -125/-100, 142 -117/-105, 143 -105/-119
 Tue 12/22 07:30 PM | Oklahoma @ SMU
   SPREAD: Oklahoma +3 (-111) / SMU -3 (-107) | open SMU -3 | move 0
   ALT SPREADS (SMU): -5 +132/-162, -4.5 +122/-149, -4 +112/-136, -3.5 +102/-124, -2.5 -120/-101, -2 -132/+109, -1.5 -145/+119, -1 -152/+125
   TOTAL: 147 O -112 / U -110 | open 148.5 | move -1.5 | last line move 09:27 PM
   ALT TOTALS (O/U): 145 -138/+109, 145.5 -131/+104, 146 -125/-101, 146.5 -119/-106, 147.5 -107/-117, 148 -101/-124, 148.5 +104/-131, 149 +110/-139
 Tue 12/22 07:30 PM | Creighton @ Xavier
-  SPREAD: Creighton +3.5 (-106) / Xavier -3.5 (-112) | open Xavier -4 | move +0.5 | last line move 09:27 PM
-  ALT SPREADS (Xavier): -5.5 +127/-155, -5 +117/-143, -4.5 +108/-131, -4 -102/-119, -3 -125/+104, -2.5 -138/+114, -2 -151/+123, -1.5 -164/+133
+  SPREAD: Creighton +4 (-116) / Xavier -4 (-105) | open Xavier -4 | move 0 | last line move 09:59 PM
+  ALT SPREADS (Xavier): -5.5 +123/-150, -5 +114/-139, -4.5 +105/-127, -3.5 -115/-103, -3 -129/+106, -2.5 -142/+117, -2 -155/+127, -1.5 -169/+137
   TOTAL: 160 O -109 / U -113 | open 160 | move 0
-  ALT TOTALS (O/U): 158 -138/+110, 158.5 -130/+104, 159 -123/-102, 159.5 -116/-108, 160.5 -104/-121, 161 +102/-128, 161.5 +107/-134, 162 +112/-141
+  ALT TOTALS (O/U): 158 -138/+110, 158.5 -131/+104, 159 -123/-102, 159.5 -116/-108, 160.5 -104/-121, 161 +102/-128, 161.5 +107/-134, 162 +112/-141
 Tue 12/22 08:00 PM | La Salle @ BYU
   SPREAD: La Salle +28 (-107) / BYU -28 (-111) | open BYU -28 | move 0
   ALT SPREADS (BYU): -29 +107/-129, -28.5 -102/-119, -27.5 -124/+102, -27 -135/+111
