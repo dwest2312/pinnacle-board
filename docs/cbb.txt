@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 22, 07:06 AM CT
+PINNACLE BOARD - updated Tue Dec 22, 07:14 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -20,9 +20,9 @@ Mon 12/21 08:00 PM | Kent State @ UTEP
   ALT TOTALS (O/U): 139.5 -141/+114, 140 -134/+109, 140.5 -127/+103, 141 -120/-102, 142 -108/-115, 142.5 -102/-121, 143 +103/-128, 143.5 +108/-134
 Tue 12/22 11:00 AM | Western Kentucky @ Tulane
   SPREAD: Western Kentucky -9.5 (-107) / Tulane +9.5 (-109) | open Tulane +9.5 | move 0
-  ALT SPREADS (Tulane): +7.5 +130/-156, +8 +120/-144, +8.5 +111/-132, +9 +101/-120, +10 -122/+103, +10.5 -135/+113, +11 -147/+123, +11.5 -159/+132
-  TOTAL: 151.5 O -112 / U -108 | open 151.5 | move 0
-  ALT TOTALS (O/U): 149.5 -140/+113, 150 -134/+108, 150.5 -126/+102, 151 -120/-103, 152 -106/-116, 152.5 -101/-123, 153 +105/-130, 153.5 +110/-136
+  ALT SPREADS (Tulane): +7.5 +130/-156, +8 +120/-144, +8.5 +110/-132, +9 +101/-120, +10 -122/+103, +10.5 -135/+113, +11 -147/+123, +11.5 -160/+133
+  TOTAL: 152.5 O -112 / U -108 | open 151.5 | move +1 | last line move 07:14 AM
+  ALT TOTALS (O/U): 150.5 -141/+114, 151 -134/+108, 151.5 -126/+102, 152 -120/-103, 153 -107/-116, 153.5 -101/-122, 154 +104/-128, 154.5 +109/-135
 Tue 12/22 11:00 AM | Coastal Carolina @ William & Mary
   SPREAD: Coastal Carolina +7.5 (-108) / William & Mary -7.5 (-108) | open William & Mary -7.5 | move 0
   ALT SPREADS (William & Mary): -9.5 +131/-158, -9 +121/-145, -8.5 +112/-133, -8 +102/-121, -7 -121/+102, -6.5 -133/+112, -6 -146/+122, -5.5 -158/+131
@@ -219,10 +219,10 @@ Tue 12/22 08:00 PM | Harvard @ Saint Marys CA
   TOTAL: 141.5 O -110 / U -110 | open 141.5 | move 0
   ALT TOTALS (O/U): 140.5 -125/+101, 141 -118/-104, 142 -105/-118, 142.5 +101/-124
 Tue 12/22 08:00 PM | Southern Utah @ Utah
-  SPREAD: Southern Utah +15 (-106) / Utah -15 (-110) | open Utah -16 | move +1 | last line move 11:44 PM
-  ALT SPREADS (Utah): -17 +129/-154, -16.5 +119/-142, -16 +110/-131, -15.5 -100/-119, -14.5 -123/+104, -14 -136/+114, -13.5 -148/+124, -13 -161/+134
-  TOTAL: 148 O -110 / U -110 | open 148 | move 0
-  ALT TOTALS (O/U): 146 -138/+111, 146.5 -130/+106, 147 -124/+100, 147.5 -117/-105, 148.5 -104/-118, 149 +101/-125, 149.5 +107/-132, 150 +113/-139
+  SPREAD: Southern Utah +15 (-107) / Utah -15 (-109) | open Utah -16 | move +1 | last line move 11:44 PM
+  ALT SPREADS (Utah): -17 +131/-157, -16.5 +121/-145, -16 +111/-132, -15.5 +101/-120, -14.5 -122/+102, -14 -134/+112, -13.5 -146/+122, -13 -159/+132
+  TOTAL: 147 O -111 / U -109 | open 148 | move -1 | last line move 07:14 AM
+  ALT TOTALS (O/U): 145 -137/+111, 145.5 -130/+106, 146 -124/+101, 146.5 -118/-105, 147.5 -106/-117, 148 +101/-124, 148.5 +106/-131, 149 +112/-139
 Tue 12/22 08:00 PM | Evansville @ Valparaiso
   SPREAD: Evansville +10 (-105) / Valparaiso -10 (-111) | open Valparaiso -10 | move 0
   ALT SPREADS (Valparaiso): -12 +128/-153, -11.5 +118/-142, -11 +109/-130, -10.5 -101/-118, -9.5 -124/+104, -9 -137/+115, -8.5 -149/+125, -8 -162/+135
