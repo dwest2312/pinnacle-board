@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 23, 04:31 PM CT
+PINNACLE BOARD - updated Wed Dec 23, 04:39 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -15,14 +15,14 @@ Wed 12/23 04:30 PM | UTSA @ Air Force
   ALT TOTALS (O/U): 51.5 -124/+102, 52 -116/-104, 53 -104/-116, 53.5 +101/-118, 54 +105/-127, 54.5 +110/-133, 55 +119/-145, 55.5 +127/-156
 Wed 12/23 06:30 PM | Stanford @ Oregon State
   SPREAD: Stanford +1 (-106) / Oregon State -1 (-106) | open Oregon State -2 | move +1 | last line move 10:23 PM
-  ALT SPREADS (Oregon State): -3 +126/-148, -2.5 +107/-125, -2 +103/-120, -1.5 -102/-114, +1 -122/+104, +1.5 -129/+110, +2 -136/+116
-  TOTAL: 65.5 O -106 / U -114 | open 65.5 | move 0 | last line move 04:31 PM
-  ALT TOTALS (O/U): 63 -140/+115, 63.5 -133/+109, 64 -128/+106, 64.5 -123/+101, 65 -112/-104, 66 -101/-120, 66.5 +105/-127, 67 +109/-132
+  ALT SPREADS (Oregon State): -3 +127/-149, -2.5 +108/-126, -2 +103/-120, -1.5 -102/-114, +1 -122/+104, +1.5 -128/+110, +2 -135/+116
+  TOTAL: 66 O -107 / U -113 | open 65.5 | move +0.5 | last line move 04:39 PM
+  ALT TOTALS (O/U): 63.5 -141/+116, 64 -136/+112, 64.5 -131/+108, 65 -122/+101, 65.5 -111/-105, 66.5 -101/-120, 67 +103/-125, 67.5 +107/-130
 Wed 12/23 08:00 PM | Liberty @ New Mexico
-  SPREAD: Liberty -3 (-105) / New Mexico +3 (-107) | open New Mexico +3 | move 0 | last line move 11:25 AM
-  ALT SPREADS (New Mexico): +1 +125/-147, +1.5 +117/-137, +2 +112/-131, +2.5 +106/-124, +3.5 -126/+108, +4 -134/+115, +4.5 -142/+121, +5 -149/+126
-  TOTAL: 45.5 O -107 / U -109 | open 42 | move +3.5 | last line move 11:57 AM
-  ALT TOTALS (O/U): 43.5 -147/+121, 44 -137/+113, 44.5 -126/+104, 45 -118/-103, 46 -106/-115, 46.5 -102/-118, 47 +104/-127, 47.5 +111/-134
+  SPREAD: Liberty -3 (-109) / New Mexico +3 (-103) | open New Mexico +3 | move 0 | last line move 11:25 AM
+  ALT SPREADS (New Mexico): +1 +129/-152, +1.5 +121/-142, +2 +116/-136, +2.5 +110/-128, +3.5 -122/+104, +4 -130/+111, +4.5 -137/+117, +5 -144/+122
+  TOTAL: 45.5 O -108 / U -108 | open 42 | move +3.5 | last line move 11:57 AM
+  ALT TOTALS (O/U): 43.5 -148/+121, 44 -138/+114, 44.5 -127/+105, 45 -119/-102, 46 -107/-114, 46.5 -103/-117, 47 +104/-126, 47.5 +110/-133
 Thu 12/24 01:30 PM | Wyoming @ Tulane
   SPREAD: Wyoming -2 (-106) / Tulane +2 (-112) | open Tulane +2.5 | move -0.5 | last line move 01:58 PM
   ALT SPREADS (Tulane): -1 +112/-134, +1 +100/-119, +1.5 -104/-110, +2.5 -118/-101, +3 -137/+115, +3.5 -155/+129
@@ -94,8 +94,8 @@ Wed 12/30 02:00 PM | Penn State @ Kentucky
   TOTAL: 45 O -110 / U -110 | open 46.5 | move -1.5 | last line move 01:45 PM
   ALT TOTALS (O/U): 43 -152/+120, 43.5 -142/+113, 44 -132/+105, 44.5 -121/-104, 45.5 -104/-121, 46 -100/-126, 46.5 +103/-130, 47 +110/-139
 Wed 12/30 06:30 PM | Miami Florida @ Utah
-  SPREAD: Miami Florida -1 (-112) / Utah +1 (-108) | open Utah +1.5 | move -0.5 | last line move 05:17 PM
-  ALT SPREADS (Utah): -2 +115/-140, -1.5 +109/-133, -1 +104/-126, +1.5 -112/-104, +2 -120/-101, +2.5 -126/+104, +3 -148/+122, +3.5 -168/+137
+  SPREAD: Miami Florida -1 (-113) / Utah +1 (-107) | open Utah +1.5 | move -0.5 | last line move 05:17 PM
+  ALT SPREADS (Utah): -2 +116/-141, -1.5 +110/-134, -1 +105/-127, +1.5 -111/-105, +2 -119/-102, +2.5 -125/+103, +3 -147/+121, +3.5 -167/+136
   TOTAL: 59 O -113 / U -111 | open 59.5 | move -0.5 | last line move 09:43 PM
   ALT TOTALS (O/U): 57.5 -137/+109, 58 -129/+102, 58.5 -120/-104, 59.5 -104/-116, 60 -102/-123, 60.5 +101/-127, 61 +107/-135, 61.5 +112/-142
 Thu 12/31 11:00 AM | Florida @ Nebraska
@@ -153,3 +153,5 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   ALT SPREADS (LSU): -9 +119/-145, -8.5 +115/-140, -8 +109/-133, -7.5 +103/-124, -6.5 -125/+103, -6 -133/+109, -5.5 -140/+115, -5 -147/+120
   TOTAL: 52.5 O -111 / U -113 | open 52 | move +0.5 | last line move 11:38 AM
   ALT TOTALS (O/U): 50 -155/+122, 50.5 -148/+117, 51 -138/+109, 51.5 -127/+101, 52 -117/-104, 53 -107/-117, 53.5 -104/-121, 54 +102/-128
+
+ERRORS: NFL: HTTP Error 403: Forbidden
