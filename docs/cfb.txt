@@ -1,16 +1,16 @@
-PINNACLE BOARD - updated Wed Dec 23, 12:45 PM CT
+PINNACLE BOARD - updated Wed Dec 23, 12:53 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == College Football (30 games) ==
 Wed 12/23 01:00 PM | UL Lafayette @ Jacksonville State
-  SPREAD: UL Lafayette -6.5 (-110) / Jacksonville State +6.5 (-104) | open Jacksonville State -1 | move +7.5 | last line move 12:13 PM
-  ALT SPREADS (Jacksonville State): +4.5 +116/-139, +5 +112/-134, +5.5 +107/-127, +6 +101/-120, +7 -121/+102, +7.5 -136/+114, +8 -147/+122, +8.5 -155/+129
-  TOTAL: 48.5 O -109 / U -111 | open 51.5 | move -3 | last line move 11:41 AM
-  ALT TOTALS (O/U): 46 -150/+123, 46.5 -144/+119, 47 -136/+112, 47.5 -127/+105, 48 -116/-101, 49 -103/-117, 49.5 +102/-123, 50 +106/-129
+  SPREAD: UL Lafayette -6.5 (-106) / Jacksonville State +6.5 (-106) | open Jacksonville State -1 | move +7.5 | last line move 12:13 PM
+  ALT SPREADS (Jacksonville State): +4.5 +115/-134, +5 +110/-129, +5.5 +105/-123, +6 -101/-115, +7 -124/+106, +7.5 -139/+119, +8 -150/+127, +8.5 -158/+134
+  TOTAL: 49 O -107 / U -109 | open 51.5 | move -2.5 | last line move 12:53 PM
+  ALT TOTALS (O/U): 47 -143/+117, 47.5 -133/+109, 48 -124/+102, 48.5 -114/-106, 49.5 -103/-117, 50 +101/-123, 50.5 +105/-127, 51 +115/-140
 Wed 12/23 04:30 PM | UTSA @ Air Force
-  SPREAD: UTSA +9.5 (-105) / Air Force -9.5 (-111) | open Air Force -8 | move -1.5 | last line move 12:29 PM
-  ALT SPREADS (Air Force): -12 +116/-136, -11.5 +112/-131, -11 +108/-127, -10.5 +104/-121, -10 -101/-111, -9 -113/-103, -8.5 -116/-100, -8 -123/+106
+  SPREAD: UTSA +9.5 (-106) / Air Force -9.5 (-110) | open Air Force -8 | move -1.5 | last line move 12:29 PM
+  ALT SPREADS (Air Force): -11 +109/-128, -10.5 +105/-122, -10 -102/-114, -9 -111/-101, -8 -123/+105, -7.5 -130/+111, -7 -147/+125
   TOTAL: 53 O -111 / U -109 | open 53.5 | move -0.5 | last line move 10:52 AM
   ALT TOTALS (O/U): 51.5 -131/+108, 52 -123/+102, 52.5 -115/-105, 53.5 -106/-110, 54 -102/-119, 54.5 +103/-125, 55 +112/-136, 55.5 +120/-146
 Wed 12/23 06:30 PM | Stanford @ Oregon State
@@ -45,9 +45,9 @@ Sat 12/26 01:00 PM | James Madison @ Pittsburgh
   ALT TOTALS (O/U): 49.5 -141/+116, 50 -135/+111, 50.5 -128/+106, 51 -119/-102, 52 -103/-118, 52.5 +103/-125, 53 +107/-130, 53.5 +110/-134
 Sat 12/26 02:30 PM | Illinois @ North Carolina
   SPREAD: Illinois +6.5 (-106) / North Carolina -6.5 (-108) | open North Carolina -6.5 | move 0
-  ALT SPREADS (North Carolina): -8.5 +128/-153, -8 +122/-146, -7.5 +114/-136, -7 +102/-122, -6 -117/-101, -5.5 -124/+104, -5 -130/+109, -4.5 -135/+113
-  TOTAL: 48 O -107 / U -109 | open 48 | move 0
-  ALT TOTALS (O/U): 46 -138/+113, 46.5 -133/+109, 47 -125/+103, 47.5 -117/-104, 48.5 -102/-119, 49 +104/-126, 49.5 +108/-132, 50 +113/-138
+  ALT SPREADS (North Carolina): -8.5 +128/-153, -8 +122/-146, -7.5 +114/-136, -7 +102/-122, -6 -117/-101, -5.5 -124/+105, -5 -130/+109, -4.5 -135/+113
+  TOTAL: 47.5 O -113 / U -107 | open 48 | move -0.5 | last line move 12:53 PM
+  ALT TOTALS (O/U): 46 -133/+110, 46.5 -128/+106, 47 -121/-100, 48 -103/-113, 48.5 +102/-124, 49 +107/-130, 49.5 +112/-136, 50 +117/-143
 Sat 12/26 04:30 PM | Marshall @ Central Michigan
   SPREAD: Marshall -3.5 (-103) / Central Michigan +3.5 (-112) | open Central Michigan +2 | move +1.5 | last line move 06:14 PM
   ALT SPREADS (Central Michigan): +1.5 +128/-153, +2 +123/-147, +2.5 +117/-140, +3 +102/-122, +4 -122/+103, +4.5 -130/+109, +5 -137/+115, +5.5 -143/+119
@@ -124,10 +124,10 @@ Fri 01/01 11:00 AM | Iowa @ Notre Dame
   TOTAL: 43.5 O -112 / U -112 | open 43 | move +0.5 | last line move 03:16 PM
   ALT TOTALS (O/U): 42 -129/+103, 42.5 -124/-101, 43 -118/-106, 44 -101/-120, 44.5 +106/-134, 45 +115/-145, 45.5 +122/-155, 46 +127/-161
 Fri 01/01 03:00 PM | BYU @ Georgia
-  SPREAD: BYU +17.5 (-110) / Georgia -17.5 (-106) | open Georgia -17.5 | move 0 | last line move 09:52 PM
-  ALT SPREADS (Georgia): -19.5 +110/-134, -19 +107/-130, -18.5 +104/-126, -18 -101/-119, -17 -115/-105, -16.5 -123/+101, -16 -127/+105, -15.5 -130/+107
+  SPREAD: BYU +17 (-107) / Georgia -17 (-114) | open Georgia -17.5 | move +0.5 | last line move 12:53 PM
+  ALT SPREADS (Georgia): -19.5 +111/-135, -19 +109/-132, -18.5 +105/-128, -18 -100/-121, -17.5 -104/-112, -16.5 -121/+100, -16 -125/+103, -15.5 -129/+106
   TOTAL: 50 O -112 / U -112 | open 48.5 | move +1.5 | last line move 11:16 AM
-  ALT TOTALS (O/U): 47.5 -152/+120, 48 -142/+112, 48.5 -130/+103, 49 -124/-101, 49.5 -115/-105, 50.5 -108/-116, 51 +102/-128, 51.5 +110/-139
+  ALT TOTALS (O/U): 47.5 -152/+120, 48 -142/+112, 48.5 -130/+103, 49 -124/-102, 49.5 -115/-105, 50.5 -108/-117, 51 +102/-128, 51.5 +110/-139
 Fri 01/01 07:00 PM | Texas @ Wake Forest
   SPREAD: Texas -3 (-118) / Wake Forest +3 (-102) | open Wake Forest +3.5 | move -0.5 | last line move 10:52 AM
   ALT SPREADS (Wake Forest): +1.5 +126/-154, +2 +121/-147, +2.5 +114/-138, +3.5 -118/+101, +4 -128/+105, +4.5 -134/+111, +5 -141/+116, +5.5 -146/+120
