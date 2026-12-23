@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Tue Dec 22, 07:27 PM CT
+PINNACLE BOARD - updated Tue Dec 22, 07:35 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (3 games) ==
+== NBA (9 games) ==
 Tue 12/22 06:10 PM | Toronto Raptors @ Washington Wizards
   SPREAD: Toronto Raptors -1.5 (-106) / Washington Wizards +1.5 (-104) | open Washington Wizards +1 | move +0.5 | last line move 05:18 PM
   ALT SPREADS (Washington Wizards): -1.5 +118/-133, -1 +113/-127, +1 +101/-114, +2 -114/+101, +2.5 -123/+110, +3 -133/+118, +3.5 -142/+126, +4 -153/+135
@@ -18,3 +18,33 @@ Tue 12/22 09:40 PM | Dallas Mavericks @ Golden State Warriors
   ALT SPREADS (Golden State Warriors): +1 +129/-146, +1.5 +123/-139, +2 +115/-129, +2.5 +106/-119, +3.5 -112/-100, +4 -121/+108, +4.5 -131/+116, +5 -140/+124, +5.5 -150/+133
   TOTAL: 221.5 O -108 / U -104 | open 227.5 | move -6 | last line move 05:35 PM
   ALT TOTALS (O/U): 219 -140/+122, 219.5 -133/+116, 220 -127/+111, 220.5 -120/+105, 221 -115/+100, 222 -104/-111, 222.5 +101/-116, 223 +107/-123, 223.5 +112/-128, 224 +118/-136
+Wed 12/23 06:10 PM | Charlotte Hornets @ Orlando Magic
+  SPREAD: Charlotte Hornets +3 (-105) / Orlando Magic -3 (-107) | open Orlando Magic -3 | move 0
+  ALT SPREADS (Orlando Magic): -5.5 +134/-155, -5 +125/-144, -4.5 +117/-135, -4 +109/-125, -3.5 +101/-115, -2.5 -118/+103, -2 -128/+111, -1.5 -138/+120, -1 -144/+125
+  TOTAL: 207.5 O -107 / U -107 | open 207.5 | move 0
+  ALT TOTALS (O/U): 205 -137/+117, 205.5 -130/+111, 206 -124/+106, 206.5 -118/+101, 207 -113/-103, 208 -103/-113, 208.5 +102/-119, 209 +107/-125, 209.5 +111/-130, 210 +117/-137
+Wed 12/23 06:40 PM | Portland Trail Blazers @ Boston Celtics
+  SPREAD: Portland Trail Blazers +10 (-107) / Boston Celtics -10 (-105) | open Boston Celtics -10 | move 0
+  ALT SPREADS (Boston Celtics): -12.5 +137/-158, -12 +128/-147, -11.5 +120/-137, -11 +111/-128, -10.5 +103/-118, -9.5 -116/+101, -9 -125/+109, -8.5 -135/+117, -8 -144/+125, -7.5 -155/+134
+  TOTAL: 217.5 O -107 / U -107 | open 217.5 | move 0
+  ALT TOTALS (O/U): 215 -137/+117, 215.5 -130/+111, 216 -124/+106, 216.5 -118/+101, 217 -113/-103, 218 -103/-113, 218.5 +102/-118, 219 +107/-125, 219.5 +111/-130, 220 +117/-137
+Wed 12/23 06:40 PM | San Antonio Spurs @ Brooklyn Nets
+  SPREAD: San Antonio Spurs -11 (-108) / Brooklyn Nets +11 (-104) | open Brooklyn Nets +11 | move 0
+  ALT SPREADS (Brooklyn Nets): +8.5 +139/-161, +9 +129/-149, +9.5 +121/-139, +10 +113/-129, +10.5 +104/-119, +11.5 -114/-100, +12 -124/+108, +12.5 -133/+116, +13 -143/+124, +13.5 -153/+133
+  TOTAL: 217 O -107 / U -107 | open 217 | move 0
+  ALT TOTALS (O/U): 214.5 -137/+117, 215 -131/+112, 215.5 -124/+106, 216 -119/+102, 216.5 -113/-103, 217.5 -103/-113, 218 +102/-119, 218.5 +107/-125, 219 +112/-131, 219.5 +117/-137
+Wed 12/23 06:40 PM | Houston Rockets @ Philadelphia 76ers
+  SPREAD: Houston Rockets -6 (-104) / Philadelphia 76ers +6 (-110) | open Philadelphia 76ers +6 | move 0
+  ALT SPREADS (Philadelphia 76ers): +3 +143/-166, +3.5 +134/-154, +4 +125/-144, +4.5 +116/-134, +5 +108/-123, +5.5 -100/-112, +6.5 -120/+104, +7 -129/+112, +7.5 -138/+120, +8 -148/+128
+  TOTAL: 224.5 O -108 / U -108 | open 224.5 | move 0
+  ALT TOTALS (O/U): 222.5 -130/+112, 223 -125/+107, 223.5 -119/+102, 224 -114/-103, 225 -102/-112, 225.5 +101/-118, 226 +106/-124, 226.5 +111/-130, 227 +117/-136, 227.5 +121/-142
+Wed 12/23 08:10 PM | Indiana Pacers @ Phoenix Suns
+  SPREAD: Indiana Pacers +3 (-105) / Phoenix Suns -3 (-107) | open Phoenix Suns -3 | move 0
+  ALT SPREADS (Phoenix Suns): -5.5 +135/-156, -5 +126/-145, -4.5 +118/-135, -4 +110/-126, -3.5 +101/-116, -2.5 -117/+102, -2 -127/+111, -1.5 -137/+119, -1 -143/+125
+  TOTAL: 225 O -107 / U -107 | open 225 | move 0
+  ALT TOTALS (O/U): 222.5 -136/+116, 223 -130/+111, 223.5 -124/+106, 224 -118/+101, 224.5 -113/-104, 225.5 -103/-114, 226 +102/-119, 226.5 +107/-125, 227 +112/-131, 227.5 +117/-137
+Wed 12/23 09:10 PM | Denver Nuggets @ Los Angeles Lakers
+  SPREAD: Denver Nuggets +4.5 (-103) / Los Angeles Lakers -4.5 (-109) | open Los Angeles Lakers -4.5 | move 0
+  ALT SPREADS (Los Angeles Lakers): -7 +132/-153, -6.5 +124/-142, -6 +116/-133, -5.5 +108/-123, -5 -101/-114, -4 -119/+104, -3.5 -129/+113, -3 -140/+121, -2.5 -150/+130, -2 -160/+138
+  TOTAL: 234 O -107 / U -107 | open 234 | move 0
+  ALT TOTALS (O/U): 231.5 -136/+116, 232 -131/+112, 232.5 -124/+106, 233 -119/+102, 233.5 -113/-103, 234.5 -103/-113, 235 +102/-119, 235.5 +106/-124, 236 +112/-131, 236.5 +116/-136
