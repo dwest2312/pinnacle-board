@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Wed Dec 23, 04:23 PM CT
+PINNACLE NFL PLAYER PROPS - updated Wed Dec 23, 04:31 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -58,8 +58,8 @@ Xavier Hutchinson Touchdowns 0.5 | O +350 / U -556 | NV over 20.8% | open 0.5 | 
 == Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears ==
 Cairo Santos Field Goals 1.5 | O -185 / U +138 | NV over 60.7% | open 1.5 | move 0
 Caleb Williams Interceptions 0.5 | O -125 / U -102 | NV over 52.4% | open 0.5 | move 0
-Caleb Williams Pass Attempts 34.5 | O -113 / U -117 | NV over 49.6% | open 34.5 | move 0
-Caleb Williams Pass Completions 21.5 | O -112 / U -118 | NV over 49.4% | open 21.5 | move 0
+Caleb Williams Pass Attempts 33.5 | O -118 / U -112 | NV over 50.6% | open 34.5 | move -1 (last 04:31 PM)
+Caleb Williams Pass Completions 21.5 | O -108 / U -122 | NV over 48.6% | open 21.5 | move 0
 Caleb Williams Passing Yards 233.5 | O -115 / U -115 | NV over 50.0% | open 233.5 | move 0
 Caleb Williams Rush Attempts 4.5 | O +128 / U -171 | NV over 41.0% | open 4.5 | move 0
 Caleb Williams Rushing Yards 20.5 | O -133 / U +101 | NV over 53.4% | open 20.5 | move 0
@@ -81,7 +81,7 @@ Jonnu Smith Receiving Yards 12.5 | O -117 / U -114 | NV over 50.3% | open 12.5 |
 Jonnu Smith Receptions 1.5 | O -116 / U -114 | NV over 50.2% | open 1.5 | move 0
 Jordan Love Interceptions 0.5 | O -134 / U +105 | NV over 54.0% | open 0.5 | move 0
 Jordan Love Pass Attempts 36.5 | O -102 / U -130 | NV over 47.2% | open 36.5 | move 0
-Jordan Love Pass Completions 21.5 | O -132 / U +100 | NV over 53.2% | open 21.5 | move 0
+Jordan Love Pass Completions 21.5 | O -131 / U -101 | NV over 53.0% | open 21.5 | move 0
 Jordan Love Passing Yards 264.5 | O -114 / U -114 | NV over 50.0% | open 264.5 | move 0
 Jordan Love Rushing Yards 4.5 | O -119 / U -111 | NV over 50.8% | open 4.5 | move 0
 Jordan Love Touchdown Passes 1.5 | O -119 / U -111 | NV over 50.8% | open 1.5 | move 0
@@ -167,7 +167,7 @@ Keon Coleman Touchdowns 0.5 | O +450 / U -792 | NV over 17.0% | open 0.5 | move 
 Khalil Shakir Receiving Yards 55.5 | O -115 / U -115 | NV over 50.0% | open 53.5 | move +2 (last 02:14 PM)
 Khalil Shakir Receptions 4.5 | O -133 / U +100 | NV over 53.3% | open 4.5 | move 0
 Khalil Shakir Touchdowns 0.5 | O +215 / U -304 | NV over 29.7% | open 0.5 | move 0
-Pat Bryant Receiving Yards 57.5 | O -126 / U -105 | NV over 52.1% | open 57.5 | move 0
+Pat Bryant Receiving Yards 59.5 | O -115 / U -115 | NV over 50.0% | open 57.5 | move +2 (last 04:31 PM)
 Pat Bryant Receptions 4.5 | O -125 / U -106 | NV over 51.9% | open 4.5 | move 0
 Pat Bryant Touchdowns 0.5 | O +180 / U -248 | NV over 33.4% | open 0.5 | move 0
 RJ Harvey Receiving Yards 30.5 | O -114 / U -116 | NV over 49.8% | open 30.5 | move 0
