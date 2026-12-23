@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Tue Dec 22, 09:12 PM CT
+PINNACLE BOARD - updated Tue Dec 22, 09:20 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== College Basketball (75 games) ==
+== College Basketball (79 games) ==
 Tue 12/22 11:00 AM | Charleston Southern @ IU Indianapolis
   SPREAD: Charleston Southern +4.5 (-106) / IU Indianapolis -4.5 (-110) | open IU Indianapolis -4 | move -0.5 | last line move 11:00 AM
   ALT SPREADS (IU Indianapolis): -6.5 +129/-155, -6 +120/-143, -5.5 +110/-131, -5 +100/-119, -4 -123/+103, -3.5 -135/+113, -3 -148/+123, -2.5 -160/+133
@@ -378,3 +378,23 @@ Tue 12/22 10:59 PM | Alabama State @ Hawaii
   ALT SPREADS (Hawaii): -23.5 +109/-130, -23 -100/-119, -22 -121/+102, -21.5 -132/+111
   TOTAL: 136 O -108 / U -112 | open 136 | move 0 | last line move 10:03 AM
   ALT TOTALS (O/U): 135 -124/+100, 135.5 -117/-105, 136.5 -102/-121, 137 +105/-129
+Wed 12/23 01:00 PM | Ohio @ Robert Morris
+  SPREAD: Ohio -6 (-105) / Robert Morris +6 (-113) | open Robert Morris +6 | move 0
+  ALT SPREADS (Robert Morris): +4 +125/-153, +4.5 +116/-141, +5 +106/-129, +5.5 -103/-117, +6.5 -127/+105, +7 -140/+115, +7.5 -153/+125, +8 -166/+135
+  TOTAL: 148 O -108 / U -114 | open 148 | move 0
+  ALT TOTALS (O/U): 146 -136/+108, 146.5 -129/+103, 147 -122/-103, 147.5 -116/-109, 148.5 -103/-122, 149 +103/-129, 149.5 +108/-136, 150 +113/-143
+Wed 12/23 02:00 PM | Georgetown @ Connecticut
+  SPREAD: Georgetown +14.5 (-109) / Connecticut -14.5 (-109) | open Connecticut -14.5 | move 0
+  ALT SPREADS (Connecticut): -16.5 +130/-160, -16 +121/-147, -15.5 +111/-135, -15 +101/-123, -14 -122/+100, -13.5 -134/+110, -13 -146/+120, -12.5 -159/+129
+  TOTAL: 148.5 O -109 / U -113 | open 148.5 | move 0
+  ALT TOTALS (O/U): 146.5 -137/+108, 147 -130/+103, 147.5 -123/-102, 148 -116/-108, 149 -104/-121, 149.5 +102/-128, 150 +107/-135, 150.5 +112/-142
+Wed 12/23 05:00 PM | Marquette @ Butler
+  SPREAD: Marquette -8 (-108) / Butler +8 (-110) | open Butler +8 | move 0
+  ALT SPREADS (Butler): +6 +129/-157, +6.5 +119/-145, +7 +110/-133, +7.5 -100/-121, +8.5 -123/+102, +9 -136/+112, +9.5 -148/+122, +10 -161/+131
+  TOTAL: 146.5 O -109 / U -113 | open 146.5 | move 0
+  ALT TOTALS (O/U): 144.5 -136/+108, 145 -129/+103, 145.5 -122/-103, 146 -116/-108, 147 -104/-121, 147.5 +102/-128, 148 +107/-135, 148.5 +112/-142
+Wed 12/23 07:00 PM | Idaho @ Arizona State
+  SPREAD: Idaho +22 (-108) / Arizona State -22 (-110) | open Arizona State -22 | move 0
+  ALT SPREADS (Arizona State): -24 +129/-158, -23.5 +119/-145, -23 +110/-133, -22.5 -100/-121, -21.5 -123/+102, -21 -136/+112, -20.5 -148/+122, -20 -161/+131
+  TOTAL: 146 O -108 / U -114 | open 146 | move 0
+  ALT TOTALS (O/U): 144 -137/+108, 144.5 -129/+103, 145 -122/-103, 145.5 -116/-109, 146.5 -103/-122, 147 +103/-129, 147.5 +107/-135, 148 +113/-143
