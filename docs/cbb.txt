@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 23, 06:11 AM CT
+PINNACLE BOARD - updated Wed Dec 23, 06:19 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -153,3 +153,5 @@ Wed 12/23 07:00 PM | St. John's @ Seton Hall
   ALT SPREADS (Seton Hall): +6.5 +129/-155, +7 +119/-143, +7.5 +110/-131, +8 +100/-119, +9 -123/+104, +9.5 -136/+114, +10 -148/+124, +10.5 -161/+133
   TOTAL: 142 O -109 / U -115 | open 142 | move 0
   ALT TOTALS (O/U): 139.5 -140/+111, 140 -134/+107, 140.5 -127/+101, 141 -121/-104, 141.5 -114/-108, 142.5 -103/-122, 143 +103/-129, 143.5 +108/-136
+
+ERRORS: CBB: HTTP Error 403: Forbidden
