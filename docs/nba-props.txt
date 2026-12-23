@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Wed Dec 23, 04:26 AM CT
+PINNACLE NBA PLAYER PROPS - updated Wed Dec 23, 04:34 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -12,8 +12,8 @@ Brandon Miller Threes Made 2.5 | O -142 / U +107 | NV over 54.8% | open 2.5 | mo
 Coby White Assists 4.5 | O +106 / U -140 | NV over 45.4% | open 4.5 | move 0
 Coby White Points 19.5 | O -133 / U +100 | NV over 53.3% | open 19.5 | move 0
 Coby White Threes Made 2.5 | O -130 / U -102 | NV over 52.8% | open 2.5 | move 0
-Desmond Bane Points 18.5 | O -118 / U -112 | NV over 50.6% | open 18.5 | move 0
-Desmond Bane Threes Made 3.5 | O +111 / U -147 | NV over 44.3% | open 3.5 | move 0
+Desmond Bane Points 18.5 | O -125 / U -106 | NV over 51.9% | open 18.5 | move 0
+Desmond Bane Threes Made 3.5 | O -100 / U -132 | NV over 46.8% | open 3.5 | move 0
 Grayson Allen Points 14.5 | O +100 / U -132 | NV over 46.8% | open 14.5 | move 0
 Grayson Allen Threes Made 2.5 | O -152 / U +114 | NV over 56.3% | open 2.5 | move 0
 Jalen Suggs Assists 5.5 | O +100 / U -132 | NV over 46.8% | open 5.5 | move 0
@@ -68,7 +68,7 @@ Toumani Camara Threes Made 2.5 | O -154 / U +116 | NV over 56.7% | open 2.5 | mo
 == Wed 12/23 06:40 PM | San Antonio Spurs @ Brooklyn Nets ==
 Devin Vassell Points 10.5 | O -130 / U -102 | NV over 52.8% | open 10.5 | move 0
 Devin Vassell Threes Made 1.5 | O -178 / U +132 | NV over 59.8% | open 1.5 | move 0
-Dylan Harper Assists 5.5 | O +116 / U -154 | NV over 43.3% | open 5.5 | move 0
+Dylan Harper Assists 5.5 | O +109 / U -145 | NV over 44.7% | open 5.5 | move 0
 Dylan Harper Points 18.5 | O -122 / U -108 | NV over 51.4% | open 18.5 | move 0
 Dylan Harper Rebounds 4.5 | O -154 / U +115 | NV over 56.6% | open 4.5 | move 0
 Dylan Harper Threes Made 1.5 | O +139 / U -186 | NV over 39.1% | open 1.5 | move 0
@@ -156,12 +156,12 @@ OG Anunoby Threes Made 2.5 | O +117 / U -156 | NV over 43.1% | open 2.5 | move 0
 == Wed 12/23 06:40 PM | Houston Rockets @ Philadelphia 76ers ==
 Alperen Sengun Assists 6.5 | O -129 / U -102 | NV over 52.7% | open 6.5 | move 0
 Alperen Sengun Points 23.5 | O -105 / U -126 | NV over 47.9% | open 23.5 | move 0
-Alperen Sengun Rebounds 9.5 | O -112 / U -118 | NV over 49.4% | open 9.5 | move 0
+Alperen Sengun Rebounds 9.5 | O -111 / U -119 | NV over 49.2% | open 9.5 | move 0
 Amen Thompson Assists 3.5 | O -110 / U -120 | NV over 49.0% | open 3.5 | move 0
 Amen Thompson Points 17.5 | O -120 / U -110 | NV over 51.0% | open 17.5 | move 0
 Amen Thompson Rebounds 7.5 | O +105 / U -139 | NV over 45.6% | open 7.5 | move 0
 Anfernee Simons Points 10.5 | O -107 / U -124 | NV over 48.3% | open 10.5 | move 0
-Anfernee Simons Threes Made 2.5 | O -100 / U -132 | NV over 46.8% | open 2.5 | move 0
+Anfernee Simons Threes Made 2.5 | O +100 / U -133 | NV over 46.7% | open 2.5 | move 0
 Dean Wade Points 5.5 | O -112 / U -118 | NV over 49.4% | open 5.5 | move 0
 Dean Wade Rebounds 4.5 | O -114 / U -114 | NV over 50.0% | open 4.5 | move 0
 Fred VanVleet Assists 5.5 | O +116 / U -154 | NV over 43.3% | open 5.5 | move 0
@@ -170,15 +170,9 @@ Fred VanVleet Threes Made 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | mov
 Jaylen Brown Points 22.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move 0
 Jaylen Brown Rebounds 5.5 | O -134 / U +101 | NV over 53.5% | open 5.5 | move 0
 Jaylen Brown Threes Made 1.5 | O -140 / U +106 | NV over 54.6% | open 1.5 | move 0
-Kentavious Caldwell-Pope Points 7.5 | O -101 / U -131 | NV over 47.0% | open 7.5 | move 0
-Kentavious Caldwell-Pope Threes Made 1.5 | O +114 / U -152 | NV over 43.7% | open 1.5 | move 0
 Kevin Durant Points 22.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move 0
 Kevin Durant Rebounds 4.5 | O -154 / U +116 | NV over 56.7% | open 4.5 | move 0
 Kevin Durant Threes Made 1.5 | O -120 / U -110 | NV over 51.0% | open 1.5 | move 0
-LeBron James Assists 6.5 | O -112 / U -118 | NV over 49.4% | open 6.5 | move 0
-LeBron James Points 17.5 | O -130 / U -102 | NV over 52.8% | open 17.5 | move 0
-LeBron James Rebounds 6.5 | O -117 / U -113 | NV over 50.4% | open 6.5 | move 0
-LeBron James Threes Made 1.5 | O -136 / U +102 | NV over 53.8% | open 1.5 | move 0
 Tari Eason Points 11.5 | O -125 / U -106 | NV over 51.9% | open 11.5 | move 0
 Tari Eason Rebounds 6.5 | O -137 / U +103 | NV over 54.0% | open 6.5 | move 0
 Tari Eason Threes Made 1.5 | O +100 / U -132 | NV over 46.8% | open 1.5 | move 0
@@ -193,7 +187,7 @@ VJ Edgecombe Threes Made 1.5 | O -144 / U +108 | NV over 55.1% | open 1.5 | move
 == Wed 12/23 08:10 PM | Indiana Pacers @ Phoenix Suns ==
 Aaron Nesmith Points 14.5 | O -102 / U -130 | NV over 47.2% | open 14.5 | move 0
 Aaron Nesmith Threes Made 2.5 | O +148 / U -200 | NV over 37.7% | open 2.5 | move 0
-Andrew Nembhard Assists 7.5 | O -144 / U +109 | NV over 55.2% | open 7.5 | move 0
+Andrew Nembhard Assists 7.5 | O -134 / U +101 | NV over 53.5% | open 7.5 | move 0
 Andrew Nembhard Points 14.5 | O +100 / U -132 | NV over 46.8% | open 14.5 | move 0
 Andrew Nembhard Threes Made 1.5 | O -138 / U +104 | NV over 54.2% | open 1.5 | move 0
 Dejounte Murray Points 15.5 | O -118 / U -112 | NV over 50.6% | open 15.5 | move 0
@@ -225,7 +219,7 @@ Derrick Jones Jr. Points 7.5 | O -114 / U -116 | NV over 49.8% | open 7.5 | move
 Jake LaRavia Assists 1.5 | O -148 / U +112 | NV over 55.9% | open 1.5 | move 0
 Jake LaRavia Points 7.5 | O -120 / U -110 | NV over 51.0% | open 7.5 | move 0
 Jake LaRavia Rebounds 4.5 | O -118 / U -112 | NV over 50.6% | open 4.5 | move 0
-Jamal Murray Assists 5.5 | O -149 / U +112 | NV over 55.9% | open 5.5 | move 0
+Jamal Murray Assists 5.5 | O -154 / U +116 | NV over 56.7% | open 5.5 | move 0
 Jamal Murray Points 24.5 | O +100 / U -132 | NV over 46.8% | open 24.5 | move 0
 Jamal Murray Rebounds 4.5 | O +106 / U -140 | NV over 45.4% | open 4.5 | move 0
 Jamal Murray Threes Made 2.5 | O -125 / U -106 | NV over 51.9% | open 2.5 | move 0
