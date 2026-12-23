@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 23, 06:19 AM CT
+PINNACLE BOARD - updated Wed Dec 23, 06:27 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -455,10 +455,10 @@ Wed 12/23 02:00 PM | Georgetown @ Connecticut
   TOTAL: 148.5 O -111 / U -109 | open 148.5 | move 0
   ALT TOTALS (O/U): 146.5 -139/+112, 147 -133/+107, 147.5 -126/+102, 148 -119/-104, 149 -106/-117, 149.5 -100/-123, 150 +105/-130, 150.5 +110/-137
 Wed 12/23 02:30 PM | New Mexico @ Boise State
-  SPREAD: New Mexico -2.5 (-107) / Boise State +2.5 (-109) | open Boise State +2.5 | move 0
-  ALT SPREADS (Boise State): +1 +117/-140, +1.5 +111/-132, +2 +101/-120, +3 -122/+103, +3.5 -134/+113, +4 -147/+122, +4.5 -159/+132
+  SPREAD: New Mexico -2.5 (-109) / Boise State +2.5 (-107) | open Boise State +2.5 | move 0
+  ALT SPREADS (Boise State): +1 +119/-142, +1.5 +112/-134, +2 +102/-122, +3 -120/+101, +3.5 -133/+111, +4 -145/+121, +4.5 -157/+131
   TOTAL: 163.5 O -111 / U -111 | open 163.5 | move 0
-  ALT TOTALS (O/U): 161.5 -139/+110, 162 -133/+105, 162.5 -125/-100, 163 -119/-106, 164 -106/-119, 164.5 -100/-126, 165 +106/-133, 165.5 +110/-139
+  ALT TOTALS (O/U): 161.5 -139/+110, 162 -133/+105, 162.5 -125/-100, 163 -119/-106, 164 -106/-119, 164.5 -100/-126, 165 +105/-133, 165.5 +110/-139
 Wed 12/23 05:00 PM | Marquette @ Butler
   SPREAD: Marquette -8 (-106) / Butler +8 (-110) | open Butler +8 | move 0
   ALT SPREADS (Butler): +6 +129/-154, +6.5 +119/-142, +7 +109/-130, +7.5 -100/-119, +8.5 -124/+104, +9 -136/+114, +9.5 -148/+124, +10 -161/+134
@@ -475,9 +475,7 @@ Wed 12/23 07:00 PM | Idaho @ Arizona State
   TOTAL: 145.5 O -112 / U -110 | open 146 | move -0.5 | last line move 11:21 PM
   ALT TOTALS (O/U): 144 -132/+107, 144.5 -125/+101, 145 -118/-104, 146 -104/-116, 146.5 +100/-124, 147 +106/-131, 147.5 +111/-138, 148 +117/-145
 Wed 12/23 07:00 PM | St. John's @ Seton Hall
-  SPREAD: St. John's -8.5 (-106) / Seton Hall +8.5 (-110) | open Seton Hall +8.5 | move 0
-  ALT SPREADS (Seton Hall): +6.5 +129/-155, +7 +119/-143, +7.5 +110/-131, +8 +100/-119, +9 -123/+104, +9.5 -136/+114, +10 -148/+124, +10.5 -161/+133
-  TOTAL: 142 O -109 / U -115 | open 142 | move 0
-  ALT TOTALS (O/U): 139.5 -140/+111, 140 -134/+107, 140.5 -127/+101, 141 -121/-104, 141.5 -114/-108, 142.5 -103/-122, 143 +103/-129, 143.5 +108/-136
-
-ERRORS: CBB: HTTP Error 403: Forbidden
+  SPREAD: St. John's -8.5 (-103) / Seton Hall +8.5 (-113) | open Seton Hall +8.5 | move 0
+  ALT SPREADS (Seton Hall): +6.5 +125/-150, +7 +116/-138, +7.5 +107/-127, +8 -103/-115, +9 -127/+107, +9.5 -140/+117, +10 -153/+127, +10.5 -166/+137
+  TOTAL: 141.5 O -114 / U -108 | open 142 | move -0.5 | last line move 06:27 AM
+  ALT TOTALS (O/U): 139.5 -140/+111, 140 -134/+106, 140.5 -127/+101, 141 -121/-104, 142 -109/-116, 142.5 -103/-122, 143 +103/-130, 143.5 +109/-137
