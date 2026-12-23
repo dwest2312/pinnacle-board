@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 23, 04:39 PM CT
+PINNACLE BOARD - updated Wed Dec 23, 04:47 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -19,10 +19,10 @@ Fri 12/25 03:30 PM | Buffalo Bills @ Denver Broncos
   TOTAL: 52.5 O -108 / U -106 | open 49.5 | move +3 | last line move 02:34 AM
   ALT TOTALS (O/U): 50 -156/+132, 50.5 -146/+124, 51 -136/+116, 51.5 -127/+108, 52 -118/+101, 53 -101/-115, 53.5 +106/-124, 54 +113/-133, 54.5 +121/-142, 55 +129/-152
 Fri 12/25 07:15 PM | Los Angeles Rams @ Seattle Seahawks
-  SPREAD: Los Angeles Rams +3.5 (-113) / Seattle Seahawks -3.5 (+101) | open Seattle Seahawks -5 | move +1.5 | last line move 09:39 AM
-  ALT SPREADS (Seattle Seahawks): -6 +137/-160, -5.5 +126/-147, -5 +122/-142, -4.5 +115/-132, -4 +108/-123, -3 -118/+104, -2.5 -142/+124, -2 -157/+134, -1.5 -164/+140, -1 -173/+147
-  TOTAL: 40.5 O -105 / U -109 | open 40.5 | move 0 | last line move 08:19 AM
-  ALT TOTALS (O/U): 38 -152/+129, 38.5 -142/+121, 39 -132/+113, 39.5 -124/+106, 40 -115/-102, 41 +101/-118, 41.5 +109/-127, 42 +116/-136, 42.5 +124/-146, 43 +133/-156
+  SPREAD: Los Angeles Rams +3.5 (-111) / Seattle Seahawks -3.5 (-101) | open Seattle Seahawks -5 | move +1.5 | last line move 09:39 AM
+  ALT SPREADS (Seattle Seahawks): -6 +135/-158, -5.5 +125/-145, -5 +120/-139, -4.5 +114/-130, -4 +107/-121, -3 -120/+106, -2.5 -145/+126, -2 -160/+137, -1.5 -167/+142, -1 -176/+149
+  TOTAL: 40 O -112 / U -104 | open 40.5 | move -0.5 | last line move 04:47 PM
+  ALT TOTALS (O/U): 38 -147/+125, 38.5 -138/+118, 39 -128/+110, 39.5 -120/+103, 40.5 -103/-112, 41 +104/-122, 41.5 +112/-131, 42 +119/-140, 42.5 +128/-151, 43 +136/-161
 Sat 12/26 03:30 PM | Cincinnati Bengals @ Indianapolis Colts
   SPREAD: Cincinnati Bengals -7 (-109) / Indianapolis Colts +7 (-104) | open Indianapolis Colts +7.5 | move -0.5 | last line move 04:15 PM
   ALT SPREADS (Indianapolis Colts): +5 +125/-146, +5.5 +119/-138, +6 +113/-131, +6.5 +106/-122, +7.5 -116/+103, +8 -124/+110, +8.5 -132/+115, +9 -138/+119, +9.5 -142/+122, +10 -156/+134
@@ -56,8 +56,8 @@ Sun 12/27 12:00 PM | Arizona Cardinals @ New Orleans Saints
 Sun 12/27 12:00 PM | New England Patriots @ New York Jets
   SPREAD: New England Patriots +2.5 (-101) / New York Jets -2.5 (-111) | open New York Jets -2.5 | move 0 | last line move 02:30 PM
   ALT SPREADS (New York Jets): -5 +152/-179, -4.5 +144/-169, -4 +137/-161, -3.5 +128/-148, -3 +109/-124, -2 -118/+104, -1.5 -124/+108, -1 -134/+115
-  TOTAL: 41 O -107 / U -107 | open 41 | move 0
-  ALT TOTALS (O/U): 38.5 -155/+131, 39 -145/+123, 39.5 -135/+115, 40 -126/+108, 40.5 -117/+100, 41.5 -100/-116, 42 +107/-125, 42.5 +114/-134, 43 +122/-143, 43.5 +130/-153
+  TOTAL: 40.5 O -110 / U -106 | open 41 | move -0.5 | last line move 04:47 PM
+  ALT TOTALS (O/U): 38.5 -145/+124, 39 -136/+116, 39.5 -127/+108, 40 -119/+102, 41 -101/-113, 41.5 +106/-123, 42 +113/-133, 42.5 +121/-142, 43 +130/-153, 43.5 +138/-163
 Sun 12/27 12:00 PM | Carolina Panthers @ Pittsburgh Steelers
   SPREAD: Carolina Panthers -3 (-101) / Pittsburgh Steelers +3 (-111) | open Pittsburgh Steelers +1.5 | move +1.5 | last line move 02:13 PM
   ALT SPREADS (Pittsburgh Steelers): +1 +130/-152, +1.5 +121/-141, +2 +117/-134, +2.5 +110/-124, +3.5 -137/+120, +4 -149/+129, +4.5 -158/+135, +5 -167/+143, +5.5 -174/+148
@@ -83,5 +83,3 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
   ALT SPREADS (Detroit Lions): -8 +133/-155, -7.5 +124/-144, -7 +114/-132, -6.5 +103/-118, -6 -103/-111, -5 -115/+101, -4.5 -121/+105, -4 -130/+112, -3.5 -138/+119, -3 -174/+148
   TOTAL: 50 O -109 / U -105 | open 49 | move +1 | last line move 11:48 AM
   ALT TOTALS (O/U): 47.5 -156/+133, 48 -146/+125, 48.5 -136/+116, 49 -127/+109, 49.5 -118/+101, 50.5 -102/-115, 51 +106/-123, 51.5 +113/-132, 52 +121/-142, 52.5 +129/-152
-
-ERRORS: NFL: HTTP Error 403: Forbidden
