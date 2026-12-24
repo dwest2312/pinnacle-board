@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 08:52 AM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 09:00 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -9,9 +9,9 @@ C.J. Stroud Pass Completions 21.5 | O +130 / U -167 | NV over 41.0% | open 21.5 
 C.J. Stroud Passing Yards 221.5 | O +113 / U -145 | NV over 44.2% | open 221.5 | move 0
 C.J. Stroud Rush Attempts 3.5 | O -106 / U -120 | NV over 48.5% | open 3.5 | move 0
 C.J. Stroud Rushing Yards 12.5 | O -117 / U -109 | NV over 50.8% | open 12.5 | move 0
-C.J. Stroud Touchdown Passes 1.5 | O +117 / U -150 | NV over 43.4% | open 1.5 | move 0
+C.J. Stroud Touchdown Passes 1.5 | O +116 / U -149 | NV over 43.6% | open 1.5 | move 0
 Dallas Goedert Receiving Yards 25.5 | O -118 / U -108 | NV over 51.0% | open 25.5 | move 0
-Dallas Goedert Receptions 3.5 | O +131 / U -168 | NV over 40.8% | open 3.5 | move 0
+Dallas Goedert Receptions 3.5 | O +148 / U -192 | NV over 38.0% | open 3.5 | move 0
 Dallas Goedert Touchdowns 0.5 | O +500 / U -932 | NV over 15.6% | open 0.5 | move 0
 Dalton Schultz Receiving Yards 21.5 | O -113 / U -113 | NV over 50.0% | open 21.5 | move 0
 Dalton Schultz Receptions 2.5 | O -133 / U +104 | NV over 53.8% | open 2.5 | move 0
@@ -31,16 +31,16 @@ Makai Lemon Receptions 3.5 | O +125 / U -161 | NV over 41.9% | open 3.5 | move 0
 Makai Lemon Touchdowns 0.5 | O +540 / U -1056 | NV over 14.6% | open 0.5 | move 0
 Marvin Harrison Jr. Receiving Yards 26.5 | O -117 / U -109 | NV over 50.8% | open 26.5 | move 0
 Marvin Harrison Jr. Receptions 2.5 | O -110 / U -116 | NV over 49.4% | open 2.5 | move 0
-Marvin Harrison Jr. Touchdowns 0.5 | O +354 / U -564 | NV over 20.6% | open 0.5 | move 0
+Marvin Harrison Jr. Touchdowns 0.5 | O +352 / U -559 | NV over 20.7% | open 0.5 | move 0
 Nico Collins Receiving Yards 51.5 | O +106 / U -136 | NV over 45.7% | open 50.5 | move +1 (last 12:13 PM)
-Nico Collins Receptions 4.5 | O +119 / U -152 | NV over 43.1% | open 4.5 | move 0
-Nico Collins Touchdowns 0.5 | O +156 / U -211 | NV over 36.5% | open 0.5 | move 0
+Nico Collins Receptions 4.5 | O +117 / U -149 | NV over 43.5% | open 4.5 | move 0
+Nico Collins Touchdowns 0.5 | O +155 / U -211 | NV over 36.6% | open 0.5 | move 0
 Tank Bigsby Touchdowns 0.5 | O +173 / U -237 | NV over 34.2% | open 0.5 | move 0
 Tank Dell Receiving Yards 31.5 | O -109 / U -117 | NV over 49.2% | open 31.5 | move 0
 Tank Dell Receptions 2.5 | O -112 / U -114 | NV over 49.8% | open 2.5 | move 0
-Tank Dell Touchdowns 0.5 | O +360 / U -577 | NV over 20.3% | open 0.5 | move 0
+Tank Dell Touchdowns 0.5 | O +357 / U -572 | NV over 20.5% | open 0.5 | move 0
 Tanner McKee Interceptions 0.5 | O -162 / U +121 | NV over 57.7% | open 0.5 | move 0
-Tanner McKee Pass Attempts 31.5 | O -113 / U -113 | NV over 50.0% | open 31.5 | move 0
+Tanner McKee Pass Attempts 31.5 | O +106 / U -135 | NV over 45.8% | open 31.5 | move 0
 Tanner McKee Pass Completions 18.5 | O +106 / U -135 | NV over 45.8% | open 18.5 | move 0
 Tanner McKee Passing Yards 177.5 | O +103 / U -132 | NV over 46.4% | open 177.5 | move 0
 Tanner McKee Rushing Yards 7.5 | O -108 / U -119 | NV over 48.9% | open 7.5 | move 0
@@ -170,14 +170,14 @@ Pat Bryant Receiving Yards 59.5 | O -128 / U -104 | NV over 52.4% | open 57.5 | 
 Pat Bryant Receptions 4.5 | O -142 / U +107 | NV over 54.8% | open 4.5 | move 0
 Pat Bryant Touchdowns 0.5 | O +175 / U -240 | NV over 34.0% | open 0.5 | move 0
 RJ Harvey Receiving Yards 30.5 | O -129 / U -103 | NV over 52.6% | open 30.5 | move 0
-RJ Harvey Receptions 3.5 | O -147 / U +111 | NV over 55.7% | open 3.5 | move 0
+RJ Harvey Receptions 3.5 | O -148 / U +111 | NV over 55.7% | open 3.5 | move 0
 RJ Harvey Rush Attempts 4.5 | O -138 / U +104 | NV over 54.2% | open 4.5 | move 0
 RJ Harvey Rushing Yards 19.5 | O -115 / U -115 | NV over 50.0% | open 19.5 | move 0
 RJ Harvey Touchdowns 0.5 | O +185 / U -256 | NV over 32.8% | open 0.5 | move 0
 Ray Davis Rushing Yards 3.5 | O -111 / U -119 | NV over 49.2% | open 3.5 | move 0
 Troy Franklin Receiving Yards 6.5 | O -133 / U +101 | NV over 53.4% | open 6.5 | move 0
 Troy Franklin Receptions 0.5 | O -198 / U +146 | NV over 62.0% | open 0.5 | move 0
-Ty Johnson Receiving Yards 13.5 | O -148 / U +111 | NV over 55.7% | open 13.5 | move 0
+Ty Johnson Receiving Yards 13.5 | O -120 / U -110 | NV over 51.0% | open 13.5 | move 0
 Ty Johnson Receptions 1.5 | O -161 / U +121 | NV over 57.7% | open 1.5 | move 0
 Ty Johnson Rushing Yards 2.5 | O -102 / U -128 | NV over 47.4% | open 2.5 | move 0
 Tyler Bass Field Goals 1.5 | O -114 / U -112 | NV over 50.2% | open 1.5 | move 0
@@ -194,8 +194,8 @@ Blake Corum Rushing Yards 73.5 | O -115 / U -115 | NV over 50.0% | open 73.5 | m
 Blake Corum Touchdowns 0.5 | O +110 / U -146 | NV over 44.5% | open 0.5 | move 0
 Brandon McManus Field Goals 1.5 | O -116 / U -110 | NV over 50.6% | open 1.5 | move 0
 Colby Parkinson Touchdowns 0.5 | O +310 / U -474 | NV over 22.8% | open 0.5 | move 0
-Cooper Kupp Receiving Yards 21.5 | O -126 / U -105 | NV over 52.1% | open 21.5 | move 0
-Cooper Kupp Receptions 2.5 | O +106 / U -140 | NV over 45.4% | open 2.5 | move 0
+Cooper Kupp Receiving Yards 21.5 | O -103 / U -129 | NV over 47.4% | open 21.5 | move 0
+Cooper Kupp Receptions 2.5 | O +116 / U -155 | NV over 43.2% | open 2.5 | move 0
 Cooper Kupp Touchdowns 0.5 | O +325 / U -504 | NV over 22.0% | open 0.5 | move 0
 Emanuel Wilson Touchdowns 0.5 | O -102 / U -129 | NV over 47.3% | open 0.5 | move 0
 Jason Myers Field Goals 1.5 | O -160 / U +125 | NV over 58.1% | open 1.5 | move 0
