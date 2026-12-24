@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Wed Dec 23, 08:00 PM CT
+PINNACLE NBA PLAYER PROPS - updated Wed Dec 23, 08:08 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -75,10 +75,6 @@ AJ Dybantsa Rebounds 7.5 | O -111 / U -119 | NV over 49.2% | open 6.5 | move +1 
 AJ Dybantsa Threes Made 1.5 | O +148 / U -200 | NV over 37.7% | open 1.5 | move 0
 Alex Sarr Points 12.5 | O -108 / U -123 | NV over 48.5% | open 10.5 | move +2 (last 05:27 PM)
 Alex Sarr Rebounds 7.5 | O -101 / U -131 | NV over 47.0% | open 6.5 | move +1 (last 05:27 PM)
-Anthony Davis Assists 2.5 | O +119 / U -158 | NV over 42.7% | open 2.5 | move 0
-Anthony Davis Points 22.5 | O +110 / U -146 | NV over 44.5% | open 22.5 | move 0
-Anthony Davis Pts & Rebs & Asts 36.5 | O +108 / U -143 | NV over 45.0% | open 36.5 | move 0
-Anthony Davis Rebounds 10.5 | O -118 / U -112 | NV over 50.6% | open 10.5 | move 0
 Donovan Mitchell Assists 4.5 | O -162 / U +121 | NV over 57.7% | open 4.5 | move 0
 Donovan Mitchell Points 26.5 | O +113 / U -150 | NV over 43.9% | open 26.5 | move 0
 Donovan Mitchell Pts & Rebs & Asts 35.5 | O +104 / U -138 | NV over 45.8% | open 35.5 | move 0
@@ -373,35 +369,41 @@ Shai Gilgeous-Alexander Threes Made 1.5 | O -180 / U +134 | NV over 60.1% | open
 Aaron Nesmith Points 14.5 | O +101 / U -134 | NV over 46.5% | open 14.5 | move 0
 Aaron Nesmith Rebounds 4.5 | O +112 / U -148 | NV over 44.1% | open 4.5 | move 0
 Aaron Nesmith Threes Made 2.5 | O +140 / U -189 | NV over 38.9% | open 2.5 | move 0
-Andrew Nembhard Assists 7.5 | O -125 / U -106 | NV over 51.9% | open 7.5 | move 0
+Andrew Nembhard Assists 7.5 | O -129 / U -103 | NV over 52.6% | open 7.5 | move 0
 Andrew Nembhard Points 14.5 | O +107 / U -142 | NV over 45.2% | open 14.5 | move 0
 Andrew Nembhard Threes Made 1.5 | O -159 / U +119 | NV over 57.3% | open 1.5 | move 0
-Dejounte Murray Assists 4.5 | O +103 / U -137 | NV over 46.0% | open 4.5 | move 0
+Dejounte Murray Assists 4.5 | O +103 / U -136 | NV over 46.1% | open 4.5 | move 0
 Dejounte Murray Points 15.5 | O -126 / U -105 | NV over 52.1% | open 15.5 | move 0
-Dejounte Murray Rebounds 4.5 | O -122 / U -108 | NV over 51.4% | open 4.5 | move 0
+Dejounte Murray Rebounds 4.5 | O -132 / U -100 | NV over 53.2% | open 4.5 | move 0
 Dejounte Murray Threes Made 1.5 | O +160 / U -218 | NV over 35.9% | open 1.5 | move 0
 Devin Booker Assists 4.5 | O -127 / U -104 | NV over 52.3% | open 4.5 | move 0
 Devin Booker Points 28.5 | O -149 / U +112 | NV over 55.9% | open 28.5 | move 0
-Devin Booker Pts & Rebs & Asts 37.5 | O -122 / U -108 | NV over 51.4% | open 37.5 | move 0
+Devin Booker Pts & Rebs & Asts 37.5 | O -112 / U -118 | NV over 49.4% | open 37.5 | move 0
 Devin Booker Rebounds 3.5 | O +130 / U -174 | NV over 40.6% | open 3.5 | move 0
 Devin Booker Threes Made 2.5 | O +108 / U -144 | NV over 44.9% | open 2.5 | move 0
-Ivica Zubac Points 13.5 | O -107 / U -123 | NV over 48.4% | open 13.5 | move 0
+Ivica Zubac Points 13.5 | O -105 / U -126 | NV over 47.9% | open 13.5 | move 0
 Ivica Zubac Rebounds 10.5 | O -103 / U -129 | NV over 47.4% | open 10.5 | move 0
+Jordan Goodwin Points 8.5 | O -125 / U -105 | NV over 52.0% | open 8.5 | move 0
+Jordan Goodwin Rebounds 4.5 | O -154 / U +116 | NV over 56.7% | open 4.5 | move 0
+Kelly Oubre Jr. Points 12.5 | O -110 / U -120 | NV over 49.0% | open 12.5 | move 0
+Kelly Oubre Jr. Threes Made 1.5 | O +114 / U -152 | NV over 43.7% | open 1.5 | move 0
 Khaman Maluach Points 8.5 | O +110 / U -147 | NV over 44.4% | open 8.5 | move 0
 Khaman Maluach Rebounds 7.5 | O +104 / U -138 | NV over 45.8% | open 7.5 | move 0
 Miles Bridges Points 16.5 | O -112 / U -118 | NV over 49.4% | open 16.5 | move 0
-Miles Bridges Rebounds 6.5 | O +102 / U -135 | NV over 46.3% | open 6.5 | move 0
+Miles Bridges Rebounds 6.5 | O -105 / U -126 | NV over 47.9% | open 6.5 | move 0
 Miles Bridges Threes Made 1.5 | O -164 / U +123 | NV over 58.1% | open 1.5 | move 0
-Pascal Siakam Points 21.5 | O -122 / U -108 | NV over 51.4% | open 21.5 | move 0
+Pascal Siakam Points 21.5 | O -125 / U -106 | NV over 51.9% | open 21.5 | move 0
 Pascal Siakam Pts & Rebs & Asts 30.5 | O -120 / U -110 | NV over 51.0% | open 30.5 | move 0
-Pascal Siakam Rebounds 5.5 | O +104 / U -139 | NV over 45.7% | open 5.5 | move 0
-Pascal Siakam Threes Made 1.5 | O -143 / U +108 | NV over 55.0% | open 1.5 | move 0
+Pascal Siakam Rebounds 5.5 | O +104 / U -138 | NV over 45.8% | open 5.5 | move 0
+Pascal Siakam Threes Made 1.5 | O -147 / U +110 | NV over 55.6% | open 1.5 | move 0
+T.J. McConnell Assists 4.5 | O -122 / U -108 | NV over 51.4% | open 4.5 | move 0
+T.J. McConnell Points 7.5 | O -124 / U -106 | NV over 51.8% | open 7.5 | move 0
 
 == Wed 12/23 09:10 PM | Denver Nuggets @ Los Angeles Lakers ==
 Austin Reaves Assists 5.5 | O +102 / U -136 | NV over 46.2% | open 5.5 | move 0
 Austin Reaves Points 23.5 | O -117 / U -113 | NV over 50.4% | open 23.5 | move 0
 Austin Reaves Threes Made 2.5 | O +105 / U -140 | NV over 45.5% | open 2.5 | move 0
-Cameron Johnson Threes Made 1.5 | O -164 / U +123 | NV over 58.1% | open 1.5 | move 0
+Cameron Johnson Threes Made 1.5 | O -162 / U +122 | NV over 57.9% | open 1.5 | move 0
 Christian Braun Points 10.5 | O -124 / U -107 | NV over 51.7% | open 10.5 | move 0
 Christian Braun Threes Made 1.5 | O +145 / U -195 | NV over 38.2% | open 1.5 | move 0
 Derrick Jones Jr. Points 7.5 | O +107 / U -142 | NV over 45.2% | open 7.5 | move 0
@@ -412,7 +414,7 @@ Jamal Murray Points 24.5 | O +118 / U -157 | NV over 42.9% | open 24.5 | move 0
 Jamal Murray Rebounds 4.5 | O +114 / U -152 | NV over 43.7% | open 4.5 | move 0
 Jamal Murray Threes Made 2.5 | O -116 / U -114 | NV over 50.2% | open 2.5 | move 0
 Luka Doncic Assists 7.5 | O -143 / U +108 | NV over 55.0% | open 7.5 | move 0
-Luka Doncic Points 34.5 | O +101 / U -134 | NV over 46.5% | open 34.5 | move 0
+Luka Doncic Points 34.5 | O -100 / U -132 | NV over 46.8% | open 34.5 | move 0
 Luka Doncic Rebounds 6.5 | O -118 / U -112 | NV over 50.6% | open 6.5 | move 0
 Luka Doncic Threes Made 4.5 | O -106 / U -125 | NV over 48.1% | open 4.5 | move 0
 Matisse Thybulle Points 5.5 | O -110 / U -120 | NV over 49.0% | open 5.5 | move 0
@@ -423,7 +425,7 @@ Nikola Jokic Rebounds 10.5 | O -104 / U -127 | NV over 47.7% | open 10.5 | move 
 Nikola Jokic Threes Made 1.5 | O +147 / U -198 | NV over 37.9% | open 1.5 | move 0
 Quentin Grimes Points 9.5 | O -104 / U -127 | NV over 47.7% | open 9.5 | move 0
 Quentin Grimes Threes Made 1.5 | O +110 / U -146 | NV over 44.5% | open 1.5 | move 0
-Rui Hachimura Points 13.5 | O +103 / U -136 | NV over 46.1% | open 13.5 | move 0
+Rui Hachimura Points 13.5 | O +102 / U -135 | NV over 46.3% | open 13.5 | move 0
 Rui Hachimura Rebounds 5.5 | O +123 / U -164 | NV over 41.9% | open 5.5 | move 0
 Rui Hachimura Threes Made 1.5 | O -192 / U +142 | NV over 61.4% | open 1.5 | move 0
 Walker Kessler Points 11.5 | O -130 / U -102 | NV over 52.8% | open 11.5 | move 0
@@ -454,13 +456,13 @@ Domantas Sabonis Pts & Rebs & Asts 29.5 | O -122 / U -108 | NV over 51.4% | open
 Domantas Sabonis Rebounds 11.5 | O -110 / U -120 | NV over 49.0% | open 11.5 | move 0
 Precious Achiuwa Points 11.5 | O -110 / U -121 | NV over 48.9% | open 12.5 | move -1 (last 03:26 PM)
 Precious Achiuwa Rebounds 7.5 | O +109 / U -145 | NV over 44.7% | open 7.5 | move 0
-Zaccharie Risacher Points 10.5 | O -168 / U +126 | NV over 58.6% | open 10.5 | move 0
+Zaccharie Risacher Points 10.5 | O -170 / U +127 | NV over 58.8% | open 10.5 | move 0
 Zaccharie Risacher Rebounds 4.5 | O -120 / U -110 | NV over 51.0% | open 4.5 | move 0
 Zaccharie Risacher Threes Made 1.5 | O -105 / U -126 | NV over 47.9% | open 1.5 | move 0
 Zach LaVine Assists 2.5 | O +119 / U -159 | NV over 42.7% | open 2.5 | move 0
 Zach LaVine Points 17.5 | O +102 / U -135 | NV over 46.3% | open 17.5 | move 0
 Zach LaVine Pts & Rebs & Asts 23.5 | O -104 / U -127 | NV over 47.7% | open 23.5 | move 0
-Zach LaVine Rebounds 3.5 | O +116 / U -155 | NV over 43.2% | open 3.5 | move 0
+Zach LaVine Rebounds 3.5 | O +118 / U -158 | NV over 42.8% | open 3.5 | move 0
 Zach LaVine Threes Made 2.5 | O +104 / U -138 | NV over 45.8% | open 2.5 | move 0
 
 == Wed 12/23 09:40 PM | Golden State Warriors @ Los Angeles Clippers ==
@@ -479,7 +481,7 @@ Brandon Ingram Threes Made 1.5 | O -112 / U -118 | NV over 49.4% | open 1.5 | mo
 Brook Lopez Points 10.5 | O -110 / U -120 | NV over 49.0% | open 10.5 | move 0
 Brook Lopez Rebounds 4.5 | O -108 / U -122 | NV over 48.6% | open 4.5 | move 0
 Brook Lopez Threes Made 1.5 | O -106 / U -125 | NV over 48.1% | open 1.5 | move 0
-Darius Garland Assists 6.5 | O -152 / U +114 | NV over 56.3% | open 6.5 | move 0
+Darius Garland Assists 6.5 | O -150 / U +113 | NV over 56.1% | open 6.5 | move 0
 Darius Garland Points 19.5 | O -102 / U -130 | NV over 47.2% | open 19.5 | move 0
 Darius Garland Pts & Rebs & Asts 29.5 | O +107 / U -142 | NV over 45.2% | open 29.5 | move 0
 Darius Garland Rebounds 2.5 | O +126 / U -168 | NV over 41.4% | open 2.5 | move 0
