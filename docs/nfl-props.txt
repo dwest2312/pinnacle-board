@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 07:24 AM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 07:32 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -10,7 +10,7 @@ C.J. Stroud Passing Yards 221.5 | O +113 / U -145 | NV over 44.2% | open 221.5 |
 C.J. Stroud Rush Attempts 3.5 | O -106 / U -120 | NV over 48.5% | open 3.5 | move 0
 C.J. Stroud Rushing Yards 12.5 | O -117 / U -109 | NV over 50.8% | open 12.5 | move 0
 C.J. Stroud Touchdown Passes 1.5 | O +117 / U -150 | NV over 43.4% | open 1.5 | move 0
-Dallas Goedert Receiving Yards 25.5 | O -112 / U -114 | NV over 49.8% | open 25.5 | move 0
+Dallas Goedert Receiving Yards 25.5 | O -118 / U -108 | NV over 51.0% | open 25.5 | move 0
 Dallas Goedert Receptions 3.5 | O +131 / U -168 | NV over 40.8% | open 3.5 | move 0
 Dallas Goedert Touchdowns 0.5 | O +500 / U -932 | NV over 15.6% | open 0.5 | move 0
 Dalton Schultz Receiving Yards 21.5 | O -113 / U -113 | NV over 50.0% | open 21.5 | move 0
@@ -29,20 +29,20 @@ Ka'imi Fairbairn Field Goals 1.5 | O -201 / U +149 | NV over 62.4% | open 1.5 | 
 Makai Lemon Receiving Yards 28.5 | O +105 / U -135 | NV over 45.9% | open 28.5 | move 0
 Makai Lemon Receptions 3.5 | O +125 / U -161 | NV over 41.9% | open 3.5 | move 0
 Makai Lemon Touchdowns 0.5 | O +540 / U -1056 | NV over 14.6% | open 0.5 | move 0
-Marvin Harrison Jr. Receiving Yards 26.5 | O -116 / U -110 | NV over 50.6% | open 26.5 | move 0
+Marvin Harrison Jr. Receiving Yards 26.5 | O -117 / U -109 | NV over 50.8% | open 26.5 | move 0
 Marvin Harrison Jr. Receptions 2.5 | O -110 / U -116 | NV over 49.4% | open 2.5 | move 0
 Marvin Harrison Jr. Touchdowns 0.5 | O +354 / U -564 | NV over 20.6% | open 0.5 | move 0
 Nico Collins Receiving Yards 51.5 | O +106 / U -136 | NV over 45.7% | open 50.5 | move +1 (last 12:13 PM)
-Nico Collins Receptions 4.5 | O +120 / U -154 | NV over 42.8% | open 4.5 | move 0
-Nico Collins Touchdowns 0.5 | O +153 / U -207 | NV over 37.0% | open 0.5 | move 0
+Nico Collins Receptions 4.5 | O +119 / U -152 | NV over 43.1% | open 4.5 | move 0
+Nico Collins Touchdowns 0.5 | O +154 / U -209 | NV over 36.8% | open 0.5 | move 0
 Tank Bigsby Touchdowns 0.5 | O +173 / U -237 | NV over 34.2% | open 0.5 | move 0
 Tank Dell Receiving Yards 31.5 | O -109 / U -117 | NV over 49.2% | open 31.5 | move 0
 Tank Dell Receptions 2.5 | O -112 / U -114 | NV over 49.8% | open 2.5 | move 0
 Tank Dell Touchdowns 0.5 | O +360 / U -577 | NV over 20.3% | open 0.5 | move 0
 Tanner McKee Interceptions 0.5 | O -162 / U +121 | NV over 57.7% | open 0.5 | move 0
-Tanner McKee Pass Attempts 31.5 | O -105 / U -122 | NV over 48.2% | open 31.5 | move 0
+Tanner McKee Pass Attempts 31.5 | O -113 / U -113 | NV over 50.0% | open 31.5 | move 0
 Tanner McKee Pass Completions 18.5 | O +106 / U -135 | NV over 45.8% | open 18.5 | move 0
-Tanner McKee Passing Yards 177.5 | O +108 / U -138 | NV over 45.3% | open 177.5 | move 0
+Tanner McKee Passing Yards 177.5 | O +103 / U -132 | NV over 46.4% | open 177.5 | move 0
 Tanner McKee Rushing Yards 7.5 | O -108 / U -119 | NV over 48.9% | open 7.5 | move 0
 Tanner McKee Touchdown Passes 0.5 | O -139 / U +109 | NV over 54.9% | open 0.5 | move 0
 Woody Marks Receiving Yards 11.5 | O -108 / U -118 | NV over 49.0% | open 11.5 | move 0
@@ -52,7 +52,7 @@ Woody Marks Rushing Yards 38.5 | O -112 / U -114 | NV over 49.8% | open 38.5 | m
 Woody Marks Touchdowns 0.5 | O +170 / U -233 | NV over 34.6% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 28.5 | O -113 / U -113 | NV over 50.0% | open 27.5 | move +1 (last 12:13 PM)
 Xavier Hutchinson Receptions 2.5 | O -162 / U +126 | NV over 58.3% | open 2.5 | move 0
-Xavier Hutchinson Touchdowns 0.5 | O +350 / U -556 | NV over 20.8% | open 0.5 | move 0
+Xavier Hutchinson Touchdowns 0.5 | O +325 / U -504 | NV over 22.0% | open 0.5 | move 0
 
 == Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears ==
 Cairo Santos Field Goals 1.5 | O -185 / U +138 | NV over 60.7% | open 1.5 | move 0
