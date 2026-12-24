@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 05:55 AM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 06:03 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -6,7 +6,7 @@ Format: player stat line | O price / U price | no-vig over % | open line | move
 C.J. Stroud Interceptions 0.5 | O -109 / U -117 | NV over 49.2% | open 0.5 | move 0
 C.J. Stroud Pass Attempts 32.5 | O +103 / U -132 | NV over 46.4% | open 32.5 | move 0
 C.J. Stroud Pass Completions 21.5 | O +121 / U -155 | NV over 42.7% | open 21.5 | move 0
-C.J. Stroud Passing Yards 221.5 | O +117 / U -150 | NV over 43.4% | open 221.5 | move 0
+C.J. Stroud Passing Yards 221.5 | O +113 / U -145 | NV over 44.2% | open 221.5 | move 0
 C.J. Stroud Rush Attempts 3.5 | O -106 / U -120 | NV over 48.5% | open 3.5 | move 0
 C.J. Stroud Rushing Yards 12.5 | O -117 / U -109 | NV over 50.8% | open 12.5 | move 0
 C.J. Stroud Touchdown Passes 1.5 | O +117 / U -150 | NV over 43.4% | open 1.5 | move 0
@@ -45,7 +45,7 @@ Tanner McKee Pass Completions 18.5 | O +106 / U -135 | NV over 45.8% | open 18.5
 Tanner McKee Passing Yards 177.5 | O +108 / U -138 | NV over 45.3% | open 177.5 | move 0
 Tanner McKee Rushing Yards 7.5 | O -104 / U -123 | NV over 48.0% | open 7.5 | move 0
 Tanner McKee Touchdown Passes 0.5 | O -146 / U +114 | NV over 55.9% | open 0.5 | move 0
-Woody Marks Receiving Yards 11.5 | O -113 / U -113 | NV over 50.0% | open 11.5 | move 0
+Woody Marks Receiving Yards 11.5 | O -108 / U -118 | NV over 49.0% | open 11.5 | move 0
 Woody Marks Receptions 2.5 | O +123 / U -157 | NV over 42.3% | open 2.5 | move 0
 Woody Marks Rush Attempts 11.5 | O -100 / U -127 | NV over 47.2% | open 11.5 | move 0
 Woody Marks Rushing Yards 38.5 | O -112 / U -114 | NV over 49.8% | open 38.5 | move 0
@@ -83,11 +83,11 @@ Jordan Love Pass Attempts 36.5 | O -102 / U -130 | NV over 47.2% | open 36.5 | m
 Jordan Love Pass Completions 21.5 | O -126 / U -105 | NV over 52.1% | open 21.5 | move 0
 Jordan Love Passing Yards 264.5 | O -114 / U -116 | NV over 49.8% | open 264.5 | move 0
 Jordan Love Rushing Yards 4.5 | O -119 / U -111 | NV over 50.8% | open 4.5 | move 0
-Jordan Love Touchdown Passes 1.5 | O -121 / U -109 | NV over 51.2% | open 1.5 | move 0
+Jordan Love Touchdown Passes 1.5 | O -122 / U -109 | NV over 51.3% | open 1.5 | move 0
 Josh Jacobs Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Josh Jacobs Receptions 3.5 | O +144 / U -194 | NV over 38.3% | open 3.5 | move 0
 Josh Jacobs Rush Attempts 16.5 | O -102 / U -130 | NV over 47.2% | open 16.5 | move 0
-Josh Jacobs Rushing Yards 54.5 | O -115 / U -115 | NV over 50.0% | open 54.5 | move 0
+Josh Jacobs Rushing Yards 54.5 | O -116 / U -114 | NV over 50.2% | open 54.5 | move 0
 Josh Jacobs Touchdowns 0.5 | O -135 / U +102 | NV over 53.7% | open 0.5 | move 0
 Kalif Raymond Receiving Yards 23.5 | O -114 / U -114 | NV over 50.0% | open 23.5 | move 0
 Kalif Raymond Receptions 2.5 | O -127 / U -104 | NV over 52.3% | open 2.5 | move 0
