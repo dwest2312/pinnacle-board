@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 23, 09:37 PM CT
+PINNACLE BOARD - updated Wed Dec 23, 09:45 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -111,8 +111,8 @@ Thu 12/24 01:30 PM | Wyoming @ Tulane
   TOTAL: 46.5 O -109 / U -111 | open 45.5 | move +1 | last line move 12:20 PM
   ALT TOTALS (O/U): 43.5 -157/+128, 44 -147/+120, 44.5 -135/+111, 45 -126/+104, 45.5 -115/-102, 46 -113/-107, 47 -102/-119, 47.5 +104/-126
 Thu 12/24 06:00 PM | San Diego State @ UNLV
-  SPREAD: San Diego State +3 (-104) / UNLV -3 (-110) | open UNLV -2 | move -1 | last line move 10:52 AM
-  ALT SPREADS (UNLV): -5 +123/-147, -4.5 +117/-140, -4 +111/-132, -3.5 +104/-124, -2.5 -131/+110, -2 -139/+116, -1.5 -145/+121, -1 -154/+129
+  SPREAD: San Diego State +3 (-102) / UNLV -3 (-112) | open UNLV -2 | move -1 | last line move 10:52 AM
+  ALT SPREADS (UNLV): -5 +121/-144, -4.5 +115/-137, -4 +109/-130, -3.5 +102/-122, -2.5 -134/+112, -2 -141/+118, -1.5 -148/+123, -1 -158/+131
   TOTAL: 51.5 O -105 / U -111 | open 51.5 | move 0 | last line move 05:59 PM
   ALT TOTALS (O/U): 49.5 -141/+116, 50 -136/+112, 50.5 -129/+107, 51 -118/-103, 52 +100/-121, 52.5 +107/-129, 53 +110/-134, 53.5 +114/-138
 Sat 12/26 11:00 AM | Virginia @ Northwestern
@@ -236,7 +236,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52.5 O -111 / U -113 | open 52 | move +0.5 | last line move 11:38 AM
   ALT TOTALS (O/U): 50 -155/+122, 50.5 -148/+117, 51 -138/+109, 51.5 -127/+101, 52 -117/-104, 53 -107/-117, 53.5 -104/-121, 54 +102/-128
 
-== NBA (15 games) ==
+== NBA (16 games) ==
 Wed 12/23 06:10 PM | Detroit Pistons @ Atlanta Hawks
   SPREAD: Detroit Pistons +2.5 (-105) / Atlanta Hawks -2.5 (-105) | open Atlanta Hawks -2 | move -0.5 | last line move 03:26 PM
   ALT SPREADS (Atlanta Hawks): -5 +137/-156, -4.5 +128/-145, -4 +120/-135, -3.5 +111/-125, -3 +103/-116, -2 -115/+103, -1.5 -125/+111, -1 -131/+117
@@ -308,10 +308,15 @@ Wed 12/23 09:10 PM | Dallas Mavericks @ Sacramento Kings
   TOTAL: 228 O -108 / U -108 | open 226 | move +2 | last line move 08:56 PM
   ALT TOTALS (O/U): 225 -144/+123, 225.5 -137/+117, 226 -131/+112, 226.5 -125/+107, 227 -119/+102, 227.5 -111/-101, 228.5 -103/-114, 229 +102/-119, 229.5 +107/-125, 230 +112/-131
 Wed 12/23 09:40 PM | Golden State Warriors @ Los Angeles Clippers
-  SPREAD: Golden State Warriors -5.5 (-107) / Los Angeles Clippers +5.5 (-103) | open Los Angeles Clippers +5 | move +0.5 | last line move 09:12 PM
-  ALT SPREADS (Los Angeles Clippers): +3 +138/-160, +3.5 +129/-149, +4 +120/-139, +4.5 +112/-129, +5 +104/-119, +6 -115/+100, +6.5 -124/+108, +7 -134/+116, +7.5 -143/+124, +8 -154/+133
-  TOTAL: 229.5 O -104 / U -108 | open 227 | move +2.5 | last line move 09:29 PM
-  ALT TOTALS (O/U): 227 -137/+117, 227.5 -130/+111, 228 -124/+106, 228.5 -118/+101, 229 -112/-104, 230 -101/-115, 230.5 +103/-121, 231 +109/-127, 231.5 +113/-133, 232 +119/-140
+  SPREAD: Golden State Warriors -6 (-109) / Los Angeles Clippers +6 (-101) | open Los Angeles Clippers +5 | move +1 | last line move 09:45 PM
+  ALT SPREADS (Los Angeles Clippers): +3.5 +140/-163, +4 +131/-151, +4.5 +123/-141, +5 +114/-131, +5.5 +105/-121, +6.5 -113/-102, +7 -122/+106, +7.5 -131/+114, +8 -141/+122, +8.5 -151/+131
+  TOTAL: 230.5 O -108 / U -104 | open 227 | move +3.5 | last line move 09:45 PM
+  ALT TOTALS (O/U): 228 -141/+120, 228.5 -133/+114, 229 -127/+109, 229.5 -121/+103, 230 -115/-101, 231 -104/-112, 231.5 +100/-117, 232 +105/-123, 232.5 +110/-129, 233 +116/-136
+Fri 12/25 01:40 PM | Miami Heat @ Boston Celtics
+  SPREAD: Miami Heat +6.5 (-106) / Boston Celtics -6.5 (-106) | open Boston Celtics -6.5 | move 0
+  ALT SPREADS (Boston Celtics): -9 +135/-157, -8.5 +126/-146, -8 +118/-136, -7.5 +110/-126, -7 +102/-116, -6 -117/+102, -5.5 -127/+110, -5 -136/+119, -4.5 -146/+127, -4 -157/+136
+  TOTAL: 227.5 O -108 / U -106 | open 227.5 | move 0
+  ALT TOTALS (O/U): 225 -139/+118, 225.5 -131/+112, 226 -126/+108, 226.5 -120/+103, 227 -114/-102, 228 -104/-112, 228.5 +100/-117, 229 +105/-123, 229.5 +110/-128, 230 +115/-135
 
 == College Basketball (9 games) ==
 Wed 12/23 12:00 PM | NJIT @ Wagner
