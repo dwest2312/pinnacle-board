@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 03:43 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 03:51 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -52,7 +52,7 @@ Tanner McKee Interceptions 0.5 | O -150 / U +119 | NV over 56.8% | open 0.5 | mo
 Tanner McKee Pass Attempts 30.5 | O -105 / U -120 | NV over 48.4% | open 31.5 | move -1 (last 03:03 PM)
 Tanner McKee Pass Completions 18.5 | O +110 / U -138 | NV over 45.1% | open 18.5 | move 0
 Tanner McKee Passing Yards 174.5 | O -108 / U -116 | NV over 49.2% | open 177.5 | move -3 (last 09:49 AM)
-Tanner McKee Rushing Yards 8.5 | O +105 / U -132 | NV over 46.2% | open 7.5 | move +1 (last 09:49 AM)
+Tanner McKee Rushing Yards 8.5 | O +102 / U -128 | NV over 46.9% | open 7.5 | move +1 (last 09:49 AM)
 Tanner McKee Touchdown Passes 0.5 | O -144 / U +114 | NV over 55.8% | open 0.5 | move 0
 Woody Marks Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 Woody Marks Receptions 2.5 | O +120 / U -151 | NV over 43.0% | open 2.5 | move 0
@@ -61,7 +61,7 @@ Woody Marks Rushing Yards 50.5 | O -115 / U -109 | NV over 50.6% | open 38.5 | m
 Woody Marks Touchdowns 0.5 | O +133 / U -172 | NV over 40.4% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 30.5 | O -118 / U -106 | NV over 51.3% | open 27.5 | move +3 (last 09:49 AM)
 Xavier Hutchinson Receptions 3.5 | O +131 / U -166 | NV over 41.0% | open 2.5 | move +1 (last 09:49 AM)
-Xavier Hutchinson Touchdowns 0.5 | O +332 / U -488 | NV over 21.8% | open 0.5 | move 0
+Xavier Hutchinson Touchdowns 0.5 | O +317 / U -459 | NV over 22.6% | open 0.5 | move 0
 
 == Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears ==
 Cairo Santos Field Goals 1.5 | O -168 / U +130 | NV over 59.0% | open 1.5 | move 0
@@ -119,7 +119,7 @@ Rome Odunze Touchdowns 0.5 | O +147 / U -191 | NV over 38.2% | open 0.5 | move 0
 Sam Roush Receiving Yards 7.5 | O -115 / U -111 | NV over 50.4% | open 7.5 | move 0
 Sam Roush Receptions 1.5 | O +184 / U -244 | NV over 33.2% | open 1.5 | move 0
 Sam Roush Touchdowns 0.5 | O +467 / U -768 | NV over 16.6% | open 0.5 | move 0
-Savion Williams Receiving Yards 34.5 | O -109 / U -117 | NV over 49.2% | open 29.5 | move +5 (last 02:14 PM)
+Savion Williams Receiving Yards 34.5 | O -110 / U -116 | NV over 49.4% | open 29.5 | move +5 (last 02:14 PM)
 Savion Williams Receptions 2.5 | O -171 / U +133 | NV over 59.5% | open 2.5 | move 0
 Savion Williams Rushing Yards 5.5 | O -115 / U -111 | NV over 50.4% | open 5.5 | move 0
 Trey Smack Field Goals 1.5 | O +105 / U -134 | NV over 46.0% | open 1.5 | move 0
@@ -176,7 +176,7 @@ Josh Allen Touchdowns 0.5 | O -134 / U +104 | NV over 53.9% | open 0.5 | move 0
 Keon Coleman Receiving Yards 18.5 | O -134 / U +105 | NV over 54.0% | open 16.5 | move +2 (last 09:49 AM)
 Keon Coleman Receptions 1.5 | O -127 / U -100 | NV over 52.8% | open 1.5 | move 0
 Keon Coleman Touchdowns 0.5 | O +328 / U -480 | NV over 22.0% | open 0.5 | move 0
-Khalil Shakir Receiving Yards 55.5 | O +106 / U -136 | NV over 45.7% | open 53.5 | move +2 (last 02:14 PM)
+Khalil Shakir Receiving Yards 55.5 | O +108 / U -138 | NV over 45.3% | open 53.5 | move +2 (last 02:14 PM)
 Khalil Shakir Receptions 4.5 | O -100 / U -128 | NV over 47.1% | open 4.5 | move 0
 Khalil Shakir Touchdowns 0.5 | O +218 / U -294 | NV over 29.6% | open 0.5 | move 0
 Pat Bryant Receiving Yards 60.5 | O -113 / U -113 | NV over 50.0% | open 57.5 | move +3 (last 09:49 AM)
@@ -201,7 +201,7 @@ AJ Barner Receiving Yards 19.5 | O -113 / U -113 | NV over 50.0% | open 19.5 | m
 AJ Barner Receptions 2.5 | O -110 / U -116 | NV over 49.4% | open 2.5 | move 0
 AJ Barner Touchdowns 0.5 | O +170 / U -223 | NV over 34.9% | open 0.5 | move 0
 Blake Corum Receiving Yards 10.5 | O -113 / U -113 | NV over 50.0% | open 10.5 | move 0
-Blake Corum Receptions 1.5 | O -121 / U -105 | NV over 51.7% | open 1.5 | move 0
+Blake Corum Receptions 1.5 | O -125 / U -102 | NV over 52.4% | open 1.5 | move 0
 Blake Corum Rush Attempts 16.5 | O -125 / U -102 | NV over 52.4% | open 17.5 | move -1 (last 10:21 AM)
 Blake Corum Rushing Yards 71.5 | O -113 / U -113 | NV over 50.0% | open 73.5 | move -2 (last 10:21 AM)
 Blake Corum Touchdowns 0.5 | O +112 / U -143 | NV over 44.5% | open 0.5 | move 0
@@ -235,7 +235,7 @@ Matthew Stafford Interceptions 0.5 | O -163 / U +127 | NV over 58.5% | open 0.5 
 Matthew Stafford Pass Attempts 30.5 | O -118 / U -109 | NV over 50.9% | open 32.5 | move -2 (last 04:55 PM)
 Matthew Stafford Pass Completions 19.5 | O -108 / U -118 | NV over 49.0% | open 20.5 | move -1 (last 02:54 PM)
 Matthew Stafford Passing Yards 203.5 | O -103 / U -124 | NV over 47.8% | open 213.5 | move -10 (last 10:21 AM)
-Matthew Stafford Rushing Yards 0.5 | O +109 / U -139 | NV over 45.1% | open 0.5 | move 0
+Matthew Stafford Rushing Yards 0.5 | O +106 / U -135 | NV over 45.8% | open 0.5 | move 0
 Matthew Stafford Touchdown Passes 1.5 | O +176 / U -232 | NV over 34.1% | open 1.5 | move 0
 Rashid Shaheed Receiving Yards 16.5 | O -113 / U -113 | NV over 50.0% | open 15.5 | move +1 (last 09:49 AM)
 Rashid Shaheed Receptions 1.5 | O -135 / U +106 | NV over 54.2% | open 1.5 | move 0
