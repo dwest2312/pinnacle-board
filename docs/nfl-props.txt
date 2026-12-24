@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 03:27 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 03:35 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -9,8 +9,8 @@ C.J. Stroud Pass Attempts 32.5 | O +100 / U -125 | NV over 47.4% | open 32.5 | m
 C.J. Stroud Pass Completions 20.5 | O +110 / U -138 | NV over 45.1% | open 21.5 | move -1 (last 09:49 AM)
 C.J. Stroud Passing Yards 215.5 | O -108 / U -116 | NV over 49.2% | open 221.5 | move -6 (last 03:03 PM)
 C.J. Stroud Rush Attempts 3.5 | O -105 / U -119 | NV over 48.5% | open 3.5 | move 0
-C.J. Stroud Rushing Yards 11.5 | O -120 / U -105 | NV over 51.6% | open 12.5 | move -1 (last 09:49 AM)
-C.J. Stroud Touchdown Passes 1.5 | O +137 / U -173 | NV over 40.0% | open 1.5 | move 0
+C.J. Stroud Rushing Yards 11.5 | O -122 / U -103 | NV over 52.0% | open 12.5 | move -1 (last 09:49 AM)
+C.J. Stroud Touchdown Passes 1.5 | O +129 / U -164 | NV over 41.3% | open 1.5 | move 0
 Dallas Goedert Receiving Yards 25.5 | O -121 / U -104 | NV over 51.8% | open 25.5 | move 0
 Dallas Goedert Receptions 3.5 | O +149 / U -190 | NV over 38.0% | open 3.5 | move 0
 Dallas Goedert Touchdowns 0.5 | O +459 / U -749 | NV over 16.9% | open 0.5 | move 0
@@ -22,7 +22,7 @@ DeVonta Smith Receptions 4.5 | O -146 / U +116 | NV over 56.2% | open 4.5 | move
 DeVonta Smith Touchdowns 0.5 | O +216 / U -291 | NV over 29.8% | open 0.5 | move 0
 Eli Stowers Receiving Yards 10.5 | O -120 / U -104 | NV over 51.7% | open 10.5 | move 0
 Eli Stowers Receptions 1.5 | O +115 / U -145 | NV over 44.0% | open 1.5 | move 0
-Elijah Moore Receiving Yards 7.5 | O -133 / U +104 | NV over 53.8% | open 7.5 | move 0
+Elijah Moore Receiving Yards 7.5 | O -128 / U +100 | NV over 52.9% | open 7.5 | move 0
 Elijah Moore Receptions 1.5 | O +174 / U -229 | NV over 34.4% | open 1.5 | move 0
 Jake Elliott Field Goals 1.5 | O +110 / U -138 | NV over 45.1% | open 1.5 | move 0
 Jawhar Jordan Receiving Yards 3.5 | O -122 / U -105 | NV over 51.8% | open 3.5 | move 0
@@ -42,9 +42,9 @@ Nico Collins Receptions 4.5 | O +118 / U -148 | NV over 43.5% | open 4.5 | move 
 Nico Collins Touchdowns 0.5 | O +183 / U -242 | NV over 33.3% | open 0.5 | move 0
 Tank Bigsby Receiving Yards 8.5 | O -116 / U -110 | NV over 50.6% | open 8.5 | move 0
 Tank Bigsby Receptions 2.5 | O +168 / U -220 | NV over 35.2% | open 2.5 | move 0
-Tank Bigsby Rush Attempts 15.5 | O -123 / U -104 | NV over 52.0% | open 15.5 | move 0
-Tank Bigsby Rushing Yards 54.5 | O -122 / U -105 | NV over 51.8% | open 54.5 | move 0
-Tank Bigsby Touchdowns 0.5 | O +175 / U -230 | NV over 34.3% | open 0.5 | move 0
+Tank Bigsby Rush Attempts 15.5 | O -124 / U -103 | NV over 52.2% | open 15.5 | move 0
+Tank Bigsby Rushing Yards 54.5 | O -123 / U -104 | NV over 52.0% | open 54.5 | move 0
+Tank Bigsby Touchdowns 0.5 | O +178 / U -235 | NV over 33.9% | open 0.5 | move 0
 Tank Dell Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 31.5 | move -2 (last 09:49 AM)
 Tank Dell Receptions 2.5 | O -111 / U -113 | NV over 49.8% | open 2.5 | move 0
 Tank Dell Touchdowns 0.5 | O +407 / U -633 | NV over 18.6% | open 0.5 | move 0
@@ -52,13 +52,13 @@ Tanner McKee Interceptions 0.5 | O -150 / U +119 | NV over 56.8% | open 0.5 | mo
 Tanner McKee Pass Attempts 30.5 | O -105 / U -120 | NV over 48.4% | open 31.5 | move -1 (last 03:03 PM)
 Tanner McKee Pass Completions 18.5 | O +110 / U -138 | NV over 45.1% | open 18.5 | move 0
 Tanner McKee Passing Yards 174.5 | O -108 / U -116 | NV over 49.2% | open 177.5 | move -3 (last 09:49 AM)
-Tanner McKee Rushing Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 7.5 | move +1 (last 09:49 AM)
+Tanner McKee Rushing Yards 8.5 | O +105 / U -132 | NV over 46.2% | open 7.5 | move +1 (last 09:49 AM)
 Tanner McKee Touchdown Passes 0.5 | O -144 / U +114 | NV over 55.8% | open 0.5 | move 0
 Woody Marks Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
-Woody Marks Receptions 2.5 | O +120 / U -152 | NV over 43.0% | open 2.5 | move 0
+Woody Marks Receptions 2.5 | O +120 / U -151 | NV over 43.0% | open 2.5 | move 0
 Woody Marks Rush Attempts 14.5 | O -121 / U -104 | NV over 51.8% | open 11.5 | move +3 (last 02:22 PM)
 Woody Marks Rushing Yards 50.5 | O -115 / U -109 | NV over 50.6% | open 38.5 | move +12 (last 03:03 PM)
-Woody Marks Touchdowns 0.5 | O +130 / U -168 | NV over 41.0% | open 0.5 | move 0
+Woody Marks Touchdowns 0.5 | O +133 / U -172 | NV over 40.4% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 30.5 | O -118 / U -106 | NV over 51.3% | open 27.5 | move +3 (last 09:49 AM)
 Xavier Hutchinson Receptions 3.5 | O +131 / U -166 | NV over 41.0% | open 2.5 | move +1 (last 09:49 AM)
 Xavier Hutchinson Touchdowns 0.5 | O +332 / U -488 | NV over 21.8% | open 0.5 | move 0
@@ -92,7 +92,7 @@ Jonnu Smith Receptions 1.5 | O -129 / U +101 | NV over 53.1% | open 1.5 | move 0
 Jordan Love Interceptions 0.5 | O -133 / U +104 | NV over 53.8% | open 0.5 | move 0
 Jordan Love Pass Attempts 35.5 | O -125 / U -102 | NV over 52.4% | open 36.5 | move -1 (last 09:49 AM)
 Jordan Love Pass Completions 21.5 | O -113 / U -113 | NV over 50.0% | open 21.5 | move 0
-Jordan Love Passing Yards 263.5 | O -122 / U -105 | NV over 51.8% | open 264.5 | move -1 (last 10:05 AM)
+Jordan Love Passing Yards 263.5 | O -124 / U -103 | NV over 52.2% | open 264.5 | move -1 (last 10:05 AM)
 Jordan Love Rushing Yards 4.5 | O -125 / U -102 | NV over 52.4% | open 4.5 | move 0
 Jordan Love Touchdown Passes 1.5 | O -122 / U -105 | NV over 51.8% | open 1.5 | move 0
 Josh Jacobs Receiving Yards 18.5 | O -109 / U -117 | NV over 49.2% | open 17.5 | move +1 (last 09:49 AM)
@@ -155,7 +155,7 @@ Evan Engram Touchdowns 0.5 | O +429 / U -682 | NV over 17.8% | open 0.5 | move 0
 James Cook Receiving Yards 8.5 | O -101 / U -127 | NV over 47.3% | open 8.5 | move 0
 James Cook Receptions 1.5 | O +106 / U -135 | NV over 45.8% | open 1.5 | move 0
 James Cook Rush Attempts 18.5 | O -121 / U -106 | NV over 51.6% | open 18.5 | move 0
-James Cook Rushing Yards 89.5 | O -130 / U +102 | NV over 53.3% | open 88.5 | move +1 (last 09:49 AM)
+James Cook Rushing Yards 89.5 | O -136 / U +107 | NV over 54.4% | open 88.5 | move +1 (last 09:49 AM)
 James Cook Touchdowns 0.5 | O -169 / U +131 | NV over 59.2% | open 0.5 | move 0
 Jaylen Waddle Receiving Yards 38.5 | O -122 / U -105 | NV over 51.8% | open 38.5 | move 0
 Jaylen Waddle Receptions 3.5 | O -123 / U -104 | NV over 52.0% | open 3.5 | move 0
@@ -215,7 +215,7 @@ Cooper Kupp Receiving Yards 20.5 | O -113 / U -113 | NV over 50.0% | open 21.5 |
 Cooper Kupp Receptions 2.5 | O +123 / U -158 | NV over 42.3% | open 2.5 | move 0
 Cooper Kupp Touchdowns 0.5 | O +330 / U -483 | NV over 21.9% | open 0.5 | move 0
 Emanuel Wilson Receiving Yards 13.5 | O -113 / U -113 | NV over 50.0% | open 13.5 | move 0
-Emanuel Wilson Receptions 2.5 | O +118 / U -151 | NV over 43.3% | open 2.5 | move 0
+Emanuel Wilson Receptions 2.5 | O +119 / U -152 | NV over 43.1% | open 2.5 | move 0
 Emanuel Wilson Rush Attempts 18.5 | O +116 / U -149 | NV over 43.6% | open 19.5 | move -1 (last 01:02 PM)
 Emanuel Wilson Rushing Yards 65.5 | O +103 / U -131 | NV over 46.5% | open 71.5 | move -6 (last 01:02 PM)
 Emanuel Wilson Touchdowns 0.5 | O -101 / U -127 | NV over 47.3% | open 0.5 | move 0
@@ -288,7 +288,7 @@ Joe Burrow Pass Attempts 37.5 | O -102 / U -130 | NV over 47.2% | open 37.5 | mo
 Joe Burrow Pass Completions 26.5 | O +100 / U -132 | NV over 46.8% | open 26.5 | move 0
 Joe Burrow Passing Yards 297.5 | O -114 / U -114 | NV over 50.0% | open 297.5 | move 0
 Joe Burrow Rushing Yards 7.5 | O -117 / U -113 | NV over 50.4% | open 7.5 | move 0
-Joe Burrow Touchdown Passes 2.5 | O -146 / U +110 | NV over 55.5% | open 2.5 | move 0
+Joe Burrow Touchdown Passes 2.5 | O -118 / U -113 | NV over 50.5% | open 2.5 | move 0
 Joe Burrow Touchdowns 0.5 | O +340 / U -535 | NV over 21.2% | open 0.5 | move 0
 Jonathan Taylor Receiving Yards 24.5 | O -114 / U -114 | NV over 50.0% | open 24.5 | move 0
 Jonathan Taylor Receptions 3.5 | O +104 / U -138 | NV over 45.8% | open 3.5 | move 0
