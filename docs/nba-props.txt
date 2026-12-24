@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Thu Dec 24, 01:50 PM CT
+PINNACLE NBA PLAYER PROPS - updated Thu Dec 24, 01:58 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -76,7 +76,7 @@ Klay Thompson Assists 1.5 | O -130 / U -102 | NV over 52.8% | open 1.5 | move 0
 Klay Thompson Points 13.5 | O -104 / U -128 | NV over 47.6% | open 13.5 | move 0
 Klay Thompson Threes Made 3.5 | O +104 / U -138 | NV over 45.8% | open 3.5 | move 0
 Paul George Assists 4.5 | O +124 / U -166 | NV over 41.7% | open 4.5 | move 0
-Paul George Points 18.5 | O -123 / U -107 | NV over 51.6% | open 18.5 | move 0
+Paul George Points 18.5 | O -138 / U +104 | NV over 54.2% | open 18.5 | move 0
 Paul George Pts & Rebs & Asts 27.5 | O -122 / U -108 | NV over 51.4% | open 27.5 | move 0
 Paul George Rebounds 4.5 | O -140 / U +106 | NV over 54.6% | open 4.5 | move 0
 Paul George Threes Made 3.5 | O +148 / U -200 | NV over 37.7% | open 3.5 | move 0
@@ -89,16 +89,16 @@ Payton Pritchard Threes Made 2.5 | O -106 / U -125 | NV over 48.1% | open 2.5 | 
 == Fri 12/25 04:10 PM | Philadelphia 76ers @ Los Angeles Lakers ==
 Austin Reaves Assists 4.5 | O -174 / U +130 | NV over 59.4% | open 4.5 | move 0
 Austin Reaves Points 23.5 | O -112 / U -118 | NV over 49.4% | open 23.5 | move 0
-Austin Reaves Pts & Rebs & Asts 32.5 | O -131 / U -101 | NV over 53.0% | open 32.5 | move 0
+Austin Reaves Pts & Rebs & Asts 32.5 | O -132 / U -100 | NV over 53.2% | open 32.5 | move 0
 Austin Reaves Rebounds 4.5 | O +102 / U -136 | NV over 46.2% | open 4.5 | move 0
 Austin Reaves Threes Made 2.5 | O +100 / U -132 | NV over 46.8% | open 2.5 | move 0
 Jaylen Brown Assists 3.5 | O +110 / U -146 | NV over 44.5% | open 3.5 | move 0
-Jaylen Brown Points 21.5 | O -159 / U +119 | NV over 57.3% | open 21.5 | move 0
+Jaylen Brown Points 21.5 | O -158 / U +119 | NV over 57.3% | open 21.5 | move 0
 Jaylen Brown Pts & Rebs & Asts 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
 Jaylen Brown Rebounds 5.5 | O -122 / U -109 | NV over 51.3% | open 5.5 | move 0
 Jaylen Brown Threes Made 1.5 | O +103 / U -137 | NV over 46.0% | open 1.5 | move 0
 LeBron James Assists 6.5 | O -114 / U -114 | NV over 50.0% | open 6.5 | move 0
-LeBron James Points 18.5 | O -119 / U -111 | NV over 50.8% | open 18.5 | move 0
+LeBron James Points 18.5 | O -133 / U +100 | NV over 53.3% | open 18.5 | move 0
 LeBron James Pts & Rebs & Asts 32.5 | O -136 / U +103 | NV over 53.9% | open 32.5 | move 0
 LeBron James Rebounds 6.5 | O -106 / U -125 | NV over 48.1% | open 6.5 | move 0
 LeBron James Threes Made 1.5 | O -113 / U -117 | NV over 49.6% | open 1.5 | move 0
@@ -172,7 +172,7 @@ Draymond Green Points 4.5 | O -114 / U -114 | NV over 50.0% | open 4.5 | move 0
 Draymond Green Rebounds 4.5 | O -128 / U -104 | NV over 52.4% | open 4.5 | move 0
 Gui Santos Points 8.5 | O -130 / U -102 | NV over 52.8% | open 8.5 | move 0
 Gui Santos Rebounds 3.5 | O -133 / U +100 | NV over 53.3% | open 3.5 | move 0
-Jamal Murray Assists 5.5 | O -174 / U +130 | NV over 59.4% | open 5.5 | move 0
+Jamal Murray Assists 5.5 | O -206 / U +152 | NV over 62.9% | open 5.5 | move 0
 Jamal Murray Points 23.5 | O -112 / U -118 | NV over 49.4% | open 23.5 | move 0
 Jamal Murray Pts & Rebs & Asts 34.5 | O -108 / U -122 | NV over 48.6% | open 34.5 | move 0
 Jamal Murray Threes Made 2.5 | O -116 / U -114 | NV over 50.2% | open 2.5 | move 0
