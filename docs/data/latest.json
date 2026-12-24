@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24T06:34:00+00:00",
- "updated_ct": "Thu Dec 24, 12:34 AM CT",
+ "updated_utc": "2026-12-24T06:42:02+00:00",
+ "updated_ct": "Thu Dec 24, 12:42 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
@@ -3641,18 +3641,18 @@
      "home": -5.0,
      "away": 5.0,
      "away_price": -148,
-     "home_price": 124
+     "home_price": 123
     },
     {
      "home": -4.5,
      "away": 4.5,
-     "away_price": -141,
-     "home_price": 118
+     "away_price": -140,
+     "home_price": 117
     },
     {
      "home": -4.0,
      "away": 4.0,
-     "away_price": -134,
+     "away_price": -133,
      "home_price": 112
     },
     {
@@ -3665,7 +3665,7 @@
      "home": -2.5,
      "away": 2.5,
      "away_price": 109,
-     "home_price": -129
+     "home_price": -130
     },
     {
      "home": -2.0,
@@ -3677,64 +3677,64 @@
      "home": -1.5,
      "away": 1.5,
      "away_price": 120,
-     "home_price": -143
+     "home_price": -144
     },
     {
      "home": -1.0,
      "away": 1.0,
-     "away_price": 127,
+     "away_price": 128,
      "home_price": -153
     }
    ],
-   "total": 51.5,
-   "over_price": -105,
-   "under_price": -111,
+   "total": 51.0,
+   "over_price": -113,
+   "under_price": -108,
    "open_total": 51.5,
    "open_over_price": -106,
    "open_under_price": -110,
-   "total_move": 0.0,
-   "total_changes": 9,
-   "total_last_line_move_ct": "05:59 PM",
+   "total_move": -0.5,
+   "total_changes": 10,
+   "total_last_line_move_ct": "12:42 AM",
    "alt_totals": [
     {
      "total": 49.5,
-     "over_price": -141,
-     "under_price": 116
+     "over_price": -135,
+     "under_price": 111
     },
     {
      "total": 50.0,
-     "over_price": -136,
-     "under_price": 112
-    },
-    {
-     "total": 50.5,
-     "over_price": -129,
+     "over_price": -130,
      "under_price": 107
     },
     {
-     "total": 51.0,
-     "over_price": -118,
-     "under_price": -103
+     "total": 50.5,
+     "over_price": -124,
+     "under_price": 102
+    },
+    {
+     "total": 51.5,
+     "over_price": -100,
+     "under_price": -116
     },
     {
      "total": 52.0,
-     "over_price": 100,
-     "under_price": -121
+     "over_price": 105,
+     "under_price": -127
     },
     {
      "total": 52.5,
-     "over_price": 106,
-     "under_price": -129
+     "over_price": 111,
+     "under_price": -135
     },
     {
      "total": 53.0,
-     "over_price": 110,
-     "under_price": -134
+     "over_price": 115,
+     "under_price": -140
     },
     {
      "total": 53.5,
-     "over_price": 113,
-     "under_price": -138
+     "over_price": 119,
+     "under_price": -145
     }
    ]
   },
@@ -3943,7 +3943,7 @@
      "home": 6.0,
      "away": -6.0,
      "away_price": 117,
-     "home_price": -134
+     "home_price": -135
     },
     {
      "home": 6.5,
@@ -3958,65 +3958,65 @@
      "home_price": -155
     }
    ],
-   "total": 214.0,
-   "over_price": -108,
-   "under_price": -108,
+   "total": 214.5,
+   "over_price": -105,
+   "under_price": -109,
    "open_total": 214.5,
    "open_over_price": -107,
    "open_under_price": -107,
-   "total_move": -0.5,
-   "total_changes": 2,
-   "total_last_line_move_ct": "12:25 AM",
+   "total_move": 0.0,
+   "total_changes": 3,
+   "total_last_line_move_ct": "12:42 AM",
    "alt_totals": [
     {
      "total": 212.0,
-     "over_price": -132,
-     "under_price": 112
+     "over_price": -135,
+     "under_price": 115
     },
     {
      "total": 212.5,
-     "over_price": -125,
-     "under_price": 107
+     "over_price": -128,
+     "under_price": 109
     },
     {
      "total": 213.0,
-     "over_price": -119,
-     "under_price": 102
+     "over_price": -122,
+     "under_price": 105
     },
     {
      "total": 213.5,
-     "over_price": -114,
-     "under_price": -103
+     "over_price": -116,
+     "under_price": -100
     },
     {
-     "total": 214.5,
-     "over_price": -102,
-     "under_price": -112
+     "total": 214.0,
+     "over_price": -111,
+     "under_price": -105
     },
     {
      "total": 215.0,
-     "over_price": 101,
-     "under_price": -118
+     "over_price": -101,
+     "under_price": -116
     },
     {
      "total": 215.5,
-     "over_price": 106,
-     "under_price": -124
+     "over_price": 104,
+     "under_price": -121
     },
     {
      "total": 216.0,
-     "over_price": 111,
-     "under_price": -130
+     "over_price": 109,
+     "under_price": -127
     },
     {
      "total": 216.5,
-     "over_price": 116,
-     "under_price": -136
+     "over_price": 114,
+     "under_price": -133
     },
     {
      "total": 217.0,
-     "over_price": 122,
-     "under_price": -143
+     "over_price": 120,
+     "under_price": -140
     }
    ]
   },
