@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 01:42 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 01:50 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -6,12 +6,12 @@ Format: player stat line | O price / U price | no-vig over % | open line | move
 A.J. Dillon Rushing Yards 14.5 | O -115 / U -115 | NV over 50.0% | open 14.5 | move 0
 C.J. Stroud Interceptions 0.5 | O +102 / U -128 | NV over 46.9% | open 0.5 | move 0
 C.J. Stroud Pass Attempts 32.5 | O +100 / U -125 | NV over 47.4% | open 32.5 | move 0
-C.J. Stroud Pass Completions 20.5 | O +114 / U -144 | NV over 44.2% | open 21.5 | move -1 (last 09:49 AM)
+C.J. Stroud Pass Completions 20.5 | O +110 / U -138 | NV over 45.1% | open 21.5 | move -1 (last 09:49 AM)
 C.J. Stroud Passing Yards 219.5 | O +101 / U -127 | NV over 47.1% | open 221.5 | move -2 (last 09:33 AM)
 C.J. Stroud Rush Attempts 3.5 | O -105 / U -119 | NV over 48.5% | open 3.5 | move 0
 C.J. Stroud Rushing Yards 11.5 | O -128 / U +102 | NV over 53.1% | open 12.5 | move -1 (last 09:49 AM)
 C.J. Stroud Touchdown Passes 1.5 | O +137 / U -173 | NV over 40.0% | open 1.5 | move 0
-Dallas Goedert Receiving Yards 25.5 | O -119 / U -105 | NV over 51.5% | open 25.5 | move 0
+Dallas Goedert Receiving Yards 25.5 | O -121 / U -104 | NV over 51.8% | open 25.5 | move 0
 Dallas Goedert Receptions 3.5 | O +149 / U -190 | NV over 38.0% | open 3.5 | move 0
 Dallas Goedert Touchdowns 0.5 | O +459 / U -749 | NV over 16.9% | open 0.5 | move 0
 Dalton Schultz Receiving Yards 21.5 | O -126 / U +100 | NV over 52.7% | open 21.5 | move 0
@@ -41,7 +41,7 @@ Nico Collins Receiving Yards 48.5 | O -113 / U -117 | NV over 49.6% | open 50.5 
 Nico Collins Receptions 4.5 | O +118 / U -148 | NV over 43.5% | open 4.5 | move 0
 Nico Collins Touchdowns 0.5 | O +183 / U -242 | NV over 33.3% | open 0.5 | move 0
 Tank Bigsby Receiving Yards 8.5 | O -116 / U -110 | NV over 50.6% | open 8.5 | move 0
-Tank Bigsby Receptions 2.5 | O +179 / U -236 | NV over 33.8% | open 2.5 | move 0
+Tank Bigsby Receptions 2.5 | O +170 / U -223 | NV over 34.9% | open 2.5 | move 0
 Tank Bigsby Rush Attempts 15.5 | O -120 / U -106 | NV over 51.5% | open 15.5 | move 0
 Tank Bigsby Rushing Yards 54.5 | O -113 / U -113 | NV over 50.0% | open 54.5 | move 0
 Tank Bigsby Touchdowns 0.5 | O +175 / U -231 | NV over 34.3% | open 0.5 | move 0
@@ -49,14 +49,14 @@ Tank Dell Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 31.5 | m
 Tank Dell Receptions 2.5 | O -111 / U -113 | NV over 49.8% | open 2.5 | move 0
 Tank Dell Touchdowns 0.5 | O +407 / U -633 | NV over 18.6% | open 0.5 | move 0
 Tanner McKee Interceptions 0.5 | O -150 / U +119 | NV over 56.8% | open 0.5 | move 0
-Tanner McKee Pass Attempts 31.5 | O +102 / U -128 | NV over 46.9% | open 31.5 | move 0
-Tanner McKee Pass Completions 18.5 | O -103 / U -122 | NV over 48.0% | open 18.5 | move 0
+Tanner McKee Pass Attempts 31.5 | O +114 / U -144 | NV over 44.2% | open 31.5 | move 0
+Tanner McKee Pass Completions 18.5 | O +106 / U -133 | NV over 46.0% | open 18.5 | move 0
 Tanner McKee Passing Yards 174.5 | O -108 / U -116 | NV over 49.2% | open 177.5 | move -3 (last 09:49 AM)
 Tanner McKee Rushing Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 7.5 | move +1 (last 09:49 AM)
 Tanner McKee Touchdown Passes 0.5 | O -144 / U +114 | NV over 55.8% | open 0.5 | move 0
 Woody Marks Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 Woody Marks Receptions 2.5 | O +124 / U -156 | NV over 42.3% | open 2.5 | move 0
-Woody Marks Rush Attempts 11.5 | O -101 / U -125 | NV over 47.5% | open 11.5 | move 0
+Woody Marks Rush Attempts 11.5 | O -109 / U -115 | NV over 49.4% | open 11.5 | move 0
 Woody Marks Rushing Yards 38.5 | O -113 / U -111 | NV over 50.2% | open 38.5 | move 0
 Woody Marks Touchdowns 0.5 | O +184 / U -244 | NV over 33.2% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 30.5 | O -118 / U -106 | NV over 51.3% | open 27.5 | move +3 (last 09:49 AM)
@@ -110,7 +110,7 @@ Kyle Monangai Touchdowns 0.5 | O +140 / U -182 | NV over 39.2% | open 0.5 | move
 Luther Burden Receiving Yards 51.5 | O -113 / U -113 | NV over 50.0% | open 52.5 | move -1 (last 09:49 AM)
 Luther Burden Receptions 4.5 | O -115 / U -111 | NV over 50.4% | open 4.5 | move 0
 Luther Burden Touchdowns 0.5 | O +159 / U -208 | NV over 36.4% | open 0.5 | move 0
-Matthew Golden Receiving Yards 73.5 | O -111 / U -115 | NV over 49.6% | open 75.5 | move -2 (last 10:05 AM)
+Matthew Golden Receiving Yards 73.5 | O -112 / U -114 | NV over 49.8% | open 75.5 | move -2 (last 10:05 AM)
 Matthew Golden Receptions 5.5 | O +128 / U -165 | NV over 41.3% | open 5.5 | move 0
 Matthew Golden Touchdowns 0.5 | O +136 / U -176 | NV over 39.9% | open 0.5 | move 0
 Rome Odunze Receiving Yards 56.5 | O -113 / U -113 | NV over 50.0% | open 58.5 | move -2 (last 09:49 AM)
@@ -118,7 +118,7 @@ Rome Odunze Receptions 3.5 | O -154 / U +120 | NV over 57.2% | open 4.5 | move -
 Rome Odunze Touchdowns 0.5 | O +147 / U -191 | NV over 38.2% | open 0.5 | move 0
 Sam Roush Receiving Yards 7.5 | O -122 / U -105 | NV over 51.8% | open 7.5 | move 0
 Sam Roush Receptions 1.5 | O +184 / U -244 | NV over 33.2% | open 1.5 | move 0
-Sam Roush Touchdowns 0.5 | O +464 / U -761 | NV over 16.7% | open 0.5 | move 0
+Sam Roush Touchdowns 0.5 | O +465 / U -762 | NV over 16.7% | open 0.5 | move 0
 Savion Williams Receiving Yards 34.5 | O -115 / U -111 | NV over 50.4% | open 29.5 | move +5 (last 02:14 PM)
 Savion Williams Receptions 2.5 | O -171 / U +133 | NV over 59.5% | open 2.5 | move 0
 Savion Williams Rushing Yards 5.5 | O -122 / U -105 | NV over 51.8% | open 5.5 | move 0
