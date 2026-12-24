@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 24, 03:11 PM CT
+PINNACLE BOARD - updated Thu Dec 24, 03:19 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/24 07:15 PM | Houston Texans @ Philadelphia Eagles
   SPREAD: Houston Texans -6.5 (-101) / Philadelphia Eagles +6.5 (-109) | open Philadelphia Eagles +7.5 | move -1 | last line move 03:46 AM
-  ALT SPREADS (Philadelphia Eagles): +4 +126/-143, +4.5 +115/-131, +5 +110/-125, +5.5 +105/-118, +6 -101/-110, +7 -125/+112, +7.5 -140/+124, +8 -150/+131, +8.5 -156/+136, +9 -160/+140
+  ALT SPREADS (Philadelphia Eagles): +4 +126/-143, +4.5 +115/-131, +5 +110/-125, +5.5 +105/-118, +6 -101/-110, +7 -125/+112, +7.5 -141/+124, +8 -150/+131, +8.5 -156/+136, +9 -161/+140
   TOTAL: 36 O -103 / U -109 | open 37 | move -1 | last line move 11:50 AM
-  ALT TOTALS (O/U): 33.5 -148/+128, 34 -139/+120, 34.5 -129/+112, 35 -121/+105, 35.5 -112/-102, 36.5 +104/-119, 37 +111/-128, 37.5 +119/-137, 38 +127/-147, 38.5 +136/-157
+  ALT TOTALS (O/U): 33.5 -147/+128, 34 -138/+120, 34.5 -129/+112, 35 -120/+105, 35.5 -112/-102, 36.5 +104/-119, 37 +112/-128, 37.5 +119/-137, 38 +128/-148, 38.5 +136/-158
 Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
   SPREAD: Green Bay Packers +3 (+104) / Chicago Bears -3 (-118) | open Chicago Bears -4.5 | move +1.5 | last line move 07:07 AM
   ALT SPREADS (Chicago Bears): -6 +136/-159, -5.5 +127/-148, -5 +123/-143, -4.5 +118/-136, -4 +112/-127, -3.5 +105/-118, -2.5 -144/+125, -2 -155/+133, -1.5 -162/+138, -1 -174/+148
@@ -91,10 +91,10 @@ Thu 12/24 01:30 PM | Wyoming @ Tulane
   TOTAL: 46.5 O -110 / U -110 | open 45.5 | move +1 | last line move 01:34 PM
   ALT TOTALS (O/U): 43.5 -159/+129, 44 -148/+121, 44.5 -136/+112, 45 -127/+105, 45.5 -115/-101, 46 -113/-107, 47 -103/-118, 47.5 +103/-125
 Thu 12/24 06:00 PM | San Diego State @ UNLV
-  SPREAD: San Diego State +6 (-107) / UNLV -6 (-105) | open UNLV -2 | move -4 | last line move 03:03 PM
-  ALT SPREADS (UNLV): -8 +138/-163, -7.5 +128/-151, -7 +115/-134, -6.5 -100/-117, -5.5 -115/-102, -5 -121/+103, -4.5 -126/+108, -4 -135/+115
+  SPREAD: San Diego State +6 (-104) / UNLV -6 (-108) | open UNLV -2 | move -4 | last line move 03:03 PM
+  ALT SPREADS (UNLV): -8 +135/-159, -7.5 +125/-147, -7 +112/-131, -6.5 -103/-114, -5.5 -118/+101, -5 -124/+106, -4.5 -130/+111, -4 -138/+118
   TOTAL: 51 O -104 / U -112 | open 51.5 | move -0.5 | last line move 12:42 AM
-  ALT TOTALS (O/U): 49 -132/+108, 49.5 -125/+103, 50 -120/-101, 50.5 -115/-105, 51.5 +102/-124, 52 +109/-133, 52.5 +116/-141, 53 +120/-147
+  ALT TOTALS (O/U): 49 -131/+108, 49.5 -125/+103, 50 -120/-101, 50.5 -115/-106, 51.5 +102/-124, 52 +109/-133, 52.5 +116/-141, 53 +120/-147
 Sat 12/26 11:00 AM | Virginia @ Northwestern
   SPREAD: Virginia +2.5 (-101) / Northwestern -2.5 (-113) | open Northwestern +1 | move -3.5 | last line move 02:26 PM
   ALT SPREADS (Northwestern): -4.5 +134/-162, -4 +127/-153, -3.5 +118/-141, -3 +102/-122, -2 -122/+102, -1.5 -128/+107, -1 -135/+114
@@ -228,8 +228,8 @@ Fri 12/25 01:40 PM | Miami Heat @ Boston Celtics
   TOTAL: 226.5 O -108 / U -106 | open 227.5 | move -1 | last line move 10:45 AM
   ALT TOTALS (O/U): 224 -140/+119, 224.5 -132/+113, 225 -127/+108, 225.5 -120/+103, 226 -115/-102, 227 -104/-112, 227.5 +101/-117, 228 +105/-123, 228.5 +110/-128, 229 +115/-135
 Fri 12/25 04:10 PM | Philadelphia 76ers @ Los Angeles Lakers
-  SPREAD: Philadelphia 76ers +3.5 (-104) / Los Angeles Lakers -3.5 (-108) | open Los Angeles Lakers -3.5 | move 0 | last line move 11:17 AM
-  ALT SPREADS (Los Angeles Lakers): -6 +132/-155, -5.5 +123/-144, -5 +115/-135, -4.5 +107/-125, -4 -101/-115, -3 -120/+103, -2.5 -130/+111, -2 -140/+120, -1.5 -150/+128, -1 -157/+133
+  SPREAD: Philadelphia 76ers +4 (-112) / Los Angeles Lakers -4 (-104) | open Los Angeles Lakers -3.5 | move -0.5 | last line move 03:19 PM
+  ALT SPREADS (Los Angeles Lakers): -6 +128/-151, -5.5 +120/-140, -5 +112/-131, -4.5 +104/-121, -3.5 -111/-101, -3 -124/+106, -2.5 -134/+114, -2 -144/+123, -1.5 -155/+131, -1 -162/+137
   TOTAL: 223.5 O -110 / U -108 | open 223 | move +0.5 | last line move 11:33 AM
   ALT TOTALS (O/U): 221.5 -132/+111, 222 -127/+107, 222.5 -121/+101, 223 -115/-103, 224 -103/-112, 224.5 +100/-119, 225 +105/-125, 225.5 +110/-131, 226 +115/-138, 226.5 +120/-144
 Fri 12/25 07:10 PM | Oklahoma City Thunder @ Minnesota Timberwolves
