@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Thu Dec 24, 10:05 AM CT
+PINNACLE BOARD - updated Thu Dec 24, 10:13 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -83,3 +83,5 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
   ALT SPREADS (Detroit Lions): -8 +128/-149, -7.5 +120/-139, -7 +110/-127, -6.5 -101/-114, -5.5 -114/+101, -5 -120/+106, -4.5 -126/+110, -4 -136/+117, -3.5 -144/+124, -3 -181/+154
   TOTAL: 50 O -109 / U -105 | open 49 | move +1 | last line move 11:48 AM
   ALT TOTALS (O/U): 47.5 -156/+133, 48 -146/+124, 48.5 -136/+116, 49 -127/+109, 49.5 -118/+101, 50.5 -102/-115, 51 +106/-123, 51.5 +113/-132, 52 +121/-142, 52.5 +129/-152
+
+ERRORS: CBB: HTTP Error 403: Forbidden
