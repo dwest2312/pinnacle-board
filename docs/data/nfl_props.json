@@ -1,8 +1,29 @@
 {
- "updated_ct": "Thu Dec 24, 01:02 PM CT",
+ "updated_ct": "Thu Dec 24, 01:10 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
+  {
+   "id": "1642574904",
+   "league": "NFL",
+   "player": "A.J. Dillon",
+   "stat": "Rushing Yards",
+   "away": "Houston Texans",
+   "home": "Philadelphia Eagles",
+   "start": "2026-12-25T01:15:00Z",
+   "start_ct": "Thu 12/24 07:15 PM",
+   "line": 14.5,
+   "over_price": -115,
+   "under_price": -115,
+   "nv_over_pct": 50.0,
+   "open_line": 14.5,
+   "open_over_price": -115,
+   "open_under_price": -115,
+   "line_move": 0.0,
+   "changes": 0,
+   "last_line_move_ct": null,
+   "max_risk": 500
+  },
   {
    "id": "1642563939",
    "league": "NFL",
