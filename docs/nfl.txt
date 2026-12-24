@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 24, 10:13 AM CT
+PINNACLE BOARD - updated Thu Dec 24, 10:21 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/24 07:15 PM | Houston Texans @ Philadelphia Eagles
-  SPREAD: Houston Texans -6.5 (-107) / Philadelphia Eagles +6.5 (-104) | open Philadelphia Eagles +7.5 | move -1 | last line move 03:46 AM
-  ALT SPREADS (Philadelphia Eagles): +3.5 +141/-162, +4.5 +121/-138, +5 +116/-132, +5.5 +110/-125, +6 +104/-117, +7 -117/+106, +7.5 -132/+118, +8 -141/+125, +8.5 -148/+129, +9 -152/+133, +9.5 -158/+138
-  TOTAL: 35.5 O -111 / U -103 | open 37 | move -1.5 | last line move 02:30 PM
-  ALT TOTALS (O/U): 33.5 -146/+127, 34 -136/+119, 34.5 -127/+111, 35 -119/+104, 36 -102/-111, 36.5 +105/-121, 37 +113/-130, 37.5 +121/-139, 38 +129/-149, 38.5 +138/-159
+  SPREAD: Houston Texans -6.5 (-102) / Philadelphia Eagles +6.5 (-109) | open Philadelphia Eagles +7.5 | move -1 | last line move 03:46 AM
+  ALT SPREADS (Philadelphia Eagles): +3.5 +136/-155, +4.5 +116/-132, +5 +111/-126, +5.5 +106/-120, +6 -100/-112, +7 -123/+112, +7.5 -138/+124, +8 -148/+131, +8.5 -154/+135, +9 -159/+139, +9.5 -165/+144
+  TOTAL: 35.5 O -107 / U -107 | open 37 | move -1.5 | last line move 02:30 PM
+  ALT TOTALS (O/U): 33.5 -141/+122, 34 -132/+115, 34.5 -123/+107, 35 -115/+100, 36 +102/-115, 36.5 +109/-125, 37 +117/-134, 37.5 +125/-144, 38 +134/-155, 38.5 +143/-165
 Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
   SPREAD: Green Bay Packers +3 (+104) / Chicago Bears -3 (-118) | open Chicago Bears -4.5 | move +1.5 | last line move 07:07 AM
   ALT SPREADS (Chicago Bears): -6 +136/-159, -5.5 +127/-148, -5 +123/-143, -4.5 +118/-136, -4 +112/-128, -3.5 +105/-118, -2.5 -144/+125, -2 -154/+132, -1.5 -162/+138, -1 -174/+148
@@ -83,5 +83,3 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
   ALT SPREADS (Detroit Lions): -8 +128/-149, -7.5 +120/-139, -7 +110/-127, -6.5 -101/-114, -5.5 -114/+101, -5 -120/+106, -4.5 -126/+110, -4 -136/+117, -3.5 -144/+124, -3 -181/+154
   TOTAL: 50 O -109 / U -105 | open 49 | move +1 | last line move 11:48 AM
   ALT TOTALS (O/U): 47.5 -156/+133, 48 -146/+124, 48.5 -136/+116, 49 -127/+109, 49.5 -118/+101, 50.5 -102/-115, 51 +106/-123, 51.5 +113/-132, 52 +121/-142, 52.5 +129/-152
-
-ERRORS: CBB: HTTP Error 403: Forbidden
