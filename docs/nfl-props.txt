@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 11:09 AM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 11:17 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -8,7 +8,7 @@ C.J. Stroud Pass Attempts 32.5 | O +100 / U -126 | NV over 47.3% | open 32.5 | m
 C.J. Stroud Pass Completions 20.5 | O +111 / U -140 | NV over 44.8% | open 21.5 | move -1 (last 09:49 AM)
 C.J. Stroud Passing Yards 219.5 | O +106 / U -133 | NV over 46.0% | open 221.5 | move -2 (last 09:33 AM)
 C.J. Stroud Rush Attempts 3.5 | O -105 / U -119 | NV over 48.5% | open 3.5 | move 0
-C.J. Stroud Rushing Yards 11.5 | O -115 / U -109 | NV over 50.6% | open 12.5 | move -1 (last 09:49 AM)
+C.J. Stroud Rushing Yards 11.5 | O -128 / U +102 | NV over 53.1% | open 12.5 | move -1 (last 09:49 AM)
 C.J. Stroud Touchdown Passes 1.5 | O +137 / U -174 | NV over 39.9% | open 1.5 | move 0
 Dallas Goedert Receiving Yards 25.5 | O -117 / U -107 | NV over 51.1% | open 25.5 | move 0
 Dallas Goedert Receptions 3.5 | O +149 / U -190 | NV over 38.0% | open 3.5 | move 0
@@ -26,10 +26,10 @@ Elijah Moore Receptions 1.5 | O +174 / U -229 | NV over 34.4% | open 1.5 | move 
 Jake Elliott Field Goals 1.5 | O +112 / U -141 | NV over 44.6% | open 1.5 | move 0
 Jawhar Jordan Receiving Yards 3.5 | O -122 / U -105 | NV over 51.8% | open 3.5 | move 0
 Jawhar Jordan Receptions 1.5 | O +180 / U -238 | NV over 33.7% | open 1.5 | move 0
-Jawhar Jordan Rush Attempts 10.5 | O +101 / U -126 | NV over 47.2% | open 9.5 | move +1 (last 09:49 AM)
+Jawhar Jordan Rush Attempts 10.5 | O +101 / U -127 | NV over 47.1% | open 9.5 | move +1 (last 09:49 AM)
 Jawhar Jordan Rushing Yards 35.5 | O -118 / U -106 | NV over 51.3% | open 33.5 | move +2 (last 04:55 PM)
 Jawhar Jordan Touchdowns 0.5 | O +370 / U -560 | NV over 20.0% | open 0.5 | move 0
-Ka'imi Fairbairn Field Goals 1.5 | O -160 / U +126 | NV over 58.2% | open 1.5 | move 0
+Ka'imi Fairbairn Field Goals 1.5 | O -160 / U +127 | NV over 58.3% | open 1.5 | move 0
 Makai Lemon Receiving Yards 27.5 | O -112 / U -112 | NV over 50.0% | open 28.5 | move -1 (last 09:49 AM)
 Makai Lemon Receptions 3.5 | O +126 / U -159 | NV over 41.9% | open 3.5 | move 0
 Makai Lemon Touchdowns 0.5 | O +505 / U -859 | NV over 15.6% | open 0.5 | move 0
@@ -40,13 +40,13 @@ Nico Collins Receiving Yards 48.5 | O -113 / U -117 | NV over 49.6% | open 50.5 
 Nico Collins Receptions 4.5 | O +118 / U -148 | NV over 43.5% | open 4.5 | move 0
 Nico Collins Touchdowns 0.5 | O +186 / U -246 | NV over 33.0% | open 0.5 | move 0
 Tank Bigsby Receiving Yards 8.5 | O -116 / U -110 | NV over 50.6% | open 8.5 | move 0
-Tank Bigsby Receptions 2.5 | O +163 / U -214 | NV over 35.8% | open 2.5 | move 0
+Tank Bigsby Receptions 2.5 | O +161 / U -211 | NV over 36.1% | open 2.5 | move 0
 Tank Bigsby Rush Attempts 15.5 | O -120 / U -106 | NV over 51.5% | open 15.5 | move 0
-Tank Bigsby Rushing Yards 54.5 | O -113 / U -113 | NV over 50.0% | open 54.5 | move 0
+Tank Bigsby Rushing Yards 54.5 | O -111 / U -115 | NV over 49.6% | open 54.5 | move 0
 Tank Bigsby Touchdowns 0.5 | O +175 / U -231 | NV over 34.3% | open 0.5 | move 0
 Tank Dell Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 31.5 | move -2 (last 09:49 AM)
 Tank Dell Receptions 2.5 | O -111 / U -113 | NV over 49.8% | open 2.5 | move 0
-Tank Dell Touchdowns 0.5 | O +407 / U -634 | NV over 18.6% | open 0.5 | move 0
+Tank Dell Touchdowns 0.5 | O +407 / U -633 | NV over 18.6% | open 0.5 | move 0
 Tanner McKee Interceptions 0.5 | O -157 / U +124 | NV over 57.8% | open 0.5 | move 0
 Tanner McKee Pass Attempts 31.5 | O +104 / U -131 | NV over 46.4% | open 31.5 | move 0
 Tanner McKee Pass Completions 18.5 | O -103 / U -122 | NV over 48.0% | open 18.5 | move 0
@@ -55,7 +55,7 @@ Tanner McKee Rushing Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 7.5 | mo
 Tanner McKee Touchdown Passes 0.5 | O -135 / U +108 | NV over 54.4% | open 0.5 | move 0
 Woody Marks Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 Woody Marks Receptions 2.5 | O +124 / U -156 | NV over 42.3% | open 2.5 | move 0
-Woody Marks Rush Attempts 11.5 | O -100 / U -125 | NV over 47.4% | open 11.5 | move 0
+Woody Marks Rush Attempts 11.5 | O -100 / U -126 | NV over 47.3% | open 11.5 | move 0
 Woody Marks Rushing Yards 38.5 | O -112 / U -112 | NV over 50.0% | open 38.5 | move 0
 Woody Marks Touchdowns 0.5 | O +184 / U -244 | NV over 33.2% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 30.5 | O -112 / U -112 | NV over 50.0% | open 27.5 | move +3 (last 09:49 AM)
@@ -215,7 +215,7 @@ Cooper Kupp Receptions 2.5 | O +123 / U -158 | NV over 42.3% | open 2.5 | move 0
 Cooper Kupp Touchdowns 0.5 | O +328 / U -480 | NV over 22.0% | open 0.5 | move 0
 Emanuel Wilson Receiving Yards 13.5 | O -113 / U -113 | NV over 50.0% | open 13.5 | move 0
 Emanuel Wilson Receptions 2.5 | O +118 / U -151 | NV over 43.3% | open 2.5 | move 0
-Emanuel Wilson Rush Attempts 19.5 | O -104 / U -122 | NV over 48.1% | open 19.5 | move 0
+Emanuel Wilson Rush Attempts 19.5 | O -105 / U -122 | NV over 48.2% | open 19.5 | move 0
 Emanuel Wilson Rushing Yards 71.5 | O -113 / U -113 | NV over 50.0% | open 71.5 | move 0
 Emanuel Wilson Touchdowns 0.5 | O -101 / U -127 | NV over 47.3% | open 0.5 | move 0
 Jason Myers Field Goals 1.5 | O -160 / U +125 | NV over 58.1% | open 1.5 | move 0
@@ -261,7 +261,7 @@ Andrei Iosivas Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.
 Andrei Iosivas Receptions 1.5 | O +168 / U -230 | NV over 34.9% | open 1.5 | move 0
 Anthony Gould Receiving Yards 33.5 | O -114 / U -114 | NV over 50.0% | open 33.5 | move 0
 Anthony Gould Receptions 2.5 | O -118 / U -112 | NV over 50.6% | open 2.5 | move 0
-Anthony Gould Touchdowns 0.5 | O +475 / U -860 | NV over 16.3% | open 0.5 | move 0
+Anthony Gould Touchdowns 0.5 | O +474 / U -859 | NV over 16.3% | open 0.5 | move 0
 Anthony Richardson Interceptions 0.5 | O -181 / U +141 | NV over 60.8% | open 0.5 | move 0
 Anthony Richardson Pass Attempts 30.5 | O -122 / U -108 | NV over 51.4% | open 30.5 | move 0
 Anthony Richardson Pass Completions 17.5 | O -109 / U -121 | NV over 48.8% | open 17.5 | move 0
