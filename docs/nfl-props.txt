@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Wed Dec 23, 10:25 PM CT
+PINNACLE NFL PLAYER PROPS - updated Wed Dec 23, 10:33 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -6,7 +6,7 @@ Format: player stat line | O price / U price | no-vig over % | open line | move
 C.J. Stroud Interceptions 0.5 | O -109 / U -117 | NV over 49.2% | open 0.5 | move 0
 C.J. Stroud Pass Attempts 32.5 | O -101 / U -127 | NV over 47.3% | open 32.5 | move 0
 C.J. Stroud Pass Completions 21.5 | O +121 / U -155 | NV over 42.7% | open 21.5 | move 0
-C.J. Stroud Passing Yards 221.5 | O +123 / U -158 | NV over 42.3% | open 221.5 | move 0
+C.J. Stroud Passing Yards 221.5 | O +119 / U -153 | NV over 43.0% | open 221.5 | move 0
 C.J. Stroud Rush Attempts 3.5 | O -106 / U -120 | NV over 48.5% | open 3.5 | move 0
 C.J. Stroud Rushing Yards 12.5 | O -117 / U -109 | NV over 50.8% | open 12.5 | move 0
 C.J. Stroud Touchdown Passes 1.5 | O +117 / U -150 | NV over 43.4% | open 1.5 | move 0
@@ -87,7 +87,7 @@ Jordan Love Touchdown Passes 1.5 | O -119 / U -111 | NV over 50.8% | open 1.5 | 
 Josh Jacobs Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Josh Jacobs Receptions 3.5 | O +144 / U -194 | NV over 38.3% | open 3.5 | move 0
 Josh Jacobs Rush Attempts 16.5 | O -102 / U -130 | NV over 47.2% | open 16.5 | move 0
-Josh Jacobs Rushing Yards 54.5 | O -114 / U -114 | NV over 50.0% | open 54.5 | move 0
+Josh Jacobs Rushing Yards 54.5 | O -115 / U -115 | NV over 50.0% | open 54.5 | move 0
 Josh Jacobs Touchdowns 0.5 | O -135 / U +102 | NV over 53.7% | open 0.5 | move 0
 Kalif Raymond Receiving Yards 23.5 | O -114 / U -114 | NV over 50.0% | open 23.5 | move 0
 Kalif Raymond Receptions 2.5 | O -127 / U -104 | NV over 52.3% | open 2.5 | move 0
@@ -99,7 +99,7 @@ Kyle Monangai Touchdowns 0.5 | O +145 / U -196 | NV over 38.1% | open 0.5 | move
 Luther Burden Receiving Yards 52.5 | O -122 / U -109 | NV over 51.3% | open 52.5 | move 0
 Luther Burden Receptions 4.5 | O -117 / U -113 | NV over 50.4% | open 4.5 | move 0
 Luther Burden Touchdowns 0.5 | O +145 / U -196 | NV over 38.1% | open 0.5 | move 0
-Matthew Golden Receiving Yards 75.5 | O -115 / U -115 | NV over 50.0% | open 75.5 | move 0
+Matthew Golden Receiving Yards 75.5 | O -116 / U -114 | NV over 50.2% | open 75.5 | move 0
 Matthew Golden Receptions 5.5 | O +112 / U -148 | NV over 44.1% | open 5.5 | move 0
 Matthew Golden Touchdowns 0.5 | O +135 / U -181 | NV over 39.8% | open 0.5 | move 0
 Rome Odunze Receiving Yards 58.5 | O -110 / U -120 | NV over 49.0% | open 58.5 | move 0
@@ -130,7 +130,7 @@ Courtland Sutton Touchdowns 0.5 | O +310 / U -474 | NV over 22.8% | open 0.5 | m
 DJ Moore Receiving Yards 55.5 | O -114 / U -114 | NV over 50.0% | open 55.5 | move 0
 DJ Moore Receptions 4.5 | O +104 / U -138 | NV over 45.8% | open 4.5 | move 0
 DJ Moore Touchdowns 0.5 | O +170 / U -233 | NV over 34.6% | open 0.5 | move 0
-Dalton Kincaid Receiving Yards 37.5 | O -108 / U -122 | NV over 48.6% | open 37.5 | move 0
+Dalton Kincaid Receiving Yards 37.5 | O -109 / U -122 | NV over 48.7% | open 37.5 | move 0
 Dalton Kincaid Receptions 3.5 | O +124 / U -165 | NV over 41.8% | open 3.5 | move 0
 Dalton Kincaid Touchdowns 0.5 | O +237 / U -341 | NV over 27.7% | open 0.5 | move 0
 Dawson Knox Receiving Yards 9.5 | O -114 / U -114 | NV over 50.0% | open 9.5 | move 0
@@ -185,7 +185,7 @@ Wil Lutz Field Goals 1.5 | O -125 / U -102 | NV over 52.4% | open 1.5 | move 0
 
 == Fri 12/25 07:15 PM | Los Angeles Rams @ Seattle Seahawks ==
 AJ Barner Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
-AJ Barner Receptions 2.5 | O -102 / U -130 | NV over 47.2% | open 2.5 | move 0
+AJ Barner Receptions 2.5 | O -119 / U -111 | NV over 50.8% | open 2.5 | move 0
 AJ Barner Touchdowns 0.5 | O +165 / U -225 | NV over 35.3% | open 0.5 | move 0
 Blake Corum Receiving Yards 10.5 | O -115 / U -115 | NV over 50.0% | open 10.5 | move 0
 Blake Corum Receptions 1.5 | O -122 / U -108 | NV over 51.4% | open 1.5 | move 0
@@ -204,7 +204,7 @@ Jaxon Smith-Njigba Receptions 6.5 | O -122 / U -108 | NV over 51.4% | open 6.5 |
 Jaxon Smith-Njigba Touchdowns 0.5 | O -115 / U -115 | NV over 50.0% | open 0.5 | move 0
 Konata Mumpfield Touchdowns 0.5 | O +310 / U -474 | NV over 22.8% | open 0.5 | move 0
 Kyren Williams Receiving Yards 14.5 | O -115 / U -115 | NV over 50.0% | open 14.5 | move 0
-Kyren Williams Receptions 2.5 | O -115 / U -115 | NV over 50.0% | open 2.5 | move 0
+Kyren Williams Receptions 2.5 | O -134 / U +101 | NV over 53.5% | open 2.5 | move 0
 Kyren Williams Rush Attempts 5.5 | O -115 / U -115 | NV over 50.0% | open 6.5 | move -1 (last 02:46 PM)
 Kyren Williams Rushing Yards 20.5 | O -115 / U -115 | NV over 50.0% | open 23.5 | move -3 (last 02:30 PM)
 Kyren Williams Touchdowns 0.5 | O +280 / U -417 | NV over 24.6% | open 0.5 | move 0
