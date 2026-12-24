@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 05:28 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 05:36 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -9,7 +9,7 @@ C.J. Stroud Pass Attempts 32.5 | O -100 / U -125 | NV over 47.4% | open 32.5 | m
 C.J. Stroud Pass Completions 20.5 | O +110 / U -138 | NV over 45.1% | open 21.5 | move -1 (last 09:49 AM)
 C.J. Stroud Passing Yards 215.5 | O -108 / U -116 | NV over 49.2% | open 221.5 | move -6 (last 03:03 PM)
 C.J. Stroud Rush Attempts 3.5 | O -105 / U -119 | NV over 48.5% | open 3.5 | move 0
-C.J. Stroud Rushing Yards 11.5 | O -123 / U -102 | NV over 52.2% | open 12.5 | move -1 (last 09:49 AM)
+C.J. Stroud Rushing Yards 11.5 | O -124 / U -102 | NV over 52.3% | open 12.5 | move -1 (last 09:49 AM)
 C.J. Stroud Touchdown Passes 1.5 | O +129 / U -163 | NV over 41.3% | open 1.5 | move 0
 Dallas Goedert Receiving Yards 25.5 | O -121 / U -104 | NV over 51.8% | open 25.5 | move 0
 Dallas Goedert Receptions 3.5 | O +149 / U -190 | NV over 38.0% | open 3.5 | move 0
@@ -32,7 +32,7 @@ Makai Lemon Touchdowns 0.5 | O +505 / U -859 | NV over 15.6% | open 0.5 | move 0
 Marvin Harrison Jr. Receiving Yards 28.5 | O -115 / U -109 | NV over 50.6% | open 26.5 | move +2 (last 09:49 AM)
 Marvin Harrison Jr. Receptions 2.5 | O -116 / U -108 | NV over 50.8% | open 2.5 | move 0
 Marvin Harrison Jr. Touchdowns 0.5 | O +357 / U -534 | NV over 20.6% | open 0.5 | move 0
-Nico Collins Receiving Yards 48.5 | O -113 / U -117 | NV over 49.6% | open 50.5 | move -2 (last 09:49 AM)
+Nico Collins Receiving Yards 48.5 | O -121 / U -109 | NV over 51.2% | open 50.5 | move -2 (last 09:49 AM)
 Nico Collins Receptions 4.5 | O +118 / U -149 | NV over 43.4% | open 4.5 | move 0
 Nico Collins Touchdowns 0.5 | O +183 / U -242 | NV over 33.3% | open 0.5 | move 0
 Tank Bigsby Receiving Yards 8.5 | O -111 / U -115 | NV over 49.6% | open 8.5 | move 0
@@ -51,8 +51,8 @@ Tanner McKee Rushing Yards 8.5 | O +102 / U -128 | NV over 46.9% | open 7.5 | mo
 Tanner McKee Touchdown Passes 0.5 | O -143 / U +114 | NV over 55.7% | open 0.5 | move 0
 Woody Marks Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 Woody Marks Receptions 2.5 | O +120 / U -151 | NV over 43.0% | open 2.5 | move 0
-Woody Marks Rush Attempts 14.5 | O -139 / U +110 | NV over 55.0% | open 11.5 | move +3 (last 02:22 PM)
-Woody Marks Rushing Yards 50.5 | O -120 / U -104 | NV over 51.7% | open 38.5 | move +12 (last 03:03 PM)
+Woody Marks Rush Attempts 14.5 | O -139 / U +111 | NV over 55.1% | open 11.5 | move +3 (last 02:22 PM)
+Woody Marks Rushing Yards 50.5 | O -120 / U -105 | NV over 51.6% | open 38.5 | move +12 (last 03:03 PM)
 Woody Marks Touchdowns 0.5 | O +133 / U -172 | NV over 40.4% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 30.5 | O -118 / U -106 | NV over 51.3% | open 27.5 | move +3 (last 09:49 AM)
 Xavier Hutchinson Receptions 3.5 | O +131 / U -166 | NV over 41.0% | open 2.5 | move +1 (last 09:49 AM)
@@ -68,7 +68,7 @@ Caleb Williams Rush Attempts 4.5 | O +116 / U -149 | NV over 43.6% | open 4.5 | 
 Caleb Williams Rushing Yards 21.5 | O -113 / U -113 | NV over 50.0% | open 20.5 | move +1 (last 09:49 AM)
 Caleb Williams Touchdown Passes 1.5 | O -128 / U +100 | NV over 52.9% | open 1.5 | move 0
 Caleb Williams Touchdowns 0.5 | O +352 / U -524 | NV over 20.9% | open 0.5 | move 0
-Chris Brooks Receiving Yards 9.5 | O -117 / U -109 | NV over 50.8% | open 9.5 | move 0
+Chris Brooks Receiving Yards 9.5 | O -132 / U +103 | NV over 53.6% | open 9.5 | move 0
 Chris Brooks Receptions 1.5 | O -134 / U +105 | NV over 54.0% | open 1.5 | move 0
 Chris Brooks Rushing Yards 6.5 | O -108 / U -118 | NV over 49.0% | open 6.5 | move 0
 Christian Watson Receiving Yards 73.5 | O -116 / U -110 | NV over 50.6% | open 74.5 | move -1 (last 10:05 AM)
@@ -290,7 +290,7 @@ Jonathan Taylor Receptions 3.5 | O +104 / U -138 | NV over 45.8% | open 3.5 | mo
 Jonathan Taylor Rush Attempts 15.5 | O +115 / U -153 | NV over 43.5% | open 15.5 | move 0
 Jonathan Taylor Rushing Yards 59.5 | O -114 / U -114 | NV over 50.0% | open 59.5 | move 0
 Jonathan Taylor Touchdowns 0.5 | O -160 / U +120 | NV over 57.5% | open 0.5 | move 0
-Laquon Treadwell Receiving Yards 33.5 | O -114 / U -114 | NV over 50.0% | open 33.5 | move 0
+Laquon Treadwell Receiving Yards 33.5 | O -115 / U -115 | NV over 50.0% | open 33.5 | move 0
 Laquon Treadwell Receptions 2.5 | O -104 / U -128 | NV over 47.6% | open 2.5 | move 0
 Laquon Treadwell Touchdowns 0.5 | O +330 / U -514 | NV over 21.7% | open 0.5 | move 0
 Mike Gesicki Receiving Yards 22.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move 0
