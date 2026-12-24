@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 09:24 AM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 09:33 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -6,7 +6,7 @@ Format: player stat line | O price / U price | no-vig over % | open line | move
 C.J. Stroud Interceptions 0.5 | O -109 / U -117 | NV over 49.2% | open 0.5 | move 0
 C.J. Stroud Pass Attempts 32.5 | O +103 / U -132 | NV over 46.4% | open 32.5 | move 0
 C.J. Stroud Pass Completions 21.5 | O +130 / U -167 | NV over 41.0% | open 21.5 | move 0
-C.J. Stroud Passing Yards 221.5 | O +113 / U -145 | NV over 44.2% | open 221.5 | move 0
+C.J. Stroud Passing Yards 219.5 | O -114 / U -112 | NV over 50.2% | open 221.5 | move -2 (last 09:33 AM)
 C.J. Stroud Rush Attempts 3.5 | O -106 / U -120 | NV over 48.5% | open 3.5 | move 0
 C.J. Stroud Rushing Yards 12.5 | O -117 / U -109 | NV over 50.8% | open 12.5 | move 0
 C.J. Stroud Touchdown Passes 1.5 | O +116 / U -149 | NV over 43.6% | open 1.5 | move 0
@@ -24,7 +24,7 @@ Eli Stowers Receptions 1.5 | O +115 / U -147 | NV over 43.9% | open 1.5 | move 0
 Jake Elliott Field Goals 1.5 | O +111 / U -142 | NV over 44.7% | open 1.5 | move 0
 Jawhar Jordan Rush Attempts 9.5 | O -139 / U +108 | NV over 54.7% | open 9.5 | move 0
 Jawhar Jordan Rushing Yards 35.5 | O -119 / U -107 | NV over 51.2% | open 33.5 | move +2 (last 04:55 PM)
-Jawhar Jordan Touchdowns 0.5 | O +320 / U -493 | NV over 22.3% | open 0.5 | move 0
+Jawhar Jordan Touchdowns 0.5 | O +322 / U -499 | NV over 22.1% | open 0.5 | move 0
 Ka'imi Fairbairn Field Goals 1.5 | O -201 / U +149 | NV over 62.4% | open 1.5 | move 0
 Makai Lemon Receiving Yards 28.5 | O +106 / U -136 | NV over 45.7% | open 28.5 | move 0
 Makai Lemon Receptions 3.5 | O +125 / U -161 | NV over 41.9% | open 3.5 | move 0
@@ -34,9 +34,9 @@ Marvin Harrison Jr. Receptions 2.5 | O -110 / U -116 | NV over 49.4% | open 2.5 
 Marvin Harrison Jr. Touchdowns 0.5 | O +352 / U -559 | NV over 20.7% | open 0.5 | move 0
 Nico Collins Receiving Yards 51.5 | O +106 / U -136 | NV over 45.7% | open 50.5 | move +1 (last 12:13 PM)
 Nico Collins Receptions 4.5 | O +117 / U -149 | NV over 43.5% | open 4.5 | move 0
-Nico Collins Touchdowns 0.5 | O +159 / U -215 | NV over 36.1% | open 0.5 | move 0
+Nico Collins Touchdowns 0.5 | O +161 / U -219 | NV over 35.8% | open 0.5 | move 0
 Tank Bigsby Touchdowns 0.5 | O +173 / U -237 | NV over 34.2% | open 0.5 | move 0
-Tank Dell Receiving Yards 31.5 | O -109 / U -117 | NV over 49.2% | open 31.5 | move 0
+Tank Dell Receiving Yards 31.5 | O -107 / U -120 | NV over 48.7% | open 31.5 | move 0
 Tank Dell Receptions 2.5 | O -112 / U -114 | NV over 49.8% | open 2.5 | move 0
 Tank Dell Touchdowns 0.5 | O +357 / U -572 | NV over 20.5% | open 0.5 | move 0
 Tanner McKee Interceptions 0.5 | O -162 / U +121 | NV over 57.7% | open 0.5 | move 0
@@ -48,7 +48,7 @@ Tanner McKee Touchdown Passes 0.5 | O -139 / U +109 | NV over 54.9% | open 0.5 |
 Woody Marks Receiving Yards 11.5 | O -108 / U -118 | NV over 49.0% | open 11.5 | move 0
 Woody Marks Receptions 2.5 | O +123 / U -157 | NV over 42.3% | open 2.5 | move 0
 Woody Marks Rush Attempts 11.5 | O -100 / U -128 | NV over 47.1% | open 11.5 | move 0
-Woody Marks Rushing Yards 38.5 | O -112 / U -114 | NV over 49.8% | open 38.5 | move 0
+Woody Marks Rushing Yards 38.5 | O -113 / U -113 | NV over 50.0% | open 38.5 | move 0
 Woody Marks Touchdowns 0.5 | O +170 / U -233 | NV over 34.6% | open 0.5 | move 0
 Xavier Hutchinson Receiving Yards 28.5 | O -114 / U -112 | NV over 50.2% | open 27.5 | move +1 (last 12:13 PM)
 Xavier Hutchinson Receptions 2.5 | O -162 / U +126 | NV over 58.3% | open 2.5 | move 0
@@ -220,7 +220,7 @@ Rashid Shaheed Touchdowns 0.5 | O +550 / U -1089 | NV over 14.4% | open 0.5 | mo
 Sam Darnold Interceptions 0.5 | O -131 / U -101 | NV over 53.0% | open 0.5 | move 0
 Sam Darnold Pass Attempts 28.5 | O -127 / U -104 | NV over 52.3% | open 28.5 | move 0
 Sam Darnold Pass Completions 19.5 | O -100 / U -132 | NV over 46.8% | open 19.5 | move 0
-Sam Darnold Passing Yards 223.5 | O -115 / U -115 | NV over 50.0% | open 223.5 | move 0
+Sam Darnold Passing Yards 223.5 | O -114 / U -116 | NV over 49.8% | open 223.5 | move 0
 Sam Darnold Rushing Yards 4.5 | O -116 / U -114 | NV over 50.2% | open 4.5 | move 0
 Sam Darnold Touchdown Passes 1.5 | O +102 / U -136 | NV over 46.2% | open 1.5 | move 0
 Tory Horton Receiving Yards 4.5 | O -102 / U -128 | NV over 47.4% | open 4.5 | move 0
