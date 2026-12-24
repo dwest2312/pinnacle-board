@@ -1,15 +1,15 @@
-PINNACLE NBA PLAYER PROPS - updated Thu Dec 24, 11:41 AM CT
+PINNACLE NBA PLAYER PROPS - updated Thu Dec 24, 11:50 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Fri 12/25 11:10 AM | San Antonio Spurs @ New York Knicks ==
 Devin Vassell Points 10.5 | O -128 / U -103 | NV over 52.5% | open 10.5 | move 0
 Devin Vassell Rebounds 3.5 | O +106 / U -140 | NV over 45.4% | open 3.5 | move 0
-Devin Vassell Threes Made 1.5 | O -152 / U +114 | NV over 56.3% | open 1.5 | move 0
-Dylan Harper Assists 4.5 | O -151 / U +114 | NV over 56.3% | open 4.5 | move 0
+Devin Vassell Threes Made 1.5 | O -151 / U +113 | NV over 56.2% | open 1.5 | move 0
+Dylan Harper Assists 4.5 | O -149 / U +112 | NV over 55.9% | open 4.5 | move 0
 Dylan Harper Points 17.5 | O -130 / U -102 | NV over 52.8% | open 17.5 | move 0
 Dylan Harper Pts & Rebs & Asts 28.5 | O -114 / U -114 | NV over 50.0% | open 28.5 | move 0
-Dylan Harper Rebounds 5.5 | O +124 / U -166 | NV over 41.7% | open 5.5 | move 0
+Dylan Harper Rebounds 5.5 | O +126 / U -169 | NV over 41.3% | open 5.5 | move 0
 Dylan Harper Threes Made 1.5 | O +164 / U -225 | NV over 35.4% | open 1.5 | move 0
 Jalen Brunson Assists 5.5 | O -146 / U +110 | NV over 55.5% | open 5.5 | move 0
 Jalen Brunson Points 25.5 | O -126 / U -105 | NV over 52.1% | open 25.5 | move 0
@@ -24,12 +24,12 @@ Julian Champagnie Points 10.5 | O -102 / U -130 | NV over 47.2% | open 10.5 | mo
 Julian Champagnie Rebounds 4.5 | O -160 / U +120 | NV over 57.5% | open 4.5 | move 0
 Julian Champagnie Threes Made 2.5 | O -112 / U -118 | NV over 49.4% | open 2.5 | move 0
 Karl-Anthony Towns Assists 3.5 | O -122 / U -108 | NV over 51.4% | open 3.5 | move 0
-Karl-Anthony Towns Points 18.5 | O -133 / U +100 | NV over 53.3% | open 18.5 | move 0
+Karl-Anthony Towns Points 18.5 | O -130 / U -102 | NV over 52.8% | open 18.5 | move 0
 Karl-Anthony Towns Pts & Rebs & Asts 36.5 | O -106 / U -125 | NV over 48.1% | open 36.5 | move 0
-Karl-Anthony Towns Rebounds 12.5 | O -136 / U +102 | NV over 53.8% | open 12.5 | move 0
+Karl-Anthony Towns Rebounds 12.5 | O -133 / U +100 | NV over 53.3% | open 12.5 | move 0
 Karl-Anthony Towns Threes Made 1.5 | O +104 / U -138 | NV over 45.8% | open 1.5 | move 0
 Mikal Bridges Assists 3.5 | O -105 / U -126 | NV over 47.9% | open 3.5 | move 0
-Mikal Bridges Points 13.5 | O -108 / U -122 | NV over 48.6% | open 13.5 | move 0
+Mikal Bridges Points 13.5 | O -109 / U -121 | NV over 48.8% | open 13.5 | move 0
 Mikal Bridges Rebounds 3.5 | O -137 / U +104 | NV over 54.1% | open 3.5 | move 0
 Mikal Bridges Threes Made 1.5 | O -158 / U +118 | NV over 57.2% | open 1.5 | move 0
 OG Anunoby Points 15.5 | O -102 / U -130 | NV over 47.2% | open 15.5 | move 0
@@ -50,7 +50,7 @@ Victor Wembanyama Threes Made 1.5 | O -180 / U +134 | NV over 60.1% | open 1.5 |
 Bam Adebayo Assists 3.5 | O +114 / U -152 | NV over 43.7% | open 3.5 | move 0
 Bam Adebayo Points 17.5 | O -128 / U -104 | NV over 52.4% | open 17.5 | move 0
 Bam Adebayo Pts & Rebs & Asts 30.5 | O -112 / U -118 | NV over 49.4% | open 30.5 | move 0
-Bam Adebayo Rebounds 9.5 | O +114 / U -152 | NV over 43.7% | open 9.5 | move 0
+Bam Adebayo Rebounds 9.5 | O +116 / U -154 | NV over 43.3% | open 9.5 | move 0
 Bam Adebayo Threes Made 1.5 | O +162 / U -220 | NV over 35.7% | open 1.5 | move 0
 Davion Mitchell Assists 7.5 | O -120 / U -110 | NV over 51.0% | open 7.5 | move 0
 Davion Mitchell Points 12.5 | O -106 / U -125 | NV over 48.1% | open 12.5 | move 0
@@ -110,7 +110,7 @@ Luka Doncic Threes Made 4.5 | O +110 / U -146 | NV over 44.5% | open 4.5 | move 
 Tyrese Maxey Assists 4.5 | O -136 / U +102 | NV over 53.8% | open 4.5 | move 0
 Tyrese Maxey Points 25.5 | O -110 / U -120 | NV over 49.0% | open 25.5 | move 0
 Tyrese Maxey Pts & Rebs & Asts 34.5 | O -108 / U -122 | NV over 48.6% | open 34.5 | move 0
-Tyrese Maxey Rebounds 3.5 | O +106 / U -141 | NV over 45.3% | open 3.5 | move 0
+Tyrese Maxey Rebounds 3.5 | O +108 / U -143 | NV over 45.0% | open 3.5 | move 0
 Tyrese Maxey Threes Made 2.5 | O +116 / U -154 | NV over 43.3% | open 2.5 | move 0
 
 == Fri 12/25 07:10 PM | Oklahoma City Thunder @ Minnesota Timberwolves ==
@@ -124,7 +124,7 @@ Ayo Dosunmu Threes Made 2.5 | O +168 / U -229 | NV over 34.9% | open 2.5 | move 
 Bennett Stirtz Points 9.5 | O -102 / U -130 | NV over 47.2% | open 9.5 | move 0
 Bennett Stirtz Threes Made 2.5 | O +200 / U -279 | NV over 31.2% | open 2.5 | move 0
 Isaiah Hartenstein Assists 3.5 | O -125 / U -106 | NV over 51.9% | open 3.5 | move 0
-Isaiah Hartenstein Points 9.5 | O -128 / U -104 | NV over 52.4% | open 9.5 | move 0
+Isaiah Hartenstein Points 9.5 | O -125 / U -106 | NV over 51.9% | open 9.5 | move 0
 Isaiah Hartenstein Rebounds 11.5 | O -106 / U -125 | NV over 48.1% | open 11.5 | move 0
 Jaden McDaniels Assists 3.5 | O -151 / U +114 | NV over 56.3% | open 3.5 | move 0
 Jaden McDaniels Points 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
@@ -162,7 +162,7 @@ Brandin Podziemski Threes Made 2.5 | O +106 / U -140 | NV over 45.4% | open 2.5 
 Cameron Johnson Points 11.5 | O -112 / U -118 | NV over 49.4% | open 11.5 | move 0
 Cameron Johnson Threes Made 1.5 | O -172 / U +128 | NV over 59.0% | open 1.5 | move 0
 Christian Braun Points 10.5 | O -130 / U -102 | NV over 52.8% | open 10.5 | move 0
-Christian Braun Rebounds 4.5 | O +104 / U -138 | NV over 45.8% | open 4.5 | move 0
+Christian Braun Rebounds 4.5 | O +106 / U -140 | NV over 45.4% | open 4.5 | move 0
 Christian Braun Threes Made 1.5 | O +154 / U -210 | NV over 36.8% | open 1.5 | move 0
 De'Anthony Melton Points 7.5 | O -108 / U -122 | NV over 48.6% | open 7.5 | move 0
 De'Anthony Melton Threes Made 1.5 | O -112 / U -118 | NV over 49.4% | open 1.5 | move 0
