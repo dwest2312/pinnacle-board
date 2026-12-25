@@ -11,7 +11,11 @@
 "line": 236.5,
 "price": -116,
 "sent": "2026-12-25T20:18:00+00:00",
-"title": "Under 236.5, Nuggets at Warriors"
+"title": "Under 236.5, Nuggets at Warriors",
+"last": [
+236.5,
+-117
+]
 },
 "1642563602|prop|False": {
 "kind": "prop",
@@ -25,6 +29,10 @@
 "line": 2.5,
 "price": -139,
 "sent": "2026-12-25T20:18:00+00:00",
-"title": "AJ Barner under 2.5 receptions"
+"title": "AJ Barner under 2.5 receptions",
+"last": [
+2.5,
+-139
+]
 }
 }
