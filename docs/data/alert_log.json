@@ -68,7 +68,21 @@
 "title": "Under 218.5, 76ers at Lakers",
 "last": [
 218.5,
--102
+-104
 ]
+},
+"1642574414|prop|False": {
+"kind": "prop",
+"l": "NBA",
+"a": "Denver Nuggets",
+"h": "Golden State Warriors",
+"t": "2026-12-26T03:40:00Z",
+"what": "Assists",
+"p": "Draymond Green",
+"side": "under",
+"line": 6.5,
+"price": -148,
+"sent": "2026-12-25T21:54:52+00:00",
+"title": "Draymond Green under 6.5 assists"
 }
 }
