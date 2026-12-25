@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 07:32 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 07:41 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -31,7 +31,7 @@ Jonnu Smith Receptions 1.5 | O -131 / U +102 | NV over 53.4% | open 1.5 | move 0
 Jordan Love Interceptions 0.5 | O -133 / U +104 | NV over 53.8% | open 0.5 | move 0
 Jordan Love Pass Attempts 35.5 | O -132 / U +103 | NV over 53.6% | open 36.5 | move -1 (last 09:49 AM)
 Jordan Love Pass Completions 21.5 | O -113 / U -113 | NV over 50.0% | open 21.5 | move 0
-Jordan Love Passing Yards 263.5 | O -131 / U +103 | NV over 53.5% | open 264.5 | move -1 (last 10:05 AM)
+Jordan Love Passing Yards 263.5 | O -131 / U +102 | NV over 53.4% | open 264.5 | move -1 (last 10:05 AM)
 Jordan Love Rushing Yards 4.5 | O -135 / U +105 | NV over 54.1% | open 4.5 | move 0
 Jordan Love Touchdown Passes 1.5 | O -126 / U -101 | NV over 52.6% | open 1.5 | move 0
 Josh Jacobs Receiving Yards 18.5 | O -107 / U -119 | NV over 48.8% | open 17.5 | move +1 (last 09:49 AM)
@@ -44,14 +44,14 @@ Kalif Raymond Receptions 2.5 | O -128 / U +100 | NV over 52.9% | open 2.5 | move
 Kyle Monangai Receiving Yards 6.5 | O +104 / U -133 | NV over 46.2% | open 6.5 | move 0
 Kyle Monangai Receptions 1.5 | O +174 / U -229 | NV over 34.4% | open 1.5 | move 0
 Kyle Monangai Rush Attempts 10.5 | O -136 / U +106 | NV over 54.3% | open 10.5 | move 0
-Kyle Monangai Rushing Yards 45.5 | O -114 / U -112 | NV over 50.2% | open 45.5 | move 0
+Kyle Monangai Rushing Yards 45.5 | O -116 / U -110 | NV over 50.6% | open 45.5 | move 0
 Kyle Monangai Touchdowns 0.5 | O +130 / U -167 | NV over 41.0% | open 0.5 | move 0
 Luther Burden Receiving Yards 51.5 | O -113 / U -113 | NV over 50.0% | open 52.5 | move -1 (last 09:49 AM)
 Luther Burden Receptions 4.5 | O -115 / U -111 | NV over 50.4% | open 4.5 | move 0
 Luther Burden Touchdowns 0.5 | O +159 / U -208 | NV over 36.4% | open 0.5 | move 0
 Matthew Golden Receiving Yards 73.5 | O -114 / U -112 | NV over 50.2% | open 75.5 | move -2 (last 10:05 AM)
 Matthew Golden Receptions 5.5 | O +128 / U -165 | NV over 41.3% | open 5.5 | move 0
-Matthew Golden Touchdowns 0.5 | O +136 / U -175 | NV over 40.0% | open 0.5 | move 0
+Matthew Golden Touchdowns 0.5 | O +134 / U -173 | NV over 40.3% | open 0.5 | move 0
 Rome Odunze Receiving Yards 56.5 | O -113 / U -113 | NV over 50.0% | open 58.5 | move -2 (last 09:49 AM)
 Rome Odunze Receptions 3.5 | O -154 / U +120 | NV over 57.2% | open 4.5 | move -1 (last 09:49 AM)
 Rome Odunze Touchdowns 0.5 | O +147 / U -191 | NV over 38.2% | open 0.5 | move 0
@@ -181,7 +181,7 @@ Sam Darnold Interceptions 0.5 | O -128 / U +100 | NV over 52.9% | open 0.5 | mov
 Sam Darnold Pass Attempts 28.5 | O -105 / U -122 | NV over 48.2% | open 28.5 | move 0
 Sam Darnold Pass Completions 19.5 | O +122 / U -156 | NV over 42.5% | open 19.5 | move 0
 Sam Darnold Passing Yards 223.5 | O +102 / U -131 | NV over 46.6% | open 223.5 | move 0
-Sam Darnold Rushing Yards 4.5 | O -118 / U -108 | NV over 51.0% | open 4.5 | move 0
+Sam Darnold Rushing Yards 4.5 | O -127 / U -101 | NV over 52.7% | open 4.5 | move 0
 Sam Darnold Touchdown Passes 1.5 | O +106 / U -136 | NV over 45.7% | open 1.5 | move 0
 Tory Horton Receiving Yards 4.5 | O -101 / U -127 | NV over 47.3% | open 4.5 | move 0
 Tory Horton Receptions 0.5 | O -129 / U +101 | NV over 53.1% | open 0.5 | move 0
