@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 01:50 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 01:58 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -94,10 +94,10 @@ Courtland Sutton Receptions 2.5 | O +154 / U -197 | NV over 37.2% | open 2.5 | m
 Courtland Sutton Touchdowns 0.5 | O +315 / U -443 | NV over 22.8% | open 0.5 | move 0
 DJ Moore Receiving Yards 55.5 | O -109 / U -115 | NV over 49.4% | open 55.5 | move 0
 DJ Moore Receptions 4.5 | O +107 / U -134 | NV over 45.8% | open 4.5 | move 0
-DJ Moore Touchdowns 0.5 | O +171 / U -220 | NV over 34.9% | open 0.5 | move 0
-Dalton Kincaid Receiving Yards 41.5 | O -113 / U -111 | NV over 50.2% | open 37.5 | move +4 (last 08:53 AM)
+DJ Moore Touchdowns 0.5 | O +170 / U -219 | NV over 35.0% | open 0.5 | move 0
+Dalton Kincaid Receiving Yards 41.5 | O -109 / U -116 | NV over 49.3% | open 37.5 | move +4 (last 08:53 AM)
 Dalton Kincaid Receptions 3.5 | O +107 / U -134 | NV over 45.8% | open 3.5 | move 0
-Dalton Kincaid Touchdowns 0.5 | O +221 / U -293 | NV over 29.5% | open 0.5 | move 0
+Dalton Kincaid Touchdowns 0.5 | O +224 / U -296 | NV over 29.2% | open 0.5 | move 0
 Dawson Knox Receiving Yards 9.5 | O -112 / U -112 | NV over 50.0% | open 9.5 | move 0
 Dawson Knox Receptions 1.5 | O +122 / U -153 | NV over 42.7% | open 1.5 | move 0
 Dawson Knox Touchdowns 0.5 | O +492 / U -790 | NV over 16.0% | open 0.5 | move 0
@@ -108,7 +108,7 @@ James Cook Receiving Yards 8.5 | O -100 / U -125 | NV over 47.4% | open 8.5 | mo
 James Cook Receptions 1.5 | O +117 / U -148 | NV over 43.6% | open 1.5 | move 0
 James Cook Rush Attempts 18.5 | O -127 / U +101 | NV over 52.9% | open 18.5 | move 0
 James Cook Rushing Yards 92.5 | O -122 / U -103 | NV over 52.0% | open 92.5 | move 0
-James Cook Touchdowns 0.5 | O -169 / U +134 | NV over 59.5% | open 0.5 | move 0
+James Cook Touchdowns 0.5 | O -172 / U +136 | NV over 59.9% | open 0.5 | move 0
 Jaylen Waddle Receiving Yards 38.5 | O -122 / U -103 | NV over 52.0% | open 38.5 | move 0
 Jaylen Waddle Receptions 3.5 | O -122 / U -103 | NV over 52.0% | open 3.5 | move 0
 Jaylen Waddle Touchdowns 0.5 | O +249 / U -335 | NV over 27.1% | open 0.5 | move 0
@@ -131,13 +131,13 @@ Keon Coleman Touchdowns 0.5 | O +315 / U -443 | NV over 22.8% | open 0.5 | move 
 Khalil Shakir Receiving Yards 55.5 | O -107 / U -117 | NV over 48.9% | open 53.5 | move +2 (last 02:14 PM)
 Khalil Shakir Receptions 4.5 | O +105 / U -132 | NV over 46.2% | open 4.5 | move 0
 Khalil Shakir Touchdowns 0.5 | O +218 / U -288 | NV over 29.8% | open 0.5 | move 0
-Pat Bryant Receiving Yards 60.5 | O -117 / U -107 | NV over 51.1% | open 57.5 | move +3 (last 09:49 AM)
+Pat Bryant Receiving Yards 60.5 | O -118 / U -106 | NV over 51.3% | open 57.5 | move +3 (last 09:49 AM)
 Pat Bryant Receptions 4.5 | O -113 / U -111 | NV over 50.2% | open 4.5 | move 0
-Pat Bryant Touchdowns 0.5 | O +176 / U -227 | NV over 34.3% | open 0.5 | move 0
-RJ Harvey Receiving Yards 32.5 | O -122 / U -103 | NV over 52.0% | open 30.5 | move +2 (last 08:53 AM)
+Pat Bryant Touchdowns 0.5 | O +175 / U -226 | NV over 34.4% | open 0.5 | move 0
+RJ Harvey Receiving Yards 32.5 | O -124 / U -101 | NV over 52.4% | open 30.5 | move +2 (last 08:53 AM)
 RJ Harvey Receptions 3.5 | O -185 / U +145 | NV over 61.4% | open 3.5 | move 0
 RJ Harvey Rush Attempts 4.5 | O -129 / U +103 | NV over 53.3% | open 4.5 | move 0
-RJ Harvey Rushing Yards 18.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move -1 (last 08:53 AM)
+RJ Harvey Rushing Yards 18.5 | O +102 / U -128 | NV over 46.9% | open 19.5 | move -1 (last 08:53 AM)
 RJ Harvey Touchdowns 0.5 | O +228 / U -303 | NV over 28.9% | open 0.5 | move 0
 Ray Davis Rushing Yards 3.5 | O +101 / U -126 | NV over 47.2% | open 3.5 | move 0
 Troy Franklin Receiving Yards 6.5 | O -134 / U +107 | NV over 54.2% | open 6.5 | move 0
@@ -167,7 +167,7 @@ Colby Parkinson Receptions 3.5 | O -149 / U +116 | NV over 56.4% | open 4.5 | mo
 Colby Parkinson Touchdowns 0.5 | O +315 / U -456 | NV over 22.7% | open 0.5 | move 0
 Cooper Kupp Receiving Yards 20.5 | O -115 / U -111 | NV over 50.4% | open 21.5 | move -1 (last 09:49 AM)
 Cooper Kupp Receptions 2.5 | O +128 / U -166 | NV over 41.3% | open 2.5 | move 0
-Cooper Kupp Touchdowns 0.5 | O +330 / U -483 | NV over 21.9% | open 0.5 | move 0
+Cooper Kupp Touchdowns 0.5 | O +330 / U -482 | NV over 21.9% | open 0.5 | move 0
 Emanuel Wilson Receiving Yards 12.5 | O -106 / U -121 | NV over 48.4% | open 13.5 | move -1 (last 08:53 AM)
 Emanuel Wilson Receptions 2.5 | O +148 / U -193 | NV over 38.0% | open 2.5 | move 0
 Emanuel Wilson Touchdowns 0.5 | O +143 / U -186 | NV over 38.8% | open 0.5 | move 0
@@ -369,7 +369,7 @@ Tez Johnson Receptions 0.5 | O -158 / U +118 | NV over 57.2% | open 0.5 | move 0
 
 == Sun 12/27 12:00 PM | Cleveland Browns @ Baltimore Ravens ==
 Denzel Boston Receiving Yards 38.5 | O -114 / U -114 | NV over 50.0% | open 38.5 | move 0
-Denzel Boston Receptions 2.5 | O -172 / U +128 | NV over 59.0% | open 2.5 | move 0
+Denzel Boston Receptions 2.5 | O -168 / U +126 | NV over 58.6% | open 2.5 | move 0
 Derrick Henry Receiving Yards 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
 Derrick Henry Receptions 1.5 | O -114 / U -114 | NV over 50.0% | open 1.5 | move 0
 Derrick Henry Rush Attempts 15.5 | O -106 / U -125 | NV over 48.1% | open 15.5 | move 0
@@ -610,7 +610,7 @@ Mike Evans Receptions 4.5 | O +104 / U -138 | NV over 45.8% | open 4.5 | move 0
 Noah Gray Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
 Noah Gray Receptions 1.5 | O -154 / U +116 | NV over 56.7% | open 1.5 | move 0
 Patrick Mahomes Pass Attempts 35.5 | O -112 / U -118 | NV over 49.4% | open 35.5 | move 0
-Patrick Mahomes Pass Completions 23.5 | O -114 / U -114 | NV over 50.0% | open 23.5 | move 0
+Patrick Mahomes Pass Completions 23.5 | O -114 / U -116 | NV over 49.8% | open 23.5 | move 0
 Patrick Mahomes Passing Yards 242.5 | O -114 / U -114 | NV over 50.0% | open 242.5 | move 0
 Patrick Mahomes Rush Attempts 2.5 | O -130 / U -102 | NV over 52.8% | open 2.5 | move 0
 Patrick Mahomes Rushing Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
