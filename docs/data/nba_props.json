@@ -1,5 +1,5 @@
 {
- "updated_ct": "Thu Dec 24, 10:57 PM CT",
+ "updated_ct": "Thu Dec 24, 11:06 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -811,14 +811,14 @@
    "start": "2026-12-25T22:10:00Z",
    "start_ct": "Fri 12/25 04:10 PM",
    "line": 6.5,
-   "over_price": -111,
-   "under_price": -119,
-   "nv_over_pct": 49.2,
+   "over_price": -116,
+   "under_price": -114,
+   "nv_over_pct": 50.2,
    "open_line": 4.5,
    "open_over_price": -154,
    "open_under_price": 116,
    "line_move": 2.0,
-   "changes": 5,
+   "changes": 6,
    "last_line_move_ct": "09:37 PM",
    "max_risk": 250
   },

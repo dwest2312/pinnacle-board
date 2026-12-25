@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 10:57 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 24, 11:06 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -63,7 +63,7 @@ Cairo Santos Field Goals 1.5 | O -151 / U +118 | NV over 56.7% | open 1.5 | move
 Caleb Williams Interceptions 0.5 | O -112 / U -114 | NV over 49.8% | open 0.5 | move 0
 Caleb Williams Pass Attempts 33.5 | O -111 / U -115 | NV over 49.6% | open 34.5 | move -1 (last 04:31 PM)
 Caleb Williams Pass Completions 21.5 | O -104 / U -123 | NV over 48.0% | open 21.5 | move 0
-Caleb Williams Passing Yards 236.5 | O -112 / U -114 | NV over 49.8% | open 233.5 | move +3 (last 10:05 AM)
+Caleb Williams Passing Yards 236.5 | O -113 / U -113 | NV over 50.0% | open 233.5 | move +3 (last 10:05 AM)
 Caleb Williams Rush Attempts 4.5 | O +116 / U -149 | NV over 43.6% | open 4.5 | move 0
 Caleb Williams Rushing Yards 21.5 | O -113 / U -113 | NV over 50.0% | open 20.5 | move +1 (last 09:49 AM)
 Caleb Williams Touchdown Passes 1.5 | O -128 / U +100 | NV over 52.9% | open 1.5 | move 0
@@ -73,7 +73,7 @@ Chris Brooks Receptions 1.5 | O -134 / U +105 | NV over 54.0% | open 1.5 | move 
 Chris Brooks Rushing Yards 6.5 | O -108 / U -118 | NV over 49.0% | open 6.5 | move 0
 Christian Watson Receiving Yards 73.5 | O -116 / U -110 | NV over 50.6% | open 74.5 | move -1 (last 10:05 AM)
 Christian Watson Receptions 4.5 | O -131 / U +103 | NV over 53.5% | open 4.5 | move 0
-Christian Watson Touchdowns 0.5 | O +118 / U -151 | NV over 43.3% | open 0.5 | move 0
+Christian Watson Touchdowns 0.5 | O +119 / U -152 | NV over 43.1% | open 0.5 | move 0
 Colston Loveland Receiving Yards 30.5 | O +105 / U -135 | NV over 45.9% | open 30.5 | move 0
 Colston Loveland Receptions 3.5 | O +122 / U -156 | NV over 42.5% | open 3.5 | move 0
 Colston Loveland Touchdowns 0.5 | O +223 / U -302 | NV over 29.2% | open 0.5 | move 0
@@ -108,7 +108,7 @@ Luther Burden Touchdowns 0.5 | O +159 / U -208 | NV over 36.4% | open 0.5 | move
 Matthew Golden Receiving Yards 73.5 | O -114 / U -112 | NV over 50.2% | open 75.5 | move -2 (last 10:05 AM)
 Matthew Golden Receptions 5.5 | O +128 / U -165 | NV over 41.3% | open 5.5 | move 0
 Matthew Golden Touchdowns 0.5 | O +136 / U -176 | NV over 39.9% | open 0.5 | move 0
-Rome Odunze Receiving Yards 56.5 | O -113 / U -113 | NV over 50.0% | open 58.5 | move -2 (last 09:49 AM)
+Rome Odunze Receiving Yards 56.5 | O -111 / U -115 | NV over 49.6% | open 58.5 | move -2 (last 09:49 AM)
 Rome Odunze Receptions 3.5 | O -154 / U +120 | NV over 57.2% | open 4.5 | move -1 (last 09:49 AM)
 Rome Odunze Touchdowns 0.5 | O +147 / U -191 | NV over 38.2% | open 0.5 | move 0
 Sam Roush Receiving Yards 7.5 | O -115 / U -111 | NV over 50.4% | open 7.5 | move 0
@@ -150,7 +150,7 @@ Evan Engram Touchdowns 0.5 | O +429 / U -682 | NV over 17.8% | open 0.5 | move 0
 James Cook Receiving Yards 8.5 | O -101 / U -127 | NV over 47.3% | open 8.5 | move 0
 James Cook Receptions 1.5 | O +106 / U -135 | NV over 45.8% | open 1.5 | move 0
 James Cook Rush Attempts 18.5 | O -121 / U -106 | NV over 51.6% | open 18.5 | move 0
-James Cook Rushing Yards 89.5 | O -137 / U +107 | NV over 54.5% | open 88.5 | move +1 (last 09:49 AM)
+James Cook Rushing Yards 89.5 | O -134 / U +105 | NV over 54.0% | open 88.5 | move +1 (last 09:49 AM)
 James Cook Touchdowns 0.5 | O -169 / U +131 | NV over 59.2% | open 0.5 | move 0
 Jaylen Waddle Receiving Yards 38.5 | O -122 / U -105 | NV over 51.8% | open 38.5 | move 0
 Jaylen Waddle Receptions 3.5 | O -123 / U -104 | NV over 52.0% | open 3.5 | move 0
@@ -161,7 +161,7 @@ Jonah Coleman Rush Attempts 13.5 | O -114 / U -112 | NV over 50.2% | open 14.5 |
 Jonah Coleman Rushing Yards 49.5 | O -115 / U -111 | NV over 50.4% | open 55.5 | move -6 (last 02:30 PM)
 Jonah Coleman Touchdowns 0.5 | O -117 / U -109 | NV over 50.8% | open 0.5 | move 0
 Josh Allen Interceptions 0.5 | O -121 / U -106 | NV over 51.6% | open 0.5 | move 0
-Josh Allen Pass Attempts 31.5 | O -102 / U -125 | NV over 47.6% | open 29.5 | move +2 (last 10:05 AM)
+Josh Allen Pass Attempts 31.5 | O +104 / U -133 | NV over 46.2% | open 29.5 | move +2 (last 10:05 AM)
 Josh Allen Pass Completions 19.5 | O -121 / U -105 | NV over 51.7% | open 19.5 | move 0
 Josh Allen Passing Yards 238.5 | O -116 / U -110 | NV over 50.6% | open 235.5 | move +3 (last 10:05 AM)
 Josh Allen Rush Attempts 7.5 | O -144 / U +112 | NV over 55.6% | open 7.5 | move 0
@@ -246,7 +246,7 @@ Tory Horton Receptions 0.5 | O -129 / U +101 | NV over 53.1% | open 0.5 | move 0
 Tutu Atwell Receiving Yards 10.5 | O -113 / U -113 | NV over 50.0% | open 10.5 | move 0
 Tutu Atwell Receptions 1.5 | O +196 / U -262 | NV over 31.8% | open 1.5 | move 0
 Tyler Higbee Receiving Yards 27.5 | O -113 / U -113 | NV over 50.0% | open 27.5 | move 0
-Tyler Higbee Receptions 2.5 | O -168 / U +130 | NV over 59.0% | open 2.5 | move 0
+Tyler Higbee Receptions 2.5 | O -153 / U +119 | NV over 57.0% | open 2.5 | move 0
 Tyler Higbee Touchdowns 0.5 | O +408 / U -637 | NV over 18.6% | open 0.5 | move 0
 Xavier Smith Receiving Yards 3.5 | O -107 / U -119 | NV over 48.8% | open 3.5 | move 0
 Xavier Smith Receptions 0.5 | O -148 / U +116 | NV over 56.3% | open 0.5 | move 0
