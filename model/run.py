@@ -70,13 +70,20 @@ def extra(name, w, rows):
         x["met"] = [[f"{r.date:%Y-%m-%d}", un(r.a), int(r.sa), un(r.h), int(r.sh)] for r in q.itertuples()]
         x["rest"] = [int((d - g[((g.a == t) | (g.h == t)) & (g.date < d)].date.max()).days) for t in (a, h)]
 
+def college(old):
+    sys.path.insert(0, f"{HERE}/cbb"); import cbb, pandas as pd
+    c = f"{CACHE}/cbb"; os.makedirs(c, exist_ok=True); u = "https://raw.githubusercontent.com/sportsdataverse/hoopR-mbb-data/main/mbb/"
+    fetch_all = [(f"{u}{d}/parquet/{f}_{y}.parquet", f"{c}/{f}_{y}.parquet", y == NBA_Y) for y in (NBA_Y - 1, NBA_Y) for d, f in (("schedules", "mbb_schedule"), ("team_box", "team_box"))]
+    with ThreadPoolExecutor(4) as ex: list(ex.map(fetch, fetch_all))
+    return cbb.build(c, NBA_Y, json.load(open(os.path.join(ROOT, "docs/data/state.json"))), old, pd.Timestamp(now))
+
 def main():
     try: old = json.load(open(OUT))
     except Exception: old = {"leagues": {}}
     res, bad = {"version": 5, "leagues": dict(old.get("leagues", {}))}, []
-    for n in ("nba", "nfl"):
+    for n in ("nba", "nfl", "cbb"):
         try:
-            t = time.time(); r = league(n); r["generated_utc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"); res["leagues"][n.upper()] = r; print(n, len(r["rows"]), "games", round(time.time() - t), "s", flush=True)
+            t = time.time(); r = league(n) if n != "cbb" else college(old.get("leagues", {}).get("CBB", {})); r["generated_utc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"); res["leagues"][n.upper()] = r; print(n, len(r["rows"]), "games", round(time.time() - t), "s", flush=True)
         except Exception as e: bad.append(n); print("FAILED", n, repr(e)[:400], flush=True)   # the last good numbers stay, with their own time
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT + ".tmp", "w") as f: json.dump(res, f, separators=(",", ":"))
