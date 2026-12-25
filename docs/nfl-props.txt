@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 02:02 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 02:10 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -32,7 +32,7 @@ Jordan Love Interceptions 0.5 | O -133 / U +104 | NV over 53.8% | open 0.5 | mov
 Jordan Love Pass Attempts 35.5 | O -125 / U -102 | NV over 52.4% | open 36.5 | move -1 (last 09:49 AM)
 Jordan Love Pass Completions 21.5 | O -113 / U -113 | NV over 50.0% | open 21.5 | move 0
 Jordan Love Passing Yards 263.5 | O -124 / U -103 | NV over 52.2% | open 264.5 | move -1 (last 10:05 AM)
-Jordan Love Rushing Yards 4.5 | O -125 / U -102 | NV over 52.4% | open 4.5 | move 0
+Jordan Love Rushing Yards 4.5 | O -126 / U -102 | NV over 52.5% | open 4.5 | move 0
 Jordan Love Touchdown Passes 1.5 | O -126 / U -101 | NV over 52.6% | open 1.5 | move 0
 Josh Jacobs Receiving Yards 18.5 | O -107 / U -119 | NV over 48.8% | open 17.5 | move +1 (last 09:49 AM)
 Josh Jacobs Receptions 3.5 | O +146 / U -189 | NV over 38.3% | open 3.5 | move 0
@@ -93,7 +93,7 @@ Evan Engram Receptions 1.5 | O -134 / U +105 | NV over 54.0% | open 1.5 | move 0
 Evan Engram Touchdowns 0.5 | O +429 / U -682 | NV over 17.8% | open 0.5 | move 0
 James Cook Receiving Yards 8.5 | O -101 / U -127 | NV over 47.3% | open 8.5 | move 0
 James Cook Receptions 1.5 | O +116 / U -149 | NV over 43.6% | open 1.5 | move 0
-James Cook Rush Attempts 18.5 | O -129 / U +101 | NV over 53.1% | open 18.5 | move 0
+James Cook Rush Attempts 18.5 | O -128 / U -100 | NV over 52.9% | open 18.5 | move 0
 James Cook Rushing Yards 89.5 | O -136 / U +107 | NV over 54.4% | open 88.5 | move +1 (last 09:49 AM)
 James Cook Touchdowns 0.5 | O -169 / U +131 | NV over 59.2% | open 0.5 | move 0
 Jaylen Waddle Receiving Yards 38.5 | O -122 / U -105 | NV over 51.8% | open 38.5 | move 0
@@ -267,7 +267,7 @@ Jacory Croskey-Merritt Rushing Yards 49.5 | O -113 / U -117 | NV over 49.6% | op
 Jayden Daniels Interceptions 0.5 | O +102 / U -136 | NV over 46.2% | open 0.5 | move 0
 Jayden Daniels Pass Attempts 30.5 | O +111 / U -148 | NV over 44.3% | open 30.5 | move 0
 Jayden Daniels Pass Completions 19.5 | O +120 / U -160 | NV over 42.5% | open 19.5 | move 0
-Jayden Daniels Passing Yards 193.5 | O +112 / U -148 | NV over 44.1% | open 193.5 | move 0
+Jayden Daniels Passing Yards 193.5 | O +111 / U -148 | NV over 44.3% | open 193.5 | move 0
 Jayden Daniels Rush Attempts 4.5 | O -170 / U +127 | NV over 58.8% | open 4.5 | move 0
 Jayden Daniels Rushing Yards 28.5 | O -114 / U -114 | NV over 50.0% | open 28.5 | move 0
 Jayden Daniels Touchdown Passes 0.5 | O -210 / U +154 | NV over 63.2% | open 0.5 | move 0
