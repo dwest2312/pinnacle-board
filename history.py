@@ -4,7 +4,10 @@ Writes to docs/history. Only changes are added, so files stay small.
 Lines come from every saved version of docs/data/latest.json, so no move is missed.
 """
 import csv, json, os, subprocess, sys, time, urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+CT, ET = ZoneInfo("America/Chicago"), ZoneInfo("America/New_York")
 
 OUT = "docs/history"
 FEED = "docs/data/latest.json"
@@ -107,10 +110,49 @@ def injuries(sport):
     return len(rows)
 
 
+def track():
+    """Score two ideas on new games: NBA totals that moved 3 or more, and NFL unders in wind. Uses the last line seen before the start"""
+    path = f"{OUT}/game_track.json"; old = load(path, {"games": {}})["games"]; wind = {}
+    for name in sorted(os.listdir(OUT)):
+        if name.startswith("weather_NFL_") and name.endswith(".csv"):
+            for r in csv.DictReader(open(f"{OUT}/{name}")): wind[r["game_id"].split("_", 2)[2]] = (r["kick_utc"], float(r["wind_mph"] or 0), float(r["gust_mph"] or 0))
+    short = {"ARI": "Cardinals", "ATL": "Falcons", "BAL": "Ravens", "BUF": "Bills", "CAR": "Panthers", "CHI": "Bears", "CIN": "Bengals", "CLE": "Browns", "DAL": "Cowboys", "DEN": "Broncos", "DET": "Lions", "GB": "Packers", "HOU": "Texans", "IND": "Colts", "JAX": "Jaguars", "KC": "Chiefs", "LV": "Raiders", "LAC": "Chargers", "LA": "Rams", "MIA": "Dolphins", "MIN": "Vikings", "NE": "Patriots", "NO": "Saints", "NYG": "Giants", "NYJ": "Jets", "PHI": "Eagles", "PIT": "Steelers", "SEA": "Seahawks", "SF": "49ers", "TB": "Buccaneers", "TEN": "Titans", "WAS": "Commanders"}
+    blow = {tuple(short.get(t, t) for t in k.split("_")): v for k, v in wind.items()}; now = datetime.now(timezone.utc); G = {}
+    for league in SPORTS:
+        for name in sorted(os.listdir(OUT)):
+            if not (name.startswith(f"lines_{league}_") and name.endswith(".csv")): continue
+            for r in csv.DictReader(open(f"{OUT}/{name}")):
+                if not r["total"]: continue
+                seen = datetime.fromisoformat(r["seen_utc"]); t = datetime.strptime(f"{seen.year} {r['start_ct'][4:]}", "%Y %m/%d %I:%M %p")
+                if (t - seen.replace(tzinfo=None)).days < -60: t = t.replace(year=t.year + 1)
+                t = t.replace(tzinfo=CT).astimezone(timezone.utc)
+                if seen > t: continue
+                g = G.setdefault(r["game_id"], {"l": league, "a": r["away"], "h": r["home"], "open": float(r["total"])}); g["close"] = float(r["total"]); g["t"] = t.strftime("%Y-%m-%dT%H:%MZ")
+    need = {}
+    for k, g in G.items():
+        if k in old: continue
+        t = datetime.fromisoformat(g["t"].replace("Z", "+00:00"))
+        if timedelta(hours=4) < now - t < timedelta(days=25): need.setdefault((g["l"], t.astimezone(ET).strftime("%Y%m%d")), []).append(k)
+    last = lambda n: n.split()[-1]
+    for (league, day), ids in sorted(need.items()):
+        with urllib.request.urlopen(urllib.request.Request(f"{ESPN}/{SPORTS[league][0]}/scoreboard?dates={day}&limit=100", headers={"User-Agent": "courtline-history"}), timeout=30) as r: board = json.load(r)
+        fin = {}
+        for e in board.get("events", []):
+            if (e.get("status") or {}).get("type", {}).get("completed"):
+                c = e["competitions"][0]["competitors"]; fin[frozenset(last(x["team"]["displayName"]) for x in c)] = sum(int(x["score"]) for x in c)
+        for k in ids:
+            g = G[k]; s = fin.get(frozenset((last(g["a"]), last(g["h"]))))
+            if s is None: continue
+            row = {**g, "final": s}; w = blow.get((last(g["a"]), last(g["h"]))) if league == "NFL" else None
+            if w and w[0][:10] == g["t"][:10]: row["wind"], row["gust"] = w[1], w[2]
+            old[k] = row
+    save(path, {"checked_utc": now.isoformat(timespec="seconds"), "games": old}); return len(old)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     failed = []
-    for name, job in [("lines", lines), *((f"{s} injuries", lambda s=s: injuries(s)) for s in SPORTS)]:
+    for name, job in [("lines", lines), *((f"{s} injuries", lambda s=s: injuries(s)) for s in SPORTS), ("finished games", track)]:
         try:
             print(f"{name}: {job()} changes saved")
         except Exception as e:  # one source failing must not stop the others
