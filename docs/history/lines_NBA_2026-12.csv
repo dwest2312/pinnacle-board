@@ -3224,3 +3224,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-25T19:41:58+00:00,1641442244,Fri 12/25 04:10 PM,Philadelphia 76ers,Los Angeles Lakers,1.0,101,-112,220.0,-101,-111
 2026-12-25T19:41:58+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,4.5,-102,-109,223.5,-104,-108
 2026-12-25T19:41:58+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-4.5,-101,-111,236.5,100,-115
+2026-12-25T19:58:06+00:00,1641442244,Fri 12/25 04:10 PM,Philadelphia 76ers,Los Angeles Lakers,1.0,-101,-110,220.0,-101,-111
+2026-12-25T19:58:06+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-4.5,-101,-111,236.5,102,-116
