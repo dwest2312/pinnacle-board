@@ -1205,3 +1205,7 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-25T15:58:01+00:00,1641970378,Fri 12/25 12:00 PM,Green Bay Packers,Chicago Bears,3.0,102,-113,47.5,-107,-107
 2026-12-25T16:14:07+00:00,1641970378,Fri 12/25 12:00 PM,Green Bay Packers,Chicago Bears,3.0,-102,-109,47.5,-109,-105
 2026-12-25T16:28:41+00:00,1641970378,Fri 12/25 12:00 PM,Green Bay Packers,Chicago Bears,3.0,100,-112,47.5,-111,-103
+2026-12-25T16:44:50+00:00,1641970378,Fri 12/25 12:00 PM,Green Bay Packers,Chicago Bears,3.0,100,-112,47.5,-108,-106
+2026-12-25T16:44:50+00:00,1641978787,Fri 12/25 03:30 PM,Buffalo Bills,Denver Broncos,-3.0,-110,100,53.0,-106,-108
+2026-12-25T17:00:55+00:00,1641970378,Fri 12/25 12:00 PM,Green Bay Packers,Chicago Bears,3.0,101,-113,47.5,-108,-106
+2026-12-25T17:00:55+00:00,1641978787,Fri 12/25 03:30 PM,Buffalo Bills,Denver Broncos,-3.0,-104,-106,53.0,-106,-108
