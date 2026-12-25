@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 25, 02:34 PM CT
+PINNACLE BOARD - updated Fri Dec 25, 02:42 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -9,10 +9,10 @@ Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
   TOTAL: 47 O -111 / U -103 | open 48.5 | move -1.5 | last line move 11:33 AM
   ALT TOTALS (O/U): 45 -146/+127, 45.5 -137/+119, 46 -128/+111, 46.5 -119/+104, 47.5 -102/-110, 48 +105/-120, 48.5 +113/-129, 49 +120/-138, 49.5 +129/-149, 50 +137/-159
 Fri 12/25 03:30 PM | Buffalo Bills @ Denver Broncos
-  SPREAD: Buffalo Bills -3 (-105) / Denver Broncos +3 (-105) | open Denver Broncos +3.5 | move -0.5 | last line move 07:01 PM
-  ALT SPREADS (Denver Broncos): +1 +135/-154, +1.5 +126/-144, +2 +120/-135, +2.5 +115/-128, +3.5 -130/+116, +4 -139/+123, +4.5 -148/+129, +5 -155/+136, +5.5 -164/+143
+  SPREAD: Buffalo Bills -3 (-103) / Denver Broncos +3 (-107) | open Denver Broncos +3.5 | move -0.5 | last line move 07:01 PM
+  ALT SPREADS (Denver Broncos): +1 +133/-152, +1.5 +125/-142, +2 +118/-133, +2.5 +113/-126, +3.5 -132/+118, +4 -141/+125, +4.5 -150/+131, +5 -158/+138, +5.5 -166/+145
   TOTAL: 52.5 O -113 / U +100 | open 49.5 | move +3 | last line move 01:41 PM
-  ALT TOTALS (O/U): 50 -162/+140, 50.5 -152/+132, 51 -141/+123, 51.5 -132/+115, 52 -123/+107, 53 -105/-109, 53.5 +102/-117, 54 +109/-125, 54.5 +117/-134, 55 +124/-143
+  ALT TOTALS (O/U): 50 -163/+140, 50.5 -152/+132, 51 -142/+123, 51.5 -132/+115, 52 -123/+107, 53 -105/-109, 53.5 +102/-117, 54 +109/-125, 54.5 +117/-134, 55 +124/-143
 Fri 12/25 07:15 PM | Los Angeles Rams @ Seattle Seahawks
   SPREAD: Los Angeles Rams +3.5 (-101) / Seattle Seahawks -3.5 (-109) | open Seattle Seahawks -5 | move +1.5 | last line move 11:33 AM
   ALT SPREADS (Seattle Seahawks): -6 +128/-146, -5.5 +118/-134, -5 +112/-127, -4.5 +106/-119, -4 -101/-110, -3 -132/+118, -2.5 -157/+139, -2 -167/+146, -1.5 -175/+152, -1 -183/+159
@@ -30,9 +30,9 @@ Sat 12/26 07:00 PM | Washington Commanders @ Minnesota Vikings
   ALT TOTALS (O/U): 40.5 -151/+128, 41 -141/+120, 41.5 -131/+112, 42 -123/+105, 42.5 -114/-102, 43.5 +102/-119, 44 +110/-128, 44.5 +117/-137, 45 +125/-147, 45.5 +133/-157
 Sun 12/27 12:00 PM | Tampa Bay Buccaneers @ Atlanta Falcons
   SPREAD: Tampa Bay Buccaneers -3 (-102) / Atlanta Falcons +3 (-110) | open Atlanta Falcons +2.5 | move +0.5 | last line move 11:50 AM
-  ALT SPREADS (Atlanta Falcons): +1 +126/-147, +1.5 +119/-139, +2 +115/-132, +2.5 +110/-125, +3.5 -134/+118, +4 -145/+126, +4.5 -154/+132, +5 -163/+139, +5.5 -170/+145
-  TOTAL: 42.5 O -108 / U -106 | open 42.5 | move 0 | last line move 03:03 PM
-  ALT TOTALS (O/U): 40 -156/+132, 40.5 -146/+124, 41 -136/+116, 41.5 -127/+108, 42 -118/+101, 43 -101/-115, 43.5 +106/-124, 44 +113/-133, 44.5 +121/-142, 45 +129/-152
+  ALT SPREADS (Atlanta Falcons): +1 +126/-147, +1.5 +119/-139, +2 +115/-132, +2.5 +110/-125, +3.5 -134/+118, +4 -145/+126, +4.5 -154/+132, +5 -162/+139, +5.5 -170/+145
+  TOTAL: 42.5 O +103 / U -118 | open 42.5 | move 0 | last line move 03:03 PM
+  ALT TOTALS (O/U): 40 -139/+119, 40.5 -131/+112, 41 -122/+104, 41.5 -114/-102, 42 -106/-110, 43 +110/-128, 43.5 +118/-138, 44 +126/-148, 44.5 +135/-159, 45 +144/-170
 Sun 12/27 12:00 PM | Cleveland Browns @ Baltimore Ravens
   SPREAD: Cleveland Browns +3 (+101) / Baltimore Ravens -3 (-114) | open Baltimore Ravens -2.5 | move -0.5 | last line move 11:08 AM
   ALT SPREADS (Baltimore Ravens): -5.5 +137/-160, -5 +129/-150, -4.5 +123/-143, -4 +114/-131, -3.5 +108/-123, -2.5 -141/+124, -2 -149/+130, -1.5 -156/+134, -1 -165/+141
@@ -78,3 +78,5 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
   ALT SPREADS (Detroit Lions): -8.5 +138/-161, -8 +131/-153, -7.5 +123/-143, -7 +113/-130, -6.5 +103/-116, -5.5 -111/-102, -5 -117/+102, -4.5 -123/+107, -4 -132/+114, -3.5 -140/+121
   TOTAL: 50 O -109 / U -105 | open 49 | move +1 | last line move 11:48 AM
   ALT TOTALS (O/U): 47.5 -156/+133, 48 -146/+125, 48.5 -136/+116, 49 -127/+109, 49.5 -118/+102, 50.5 -102/-115, 51 +106/-123, 51.5 +113/-132, 52 +121/-142, 52.5 +129/-151
+
+ERRORS: CBB: HTTP Error 403: Forbidden
