@@ -1159,3 +1159,20 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-24T21:03:03+00:00,1642100863,Sun 12/27 03:05 PM,Tennessee Titans,Las Vegas Raiders,3.0,-110,-103,51.5,-107,-107
 2026-12-24T21:03:03+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,-110,-103,55.0,-107,-107
 2026-12-24T21:03:03+00:00,1642170385,Mon 12/28 07:15 PM,New York Giants,Detroit Lions,6.0,-108,-104,50.0,-109,-105
+2026-12-24T21:35:14+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.5,-101,-109,36.0,-103,-110
+2026-12-24T21:35:14+00:00,1642070130,Sun 12/27 12:00 PM,Cleveland Browns,Baltimore Ravens,3.0,103,-116,41.5,-106,-108
+2026-12-24T22:07:24+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.5,-101,-109,36.0,-104,-108
+2026-12-24T22:23:41+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.5,-101,-109,36.0,-102,-110
+2026-12-24T22:39:46+00:00,1641970378,Fri 12/25 12:00 PM,Green Bay Packers,Chicago Bears,3.0,104,-118,48.0,-110,-106
+2026-12-24T22:39:46+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,3.0,-112,-102,41.5,-104,-112
+2026-12-24T22:55:51+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.5,-103,-108,36.0,-102,-110
+2026-12-24T23:03:53+00:00,1641979941,Fri 12/25 07:15 PM,Los Angeles Rams,Seattle Seahawks,3.5,-103,-109,39.0,-104,-110
+2026-12-24T23:19:58+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.0,-108,-103,36.0,-103,-109
+2026-12-24T23:52:09+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.0,-107,-104,35.5,-110,-104
+2026-12-25T00:08:14+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.5,-102,-108,35.5,-110,-104
+2026-12-25T00:24:19+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.5,-103,-107,35.5,-104,-108
+2026-12-25T00:40:24+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.5,-102,-108,35.0,-103,-109
+2026-12-25T00:56:29+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.5,-101,-109,35.0,-108,-104
+2026-12-25T01:04:31+00:00,1641919744,Thu 12/24 07:15 PM,Houston Texans,Philadelphia Eagles,-6.0,-110,-102,35.0,-107,-105
+2026-12-25T01:04:31+00:00,1642077236,Sat 12/26 03:30 PM,Cincinnati Bengals,Indianapolis Colts,-8.0,-107,-106,53.5,-105,-109
+2026-12-25T01:20:36+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,3.0,-113,-101,41.5,-104,-112

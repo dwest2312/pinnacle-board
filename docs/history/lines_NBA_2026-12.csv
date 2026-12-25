@@ -3092,3 +3092,19 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-24T20:46:58+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-3.5,-108,-104,237.5,-105,-109
 2026-12-24T21:03:03+00:00,1641438276,Fri 12/25 01:40 PM,Miami Heat,Boston Celtics,6.5,-109,-105,226.5,-108,-106
 2026-12-24T21:03:03+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,6.0,-111,-103,225.0,-106,-111
+2026-12-24T21:19:08+00:00,1641442244,Fri 12/25 04:10 PM,Philadelphia 76ers,Los Angeles Lakers,4.0,-112,-104,223.5,-110,-108
+2026-12-24T21:35:14+00:00,1641429359,Fri 12/25 11:10 AM,San Antonio Spurs,New York Knicks,-5.5,-108,-104,213.5,-108,-106
+2026-12-24T21:51:19+00:00,1641429359,Fri 12/25 11:10 AM,San Antonio Spurs,New York Knicks,-5.5,-107,-105,213.5,-108,-106
+2026-12-24T21:51:19+00:00,1641442244,Fri 12/25 04:10 PM,Philadelphia 76ers,Los Angeles Lakers,4.0,-112,-104,223.5,-111,-107
+2026-12-24T21:51:19+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,6.0,-112,-103,225.0,-106,-111
+2026-12-24T21:51:19+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-3.5,-107,-105,237.5,-105,-109
+2026-12-24T22:15:38+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,6.0,-110,-104,225.0,-106,-110
+2026-12-24T22:31:43+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,5.5,-105,-107,225.0,-106,-111
+2026-12-24T23:03:53+00:00,1641429359,Fri 12/25 11:10 AM,San Antonio Spurs,New York Knicks,-5.5,-107,-105,214.0,-106,-111
+2026-12-24T23:19:58+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,5.5,-109,-104,224.5,-111,-106
+2026-12-24T23:36:04+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,5.5,-108,-104,223.5,-107,-107
+2026-12-25T00:16:16+00:00,1641429359,Fri 12/25 11:10 AM,San Antonio Spurs,New York Knicks,-5.5,-104,-108,214.0,-106,-110
+2026-12-25T00:32:21+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,5.5,-109,-103,224.0,-105,-111
+2026-12-25T00:48:26+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-5.0,-107,-109,234.0,-109,-109
+2026-12-25T01:04:31+00:00,1641442244,Fri 12/25 04:10 PM,Philadelphia 76ers,Los Angeles Lakers,3.5,-104,-108,224.0,-106,-108
+2026-12-25T01:20:36+00:00,1641442244,Fri 12/25 04:10 PM,Philadelphia 76ers,Los Angeles Lakers,1.0,-114,-103,220.5,-107,-111
