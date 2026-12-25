@@ -47,6 +47,10 @@
 "line": 11.5,
 "price": -151,
 "sent": "2026-12-25T20:58:28+00:00",
-"title": "Cameron Johnson over 11.5 points"
+"title": "Cameron Johnson over 11.5 points",
+"last": [
+11.5,
+-151
+]
 }
 }
