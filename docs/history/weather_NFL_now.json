@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-25T17:33Z",
+"checked_utc": "2026-12-25T18:05Z",
 "failed": [],
 "games": {
 "2026_16_ARI_NO": {
@@ -43,16 +43,6 @@
 "status": "forecast",
 "temp_f": 45.2,
 "wind_mph": 6.6
-},
-"2026_16_GB_CHI": {
-"away": "GB",
-"gust_mph": 27.9,
-"home": "CHI",
-"kick_utc": "2026-12-25T18:00Z",
-"rain_in": 0.0,
-"status": "forecast",
-"temp_f": 31.3,
-"wind_mph": 13.2
 },
 "2026_16_JAX_DAL": {
 "away": "JAX",
