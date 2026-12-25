@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Fri Dec 25, 12:05 PM CT
+PINNACLE NBA PLAYER PROPS - updated Fri Dec 25, 12:13 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -76,14 +76,14 @@ Jayson Tatum Pts & Rebs & Asts 43.5 | O -105 / U -119 | NV over 48.5% | open 43.
 Jayson Tatum Rebounds 8.5 | O +123 / U -155 | NV over 42.5% | open 8.5 | move 0
 Jayson Tatum Threes Made 3.5 | O +143 / U -182 | NV over 38.9% | open 3.5 | move 0
 Klay Thompson Assists 1.5 | O -126 / U +101 | NV over 52.8% | open 1.5 | move 0
-Klay Thompson Points 12.5 | O -119 / U -106 | NV over 51.4% | open 13.5 | move -1 (last 08:37 AM)
+Klay Thompson Points 12.5 | O -119 / U -105 | NV over 51.5% | open 13.5 | move -1 (last 08:37 AM)
 Klay Thompson Threes Made 3.5 | O +107 / U -134 | NV over 45.8% | open 3.5 | move 0
-Mitchell Robinson Points 5.5 | O -107 / U -117 | NV over 48.9% | open 5.5 | move 0
+Mitchell Robinson Points 5.5 | O -101 / U -125 | NV over 47.5% | open 5.5 | move 0
 Mitchell Robinson Rebounds 7.5 | O +107 / U -135 | NV over 45.7% | open 7.5 | move 0
 Neemias Queta Points 10.5 | O +109 / U -137 | NV over 45.3% | open 10.5 | move 0
 Neemias Queta Rebounds 7.5 | O +105 / U -132 | NV over 46.2% | open 7.5 | move 0
 Paul George Assists 3.5 | O -129 / U +102 | NV over 53.2% | open 4.5 | move -1 (last 08:37 AM)
-Paul George Points 19.5 | O -106 / U -119 | NV over 48.6% | open 18.5 | move +1 (last 08:37 AM)
+Paul George Points 19.5 | O -106 / U -118 | NV over 48.7% | open 18.5 | move +1 (last 08:37 AM)
 Paul George Pts & Rebs & Asts 28.5 | O -111 / U -113 | NV over 49.8% | open 27.5 | move +1 (last 08:37 AM)
 Paul George Rebounds 4.5 | O -114 / U -110 | NV over 50.4% | open 4.5 | move 0
 Paul George Threes Made 2.5 | O -160 / U +127 | NV over 58.3% | open 3.5 | move -1 (last 08:37 AM)
@@ -116,7 +116,7 @@ LeBron James Assists 6.5 | O -152 / U +121 | NV over 57.1% | open 6.5 | move 0
 LeBron James Points 19.5 | O -107 / U -117 | NV over 48.9% | open 18.5 | move +1 (last 08:37 AM)
 LeBron James Pts & Rebs & Asts 33.5 | O -112 / U -112 | NV over 50.0% | open 32.5 | move +1 (last 08:37 AM)
 LeBron James Rebounds 6.5 | O -103 / U -121 | NV over 48.1% | open 6.5 | move 0
-LeBron James Threes Made 1.5 | O -149 / U +119 | NV over 56.7% | open 1.5 | move 0
+LeBron James Threes Made 1.5 | O -149 / U +118 | NV over 56.6% | open 1.5 | move 0
 Matisse Thybulle Points 6.5 | O +101 / U -126 | NV over 47.2% | open 6.5 | move 0
 Matisse Thybulle Threes Made 1.5 | O +127 / U -160 | NV over 41.7% | open 2.5 | move -1 (last 09:25 AM)
 Quentin Grimes Assists 3.5 | O -141 / U +112 | NV over 55.4% | open 3.5 | move 0
@@ -134,7 +134,7 @@ VJ Edgecombe Points 12.5 | O -126 / U +100 | NV over 52.7% | open 12.5 | move 0
 VJ Edgecombe Pts & Rebs & Asts 22.5 | O -115 / U -109 | NV over 50.6% | open 22.5 | move 0
 VJ Edgecombe Rebounds 5.5 | O +102 / U -128 | NV over 46.9% | open 5.5 | move 0
 VJ Edgecombe Threes Made 1.5 | O -101 / U -124 | NV over 47.6% | open 1.5 | move 0
-Walker Kessler Points 12.5 | O -110 / U -114 | NV over 49.6% | open 12.5 | move 0
+Walker Kessler Points 12.5 | O -111 / U -113 | NV over 49.8% | open 12.5 | move 0
 Walker Kessler Rebounds 11.5 | O -124 / U -101 | NV over 52.4% | open 11.5 | move 0
 Ziaire Williams Points 8.5 | O +109 / U -138 | NV over 45.2% | open 8.5 | move 0
 
@@ -200,8 +200,8 @@ Draymond Green Points 5.5 | O +101 / U -126 | NV over 47.2% | open 5.5 | move 0
 Draymond Green Rebounds 4.5 | O -124 / U -101 | NV over 52.4% | open 4.5 | move 0
 Gui Santos Points 8.5 | O -126 / U +101 | NV over 52.8% | open 8.5 | move 0
 Gui Santos Rebounds 3.5 | O -129 / U +103 | NV over 53.3% | open 3.5 | move 0
-Jamal Murray Assists 6.5 | O -116 / U -109 | NV over 50.7% | open 6.5 | move 0
-Jamal Murray Points 22.5 | O -125 / U -100 | NV over 52.6% | open 22.5 | move 0
+Jamal Murray Assists 6.5 | O -116 / U -108 | NV over 50.8% | open 6.5 | move 0
+Jamal Murray Points 22.5 | O -126 / U -100 | NV over 52.7% | open 22.5 | move 0
 Jamal Murray Pts & Rebs & Asts 34.5 | O -106 / U -119 | NV over 48.6% | open 34.5 | move 0
 Jamal Murray Rebounds 4.5 | O +115 / U -145 | NV over 44.0% | open 4.5 | move 0
 Jamal Murray Threes Made 2.5 | O -113 / U -111 | NV over 50.2% | open 2.5 | move 0
