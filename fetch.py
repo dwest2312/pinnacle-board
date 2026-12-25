@@ -89,8 +89,8 @@ for lg, lid in LEAGUES:
         a, b = ("away", "home") if k["type"] == "spread" else ("over", "under")
         if a not in pr or b not in pr or pr[b].get("points") is None:
             continue
-        # main line = the number whose two prices are closest to even (what pinnacle.com displays)
-        score = abs(imp(pr[a]["price"]) - imp(pr[b]["price"]))
+        # main line = the one Pinnacle marks as main (what pinnacle.com displays); the most even price only decides if none is marked
+        score = (10 if k.get("isAlternate") else 0) + abs(imp(pr[a]["price"]) - imp(pr[b]["price"]))
         ln = pr[b]["points"] if k["type"] == "spread" else pr[a]["points"]
         allm.setdefault((m["id"], k["type"]), {})[ln] = (pr[a]["price"], pr[b]["price"])
         key = (m["id"], k["type"])
@@ -152,7 +152,7 @@ R = [mrow(gid, g) for gid, g in sorted(games.items(), key=lambda kv: (kv[1]["sta
 upd_ct = ct(now_iso).strftime("%a %b %d, %I:%M %p CT")
 NAMES = {"NFL": "NFL", "CFB": "College Football", "NBA": "NBA", "CBB": "College Basketball"}
 json.dump({"updated_utc": now_iso, "updated_ct": upd_ct, "source": "Pinnacle (full game)",
-           "notes": "home_spread is the home team's line; main line = most evenly priced number; 'open' = first number this board recorded; alts within 3 points of main",
+           "notes": "home_spread is the home team's line; main line = the one Pinnacle shows as main; 'open' = first number this board recorded; alts within 3 points of main",
            "errors": errors, "games": R}, open("docs/data/latest.json", "w"), indent=1)
 
 def num(x): return f"{x:g}"
@@ -175,7 +175,7 @@ def txt_game(r):
 
 def write_txt(fname, lgs):
     L = [f"PINNACLE BOARD - updated {upd_ct}",
-         "Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.",
+         "Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.",
          "Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.", ""]
     for lg in lgs:
         lr = [r for r in R if r["league"] == lg]
