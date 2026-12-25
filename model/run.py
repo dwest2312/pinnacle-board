@@ -52,7 +52,23 @@ def league(name):
     for x in r["rows"]:
         lo, hi = ((-35, 35), (185, 275)) if name == "nba" else ((-30, 30), (25, 65))
         if not (lo[0] <= x["margin"] <= lo[1] and hi[0] <= x["total"] <= hi[1]): raise ValueError(f"implausible projection {x}")
+    try: extra(name, w, r["rows"])
+    except Exception as e: print("no matchup facts", name, repr(e)[:200])   # facts for the page only; the projection does not use them
     return r
+
+def extra(name, w, rows):
+    """last meetings and days of rest, shown on the game page"""
+    import pandas as pd
+    if name == "nba":
+        g = pd.read_pickle(f"{w}/g.pkl"); g = g[g.sh.notna()][["date", "a", "h", "sa", "sh"]]
+    else:
+        g = pd.read_csv(f"{w}/games.csv", low_memory=False); g = g[g.home_score.notna()]; g = pd.DataFrame({"date": pd.to_datetime(g.gameday), "a": g.away_team, "h": g.home_team, "sa": g.away_score, "sh": g.home_score})
+    g = g.sort_values("date"); fx = lambda t: "LA" if name == "nfl" and t == "LAR" else t; un = lambda t: "LAR" if name == "nfl" and t == "LA" else t
+    for x in rows:
+        a, h = fx(x["a"]), fx(x["h"]); d = pd.Timestamp(x["start"]).tz_convert("America/New_York").tz_localize(None).normalize()
+        q = g[((g.a == a) & (g.h == h)) | ((g.a == h) & (g.h == a))]; q = q[(q.date < d) & (q.date > d - pd.Timedelta(days=1500))].tail(5)[::-1]
+        x["met"] = [[f"{r.date:%Y-%m-%d}", un(r.a), int(r.sa), un(r.h), int(r.sh)] for r in q.itertuples()]
+        x["rest"] = [int((d - g[((g.a == t) | (g.h == t)) & (g.date < d)].date.max()).days) for t in (a, h)]
 
 def main():
     try: old = json.load(open(OUT))
