@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 24, 06:16 PM CT
+PINNACLE BOARD - updated Thu Dec 24, 06:24 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/24 07:15 PM | Houston Texans @ Philadelphia Eagles
-  SPREAD: Houston Texans -6.5 (-102) / Philadelphia Eagles +6.5 (-108) | open Philadelphia Eagles +7.5 | move -1 | last line move 06:08 PM
-  ALT SPREADS (Philadelphia Eagles): +4 +127/-145, +4.5 +116/-132, +5 +111/-127, +5.5 +106/-120, +6 +100/-112, +7 -124/+111, +7.5 -139/+123, +8 -148/+130, +8.5 -155/+135, +9 -159/+139
-  TOTAL: 35.5 O -110 / U -104 | open 37 | move -1.5 | last line move 05:52 PM
-  ALT TOTALS (O/U): 33.5 -144/+125, 34 -135/+118, 34.5 -126/+110, 35 -118/+103, 36 -101/-112, 36.5 +106/-122, 37 +114/-131, 37.5 +122/-140, 38 +130/-151, 38.5 +139/-161
+  SPREAD: Houston Texans -6.5 (-103) / Philadelphia Eagles +6.5 (-107) | open Philadelphia Eagles +7.5 | move -1 | last line move 06:08 PM
+  ALT SPREADS (Philadelphia Eagles): +4 +128/-146, +4.5 +117/-133, +5 +112/-128, +5.5 +107/-121, +6 +101/-113, +7 -123/+110, +7.5 -138/+123, +8 -148/+129, +8.5 -154/+134, +9 -158/+138
+  TOTAL: 35.5 O -104 / U -108 | open 37 | move -1.5 | last line move 05:52 PM
+  ALT TOTALS (O/U): 33 -149/+130, 33.5 -140/+122, 34 -130/+113, 34.5 -122/+106, 35 -113/-101, 36 +103/-118, 36.5 +110/-127, 37 +118/-135, 37.5 +126/-145, 38 +135/-156
 Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
   SPREAD: Green Bay Packers +3 (+104) / Chicago Bears -3 (-118) | open Chicago Bears -4.5 | move +1.5 | last line move 07:07 AM
   ALT SPREADS (Chicago Bears): -6 +136/-159, -5.5 +127/-148, -5 +123/-143, -4.5 +118/-136, -4 +112/-127, -3.5 +105/-118, -2.5 -144/+125, -2 -155/+133, -1.5 -162/+138, -1 -174/+148
@@ -101,9 +101,9 @@ Sat 12/26 11:00 AM | Virginia @ Northwestern
   TOTAL: 43 O -110 / U -110 | open 42.5 | move +0.5 | last line move 03:46 PM
   ALT TOTALS (O/U): 40.5 -148/+121, 41 -137/+113, 41.5 -124/+102, 42 -120/-101, 42.5 -113/-103, 43.5 -104/-116, 44 +104/-127, 44.5 +112/-136
 Sat 12/26 01:00 PM | James Madison @ Pittsburgh
-  SPREAD: James Madison -5.5 (-108) / Pittsburgh +5.5 (-110) | open Pittsburgh +3 | move +2.5 | last line move 04:47 PM
-  ALT SPREADS (Pittsburgh): +2.5 +151/-183, +3 +135/-163, +3.5 +115/-137, +4 +108/-129, +4.5 +103/-118, +5 -104/-114, +6 -118/-100, +6.5 -127/+106
-  TOTAL: 51 O -113 / U -108 | open 51.5 | move -0.5 | last line move 10:41 PM
+  SPREAD: James Madison -5.5 (-108) / Pittsburgh +5.5 (-106) | open Pittsburgh +3 | move +2.5 | last line move 04:47 PM
+  ALT SPREADS (Pittsburgh): +3.5 +116/-139, +4 +110/-131, +4.5 +102/-122, +5 -103/-116, +6 -116/-102, +6.5 -124/+105, +7 -145/+121, +7.5 -163/+135
+  TOTAL: 51 O -112 / U -108 | open 51.5 | move -0.5 | last line move 10:41 PM
   ALT TOTALS (O/U): 49.5 -134/+110, 50 -128/+106, 50.5 -122/+101, 51.5 -102/-115, 52 +103/-124, 52.5 +108/-132, 53 +112/-137, 53.5 +116/-141
 Sat 12/26 02:30 PM | Illinois @ North Carolina
   SPREAD: Illinois +7 (-113) / North Carolina -7 (-106) | open North Carolina -6.5 | move -0.5 | last line move 02:42 AM
@@ -244,5 +244,3 @@ Fri 12/25 09:40 PM | Denver Nuggets @ Golden State Warriors
   ALT TOTALS (O/U): 235 -134/+114, 235.5 -127/+109, 236 -122/+104, 236.5 -116/-101, 237 -111/-105, 238 -101/-116, 238.5 +104/-121, 239 +109/-127, 239.5 +113/-133, 240 +119/-140
 
 == College Basketball (0 games) ==
-
-ERRORS: CBB: HTTP Error 403: Forbidden

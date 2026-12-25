@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Thu Dec 24, 06:16 PM CT
+PINNACLE BOARD - updated Thu Dec 24, 06:24 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -19,9 +19,9 @@ Sat 12/26 11:00 AM | Virginia @ Northwestern
   TOTAL: 43 O -110 / U -110 | open 42.5 | move +0.5 | last line move 03:46 PM
   ALT TOTALS (O/U): 40.5 -148/+121, 41 -137/+113, 41.5 -124/+102, 42 -120/-101, 42.5 -113/-103, 43.5 -104/-116, 44 +104/-127, 44.5 +112/-136
 Sat 12/26 01:00 PM | James Madison @ Pittsburgh
-  SPREAD: James Madison -5.5 (-108) / Pittsburgh +5.5 (-110) | open Pittsburgh +3 | move +2.5 | last line move 04:47 PM
-  ALT SPREADS (Pittsburgh): +2.5 +151/-183, +3 +135/-163, +3.5 +115/-137, +4 +108/-129, +4.5 +103/-118, +5 -104/-114, +6 -118/-100, +6.5 -127/+106
-  TOTAL: 51 O -113 / U -108 | open 51.5 | move -0.5 | last line move 10:41 PM
+  SPREAD: James Madison -5.5 (-108) / Pittsburgh +5.5 (-106) | open Pittsburgh +3 | move +2.5 | last line move 04:47 PM
+  ALT SPREADS (Pittsburgh): +3.5 +116/-139, +4 +110/-131, +4.5 +102/-122, +5 -103/-116, +6 -116/-102, +6.5 -124/+105, +7 -145/+121, +7.5 -163/+135
+  TOTAL: 51 O -112 / U -108 | open 51.5 | move -0.5 | last line move 10:41 PM
   ALT TOTALS (O/U): 49.5 -134/+110, 50 -128/+106, 50.5 -122/+101, 51.5 -102/-115, 52 +103/-124, 52.5 +108/-132, 53 +112/-137, 53.5 +116/-141
 Sat 12/26 02:30 PM | Illinois @ North Carolina
   SPREAD: Illinois +7 (-113) / North Carolina -7 (-106) | open North Carolina -6.5 | move -0.5 | last line move 02:42 AM
@@ -133,5 +133,3 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   ALT SPREADS (LSU): -9 +119/-145, -8.5 +115/-140, -8 +109/-133, -7.5 +103/-124, -6.5 -125/+103, -6 -133/+109, -5.5 -140/+115, -5 -147/+120
   TOTAL: 52.5 O -111 / U -113 | open 52 | move +0.5 | last line move 11:38 AM
   ALT TOTALS (O/U): 50 -155/+122, 50.5 -148/+117, 51 -138/+109, 51.5 -127/+101, 52 -117/-104, 53 -107/-117, 53.5 -104/-121, 54 +102/-128
-
-ERRORS: CBB: HTTP Error 403: Forbidden
