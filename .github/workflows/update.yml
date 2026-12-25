@@ -1,7 +1,7 @@
 name: Update Pinnacle board
 # One long-running job refreshes the board every ~8 minutes for ~5h45m,
 # then starts the next run itself. The cron is only a backup in case the chain breaks.
-# It also starts the injury, line and weather save about every half hour and the game
+# It also sends Dan line alerts as issues (alerts.py). It also starts the injury, line and weather save about every half hour and the game
 # projections about every hour, because GitHub's own timer can run hours late.
 on:
   schedule:
@@ -10,6 +10,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 concurrency:
   group: board
   cancel-in-progress: false
@@ -34,6 +35,7 @@ jobs:
           while [ $SECONDS -lt $end ]; do
             git pull -q --rebase || git rebase --abort || true
             python fetch.py || echo "fetch failed"
+            python alerts.py || echo "alerts failed"
             git add docs
             if ! git diff --cached --quiet; then
               git commit -qm "Update board $(date -u +%H:%M)Z"
