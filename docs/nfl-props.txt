@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 12:58 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 01:06 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -83,7 +83,7 @@ D'Andre Swift Rush Attempts 12.5 | O +112 / U -143 | NV over 44.5% | open 12.5 |
 D'Andre Swift Rushing Yards 46.5 | O -118 / U -108 | NV over 51.0% | open 46.5 | move 0
 D'Andre Swift Touchdowns 0.5 | O +102 / U -130 | NV over 46.7% | open 0.5 | move 0
 Jonnu Smith Receiving Yards 16.5 | O -107 / U -119 | NV over 48.8% | open 12.5 | move +4 (last 09:49 AM)
-Jonnu Smith Receptions 1.5 | O -129 / U +101 | NV over 53.1% | open 1.5 | move 0
+Jonnu Smith Receptions 1.5 | O -138 / U +108 | NV over 54.7% | open 1.5 | move 0
 Jordan Love Interceptions 0.5 | O -133 / U +104 | NV over 53.8% | open 0.5 | move 0
 Jordan Love Pass Attempts 35.5 | O -125 / U -102 | NV over 52.4% | open 36.5 | move -1 (last 09:49 AM)
 Jordan Love Pass Completions 21.5 | O -113 / U -113 | NV over 50.0% | open 21.5 | move 0
@@ -100,7 +100,7 @@ Kalif Raymond Receptions 2.5 | O -128 / U +100 | NV over 52.9% | open 2.5 | move
 Kyle Monangai Receiving Yards 6.5 | O +101 / U -130 | NV over 46.8% | open 6.5 | move 0
 Kyle Monangai Receptions 1.5 | O +174 / U -229 | NV over 34.4% | open 1.5 | move 0
 Kyle Monangai Rush Attempts 10.5 | O -136 / U +106 | NV over 54.3% | open 10.5 | move 0
-Kyle Monangai Rushing Yards 45.5 | O -124 / U -103 | NV over 52.2% | open 45.5 | move 0
+Kyle Monangai Rushing Yards 45.5 | O -114 / U -112 | NV over 50.2% | open 45.5 | move 0
 Kyle Monangai Touchdowns 0.5 | O +136 / U -176 | NV over 39.9% | open 0.5 | move 0
 Luther Burden Receiving Yards 51.5 | O -113 / U -113 | NV over 50.0% | open 52.5 | move -1 (last 09:49 AM)
 Luther Burden Receptions 4.5 | O -115 / U -111 | NV over 50.4% | open 4.5 | move 0
@@ -211,7 +211,7 @@ Cooper Kupp Receptions 2.5 | O +128 / U -166 | NV over 41.3% | open 2.5 | move 0
 Cooper Kupp Touchdowns 0.5 | O +330 / U -483 | NV over 21.9% | open 0.5 | move 0
 Emanuel Wilson Receiving Yards 13.5 | O -113 / U -113 | NV over 50.0% | open 13.5 | move 0
 Emanuel Wilson Receptions 2.5 | O +119 / U -152 | NV over 43.1% | open 2.5 | move 0
-Emanuel Wilson Rush Attempts 18.5 | O +116 / U -149 | NV over 43.6% | open 19.5 | move -1 (last 01:02 PM)
+Emanuel Wilson Rush Attempts 18.5 | O +117 / U -150 | NV over 43.4% | open 19.5 | move -1 (last 01:02 PM)
 Emanuel Wilson Rushing Yards 65.5 | O +103 / U -132 | NV over 46.4% | open 71.5 | move -6 (last 01:02 PM)
 Emanuel Wilson Touchdowns 0.5 | O -100 / U -127 | NV over 47.2% | open 0.5 | move 0
 Jason Myers Field Goals 1.5 | O -160 / U +125 | NV over 58.1% | open 1.5 | move 0
@@ -290,7 +290,7 @@ Jonathan Taylor Receptions 3.5 | O +104 / U -138 | NV over 45.8% | open 3.5 | mo
 Jonathan Taylor Rush Attempts 15.5 | O +115 / U -153 | NV over 43.5% | open 15.5 | move 0
 Jonathan Taylor Rushing Yards 59.5 | O -114 / U -114 | NV over 50.0% | open 59.5 | move 0
 Jonathan Taylor Touchdowns 0.5 | O -160 / U +120 | NV over 57.5% | open 0.5 | move 0
-Laquon Treadwell Receiving Yards 33.5 | O -115 / U -115 | NV over 50.0% | open 33.5 | move 0
+Laquon Treadwell Receiving Yards 33.5 | O +106 / U -141 | NV over 45.3% | open 33.5 | move 0
 Laquon Treadwell Receptions 2.5 | O -104 / U -128 | NV over 47.6% | open 2.5 | move 0
 Laquon Treadwell Touchdowns 0.5 | O +330 / U -514 | NV over 21.7% | open 0.5 | move 0
 Mike Gesicki Receiving Yards 22.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move 0

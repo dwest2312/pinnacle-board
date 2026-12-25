@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 25, 12:58 AM CT
+PINNACLE BOARD - updated Fri Dec 25, 01:06 AM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -54,8 +54,8 @@ Sun 12/27 12:00 PM | Arizona Cardinals @ New Orleans Saints
   TOTAL: 45 O -110 / U -106 | open 44.5 | move +0.5 | last line move 07:12 PM
   ALT TOTALS (O/U): 42 -170/+143, 42.5 -159/+135, 43 -148/+126, 43.5 -138/+118, 44 -128/+110, 44.5 -117/+102, 45.5 -102/-114, 46 +105/-122, 46.5 +112/-131, 47 +119/-140
 Sun 12/27 12:00 PM | New England Patriots @ New York Jets
-  SPREAD: New England Patriots +3 (-113) / New York Jets -3 (-101) | open New York Jets -2.5 | move -0.5 | last line move 12:54 PM
-  ALT SPREADS (New York Jets): -5 +142/-166, -4.5 +135/-157, -4 +128/-149, -3.5 +119/-137, -2.5 -122/+109, -2 -129/+114, -1.5 -135/+118, -1 -146/+125
+  SPREAD: New England Patriots +3 (-115) / New York Jets -3 (+101) | open New York Jets -2.5 | move -0.5 | last line move 12:54 PM
+  ALT SPREADS (New York Jets): -5 +144/-169, -4.5 +136/-159, -4 +129/-151, -3.5 +121/-139, -2.5 -120/+107, -2 -127/+112, -1.5 -133/+116, -1 -144/+123
   TOTAL: 41.5 O -104 / U -112 | open 41 | move +0.5 | last line move 07:12 PM
   ALT TOTALS (O/U): 38.5 -161/+136, 39 -150/+128, 39.5 -140/+119, 40 -131/+112, 40.5 -122/+104, 41 -111/-103, 42 +103/-120, 42.5 +110/-129, 43 +118/-138, 43.5 +125/-147
 Sun 12/27 12:00 PM | Carolina Panthers @ Pittsburgh Steelers
@@ -218,10 +218,10 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
 
 == NBA (5 games) ==
 Fri 12/25 11:10 AM | San Antonio Spurs @ New York Knicks
-  SPREAD: San Antonio Spurs -5 (-110) / New York Knicks +5 (-104) | open New York Knicks +3.5 | move +1.5 | last line move 08:49 PM
-  ALT SPREADS (New York Knicks): +3 +128/-148, +3.5 +120/-138, +4 +112/-129, +4.5 +104/-119, +5.5 -112/-100, +6 -123/+108, +6.5 -134/+116, +7 -144/+125, +7.5 -155/+134, +8 -166/+143
-  TOTAL: 213 O -110 / U -106 | open 214.5 | move -1.5 | last line move 11:22 PM
-  ALT TOTALS (O/U): 211 -135/+115, 211.5 -128/+109, 212 -122/+104, 212.5 -116/-101, 213.5 -104/-110, 214 +101/-117, 214.5 +106/-123, 215 +111/-130, 215.5 +115/-135, 216 +121/-143
+  SPREAD: San Antonio Spurs -5 (-111) / New York Knicks +5 (-104) | open New York Knicks +3.5 | move +1.5 | last line move 08:49 PM
+  ALT SPREADS (New York Knicks): +3 +129/-148, +3.5 +120/-138, +4 +112/-129, +4.5 +104/-120, +5.5 -112/-100, +6 -123/+107, +6.5 -133/+116, +7 -144/+125, +7.5 -154/+134, +8 -166/+143
+  TOTAL: 212.5 O -110 / U -106 | open 214.5 | move -2 | last line move 01:06 AM
+  ALT TOTALS (O/U): 211 -128/+110, 211.5 -122/+104, 212 -116/-101, 213 -105/-112, 213.5 +101/-116, 214 +106/-124, 214.5 +111/-130, 215 +116/-136, 215.5 +121/-142
 Fri 12/25 01:40 PM | Miami Heat @ Boston Celtics
   SPREAD: Miami Heat +6.5 (-110) / Boston Celtics -6.5 (-103) | open Boston Celtics -6.5 | move 0 | last line move 09:16 AM
   ALT SPREADS (Boston Celtics): -8.5 +130/-147, -8 +121/-137, -7.5 +113/-128, -7 +105/-119, -6 -111/+100, -5.5 -122/+108, -5 -132/+117, -4.5 -142/+126, -4 -153/+135, -3.5 -164/+145
@@ -238,9 +238,9 @@ Fri 12/25 07:10 PM | Oklahoma City Thunder @ Minnesota Timberwolves
   TOTAL: 223.5 O -104 / U -108 | open 225.5 | move -2 | last line move 12:34 AM
   ALT TOTALS (O/U): 221 -134/+117, 221.5 -127/+111, 222 -122/+106, 222.5 -116/+101, 223 -110/-104, 224 -100/-114, 224.5 +105/-120, 225 +110/-126, 225.5 +114/-131, 226 +120/-138
 Fri 12/25 09:40 PM | Denver Nuggets @ Golden State Warriors
-  SPREAD: Denver Nuggets -5 (-107) / Golden State Warriors +5 (-109) | open Golden State Warriors +3.5 | move +1.5 | last line move 06:48 PM
-  ALT SPREADS (Golden State Warriors): +2 +144/-171, +2.5 +136/-160, +3 +127/-149, +3.5 +118/-138, +4 +109/-127, +4.5 +102/-115, +5.5 -118/+101, +6 -127/+108, +6.5 -136/+116, +7 -146/+124
-  TOTAL: 234 O -109 / U -109 | open 236.5 | move -2.5 | last line move 06:48 PM
-  ALT TOTALS (O/U): 231 -146/+122, 231.5 -138/+116, 232 -133/+111, 232.5 -126/+106, 233 -120/+101, 233.5 -112/-102, 234.5 -104/-114, 235 +101/-120, 235.5 +106/-126, 236 +111/-133
+  SPREAD: Denver Nuggets -5 (-109) / Golden State Warriors +5 (-103) | open Golden State Warriors +3.5 | move +1.5 | last line move 06:48 PM
+  ALT SPREADS (Golden State Warriors): +2.5 +138/-163, +3 +129/-151, +3.5 +120/-141, +4 +112/-131, +4.5 +103/-121, +5.5 -115/-102, +6 -124/+106, +6.5 -134/+114, +7 -143/+122, +7.5 -154/+131
+  TOTAL: 234 O -110 / U -108 | open 236.5 | move -2.5 | last line move 06:48 PM
+  ALT TOTALS (O/U): 231 -147/+123, 231.5 -139/+116, 232 -133/+112, 232.5 -126/+106, 233 -121/+102, 233.5 -113/-101, 234.5 -104/-114, 235 +101/-120, 235.5 +105/-126, 236 +111/-132
 
 == College Basketball (0 games) ==
