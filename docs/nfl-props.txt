@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 06:20 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 06:28 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -17,7 +17,7 @@ Chris Brooks Receptions 1.5 | O -134 / U +105 | NV over 54.0% | open 1.5 | move 
 Chris Brooks Rushing Yards 6.5 | O -104 / U -122 | NV over 48.1% | open 6.5 | move 0
 Christian Watson Receiving Yards 73.5 | O -116 / U -110 | NV over 50.6% | open 74.5 | move -1 (last 10:05 AM)
 Christian Watson Receptions 4.5 | O -131 / U +103 | NV over 53.5% | open 4.5 | move 0
-Christian Watson Touchdowns 0.5 | O +119 / U -152 | NV over 43.1% | open 0.5 | move 0
+Christian Watson Touchdowns 0.5 | O +119 / U -153 | NV over 43.0% | open 0.5 | move 0
 Colston Loveland Receiving Yards 30.5 | O +105 / U -135 | NV over 45.9% | open 30.5 | move 0
 Colston Loveland Receptions 3.5 | O +110 / U -141 | NV over 44.9% | open 3.5 | move 0
 Colston Loveland Touchdowns 0.5 | O +222 / U -300 | NV over 29.3% | open 0.5 | move 0
@@ -51,14 +51,14 @@ Luther Burden Receptions 4.5 | O -115 / U -111 | NV over 50.4% | open 4.5 | move
 Luther Burden Touchdowns 0.5 | O +159 / U -208 | NV over 36.4% | open 0.5 | move 0
 Matthew Golden Receiving Yards 73.5 | O -114 / U -112 | NV over 50.2% | open 75.5 | move -2 (last 10:05 AM)
 Matthew Golden Receptions 5.5 | O +128 / U -165 | NV over 41.3% | open 5.5 | move 0
-Matthew Golden Touchdowns 0.5 | O +136 / U -176 | NV over 39.9% | open 0.5 | move 0
+Matthew Golden Touchdowns 0.5 | O +136 / U -175 | NV over 40.0% | open 0.5 | move 0
 Rome Odunze Receiving Yards 56.5 | O -113 / U -113 | NV over 50.0% | open 58.5 | move -2 (last 09:49 AM)
 Rome Odunze Receptions 3.5 | O -154 / U +120 | NV over 57.2% | open 4.5 | move -1 (last 09:49 AM)
 Rome Odunze Touchdowns 0.5 | O +147 / U -191 | NV over 38.2% | open 0.5 | move 0
 Sam Roush Receiving Yards 7.5 | O -111 / U -115 | NV over 49.6% | open 7.5 | move 0
 Sam Roush Receptions 1.5 | O +184 / U -244 | NV over 33.2% | open 1.5 | move 0
 Sam Roush Touchdowns 0.5 | O +534 / U -934 | NV over 14.9% | open 0.5 | move 0
-Savion Williams Receiving Yards 34.5 | O -110 / U -117 | NV over 49.3% | open 29.5 | move +5 (last 02:14 PM)
+Savion Williams Receiving Yards 34.5 | O -108 / U -118 | NV over 49.0% | open 29.5 | move +5 (last 02:14 PM)
 Savion Williams Receptions 2.5 | O -171 / U +133 | NV over 59.5% | open 2.5 | move 0
 Savion Williams Rushing Yards 5.5 | O -111 / U -115 | NV over 49.6% | open 5.5 | move 0
 Trey Smack Field Goals 1.5 | O +105 / U -134 | NV over 46.0% | open 1.5 | move 0
@@ -117,8 +117,8 @@ Keon Coleman Touchdowns 0.5 | O +328 / U -480 | NV over 22.0% | open 0.5 | move 
 Khalil Shakir Receiving Yards 55.5 | O +108 / U -138 | NV over 45.3% | open 53.5 | move +2 (last 02:14 PM)
 Khalil Shakir Receptions 4.5 | O -103 / U -124 | NV over 47.8% | open 4.5 | move 0
 Khalil Shakir Touchdowns 0.5 | O +218 / U -294 | NV over 29.6% | open 0.5 | move 0
-Pat Bryant Receiving Yards 60.5 | O -113 / U -113 | NV over 50.0% | open 57.5 | move +3 (last 09:49 AM)
-Pat Bryant Receptions 4.5 | O -125 / U -102 | NV over 52.4% | open 4.5 | move 0
+Pat Bryant Receiving Yards 60.5 | O -112 / U -114 | NV over 49.8% | open 57.5 | move +3 (last 09:49 AM)
+Pat Bryant Receptions 4.5 | O -124 / U -103 | NV over 52.2% | open 4.5 | move 0
 Pat Bryant Touchdowns 0.5 | O +177 / U -233 | NV over 34.0% | open 0.5 | move 0
 RJ Harvey Receiving Yards 31.5 | O -115 / U -111 | NV over 50.4% | open 30.5 | move +1 (last 09:49 AM)
 RJ Harvey Receptions 3.5 | O -179 / U +138 | NV over 60.4% | open 3.5 | move 0
@@ -152,7 +152,7 @@ Cooper Kupp Receiving Yards 20.5 | O -115 / U -111 | NV over 50.4% | open 21.5 |
 Cooper Kupp Receptions 2.5 | O +128 / U -166 | NV over 41.3% | open 2.5 | move 0
 Cooper Kupp Touchdowns 0.5 | O +330 / U -483 | NV over 21.9% | open 0.5 | move 0
 Emanuel Wilson Receiving Yards 13.5 | O -113 / U -113 | NV over 50.0% | open 13.5 | move 0
-Emanuel Wilson Receptions 2.5 | O +119 / U -152 | NV over 43.1% | open 2.5 | move 0
+Emanuel Wilson Receptions 2.5 | O +119 / U -153 | NV over 43.0% | open 2.5 | move 0
 Emanuel Wilson Rush Attempts 18.5 | O +117 / U -150 | NV over 43.4% | open 19.5 | move -1 (last 01:02 PM)
 Emanuel Wilson Rushing Yards 65.5 | O +102 / U -130 | NV over 46.7% | open 71.5 | move -6 (last 01:02 PM)
 Emanuel Wilson Touchdowns 0.5 | O -100 / U -127 | NV over 47.2% | open 0.5 | move 0
