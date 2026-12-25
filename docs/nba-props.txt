@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Fri Dec 25, 01:46 AM CT
+PINNACLE NBA PLAYER PROPS - updated Fri Dec 25, 01:54 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -16,9 +16,9 @@ Davion Mitchell Threes Made 2.5 | O +240 / U -346 | NV over 27.5% | open 2.5 | m
 Derrick White Assists 5.5 | O +110 / U -146 | NV over 44.5% | open 5.5 | move 0
 Derrick White Points 14.5 | O -130 / U -102 | NV over 52.8% | open 14.5 | move 0
 Derrick White Pts & Rebs & Asts 24.5 | O -102 / U -130 | NV over 47.2% | open 24.5 | move 0
-Derrick White Rebounds 3.5 | O -104 / U -128 | NV over 47.6% | open 3.5 | move 0
+Derrick White Rebounds 3.5 | O -118 / U -112 | NV over 50.6% | open 3.5 | move 0
 Derrick White Threes Made 2.5 | O +115 / U -153 | NV over 43.5% | open 2.5 | move 0
-Giannis Antetokounmpo Assists 4.5 | O -134 / U +101 | NV over 53.5% | open 4.5 | move 0
+Giannis Antetokounmpo Assists 4.5 | O -134 / U +102 | NV over 53.6% | open 4.5 | move 0
 Giannis Antetokounmpo Points 26.5 | O -116 / U -114 | NV over 50.2% | open 26.5 | move 0
 Giannis Antetokounmpo Pts & Rebs & Asts 44.5 | O -114 / U -116 | NV over 49.8% | open 44.5 | move 0
 Giannis Antetokounmpo Rebounds 12.5 | O +105 / U -139 | NV over 45.6% | open 12.5 | move 0
@@ -32,10 +32,10 @@ Klay Thompson Assists 1.5 | O -130 / U -102 | NV over 52.8% | open 1.5 | move 0
 Klay Thompson Points 13.5 | O -104 / U -128 | NV over 47.6% | open 13.5 | move 0
 Klay Thompson Threes Made 3.5 | O +104 / U -138 | NV over 45.8% | open 3.5 | move 0
 Paul George Assists 4.5 | O +124 / U -166 | NV over 41.7% | open 4.5 | move 0
-Paul George Points 18.5 | O -138 / U +104 | NV over 54.2% | open 18.5 | move 0
-Paul George Pts & Rebs & Asts 27.5 | O -127 / U -104 | NV over 52.3% | open 27.5 | move 0
-Paul George Rebounds 4.5 | O -140 / U +106 | NV over 54.6% | open 4.5 | move 0
-Paul George Threes Made 3.5 | O +148 / U -200 | NV over 37.7% | open 3.5 | move 0
+Paul George Points 18.5 | O -146 / U +110 | NV over 55.5% | open 18.5 | move 0
+Paul George Pts & Rebs & Asts 27.5 | O -144 / U +109 | NV over 55.2% | open 27.5 | move 0
+Paul George Rebounds 4.5 | O -138 / U +104 | NV over 54.2% | open 4.5 | move 0
+Paul George Threes Made 3.5 | O +140 / U -189 | NV over 38.9% | open 3.5 | move 0
 Payton Pritchard Assists 4.5 | O -113 / U -117 | NV over 49.6% | open 4.5 | move 0
 Payton Pritchard Points 14.5 | O -130 / U -102 | NV over 52.8% | open 14.5 | move 0
 Payton Pritchard Pts & Rebs & Asts 23.5 | O -107 / U -124 | NV over 48.3% | open 23.5 | move 0
@@ -54,13 +54,13 @@ Jaylen Brown Assists 3.5 | O +110 / U -146 | NV over 44.5% | open 3.5 | move 0
 Jaylen Brown Points 22.5 | O -115 / U -115 | NV over 50.0% | open 21.5 | move +1 (last 09:37 PM)
 Jaylen Brown Pts & Rebs & Asts 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
 Jaylen Brown Rebounds 5.5 | O -122 / U -109 | NV over 51.3% | open 5.5 | move 0
-Jaylen Brown Threes Made 2.5 | O +350 / U -556 | NV over 20.8% | open 1.5 | move +1 (last 09:37 PM)
+Jaylen Brown Threes Made 2.5 | O +331 / U -517 | NV over 21.7% | open 1.5 | move +1 (last 09:37 PM)
 LeBron James Assists 6.5 | O -128 / U -103 | NV over 52.5% | open 6.5 | move 0
-LeBron James Points 18.5 | O -134 / U +101 | NV over 53.5% | open 18.5 | move 0
-LeBron James Pts & Rebs & Asts 32.5 | O -136 / U +103 | NV over 53.9% | open 32.5 | move 0
+LeBron James Points 18.5 | O -129 / U -103 | NV over 52.6% | open 18.5 | move 0
+LeBron James Pts & Rebs & Asts 32.5 | O -131 / U -101 | NV over 53.0% | open 32.5 | move 0
 LeBron James Rebounds 6.5 | O -106 / U -125 | NV over 48.1% | open 6.5 | move 0
 LeBron James Threes Made 1.5 | O -133 / U +100 | NV over 53.3% | open 1.5 | move 0
-Quentin Grimes Points 17.5 | O -136 / U +103 | NV over 53.9% | open 17.5 | move 0
+Quentin Grimes Points 17.5 | O -131 / U -101 | NV over 53.0% | open 17.5 | move 0
 Quentin Grimes Threes Made 2.5 | O +162 / U -220 | NV over 35.7% | open 2.5 | move 0
 Tyrese Maxey Assists 4.5 | O -136 / U +102 | NV over 53.8% | open 4.5 | move 0
 Tyrese Maxey Points 25.5 | O -111 / U -120 | NV over 49.1% | open 25.5 | move 0
@@ -74,4 +74,4 @@ VJ Edgecombe Rebounds 5.5 | O -104 / U -128 | NV over 47.6% | open 5.5 | move 0
 VJ Edgecombe Threes Made 1.5 | O -104 / U -128 | NV over 47.6% | open 1.5 | move 0
 Walker Kessler Points 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move 0
 Walker Kessler Rebounds 11.5 | O -122 / U -108 | NV over 51.4% | open 11.5 | move 0
-Ziaire Williams Points 8.5 | O -112 / U -118 | NV over 49.4% | open 8.5 | move 0
+Ziaire Williams Points 8.5 | O -116 / U -114 | NV over 50.2% | open 8.5 | move 0
