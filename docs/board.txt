@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 24, 06:56 PM CT
+PINNACLE BOARD - updated Thu Dec 24, 07:04 PM CT
 Main line = most evenly priced number. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/24 07:15 PM | Houston Texans @ Philadelphia Eagles
-  SPREAD: Houston Texans -6.5 (-101) / Philadelphia Eagles +6.5 (-109) | open Philadelphia Eagles +7.5 | move -1 | last line move 06:08 PM
-  ALT SPREADS (Philadelphia Eagles): +4 +126/-144, +4.5 +115/-131, +5 +111/-126, +5.5 +106/-119, +6 -100/-111, +7 -125/+112, +7.5 -141/+125, +8 -150/+131, +8.5 -156/+136, +9 -161/+140
-  TOTAL: 35 O -108 / U -104 | open 37 | move -2 | last line move 06:40 PM
-  ALT TOTALS (O/U): 32.5 -155/+134, 33 -145/+126, 33.5 -135/+118, 34 -126/+110, 34.5 -118/+103, 35.5 -101/-114, 36 +107/-122, 36.5 +114/-131, 37 +122/-140, 37.5 +130/-150
+  SPREAD: Houston Texans -6 (-110) / Philadelphia Eagles +6 (-102) | open Philadelphia Eagles +7.5 | move -1.5 | last line move 07:04 PM
+  ALT SPREADS (Philadelphia Eagles): +4 +125/-142, +4.5 +114/-130, +5 +109/-124, +5.5 +105/-118, +6.5 -110/-100, +7 -126/+113, +7.5 -142/+126, +8 -152/+133, +8.5 -158/+138, +9 -162/+142
+  TOTAL: 35 O -107 / U -105 | open 37 | move -2 | last line move 06:40 PM
+  ALT TOTALS (O/U): 32.5 -154/+133, 33 -144/+125, 33.5 -134/+117, 34 -125/+109, 34.5 -117/+102, 35.5 +100/-115, 36 +107/-123, 36.5 +115/-132, 37 +123/-141, 37.5 +131/-151
 Fri 12/25 12:00 PM | Green Bay Packers @ Chicago Bears
   SPREAD: Green Bay Packers +3 (+104) / Chicago Bears -3 (-118) | open Chicago Bears -4.5 | move +1.5 | last line move 07:07 AM
   ALT SPREADS (Chicago Bears): -6 +136/-159, -5.5 +127/-148, -5 +123/-143, -4.5 +118/-136, -4 +112/-127, -3.5 +105/-118, -2.5 -144/+125, -2 -155/+133, -1.5 -162/+138, -1 -174/+148
@@ -26,8 +26,8 @@ Fri 12/25 07:15 PM | Los Angeles Rams @ Seattle Seahawks
 Sat 12/26 03:30 PM | Cincinnati Bengals @ Indianapolis Colts
   SPREAD: Cincinnati Bengals -8 (-107) / Indianapolis Colts +8 (-106) | open Indianapolis Colts +7.5 | move +0.5 | last line move 02:55 PM
   ALT SPREADS (Indianapolis Colts): +5 +144/-169, +5.5 +137/-160, +6 +131/-153, +6.5 +123/-142, +7 +113/-128, +7.5 +101/-114, +8.5 -113/-101, +9 -118/+102, +9.5 -122/+105, +10 -134/+116
-  TOTAL: 53.5 O -103 / U -111 | open 53.5 | move 0 | last line move 02:55 PM
-  ALT TOTALS (O/U): 51 -149/+126, 51.5 -139/+119, 52 -130/+111, 52.5 -121/+104, 53 -113/-103, 54 +103/-121, 54.5 +111/-130, 55 +118/-139, 55.5 +127/-149, 56 +135/-160
+  TOTAL: 53.5 O -105 / U -109 | open 53.5 | move 0 | last line move 02:55 PM
+  ALT TOTALS (O/U): 51 -151/+128, 51.5 -141/+120, 52 -131/+112, 52.5 -123/+105, 53 -114/-102, 54 +102/-119, 54.5 +109/-128, 55 +117/-137, 55.5 +125/-147, 56 +133/-157
 Sat 12/26 07:00 PM | Washington Commanders @ Minnesota Vikings
   SPREAD: Washington Commanders +7 (-103) / Minnesota Vikings -7 (-109) | open Minnesota Vikings -7 | move 0 | last line move 02:37 PM
   ALT SPREADS (Minnesota Vikings): -9.5 +122/-142, -9 +119/-138, -8.5 +114/-133, -8 +108/-124, -7.5 +102/-115, -6.5 -121/+106, -6 -130/+114, -5.5 -139/+120, -5 -147/+126, -4.5 -152/+131
@@ -106,8 +106,8 @@ Sat 12/26 01:00 PM | James Madison @ Pittsburgh
   TOTAL: 51 O -112 / U -108 | open 51.5 | move -0.5 | last line move 10:41 PM
   ALT TOTALS (O/U): 49.5 -134/+110, 50 -128/+106, 50.5 -122/+101, 51.5 -102/-115, 52 +103/-124, 52.5 +108/-132, 53 +112/-137, 53.5 +116/-141
 Sat 12/26 02:30 PM | Illinois @ North Carolina
-  SPREAD: Illinois +7 (-113) / North Carolina -7 (-106) | open North Carolina -6.5 | move -0.5 | last line move 02:42 AM
-  ALT SPREADS (North Carolina): -8.5 +120/-143, -8 +114/-136, -7.5 +107/-127, -6.5 -117/+102, -6 -127/+107, -5.5 -134/+112, -5 -140/+117, -4.5 -145/+121
+  SPREAD: Illinois +7 (-105) / North Carolina -7 (-109) | open North Carolina -6.5 | move -0.5 | last line move 02:42 AM
+  ALT SPREADS (North Carolina): -9 +119/-142, -8.5 +115/-138, -8 +109/-130, -7.5 +102/-121, -6.5 -125/+105, -6 -134/+112, -5.5 -141/+118, -5 -147/+123
   TOTAL: 47 O -110 / U -106 | open 48 | move -1 | last line move 10:57 PM
   ALT TOTALS (O/U): 45 -139/+114, 45.5 -128/+105, 46 -124/+102, 46.5 -120/-101, 47.5 -105/-116, 48 +103/-124, 48.5 +109/-133, 49 +115/-140
 Sat 12/26 04:30 PM | Marshall @ Central Michigan
@@ -228,10 +228,10 @@ Fri 12/25 01:40 PM | Miami Heat @ Boston Celtics
   TOTAL: 226.5 O -108 / U -106 | open 227.5 | move -1 | last line move 10:45 AM
   ALT TOTALS (O/U): 224 -140/+119, 224.5 -132/+113, 225 -127/+108, 225.5 -120/+103, 226 -115/-102, 227 -104/-112, 227.5 +101/-117, 228 +105/-123, 228.5 +110/-128, 229 +115/-135
 Fri 12/25 04:10 PM | Philadelphia 76ers @ Los Angeles Lakers
-  SPREAD: Philadelphia 76ers +4 (-112) / Los Angeles Lakers -4 (-104) | open Los Angeles Lakers -3.5 | move -0.5 | last line move 03:19 PM
-  ALT SPREADS (Los Angeles Lakers): -6 +128/-151, -5.5 +120/-140, -5 +112/-131, -4.5 +104/-122, -3.5 -111/-101, -3 -124/+106, -2.5 -134/+114, -2 -144/+123, -1.5 -155/+131, -1 -162/+137
-  TOTAL: 223.5 O -111 / U -107 | open 223 | move +0.5 | last line move 11:33 AM
-  ALT TOTALS (O/U): 221.5 -133/+112, 222 -128/+107, 222.5 -122/+102, 223 -116/-102, 224 -103/-111, 224.5 -101/-118, 225 +104/-124, 225.5 +109/-130, 226 +115/-137, 226.5 +119/-143
+  SPREAD: Philadelphia 76ers +3.5 (-104) / Los Angeles Lakers -3.5 (-108) | open Los Angeles Lakers -3.5 | move 0 | last line move 07:04 PM
+  ALT SPREADS (Los Angeles Lakers): -6 +131/-155, -5.5 +123/-144, -5 +115/-134, -4.5 +107/-125, -4 -101/-115, -3 -120/+103, -2.5 -131/+112, -2 -141/+120, -1.5 -151/+128, -1 -158/+134
+  TOTAL: 224 O -106 / U -108 | open 223 | move +1 | last line move 07:04 PM
+  ALT TOTALS (O/U): 221.5 -136/+114, 222 -131/+110, 222.5 -124/+104, 223 -119/-100, 223.5 -113/-105, 224.5 -103/-115, 225 +102/-121, 225.5 +107/-127, 226 +112/-134, 226.5 +117/-140
 Fri 12/25 07:10 PM | Oklahoma City Thunder @ Minnesota Timberwolves
   SPREAD: Oklahoma City Thunder +5.5 (-109) / Minnesota Timberwolves -5.5 (-103) | open Minnesota Timberwolves -4.5 | move -1 | last line move 04:31 PM
   ALT SPREADS (Minnesota Timberwolves): -8 +139/-161, -7.5 +130/-150, -7 +122/-140, -6.5 +113/-130, -6 +104/-120, -5 -114/-101, -4.5 -123/+107, -4 -133/+115, -3.5 -142/+123, -3 -153/+132
