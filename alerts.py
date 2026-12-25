@@ -4,7 +4,7 @@ import json, os, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-CT = ZoneInfo("America/Chicago"); SENT = "docs/data/alerts.json"
+CT = ZoneInfo("America/Chicago"); SENT = "docs/data/alerts.json"; LOG = "docs/data/alert_log.json"
 MOVE = {("NFL", "spread"): 1, ("NFL", "total"): 1, ("NBA", "spread"): 1.5, ("NBA", "total"): 1.5}
 DAY_MAX, PROP_MAX = 8, 3
 nick = lambda n: "Trail Blazers" if n.endswith("Blazers") else n.split()[-1]
@@ -53,6 +53,24 @@ def best(g, typ, first, m):
     return f"{side(g, typ, first, x)} or better at -110"
 
 
+def rec(kind, g, what, first, c):
+    """what was sent, so it can be graded later. line is the bettor's own number: a home line turns around for the away side"""
+    spread = what == "spread"; ln = -c["line"] if spread and first else c["line"]
+    return {"kind": kind, "l": g["league"], "a": g["away"], "h": g["home"], "t": g["start"], "what": what, "p": g.get("player"), "side": (("away" if first else "home") if spread else ("over" if first else "under")), "line": ln, "price": c["a"] if first else c["b"]}
+
+
+def follow(log, state, now):
+    """keep each alert's latest Pinnacle number until the game starts"""
+    for key, x in log.items():
+        if when(x["t"]) <= now: continue
+        i = key.split("|")[0]; c = None
+        if x["kind"] == "prop": c = state["props"].get(i, {}).get("cur")
+        else:
+            g = next((g for g in state["games"].values() if g["league"] == x["l"] and g["away"] == x["a"] and g["home"] == x["h"] and g["start"][:10] == x["t"][:10]), None); c = g and not g.get("live") and g["markets"].get(x["what"], {}).get("cur")
+        if c:
+            first = x["side"] in ("over", "away"); x["last"] = [-c["line"] if x["side"] == "away" else c["line"], c["a"] if first else c["b"]]
+
+
 def check(state, weather, sent, now):
     out, day = [], now.astimezone(CT).date(); soon = lambda t: now + timedelta(minutes=10) < t and t.astimezone(CT).date() <= day + timedelta(days=1)
     for gid, g in state["games"].items():
@@ -67,16 +85,16 @@ def check(state, weather, sent, now):
             if abs(by) >= MOVE[g["league"], typ] and net * by > 0 and push * (1 if by > 0 else -1) > -.02:
                 first = by > 0; k = f"{gid}|{typ}|move|{first}"   # a higher total helps the over; a higher home line helps the away side
                 a = f"{nick(g['away'])} {sg(-old['line'])} to {sg(-c['line'])}" if typ == "spread" else f"{old['line']:g} to {c['line']:g}"
-                out.append((0, k, f"{side(g, typ, first, c['line'])}, {name}: line moving", f"**{name}**, {t}\n\nPinnacle's {what} went from {a} in the last 6 hours (opened {sg(-o['line']) if typ == 'spread' else format(o['line'], 'g')}).\n\n**Look for {best(g, typ, first, m)}.** Only a play if your book has not caught up."))
+                out.append((0, k, f"{side(g, typ, first, c['line'])}, {name}: line moving", f"**{name}**, {t}\n\nPinnacle's {what} went from {a} in the last 6 hours (opened {sg(-o['line']) if typ == 'spread' else format(o['line'], 'g')}).\n\n**Look for {best(g, typ, first, m)}.** Only a play if your book has not caught up.", rec("move", g, typ, first, c)))
             elif c["line"] == o["line"] and min(c["a"], c["b"]) <= -114:
                 first = c["a"] < c["b"]; p, q = imp(c["a"]), imp(c["b"]); f = max(p, q) / (p + q); k = f"{gid}|{typ}|heavy|{first}"; b = best(g, typ, first, m)
-                out.append((1, k, f"{side(g, typ, first, c['line'])}, {name}: heavy, hasn't moved", f"**{name}**, {t}\n\nPinnacle is {min(c['a'], c['b'])} on {side(g, typ, first, c['line'])}, and the number is still where it opened. It often moves that way next.\n\n**Look for {side(g, typ, first, c['line'])} at {american(1.02 / f)} or better**" + (f", or {b}." if b else ".")))
+                out.append((1, k, f"{side(g, typ, first, c['line'])}, {name}: heavy, hasn't moved", f"**{name}**, {t}\n\nPinnacle is {min(c['a'], c['b'])} on {side(g, typ, first, c['line'])}, and the number is still where it opened. It often moves that way next.\n\n**Look for {side(g, typ, first, c['line'])} at {american(1.02 / f)} or better**" + (f", or {b}." if b else "."), rec("heavy", g, typ, first, c)))
     for k, w in weather.items():
         if w.get("status") == "forecast" and soon(when(w["kick_utc"])) and (w["wind_mph"] >= 15 or w["gust_mph"] >= 25):
             g = next((g for g in state["games"].values() if g["league"] == "NFL" and abs((when(g["start"]) - when(w["kick_utc"])).total_seconds()) < 3600 and TEAM.get(w["home"]) == nick(g["home"])), None)
             if g and "total" in g["markets"]:
                 name = f"{nick(g['away'])} at {nick(g['home'])}"; ln = g["markets"]["total"]["cur"]["line"]
-                out.append((0, f"{k}|wind", f"Under {ln:g}, {name}: wind", f"**{name}**, {clock(when(g['start']))}\n\nForecast is {w['wind_mph']:.0f} mph with gusts to {w['gust_mph']:.0f}. Unders in 15 mph wind have won 56% of 459 games since 2006.\n\n**Look for Under {ln:g} at -110 or better.**"))
+                out.append((0, f"{k}|wind", f"Under {ln:g}, {name}: wind", f"**{name}**, {clock(when(g['start']))}\n\nForecast is {w['wind_mph']:.0f} mph with gusts to {w['gust_mph']:.0f}. Unders in 15 mph wind have won 56% of 459 games since 2006.\n\n**Look for Under {ln:g} at -110 or better.**", rec("wind", g, "total", False, g["markets"]["total"]["cur"])))
     P = []
     for pid, p in state["props"].items():
         if not soon(when(p["start"])) or now - when(p["seen"]) > timedelta(hours=1): continue
@@ -84,7 +102,7 @@ def check(state, weather, sent, now):
         if not old or old["line"] != ln or small(p["stat"], ln): continue
         p1, q1, p0, q0 = imp(c["a"]), imp(c["b"]), imp(old["a"]), imp(old["b"]); f1, f0 = p1 / (p1 + q1), p0 / (p0 + q0); first = f1 > f0; now_f, was_f = (f1, f0) if first else (1 - f1, 1 - f0); pr, was = (c["a"], old["a"]) if first else (c["b"], old["b"])
         if now_f >= .54 and now_f - was_f >= .03 and pr >= -165:
-            s = "Over" if first else "Under"; P.append((now_f - was_f, f"{pid}|prop|{first}", f"{p['player']} {s.lower()} {ln:g} {p['stat'].lower()}: getting stronger", f"**{p['player']}, {s} {ln:g} {p['stat'].lower()}**\n\n{nick(p['away'])} at {nick(p['home'])}, {clock(when(p['start']))}\n\nPinnacle went from {was:+d} to {pr:+d} in the last 3 hours, with the line still {ln:g}.\n\n**Check it in Courtline first,** then look for a book that is behind."))
+            s = "Over" if first else "Under"; P.append((now_f - was_f, f"{pid}|prop|{first}", f"{p['player']} {s.lower()} {ln:g} {p['stat'].lower()}: getting stronger", f"**{p['player']}, {s} {ln:g} {p['stat'].lower()}**\n\n{nick(p['away'])} at {nick(p['home'])}, {clock(when(p['start']))}\n\nPinnacle went from {was:+d} to {pr:+d} in the last 3 hours, with the line still {ln:g}.\n\n**Check it in Courtline first,** then look for a book that is behind.", rec("prop", p, p["stat"], first, c)))
     out += [(2, *x[1:]) for x in sorted(P, reverse=True)]
     today = str(day); n = sum(v == today for v in sent.values()); np_ = sum(v == today and "|prop|" in k for k, v in sent.items()); pick = []
     for x in sorted(out, key=lambda x: x[0]):
@@ -98,15 +116,18 @@ TEAM = {"ARI": "Cardinals", "ATL": "Falcons", "BAL": "Ravens", "BUF": "Bills", "
 
 def main():
     now = datetime.now(timezone.utc)
+    state = json.load(open("docs/data/state.json")); log = json.load(open(LOG)) if os.path.exists(LOG) else {}
+    follow(log, state, now); json.dump(log, open(LOG, "w"), indent=0)
     if not 9 <= now.astimezone(CT).hour < 22: return 0
-    state = json.load(open("docs/data/state.json")); sent = json.load(open(SENT)) if os.path.exists(SENT) else {}
+    sent = json.load(open(SENT)) if os.path.exists(SENT) else {}
     try: weather = json.load(open("docs/history/weather_NFL_now.json"))["games"]
     except Exception: weather = {}
     pick, _ = check(state, weather, sent, now); repo = os.environ["REPO"]; today = str(now.astimezone(CT).date())
-    for _, key, title, body in pick:
+    for _, key, title, body, row in pick:
         r = subprocess.run(["gh", "issue", "create", "-R", repo, "--title", title, "--body", body, "--assignee", repo.split("/")[0]], capture_output=True, text=True)
         if r.returncode: print("alert failed", r.stderr[:200]); break
-        sent[key] = today; print("sent:", title)
+        sent[key] = today; log[key] = {**row, "sent": now.isoformat(timespec="seconds"), "title": title.split(":")[0]}; print("sent:", title)
+    json.dump(log, open(LOG, "w"), indent=0)
     keep = str(now.astimezone(CT).date() - timedelta(days=5)); json.dump({k: v for k, v in sent.items() if v >= keep}, open(SENT, "w"), indent=0)
     return 0
 

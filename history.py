@@ -3,7 +3,7 @@
 Writes to docs/history. Only changes are added, so files stay small.
 Lines come from every saved version of docs/data/latest.json, so no move is missed.
 """
-import csv, json, os, subprocess, sys, time, urllib.request
+import csv, json, os, subprocess, sys, time, unicodedata, urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -155,10 +155,62 @@ def track():
     save(path, {"checked_utc": now.isoformat(timespec="seconds"), "games": old}); return len(old)
 
 
+def clean(n):
+    n = unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower().replace(".", "").replace("'", "").replace("-", " ").split()
+    return " ".join(w for w in n if w not in ("jr", "sr", "ii", "iii", "iv"))
+
+
+def num(x):
+    try: return float(str(x).split("/")[0].split("-")[0])
+    except ValueError: return 0.0
+
+
+def stat(row, what):
+    """one player's number from an ESPN box score, or None if we do not grade that stat"""
+    nba = {"Points": ["PTS"], "Rebounds": ["REB"], "Assists": ["AST"], "Pts & Rebs & Asts": ["PTS", "REB", "AST"]}
+    nfl = {"Receiving Yards": ["receiving YDS"], "Receptions": ["receiving REC"], "Rushing Yards": ["rushing YDS"], "Rush Attempts": ["rushing CAR"], "Passing Yards": ["passing YDS"], "Pass Completions": ["passing C/ATT"]}
+    if what == "Pass Attempts": return float(row["passing C/ATT"].split("/")[1]) if "passing C/ATT" in row else 0.0
+    keys = nba.get(what) or nfl.get(what)
+    return sum(num(row.get(k, 0)) for k in keys) if keys else None
+
+
+def alert_results():
+    """Win or lose for every alert Dan was sent, at the number Pinnacle had when it went out"""
+    path = f"{OUT}/alert_results.json"; log = load("docs/data/alert_log.json", {}); old = load(path, {"alerts": {}})["alerts"]; now = datetime.now(timezone.utc); boards = {}; sheets = {}; last = lambda n: n.split()[-1]
+    def get(u):
+        with urllib.request.urlopen(urllib.request.Request(f"{ESPN}/{u}", headers={"User-Agent": "courtline-history"}), timeout=30) as r: return json.load(r)
+    for k, x in log.items():
+        if "won" in old.get(k, {}): continue
+        row = old[k] = dict(x); t = datetime.fromisoformat(x["t"].replace("Z", "+00:00"))
+        if not timedelta(hours=2) < now - t < timedelta(days=20): continue
+        sp = SPORTS[x["l"]][0]; day = t.astimezone(ET).strftime("%Y%m%d"); b = boards.get((sp, day)) or boards.setdefault((sp, day), get(f"{sp}/scoreboard?dates={day}&limit=100"))
+        e = next((e for e in b.get("events", []) if {last(c["team"]["displayName"]) for c in e["competitions"][0]["competitors"]} == {last(x["a"]), last(x["h"])}), None)
+        if not e or not (e.get("status") or {}).get("type", {}).get("completed"): continue
+        pts = {last(c["team"]["displayName"]): int(c["score"]) for c in e["competitions"][0]["competitors"]}; s = 1 if x["side"] in ("over", "away", "home") else -1
+        if x["kind"] == "prop":
+            if e["id"] not in sheets:
+                P = sheets[e["id"]] = {}
+                for team in get(f"{sp}/summary?event={e['id']}").get("boxscore", {}).get("players", []):
+                    for c in team.get("statistics", []):
+                        for a in c.get("athletes", []):
+                            if a.get("didNotPlay") or not a.get("stats"): continue
+                            o = P.setdefault(clean(a["athlete"]["displayName"]), {})
+                            for l, v in zip(c.get("labels") or c.get("names"), a["stats"]): o[(c["name"] + " " if x["l"] == "NFL" else "") + l] = v
+            P = sheets[e["id"]]
+            if not P: continue
+            me = P.get(clean(x["p"])); got = stat(me, x["what"]) if me else None
+            if got is None: row["won"] = None; continue   # did not play, or no stat line: no result
+            d = (got - x["line"]) * s
+        elif x["what"] == "total": got = sum(pts.values()); d = (got - x["line"]) * s
+        else: got = (pts[last(x["a"])] - pts[last(x["h"])]) * (1 if x["side"] == "away" else -1); d = got + x["line"]
+        row["got"] = got; row["won"] = 1 if d > 0 else 0 if d < 0 else None
+    save(path, {"checked_utc": now.isoformat(timespec="seconds"), "alerts": old}); return sum("won" in v for v in old.values())
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     failed = []
-    for name, job in [("lines", lines), *((f"{s} injuries", lambda s=s: injuries(s)) for s in SPORTS), ("finished games", track)]:
+    for name, job in [("lines", lines), *((f"{s} injuries", lambda s=s: injuries(s)) for s in SPORTS), ("finished games", track), ("alert results", alert_results)]:
         try:
             print(f"{name}: {job()} changes saved")
         except Exception as e:  # one source failing must not stop the others
