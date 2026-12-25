@@ -1,5 +1,5 @@
 {
- "updated_ct": "Fri Dec 25, 01:17 PM CT",
+ "updated_ct": "Fri Dec 25, 01:25 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -3424,27 +3424,6 @@
    "line_move": 0.0,
    "changes": 3,
    "last_line_move_ct": null,
-   "max_risk": 500
-  },
-  {
-   "id": "1642573297",
-   "league": "NFL",
-   "player": "Emanuel Wilson",
-   "stat": "Rushing Yards",
-   "away": "Los Angeles Rams",
-   "home": "Seattle Seahawks",
-   "start": "2026-12-26T01:15:00Z",
-   "start_ct": "Fri 12/25 07:15 PM",
-   "line": 47.5,
-   "over_price": -107,
-   "under_price": -119,
-   "nv_over_pct": 48.8,
-   "open_line": 71.5,
-   "open_over_price": -113,
-   "open_under_price": -113,
-   "line_move": -24.0,
-   "changes": 7,
-   "last_line_move_ct": "09:17 AM",
    "max_risk": 500
   },
   {
