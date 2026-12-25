@@ -1,6 +1,8 @@
 name: Update Pinnacle board
 # One long-running job refreshes the board every ~8 minutes for ~5h45m,
 # then starts the next run itself. The cron is only a backup in case the chain breaks.
+# It also starts the injury, line and weather save about every half hour and the game
+# projections about every hour, because GitHub's own timer can run hours late.
 on:
   schedule:
     - cron: "17 * * * *"
@@ -21,10 +23,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Refresh loop
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
           git config user.name "board-bot"
           git config user.email "board-bot@users.noreply.github.com"
           end=$((SECONDS + 20700))
+          n=0
           while [ $SECONDS -lt $end ]; do
             git pull -q --rebase || git rebase --abort || true
             python fetch.py || echo "fetch failed"
@@ -33,6 +39,9 @@ jobs:
               git commit -qm "Update board $(date -u +%H:%M)Z"
               git push -q || (git pull -q --rebase -X theirs && git push -q) || echo "push failed"
             fi
+            if [ $((n % 4)) -eq 0 ]; then gh workflow run history.yml -R "$REPO" || echo "history not started"; fi
+            if [ $((n % 8)) -eq 1 ]; then gh workflow run projections.yml -R "$REPO" || echo "projections not started"; fi
+            n=$((n + 1))
             sleep 480
           done
       - name: Start next run
