@@ -34,5 +34,19 @@
 2.5,
 -139
 ]
+},
+"1642574393|prop|True": {
+"kind": "prop",
+"l": "NBA",
+"a": "Denver Nuggets",
+"h": "Golden State Warriors",
+"t": "2026-12-26T03:40:00Z",
+"what": "Points",
+"p": "Cameron Johnson",
+"side": "over",
+"line": 11.5,
+"price": -151,
+"sent": "2026-12-25T20:58:28+00:00",
+"title": "Cameron Johnson over 11.5 points"
 }
 }
