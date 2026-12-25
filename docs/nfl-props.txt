@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 05:48 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 05:56 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -52,7 +52,7 @@ Luther Burden Touchdowns 0.5 | O +159 / U -208 | NV over 36.4% | open 0.5 | move
 Matthew Golden Receiving Yards 73.5 | O -114 / U -112 | NV over 50.2% | open 75.5 | move -2 (last 10:05 AM)
 Matthew Golden Receptions 5.5 | O +128 / U -165 | NV over 41.3% | open 5.5 | move 0
 Matthew Golden Touchdowns 0.5 | O +136 / U -176 | NV over 39.9% | open 0.5 | move 0
-Rome Odunze Receiving Yards 56.5 | O -111 / U -115 | NV over 49.6% | open 58.5 | move -2 (last 09:49 AM)
+Rome Odunze Receiving Yards 56.5 | O -113 / U -113 | NV over 50.0% | open 58.5 | move -2 (last 09:49 AM)
 Rome Odunze Receptions 3.5 | O -154 / U +120 | NV over 57.2% | open 4.5 | move -1 (last 09:49 AM)
 Rome Odunze Touchdowns 0.5 | O +147 / U -191 | NV over 38.2% | open 0.5 | move 0
 Sam Roush Receiving Yards 7.5 | O -111 / U -115 | NV over 49.6% | open 7.5 | move 0
@@ -94,7 +94,6 @@ Evan Engram Touchdowns 0.5 | O +429 / U -682 | NV over 17.8% | open 0.5 | move 0
 James Cook Receiving Yards 8.5 | O -101 / U -127 | NV over 47.3% | open 8.5 | move 0
 James Cook Receptions 1.5 | O +116 / U -149 | NV over 43.6% | open 1.5 | move 0
 James Cook Rush Attempts 18.5 | O -128 / U -100 | NV over 52.9% | open 18.5 | move 0
-James Cook Rushing Yards 89.5 | O -136 / U +107 | NV over 54.4% | open 88.5 | move +1 (last 09:49 AM)
 James Cook Touchdowns 0.5 | O -169 / U +131 | NV over 59.2% | open 0.5 | move 0
 Jaylen Waddle Receiving Yards 38.5 | O -122 / U -105 | NV over 51.8% | open 38.5 | move 0
 Jaylen Waddle Receptions 3.5 | O -123 / U -104 | NV over 52.0% | open 3.5 | move 0
@@ -116,7 +115,7 @@ Keon Coleman Receiving Yards 18.5 | O -134 / U +105 | NV over 54.0% | open 16.5 
 Keon Coleman Receptions 1.5 | O -122 / U -104 | NV over 51.9% | open 1.5 | move 0
 Keon Coleman Touchdowns 0.5 | O +328 / U -480 | NV over 22.0% | open 0.5 | move 0
 Khalil Shakir Receiving Yards 55.5 | O +108 / U -138 | NV over 45.3% | open 53.5 | move +2 (last 02:14 PM)
-Khalil Shakir Receptions 4.5 | O -100 / U -128 | NV over 47.1% | open 4.5 | move 0
+Khalil Shakir Receptions 4.5 | O -103 / U -124 | NV over 47.8% | open 4.5 | move 0
 Khalil Shakir Touchdowns 0.5 | O +218 / U -294 | NV over 29.6% | open 0.5 | move 0
 Pat Bryant Receiving Yards 60.5 | O -113 / U -113 | NV over 50.0% | open 57.5 | move +3 (last 09:49 AM)
 Pat Bryant Receptions 4.5 | O -125 / U -102 | NV over 52.4% | open 4.5 | move 0
@@ -141,7 +140,7 @@ AJ Barner Touchdowns 0.5 | O +170 / U -223 | NV over 34.9% | open 0.5 | move 0
 Blake Corum Receiving Yards 10.5 | O -113 / U -113 | NV over 50.0% | open 10.5 | move 0
 Blake Corum Receptions 1.5 | O -125 / U -102 | NV over 52.4% | open 1.5 | move 0
 Blake Corum Rush Attempts 16.5 | O -126 / U -101 | NV over 52.6% | open 17.5 | move -1 (last 10:21 AM)
-Blake Corum Rushing Yards 71.5 | O -113 / U -113 | NV over 50.0% | open 73.5 | move -2 (last 10:21 AM)
+Blake Corum Rushing Yards 71.5 | O -116 / U -110 | NV over 50.6% | open 73.5 | move -2 (last 10:21 AM)
 Blake Corum Touchdowns 0.5 | O +112 / U -143 | NV over 44.5% | open 0.5 | move 0
 Brandon McManus Field Goals 1.5 | O -116 / U -110 | NV over 50.6% | open 1.5 | move 0
 CJ Daniels Receiving Yards 5.5 | O -122 / U -105 | NV over 51.8% | open 5.5 | move 0
