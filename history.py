@@ -128,9 +128,15 @@ def track():
                 t = t.replace(tzinfo=CT).astimezone(timezone.utc)
                 if seen > t: continue
                 g = G.setdefault(r["game_id"], {"l": league, "a": r["away"], "h": r["home"], "open": float(r["total"])}); g["close"] = float(r["total"]); g["t"] = t.strftime("%Y-%m-%dT%H:%MZ")
+                # heavy but still at the opener inside the last six hours: note the side and number the first time it is seen
+                try: rows = [("total", float(r["total"]), float(r["over_price"]), float(r["under_price"])), ("spread", float(r["away_spread"]), float(r["away_price"]), float(r["home_price"]))]
+                except (ValueError, KeyError): continue
+                for m, ln, a, b in rows:
+                    first = g.setdefault("o_" + m, ln); g["c_" + m] = ln
+                    if ln == first and min(a, b) <= -114 and a != b and t - seen <= timedelta(hours=6): g.setdefault("hv", {}).setdefault(m, [1 if a < b else 2, ln])
     need = {}
     for k, g in G.items():
-        if k in old: continue
+        if k in old and "m" in old[k]: continue
         t = datetime.fromisoformat(g["t"].replace("Z", "+00:00"))
         if timedelta(hours=4) < now - t < timedelta(days=25): need.setdefault((g["l"], t.astimezone(ET).strftime("%Y%m%d")), []).append(k)
     last = lambda n: n.split()[-1]
@@ -139,11 +145,11 @@ def track():
         fin = {}
         for e in board.get("events", []):
             if (e.get("status") or {}).get("type", {}).get("completed"):
-                c = e["competitions"][0]["competitors"]; fin[frozenset(last(x["team"]["displayName"]) for x in c)] = sum(int(x["score"]) for x in c)
+                c = e["competitions"][0]["competitors"]; fin[frozenset(last(x["team"]["displayName"]) for x in c)] = {last(x["team"]["displayName"]): int(x["score"]) for x in c}
         for k in ids:
             g = G[k]; s = fin.get(frozenset((last(g["a"]), last(g["h"]))))
             if s is None: continue
-            row = {**g, "final": s}; w = blow.get((last(g["a"]), last(g["h"]))) if league == "NFL" else None
+            row = {**g, "final": sum(s.values()), "m": s[last(g["a"])] - s[last(g["h"])]}; w = blow.get((last(g["a"]), last(g["h"]))) if league == "NFL" else None
             if w and w[0][:10] == g["t"][:10]: row["wind"], row["gust"] = w[1], w[2]
             old[k] = row
     save(path, {"checked_utc": now.isoformat(timespec="seconds"), "games": old}); return len(old)
