@@ -1,0 +1,30 @@
+{
+"1641448432|total|heavy|False": {
+"kind": "heavy",
+"l": "NBA",
+"a": "Denver Nuggets",
+"h": "Golden State Warriors",
+"t": "2026-12-26T03:40:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 236.5,
+"price": -116,
+"sent": "2026-12-25T20:18:00+00:00",
+"title": "Under 236.5, Nuggets at Warriors"
+},
+"1642563602|prop|False": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Receptions",
+"p": "AJ Barner",
+"side": "under",
+"line": 2.5,
+"price": -139,
+"sent": "2026-12-25T20:18:00+00:00",
+"title": "AJ Barner under 2.5 receptions"
+}
+}
