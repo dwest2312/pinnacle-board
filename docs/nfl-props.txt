@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 01:25 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 01:33 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -134,7 +134,7 @@ Khalil Shakir Touchdowns 0.5 | O +218 / U -288 | NV over 29.8% | open 0.5 | move
 Pat Bryant Receiving Yards 60.5 | O -117 / U -107 | NV over 51.1% | open 57.5 | move +3 (last 09:49 AM)
 Pat Bryant Receptions 4.5 | O -113 / U -111 | NV over 50.2% | open 4.5 | move 0
 Pat Bryant Touchdowns 0.5 | O +176 / U -227 | NV over 34.3% | open 0.5 | move 0
-RJ Harvey Receiving Yards 32.5 | O -122 / U -103 | NV over 52.0% | open 30.5 | move +2 (last 08:53 AM)
+RJ Harvey Receiving Yards 32.5 | O -122 / U -102 | NV over 52.1% | open 30.5 | move +2 (last 08:53 AM)
 RJ Harvey Receptions 3.5 | O -185 / U +145 | NV over 61.4% | open 3.5 | move 0
 RJ Harvey Rush Attempts 4.5 | O -129 / U +103 | NV over 53.3% | open 4.5 | move 0
 RJ Harvey Rushing Yards 18.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move -1 (last 08:53 AM)
@@ -180,8 +180,8 @@ Konata Mumpfield Receptions 3.5 | O -111 / U -115 | NV over 49.6% | open 3.5 | m
 Konata Mumpfield Touchdowns 0.5 | O +334 / U -490 | NV over 21.7% | open 0.5 | move 0
 Kyren Williams Receiving Yards 14.5 | O -117 / U -109 | NV over 50.8% | open 14.5 | move 0
 Kyren Williams Receptions 2.5 | O -116 / U -110 | NV over 50.6% | open 2.5 | move 0
-Kyren Williams Rush Attempts 5.5 | O -114 / U -112 | NV over 50.2% | open 6.5 | move -1 (last 02:46 PM)
-Kyren Williams Rushing Yards 20.5 | O -113 / U -113 | NV over 50.0% | open 23.5 | move -3 (last 02:30 PM)
+Kyren Williams Rush Attempts 5.5 | O -113 / U -113 | NV over 50.0% | open 6.5 | move -1 (last 02:46 PM)
+Kyren Williams Rushing Yards 20.5 | O -112 / U -114 | NV over 49.8% | open 23.5 | move -3 (last 02:30 PM)
 Kyren Williams Touchdowns 0.5 | O +282 / U -398 | NV over 24.7% | open 0.5 | move 0
 Matthew Stafford Interceptions 0.5 | O -133 / U +104 | NV over 53.8% | open 0.5 | move 0
 Matthew Stafford Pass Attempts 30.5 | O -106 / U -120 | NV over 48.5% | open 32.5 | move -2 (last 04:55 PM)
@@ -478,7 +478,7 @@ Braelon Allen Rush Attempts 13.5 | O -138 / U +104 | NV over 54.2% | open 13.5 |
 Braelon Allen Rushing Yards 58.5 | O -114 / U -114 | NV over 50.0% | open 58.5 | move 0
 Breece Hall Receiving Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 15.5 | move 0
 Breece Hall Receptions 2.5 | O +116 / U -154 | NV over 43.3% | open 2.5 | move 0
-Breece Hall Rush Attempts 10.5 | O -146 / U +110 | NV over 55.5% | open 10.5 | move 0
+Breece Hall Rush Attempts 10.5 | O -157 / U +118 | NV over 57.1% | open 10.5 | move 0
 Breece Hall Rushing Yards 42.5 | O -114 / U -114 | NV over 50.0% | open 42.5 | move 0
 DeMario Douglas Receiving Yards 26.5 | O -115 / U -115 | NV over 50.0% | open 26.5 | move 0
 DeMario Douglas Receptions 2.5 | O -102 / U -130 | NV over 47.2% | open 2.5 | move 0
@@ -641,7 +641,7 @@ Jahmyr Gibbs Receiving Yards 35.5 | O -114 / U -114 | NV over 50.0% | open 35.5 
 Jahmyr Gibbs Receptions 4.5 | O +106 / U -140 | NV over 45.4% | open 4.5 | move 0
 Jahmyr Gibbs Rush Attempts 20.5 | O -120 / U -110 | NV over 51.0% | open 20.5 | move 0
 Jahmyr Gibbs Rushing Yards 108.5 | O +106 / U -140 | NV over 45.4% | open 108.5 | move 0
-Jameis Winston Rush Attempts 1.5 | O -162 / U +121 | NV over 57.7% | open 1.5 | move 0
+Jameis Winston Rush Attempts 1.5 | O -156 / U +117 | NV over 56.9% | open 1.5 | move 0
 Jared Goff Pass Attempts 32.5 | O -108 / U -122 | NV over 48.6% | open 32.5 | move 0
 Jared Goff Pass Completions 22.5 | O -104 / U -128 | NV over 47.6% | open 22.5 | move 0
 Jared Goff Passing Yards 257.5 | O -114 / U -114 | NV over 50.0% | open 257.5 | move 0
