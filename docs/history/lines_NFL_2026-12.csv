@@ -1234,3 +1234,8 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-25T20:34:18+00:00,1641979941,Fri 12/25 07:15 PM,Los Angeles Rams,Seattle Seahawks,3.5,-101,-109,38.0,-108,-104
 2026-12-25T20:42:21+00:00,1641978787,Fri 12/25 03:30 PM,Buffalo Bills,Denver Broncos,-3.0,-103,-107,52.5,-113,100
 2026-12-25T20:42:21+00:00,1642077234,Sun 12/27 12:00 PM,Tampa Bay Buccaneers,Atlanta Falcons,-3.0,-102,-110,42.5,103,-118
+2026-12-25T20:58:27+00:00,1641978787,Fri 12/25 03:30 PM,Buffalo Bills,Denver Broncos,-3.0,-104,-106,52.5,-113,101
+2026-12-25T20:58:27+00:00,1641979941,Fri 12/25 07:15 PM,Los Angeles Rams,Seattle Seahawks,3.5,105,-116,38.0,-108,-104
+2026-12-25T21:14:34+00:00,1641978787,Fri 12/25 03:30 PM,Buffalo Bills,Denver Broncos,-3.0,-103,-107,52.5,-113,101
+2026-12-25T21:14:34+00:00,1642077234,Sun 12/27 12:00 PM,Tampa Bay Buccaneers,Atlanta Falcons,-3.0,-114,101,41.0,-109,-105
+2026-12-25T21:14:34+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,3.0,-108,-104,41.0,-111,-103
