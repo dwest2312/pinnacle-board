@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 06:04 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 06:12 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -27,7 +27,7 @@ D'Andre Swift Rush Attempts 12.5 | O +112 / U -143 | NV over 44.5% | open 12.5 |
 D'Andre Swift Rushing Yards 46.5 | O -118 / U -108 | NV over 51.0% | open 46.5 | move 0
 D'Andre Swift Touchdowns 0.5 | O +102 / U -130 | NV over 46.7% | open 0.5 | move 0
 Jonnu Smith Receiving Yards 16.5 | O -107 / U -119 | NV over 48.8% | open 12.5 | move +4 (last 09:49 AM)
-Jonnu Smith Receptions 1.5 | O -138 / U +108 | NV over 54.7% | open 1.5 | move 0
+Jonnu Smith Receptions 1.5 | O -131 / U +102 | NV over 53.4% | open 1.5 | move 0
 Jordan Love Interceptions 0.5 | O -133 / U +104 | NV over 53.8% | open 0.5 | move 0
 Jordan Love Pass Attempts 35.5 | O -132 / U +103 | NV over 53.6% | open 36.5 | move -1 (last 09:49 AM)
 Jordan Love Pass Completions 21.5 | O -113 / U -113 | NV over 50.0% | open 21.5 | move 0
@@ -122,9 +122,9 @@ Pat Bryant Receptions 4.5 | O -125 / U -102 | NV over 52.4% | open 4.5 | move 0
 Pat Bryant Touchdowns 0.5 | O +177 / U -233 | NV over 34.0% | open 0.5 | move 0
 RJ Harvey Receiving Yards 31.5 | O -115 / U -111 | NV over 50.4% | open 30.5 | move +1 (last 09:49 AM)
 RJ Harvey Receptions 3.5 | O -179 / U +138 | NV over 60.4% | open 3.5 | move 0
-RJ Harvey Rush Attempts 4.5 | O -135 / U +106 | NV over 54.2% | open 4.5 | move 0
+RJ Harvey Rush Attempts 4.5 | O -134 / U +105 | NV over 54.0% | open 4.5 | move 0
 RJ Harvey Rushing Yards 19.5 | O -104 / U -123 | NV over 48.0% | open 19.5 | move 0
-RJ Harvey Touchdowns 0.5 | O +188 / U -249 | NV over 32.7% | open 0.5 | move 0
+RJ Harvey Touchdowns 0.5 | O +232 / U -316 | NV over 28.4% | open 0.5 | move 0
 Ray Davis Rushing Yards 3.5 | O -100 / U -128 | NV over 47.1% | open 3.5 | move 0
 Troy Franklin Receiving Yards 6.5 | O -130 / U +102 | NV over 53.3% | open 6.5 | move 0
 Troy Franklin Receptions 0.5 | O -193 / U +148 | NV over 62.0% | open 0.5 | move 0
@@ -165,7 +165,7 @@ Konata Mumpfield Receptions 3.5 | O -111 / U -115 | NV over 49.6% | open 3.5 | m
 Konata Mumpfield Touchdowns 0.5 | O +313 / U -453 | NV over 22.8% | open 0.5 | move 0
 Kyren Williams Receiving Yards 14.5 | O -116 / U -110 | NV over 50.6% | open 14.5 | move 0
 Kyren Williams Receptions 2.5 | O -116 / U -110 | NV over 50.6% | open 2.5 | move 0
-Kyren Williams Rush Attempts 5.5 | O -115 / U -111 | NV over 50.4% | open 6.5 | move -1 (last 02:46 PM)
+Kyren Williams Rush Attempts 5.5 | O -114 / U -112 | NV over 50.2% | open 6.5 | move -1 (last 02:46 PM)
 Kyren Williams Rushing Yards 20.5 | O -113 / U -113 | NV over 50.0% | open 23.5 | move -3 (last 02:30 PM)
 Kyren Williams Touchdowns 0.5 | O +282 / U -398 | NV over 24.7% | open 0.5 | move 0
 Matthew Stafford Interceptions 0.5 | O -132 / U +103 | NV over 53.6% | open 0.5 | move 0
@@ -188,7 +188,7 @@ Tory Horton Receptions 0.5 | O -129 / U +101 | NV over 53.1% | open 0.5 | move 0
 Tutu Atwell Receiving Yards 10.5 | O -113 / U -113 | NV over 50.0% | open 10.5 | move 0
 Tutu Atwell Receptions 1.5 | O +196 / U -262 | NV over 31.8% | open 1.5 | move 0
 Tyler Higbee Receiving Yards 27.5 | O -113 / U -113 | NV over 50.0% | open 27.5 | move 0
-Tyler Higbee Receptions 2.5 | O -153 / U +119 | NV over 57.0% | open 2.5 | move 0
+Tyler Higbee Receptions 2.5 | O -144 / U +113 | NV over 55.7% | open 2.5 | move 0
 Tyler Higbee Touchdowns 0.5 | O +408 / U -637 | NV over 18.6% | open 0.5 | move 0
 Xavier Smith Receiving Yards 3.5 | O -107 / U -119 | NV over 48.8% | open 3.5 | move 0
 Xavier Smith Receptions 0.5 | O -148 / U +116 | NV over 56.3% | open 0.5 | move 0
