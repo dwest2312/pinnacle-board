@@ -83,6 +83,10 @@
 "line": 6.5,
 "price": -148,
 "sent": "2026-12-25T21:54:52+00:00",
-"title": "Draymond Green under 6.5 assists"
+"title": "Draymond Green under 6.5 assists",
+"last": [
+6.5,
+-148
+]
 }
 }

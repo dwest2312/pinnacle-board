@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 03:54 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 04:02 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -95,7 +95,7 @@ Cooper Kupp Receptions 2.5 | O +129 / U -164 | NV over 41.3% | open 2.5 | move 0
 Cooper Kupp Touchdowns 0.5 | O +332 / U -472 | NV over 21.9% | open 0.5 | move 0
 Emanuel Wilson Receiving Yards 12.5 | O -105 / U -120 | NV over 48.4% | open 13.5 | move -1 (last 08:53 AM)
 Emanuel Wilson Receptions 2.5 | O +149 / U -190 | NV over 38.0% | open 2.5 | move 0
-Emanuel Wilson Rushing Yards 47.5 | O -104 / U -120 | NV over 48.3% | open 47.5 | move 0
+Emanuel Wilson Rushing Yards 47.5 | O -105 / U -120 | NV over 48.4% | open 47.5 | move 0
 Emanuel Wilson Touchdowns 0.5 | O +144 / U -184 | NV over 38.7% | open 0.5 | move 0
 Jason Myers Field Goals 1.5 | O -155 / U +128 | NV over 58.1% | open 1.5 | move 0
 Jaxon Smith-Njigba Receiving Yards 97.5 | O -112 / U -112 | NV over 50.0% | open 96.5 | move +1 (last 08:53 AM)
@@ -350,7 +350,7 @@ Justin Herbert Touchdown Passes 1.5 | O +106 / U -140 | NV over 45.4% | open 1.5
 Kevin Coleman Receiving Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 13.5 | move 0
 Kevin Coleman Receptions 1.5 | O +108 / U -144 | NV over 44.9% | open 1.5 | move 0
 Ladd McConkey Receiving Yards 61.5 | O -114 / U -114 | NV over 50.0% | open 61.5 | move 0
-Ladd McConkey Receptions 4.5 | O -155 / U +116 | NV over 56.8% | open 4.5 | move 0
+Ladd McConkey Receptions 4.5 | O -153 / U +115 | NV over 56.5% | open 4.5 | move 0
 Malik Willis Pass Attempts 28.5 | O -101 / U -131 | NV over 47.0% | open 28.5 | move 0
 Malik Willis Pass Completions 17.5 | O -101 / U -131 | NV over 47.0% | open 17.5 | move 0
 Malik Willis Passing Yards 192.5 | O -114 / U -114 | NV over 50.0% | open 192.5 | move 0
@@ -482,7 +482,7 @@ Ashton Jeanty Receptions 3.5 | O -160 / U +120 | NV over 57.5% | open 3.5 | move
 Ashton Jeanty Rush Attempts 11.5 | O -148 / U +112 | NV over 55.9% | open 11.5 | move 0
 Ashton Jeanty Rushing Yards 43.5 | O -114 / U -114 | NV over 50.0% | open 43.5 | move 0
 Brock Bowers Receiving Yards 78.5 | O -114 / U -114 | NV over 50.0% | open 78.5 | move 0
-Brock Bowers Receptions 5.5 | O -144 / U +108 | NV over 55.1% | open 5.5 | move 0
+Brock Bowers Receptions 5.5 | O -144 / U +109 | NV over 55.2% | open 5.5 | move 0
 Cam Ward Pass Attempts 34.5 | O -108 / U -122 | NV over 48.6% | open 34.5 | move 0
 Cam Ward Pass Completions 22.5 | O -130 / U -102 | NV over 52.8% | open 22.5 | move 0
 Cam Ward Passing Yards 229.5 | O -114 / U -114 | NV over 50.0% | open 229.5 | move 0
@@ -506,8 +506,8 @@ Tre Tucker Receiving Yards 30.5 | O -115 / U -115 | NV over 50.0% | open 30.5 | 
 Tre Tucker Receptions 2.5 | O -106 / U -125 | NV over 48.1% | open 2.5 | move 0
 
 == Sun 12/27 03:25 PM | San Francisco 49ers @ Kansas City Chiefs ==
-Brock Purdy Pass Attempts 32.5 | O -104 / U -128 | NV over 47.6% | open 32.5 | move 0
-Brock Purdy Pass Completions 22.5 | O +102 / U -136 | NV over 46.2% | open 22.5 | move 0
+Brock Purdy Pass Attempts 32.5 | O +119 / U -158 | NV over 42.7% | open 32.5 | move 0
+Brock Purdy Pass Completions 22.5 | O +126 / U -168 | NV over 41.4% | open 22.5 | move 0
 Brock Purdy Passing Yards 259.5 | O -105 / U -126 | NV over 47.9% | open 259.5 | move 0
 Brock Purdy Rush Attempts 3.5 | O -138 / U +104 | NV over 54.2% | open 3.5 | move 0
 Brock Purdy Rushing Yards 16.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move 0
