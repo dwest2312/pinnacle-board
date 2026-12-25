@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 04:10 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 04:19 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -96,7 +96,7 @@ Cooper Kupp Touchdowns 0.5 | O +332 / U -472 | NV over 21.9% | open 0.5 | move 0
 Emanuel Wilson Receiving Yards 12.5 | O -105 / U -120 | NV over 48.4% | open 13.5 | move -1 (last 08:53 AM)
 Emanuel Wilson Receptions 2.5 | O +149 / U -190 | NV over 38.0% | open 2.5 | move 0
 Emanuel Wilson Rushing Yards 47.5 | O -105 / U -120 | NV over 48.4% | open 47.5 | move 0
-Emanuel Wilson Touchdowns 0.5 | O +144 / U -184 | NV over 38.7% | open 0.5 | move 0
+Emanuel Wilson Touchdowns 0.5 | O +145 / U -184 | NV over 38.6% | open 0.5 | move 0
 Jason Myers Field Goals 1.5 | O -155 / U +128 | NV over 58.1% | open 1.5 | move 0
 Jaxon Smith-Njigba Receiving Yards 97.5 | O -112 / U -112 | NV over 50.0% | open 96.5 | move +1 (last 08:53 AM)
 Jaxon Smith-Njigba Receptions 6.5 | O -125 / U -101 | NV over 52.5% | open 6.5 | move 0
@@ -117,7 +117,7 @@ Matthew Stafford Rushing Yards 0.5 | O -103 / U -121 | NV over 48.1% | open 0.5 
 Matthew Stafford Touchdown Passes 1.5 | O +186 / U -241 | NV over 33.1% | open 1.5 | move 0
 Rashid Shaheed Receiving Yards 16.5 | O -112 / U -112 | NV over 50.0% | open 15.5 | move +1 (last 09:49 AM)
 Rashid Shaheed Receptions 1.5 | O -134 / U +107 | NV over 54.2% | open 1.5 | move 0
-Rashid Shaheed Touchdowns 0.5 | O +556 / U -944 | NV over 14.4% | open 0.5 | move 0
+Rashid Shaheed Touchdowns 0.5 | O +552 / U -934 | NV over 14.5% | open 0.5 | move 0
 Sam Darnold Interceptions 0.5 | O -127 / U +101 | NV over 52.9% | open 0.5 | move 0
 Sam Darnold Pass Attempts 29.5 | O -118 / U -106 | NV over 51.3% | open 28.5 | move +1 (last 08:53 AM)
 Sam Darnold Pass Completions 19.5 | O +100 / U -125 | NV over 47.4% | open 19.5 | move 0
@@ -273,7 +273,7 @@ Baker Mayfield Touchdown Passes 1.5 | O +124 / U -166 | NV over 41.7% | open 1.5
 Cade Otton Receiving Yards 27.5 | O -114 / U -114 | NV over 50.0% | open 27.5 | move 0
 Cade Otton Receptions 3.5 | O +116 / U -155 | NV over 43.2% | open 3.5 | move 0
 Chris Godwin Jr. Receiving Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
-Chris Godwin Jr. Receptions 1.5 | O -128 / U -104 | NV over 52.4% | open 1.5 | move 0
+Chris Godwin Jr. Receptions 1.5 | O -128 / U -103 | NV over 52.5% | open 1.5 | move 0
 Daniel Jones Pass Attempts 31.5 | O -110 / U -120 | NV over 49.0% | open 31.5 | move 0
 Daniel Jones Pass Completions 18.5 | O -122 / U -108 | NV over 51.4% | open 18.5 | move 0
 Daniel Jones Passing Yards 205.5 | O -114 / U -114 | NV over 50.0% | open 205.5 | move 0
@@ -455,18 +455,18 @@ Germie Bernard Receiving Yards 26.5 | O -114 / U -114 | NV over 50.0% | open 26.
 Germie Bernard Receptions 2.5 | O -198 / U +147 | NV over 62.1% | open 2.5 | move 0
 Jalen Coker Receiving Yards 44.5 | O -114 / U -114 | NV over 50.0% | open 44.5 | move 0
 Jalen Coker Receptions 3.5 | O -118 / U -112 | NV over 50.6% | open 3.5 | move 0
-Jaylen Warren Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
+Jaylen Warren Receiving Yards 17.5 | O -115 / U -115 | NV over 50.0% | open 17.5 | move 0
 Jaylen Warren Receptions 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | move 0
 Jaylen Warren Rush Attempts 12.5 | O -128 / U -104 | NV over 52.4% | open 12.5 | move 0
 Jaylen Warren Rushing Yards 54.5 | O -112 / U -118 | NV over 49.4% | open 54.5 | move 0
 Jonathon Brooks Rushing Yards 16.5 | O -113 / U -117 | NV over 49.6% | open 16.5 | move 0
 Michael Pittman Jr. Receiving Yards 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
-Michael Pittman Jr. Receptions 1.5 | O +154 / U -210 | NV over 36.8% | open 1.5 | move 0
+Michael Pittman Jr. Receptions 1.5 | O +153 / U -207 | NV over 37.0% | open 1.5 | move 0
 Rico Dowdle Receiving Yards 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
 Rico Dowdle Receptions 1.5 | O -108 / U -122 | NV over 48.6% | open 1.5 | move 0
 Rico Dowdle Rush Attempts 9.5 | O -108 / U -122 | NV over 48.6% | open 9.5 | move 0
 Rico Dowdle Rushing Yards 38.5 | O -114 / U -114 | NV over 50.0% | open 38.5 | move 0
-Roman Wilson Receiving Yards 5.5 | O -102 / U -128 | NV over 47.4% | open 5.5 | move 0
+Roman Wilson Receiving Yards 5.5 | O -103 / U -129 | NV over 47.4% | open 5.5 | move 0
 Roman Wilson Receptions 0.5 | O -158 / U +118 | NV over 57.2% | open 0.5 | move 0
 Tetairoa McMillan Receiving Yards 67.5 | O -114 / U -114 | NV over 50.0% | open 67.5 | move 0
 Tetairoa McMillan Receptions 5.5 | O -102 / U -130 | NV over 47.2% | open 5.5 | move 0
