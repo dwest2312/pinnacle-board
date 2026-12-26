@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Sat Dec 26, 01:32 PM CT
+PINNACLE BOARD - updated Sat Dec 26, 01:40 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (12 games) ==
 Sat 12/26 03:30 PM | Cincinnati Bengals @ Indianapolis Colts
-  SPREAD: Cincinnati Bengals -10 (+102) / Indianapolis Colts +10 (-113) | open Indianapolis Colts +7.5 | move +2.5 | last line move 07:53 AM
-  ALT SPREADS (Indianapolis Colts): +7.5 +116/-132, +8 +110/-125, +8.5 +103/-117, +9 +100/-112, +9.5 -103/-108, +10.5 -125/+112, +11 -133/+118, +11.5 -141/+124, +12 -146/+128, +12.5 -154/+135
+  SPREAD: Cincinnati Bengals -10 (+105) / Indianapolis Colts +10 (-116) | open Indianapolis Colts +7.5 | move +2.5 | last line move 07:53 AM
+  ALT SPREADS (Indianapolis Colts): +7.5 +113/-129, +8 +107/-121, +8.5 -100/-113, +9 -103/-109, +9.5 -106/-105, +10.5 -129/+116, +11 -137/+121, +11.5 -145/+127, +12 -150/+131, +12.5 -158/+138
   TOTAL: 53.5 O -106 / U -106 | open 53.5 | move 0 | last line move 01:24 PM
-  ALT TOTALS (O/U): 51 -152/+132, 51.5 -142/+124, 52 -133/+115, 52.5 -124/+108, 53 -115/+101, 54 +101/-116, 54.5 +109/-124, 55 +116/-133, 55.5 +124/-143, 56 +132/-153
+  ALT TOTALS (O/U): 51 -152/+132, 51.5 -143/+124, 52 -133/+116, 52.5 -124/+108, 53 -116/+101, 54 +101/-116, 54.5 +108/-124, 55 +116/-133, 55.5 +124/-143, 56 +132/-152
 Sat 12/26 07:00 PM | Washington Commanders @ Minnesota Vikings
   SPREAD: Washington Commanders +7.5 (-113) / Minnesota Vikings -7.5 (+102) | open Minnesota Vikings -7 | move -0.5 | last line move 08:29 PM
   ALT SPREADS (Minnesota Vikings): -10 +134/-153, -9.5 +123/-140, -9 +119/-135, -8.5 +115/-130, -8 +109/-121, -7 -112/+100, -6.5 -127/+113, -6 -137/+120, -5.5 -147/+128, -5 -155/+135
@@ -49,10 +49,10 @@ Sun 12/27 03:05 PM | Tennessee Titans @ Las Vegas Raiders
   TOTAL: 51.5 O -110 / U -104 | open 51.5 | move 0
   ALT TOTALS (O/U): 49 -159/+134, 49.5 -148/+126, 50 -138/+118, 50.5 -129/+110, 51 -120/+103, 52 -103/-113, 52.5 +104/-122, 53 +111/-130, 53.5 +119/-140, 54 +127/-149
 Sun 12/27 03:25 PM | San Francisco 49ers @ Kansas City Chiefs
-  SPREAD: San Francisco 49ers -3 (+103) / Kansas City Chiefs +3 (-116) | open Kansas City Chiefs +3 | move 0
-  ALT SPREADS (Kansas City Chiefs): +1 +126/-147, +1.5 +116/-135, +2 +111/-127, +2.5 +105/-119, +3.5 -141/+124, +4 -152/+132, +4.5 -160/+137, +5 -169/+144, +5.5 -175/+149
+  SPREAD: San Francisco 49ers -3 (+106) / Kansas City Chiefs +3 (-119) | open Kansas City Chiefs +3 | move 0
+  ALT SPREADS (Kansas City Chiefs): +1 +124/-144, +1.5 +114/-132, +2 +109/-125, +2.5 +103/-117, +3.5 -144/+126, +4 -155/+134, +4.5 -164/+140, +5 -172/+147, +5.5 -178/+151
   TOTAL: 47 O -105 / U -109 | open 47 | move 0
-  ALT TOTALS (O/U): 44.5 -152/+129, 45 -142/+121, 45.5 -132/+113, 46 -123/+106, 46.5 -115/-102, 47.5 +102/-118, 48 +109/-127, 48.5 +116/-136, 49 +125/-146, 49.5 +133/-156
+  ALT TOTALS (O/U): 44.5 -151/+129, 45 -142/+121, 45.5 -132/+113, 46 -123/+106, 46.5 -115/-102, 47.5 +102/-118, 48 +109/-127, 48.5 +116/-136, 49 +125/-146, 49.5 +133/-156
 Sun 12/27 07:20 PM | Jacksonville Jaguars @ Dallas Cowboys
   SPREAD: Jacksonville Jaguars -3.5 (-110) / Dallas Cowboys +3.5 (-103) | open Dallas Cowboys +3.5 | move 0 | last line move 03:25 PM
   ALT SPREADS (Dallas Cowboys): +1 +167/-198, +1.5 +154/-181, +2 +148/-174, +2.5 +140/-162, +3 +120/-136, +4 -110/-103, +4.5 -117/+103, +5 -124/+107, +5.5 -129/+111, +6 -137/+118
@@ -77,9 +77,9 @@ Sat 12/26 01:00 PM | James Madison @ Pittsburgh
   ALT TOTALS (O/U): 46 -143/+117, 46.5 -137/+113, 47 -129/+106, 47.5 -120/-101, 48.5 -102/-119, 49 +103/-125, 49.5 +108/-131, 50 +113/-138
 Sat 12/26 02:30 PM | Illinois @ North Carolina
   SPREAD: Illinois +7.5 (+101) / North Carolina -7.5 (-116) | open North Carolina -6.5 | move -1 | last line move 09:01 PM
-  ALT SPREADS (North Carolina): -9.5 +101/-120, -9 -102/-117, -8.5 -104/-114, -8 -111/-107, -7 -134/+113, -6.5 -149/+124, -6 -159/+133, -5.5 -167/+138
-  TOTAL: 46 O -112 / U -104 | open 48 | move -2 | last line move 11:39 AM
-  ALT TOTALS (O/U): 44 -151/+124, 44.5 -137/+113, 45 -128/+106, 45.5 -118/-102, 46.5 -111/-109, 47 -104/-117, 47.5 +103/-125, 48 +111/-135
+  ALT SPREADS (North Carolina): -9.5 +101/-120, -9 -102/-117, -8.5 -104/-114, -8 -111/-107, -7 -134/+113, -6.5 -149/+124, -6 -159/+132, -5.5 -167/+138
+  TOTAL: 46 O -102 / U -115 | open 48 | move -2 | last line move 11:39 AM
+  ALT TOTALS (O/U): 44 -138/+113, 44.5 -125/+103, 45 -116/-104, 45.5 -107/-113, 46.5 -100/-121, 47 +107/-129, 47.5 +113/-137, 48 +122/-149
 Sat 12/26 04:30 PM | Marshall @ Central Michigan
   SPREAD: Marshall -6.5 (-109) / Central Michigan +6.5 (-103) | open Central Michigan +2 | move +4.5 | last line move 01:08 PM
   ALT SPREADS (Central Michigan): +4.5 +118/-138, +5 +113/-133, +5.5 +108/-126, +6 +102/-119, +7 -121/+104, +7.5 -138/+118, +8 -149/+127, +8.5 -157/+134
@@ -111,10 +111,10 @@ Tue 12/29 04:30 PM | Oklahoma State @ Clemson
   TOTAL: 51.5 O -107 / U -114 | open 52 | move -0.5 | last line move 08:18 AM
   ALT TOTALS (O/U): 49.5 -141/+111, 50 -135/+107, 50.5 -129/+103, 51 -119/-106, 52 -102/-123, 52.5 +104/-131, 53 +108/-136, 53.5 +111/-140
 Tue 12/29 08:00 PM | Houston @ Oregon
-  SPREAD: Houston +3 (-100) / Oregon -3 (-117) | open Oregon -4 | move +1 | last line move 08:56 AM
-  ALT SPREADS (Oregon): -5 +115/-139, -4.5 +110/-133, -4 +104/-126, -3.5 -102/-119, -2.5 -138/+113, -2 -146/+120, -1.5 -153/+125, -1 -165/+134
-  TOTAL: 57.5 O -107 / U -113 | open 56 | move +1.5 | last line move 03:18 PM
-  ALT TOTALS (O/U): 55.5 -130/+103, 56 -126/-100, 56.5 -121/-104, 57 -115/-109, 58 -101/-124, 58.5 +105/-133, 59 +113/-143, 59.5 +120/-152
+  SPREAD: Houston +3 (-100) / Oregon -3 (-116) | open Oregon -4 | move +1 | last line move 08:56 AM
+  ALT SPREADS (Oregon): -5 +115/-140, -4.5 +110/-134, -4 +105/-127, -3.5 -101/-120, -2.5 -137/+113, -2 -146/+120, -1.5 -153/+125, -1 -165/+134
+  TOTAL: 58.5 O -107 / U -113 | open 56 | move +2.5 | last line move 01:40 PM
+  ALT TOTALS (O/U): 56.5 -138/+109, 57 -131/+104, 57.5 -124/-101, 58 -117/-107, 59 -102/-123, 59.5 +104/-131, 60 +108/-137, 60.5 +112/-142
 Wed 12/30 10:30 AM | Louisville @ Auburn
   SPREAD: Louisville +7.5 (-109) / Auburn -7.5 (-107) | open Auburn -7 | move -0.5 | last line move 10:10 AM
   ALT SPREADS (Auburn): -9.5 +110/-133, -9 +107/-130, -8.5 +104/-126, -8 -102/-119, -7 -123/+102, -6.5 -138/+114, -6 -147/+121, -5.5 -154/+126
