@@ -1575,5 +1575,43 @@
 14.5,
 -100
 ]
+},
+"1642627660|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Indiana Pacers",
+"h": "Utah Jazz",
+"t": "2026-12-26T22:10:00Z",
+"what": "Points",
+"p": "Brice Sensabaugh",
+"side": "under",
+"line": 12.5,
+"price": -130,
+"f": 0.5282,
+"open": 13.5,
+"at": "2026-12-26T21:33:46+00:00",
+"last": [
+12.5,
+-130
+]
+},
+"1642627607|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Indiana Pacers",
+"h": "Utah Jazz",
+"t": "2026-12-26T22:10:00Z",
+"what": "Points",
+"p": "Ace Bailey",
+"side": "under",
+"line": 13.5,
+"price": -117,
+"f": 0.504,
+"open": 14.5,
+"at": "2026-12-26T21:33:46+00:00",
+"last": [
+13.5,
+-117
+]
 }
 }
