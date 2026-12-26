@@ -1306,3 +1306,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-26T20:21:15+00:00,1641855786,Sat 12/26 02:30 PM,Illinois,North Carolina,8.5,-102,-110,45.0,-116,-101
 2026-12-26T20:21:15+00:00,1641849823,Sat 12/26 04:30 PM,Marshall,Central Michigan,-6.5,-114,101,43.0,-113,-103
 2026-12-26T20:21:15+00:00,1641857846,Tue 12/29 08:00 PM,Houston,Oregon,3.0,-101,-116,59.0,-113,-107
+2026-12-26T20:37:22+00:00,1641855786,Sat 12/26 02:30 PM,Illinois,North Carolina,9.5,-100,-112,45.0,-116,-100
+2026-12-26T20:53:30+00:00,1641849824,Sat 12/26 06:30 PM,Minnesota,Central Florida,3.0,100,-113,41.5,-108,-108
