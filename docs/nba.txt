@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 26, 02:53 PM CT
+PINNACLE BOARD - updated Sat Dec 26, 03:01 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -19,10 +19,10 @@ Sat 12/26 04:10 PM | Indiana Pacers @ Utah Jazz
   TOTAL: 232.5 O -107 / U -107 | open 233 | move -0.5 | last line move 12:03 PM
   ALT TOTALS (O/U): 230 -138/+117, 230.5 -131/+112, 231 -125/+107, 231.5 -119/+102, 232 -114/-103, 233 -103/-113, 233.5 +101/-118, 234 +107/-125, 234.5 +111/-130, 235 +117/-137
 Sat 12/26 05:10 PM | New Orleans Pelicans @ Brooklyn Nets
-  SPREAD: New Orleans Pelicans +2 (-104) / Brooklyn Nets -2 (-106) | open Brooklyn Nets -2 | move 0 | last line move 09:09 PM
-  ALT SPREADS (Brooklyn Nets): -4.5 +136/-154, -4 +127/-143, -3.5 +119/-134, -3 +110/-124, -2.5 +102/-115, -1.5 -116/+104, -1 -123/+109, +1 -136/+120
-  TOTAL: 223.5 O +101 / U -113 | open 225.5 | move -2 | last line move 12:36 PM
-  ALT TOTALS (O/U): 221 -129/+113, 221.5 -122/+107, 222 -117/+102, 222.5 -111/-103, 223 -105/-109, 224 +105/-120, 224.5 +109/-125, 225 +115/-132, 225.5 +120/-138, 226 +126/-145
+  SPREAD: New Orleans Pelicans +2 (-105) / Brooklyn Nets -2 (-105) | open Brooklyn Nets -2 | move 0 | last line move 09:09 PM
+  ALT SPREADS (Brooklyn Nets): -4.5 +137/-155, -4 +128/-144, -3.5 +119/-135, -3 +111/-125, -2.5 +103/-115, -1.5 -116/+103, -1 -122/+109, +1 -135/+120
+  TOTAL: 223.5 O -100 / U -112 | open 225.5 | move -2 | last line move 12:36 PM
+  ALT TOTALS (O/U): 221 -130/+114, 221.5 -124/+108, 222 -118/+103, 222.5 -112/-102, 223 -106/-108, 224 +104/-119, 224.5 +108/-124, 225 +114/-131, 225.5 +119/-136, 226 +125/-144
 Sat 12/26 06:10 PM | Toronto Raptors @ Orlando Magic
   SPREAD: Toronto Raptors +3.5 (+101) / Orlando Magic -3.5 (-111) | open Orlando Magic -3.5 | move 0
   ALT SPREADS (Orlando Magic): -6 +129/-146, -5.5 +121/-136, -5 +113/-127, -4.5 +105/-118, -4 -103/-109, -3 -122/+109, -2.5 -133/+118, -2 -143/+126, -1.5 -153/+135, -1 -160/+141
@@ -40,6 +40,6 @@ Sat 12/26 07:10 PM | Phoenix Suns @ Dallas Mavericks
   ALT TOTALS (O/U): 218 -135/+118, 218.5 -128/+112, 219 -123/+107, 219.5 -116/+102, 220 -111/-103, 221 -100/-114, 221.5 +104/-120, 222 +110/-126, 222.5 +115/-132, 223 +120/-138
 Sat 12/26 09:40 PM | Memphis Grizzlies @ Los Angeles Clippers
   SPREAD: Memphis Grizzlies -9 (-107) / Los Angeles Clippers +9 (-103) | open Los Angeles Clippers +8.5 | move +0.5 | last line move 12:03 PM
-  ALT SPREADS (Los Angeles Clippers): +6.5 +140/-158, +7 +130/-147, +7.5 +122/-137, +8 +113/-128, +8.5 +105/-118, +9.5 -113/+101, +10 -123/+109, +10.5 -132/+117, +11 -142/+125, +11.5 -152/+134
-  TOTAL: 221.5 O -108 / U -104 | open 220 | move +1.5 | last line move 12:03 PM
-  ALT TOTALS (O/U): 219 -140/+122, 219.5 -133/+116, 220 -127/+111, 220.5 -121/+105, 221 -115/+101, 222 -104/-110, 222.5 +101/-116, 223 +106/-122, 223.5 +111/-127, 224 +117/-134
+  ALT SPREADS (Los Angeles Clippers): +6.5 +139/-158, +7 +130/-147, +7.5 +122/-137, +8 +113/-127, +8.5 +105/-118, +9.5 -114/+101, +10 -123/+109, +10.5 -132/+118, +11 -142/+126, +11.5 -153/+135
+  TOTAL: 221.5 O -110 / U -102 | open 220 | move +1.5 | last line move 12:03 PM
+  ALT TOTALS (O/U): 219 -142/+123, 219.5 -134/+117, 220 -129/+112, 220.5 -122/+107, 221 -117/+102, 222 -105/-109, 222.5 -100/-114, 223 +105/-120, 223.5 +110/-126, 224 +116/-133
