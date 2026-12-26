@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 10:11 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 10:19 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -14,7 +14,7 @@ Anthony Richardson Pass Attempts 30.5 | O +116 / U -146 | NV over 43.8% | open 3
 Anthony Richardson Pass Completions 17.5 | O -106 / U -118 | NV over 48.7% | open 17.5 | move 0
 Anthony Richardson Passing Yards 198.5 | O -112 / U -112 | NV over 50.0% | open 198.5 | move 0
 Anthony Richardson Rush Attempts 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
-Anthony Richardson Rushing Yards 49.5 | O -110 / U -114 | NV over 49.6% | open 49.5 | move 0
+Anthony Richardson Rushing Yards 49.5 | O -114 / U -110 | NV over 50.4% | open 49.5 | move 0
 Anthony Richardson Touchdown Passes 1.5 | O +185 / U -240 | NV over 33.2% | open 1.5 | move 0
 Anthony Richardson Touchdowns 0.5 | O +146 / U -186 | NV over 38.5% | open 0.5 | move 0
 Ashton Dulin Receiving Yards 15.5 | O -108 / U -116 | NV over 49.2% | open 15.5 | move 0
@@ -38,7 +38,7 @@ Jack Endries Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 10.5 
 Jack Endries Receptions 1.5 | O +110 / U -138 | NV over 45.1% | open 1.5 | move 0
 Jack Endries Touchdowns 0.5 | O +507 / U -826 | NV over 15.6% | open 0.5 | move 0
 Joe Burrow Interceptions 0.5 | O +133 / U -178 | NV over 40.1% | open 0.5 | move 0
-Joe Burrow Pass Attempts 36.5 | O +117 / U -148 | NV over 43.6% | open 37.5 | move -1 (last 08:45 AM)
+Joe Burrow Pass Attempts 36.5 | O +117 / U -147 | NV over 43.6% | open 37.5 | move -1 (last 08:45 AM)
 Joe Burrow Pass Completions 25.5 | O +102 / U -128 | NV over 46.9% | open 26.5 | move -1 (last 08:45 AM)
 Joe Burrow Passing Yards 297.5 | O -113 / U -111 | NV over 50.2% | open 297.5 | move 0
 Joe Burrow Rushing Yards 7.5 | O -112 / U -112 | NV over 50.0% | open 7.5 | move 0
@@ -46,7 +46,7 @@ Joe Burrow Touchdown Passes 2.5 | O -116 / U -108 | NV over 50.8% | open 2.5 | m
 Joe Burrow Touchdowns 0.5 | O +329 / U -466 | NV over 22.1% | open 0.5 | move 0
 Jonathan Taylor Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 24.5 | move 0
 Jonathan Taylor Receptions 3.5 | O +107 / U -134 | NV over 45.8% | open 3.5 | move 0
-Jonathan Taylor Rush Attempts 14.5 | O +101 / U -127 | NV over 47.1% | open 15.5 | move -1 (last 08:45 AM)
+Jonathan Taylor Rush Attempts 14.5 | O -104 / U -120 | NV over 48.3% | open 15.5 | move -1 (last 08:45 AM)
 Jonathan Taylor Rushing Yards 57.5 | O -116 / U -108 | NV over 50.8% | open 59.5 | move -2 (last 08:45 AM)
 Jonathan Taylor Touchdowns 0.5 | O -149 / U +119 | NV over 56.7% | open 0.5 | move 0
 Laquon Treadwell Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 33.5 | move -4 (last 08:45 AM)
@@ -59,13 +59,13 @@ Samaje Perine Rush Attempts 6.5 | O -120 / U -105 | NV over 51.6% | open 6.5 | m
 Samaje Perine Rushing Yards 24.5 | O -114 / U -110 | NV over 50.4% | open 22.5 | move +2 (last 10:11 AM)
 Samaje Perine Touchdowns 0.5 | O +160 / U -205 | NV over 36.4% | open 0.5 | move 0
 Seth McGowan Rush Attempts 5.5 | O +102 / U -128 | NV over 46.9% | open 5.5 | move 0
-Seth McGowan Rushing Yards 23.5 | O -105 / U -119 | NV over 48.5% | open 23.5 | move 0
+Seth McGowan Rushing Yards 21.5 | O -112 / U -112 | NV over 50.0% | open 23.5 | move -2 (last 10:19 AM)
 Seth McGowan Touchdowns 0.5 | O +335 / U -478 | NV over 21.8% | open 0.5 | move 0
 Spencer Shrader Field Goals 1.5 | O -138 / U +110 | NV over 54.9% | open 1.5 | move 0
 Tee Higgins Receiving Yards 74.5 | O -114 / U -110 | NV over 50.4% | open 76.5 | move -2 (last 08:45 AM)
 Tee Higgins Receptions 4.5 | O -129 / U +103 | NV over 53.3% | open 4.5 | move 0
 Tee Higgins Touchdowns 0.5 | O -117 / U -107 | NV over 51.1% | open 0.5 | move 0
-Tyler Warren Receiving Yards 44.5 | O -117 / U -107 | NV over 51.1% | open 44.5 | move 0
+Tyler Warren Receiving Yards 44.5 | O -140 / U +111 | NV over 55.2% | open 44.5 | move 0
 Tyler Warren Receptions 4.5 | O -145 / U +115 | NV over 56.0% | open 4.5 | move 0
 Tyler Warren Touchdowns 0.5 | O +189 / U -245 | NV over 32.8% | open 0.5 | move 0
 
@@ -124,7 +124,7 @@ Rachaad White Rushing Yards 4.5 | O -112 / U -112 | NV over 50.0% | open 4.5 | m
 Stefon Diggs Receiving Yards 39.5 | O -122 / U -103 | NV over 52.0% | open 39.5 | move 0
 Stefon Diggs Receptions 3.5 | O -155 / U +123 | NV over 57.5% | open 3.5 | move 0
 Stefon Diggs Touchdowns 0.5 | O +295 / U -409 | NV over 24.0% | open 0.5 | move 0
-T.J. Hockenson Receiving Yards 46.5 | O -116 / U -108 | NV over 50.8% | open 46.5 | move 0
+T.J. Hockenson Receiving Yards 48.5 | O -112 / U -112 | NV over 50.0% | open 46.5 | move +2 (last 10:19 AM)
 T.J. Hockenson Receptions 4.5 | O -119 / U -105 | NV over 51.5% | open 4.5 | move 0
 T.J. Hockenson Touchdowns 0.5 | O +185 / U -240 | NV over 33.2% | open 0.5 | move 0
 Van Jefferson Receiving Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
@@ -297,7 +297,7 @@ Omar Cooper Jr. Receptions 2.5 | O +114 / U -152 | NV over 43.7% | open 2.5 | mo
 Rhamondre Stevenson Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
 Rhamondre Stevenson Receptions 2.5 | O -188 / U +140 | NV over 61.0% | open 2.5 | move 0
 Rhamondre Stevenson Rush Attempts 17.5 | O -108 / U -122 | NV over 48.6% | open 17.5 | move 0
-Rhamondre Stevenson Rushing Yards 69.5 | O -122 / U -108 | NV over 51.4% | open 69.5 | move 0
+Rhamondre Stevenson Rushing Yards 69.5 | O -114 / U -116 | NV over 49.8% | open 69.5 | move 0
 Romeo Doubs Receiving Yards 24.5 | O -114 / U -114 | NV over 50.0% | open 24.5 | move 0
 Romeo Doubs Receptions 2.5 | O +144 / U -194 | NV over 38.3% | open 2.5 | move 0
 Tommy DeVito Pass Attempts 29.5 | O -112 / U -118 | NV over 49.4% | open 29.5 | move 0
@@ -403,7 +403,7 @@ Noah Gray Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | m
 Noah Gray Receptions 1.5 | O -154 / U +116 | NV over 56.7% | open 1.5 | move 0
 Patrick Mahomes Pass Attempts 35.5 | O -112 / U -118 | NV over 49.4% | open 35.5 | move 0
 Patrick Mahomes Pass Completions 23.5 | O -113 / U -117 | NV over 49.6% | open 23.5 | move 0
-Patrick Mahomes Passing Yards 242.5 | O -114 / U -114 | NV over 50.0% | open 242.5 | move 0
+Patrick Mahomes Passing Yards 242.5 | O -116 / U -114 | NV over 50.2% | open 242.5 | move 0
 Patrick Mahomes Rush Attempts 2.5 | O -130 / U -102 | NV over 52.8% | open 2.5 | move 0
 Patrick Mahomes Rushing Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
 Patrick Mahomes Touchdown Passes 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
