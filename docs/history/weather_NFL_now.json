@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-26T00:04Z",
+"checked_utc": "2026-12-26T00:36Z",
 "failed": [],
 "games": {
 "2026_16_ARI_NO": {
@@ -52,7 +52,7 @@
 },
 "2026_16_LA_SEA": {
 "away": "LA",
-"gust_mph": 14.4,
+"gust_mph": 13.8,
 "home": "SEA",
 "kick_utc": "2026-12-26T01:15Z",
 "rain_in": 0.0,
