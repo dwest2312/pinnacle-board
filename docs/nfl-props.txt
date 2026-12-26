@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 06:11 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 06:19 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -75,14 +75,14 @@ Tyler Bass Field Goals 1.5 | O -111 / U -113 | NV over 49.8% | open 1.5 | move 0
 Wil Lutz Field Goals 1.5 | O -124 / U -101 | NV over 52.4% | open 1.5 | move 0
 
 == Fri 12/25 07:15 PM | Los Angeles Rams @ Seattle Seahawks ==
-AJ Barner Receiving Yards 17.5 | O -113 / U -111 | NV over 50.2% | open 19.5 | move -2 (last 03:46 PM)
-AJ Barner Receptions 2.5 | O +109 / U -138 | NV over 45.2% | open 2.5 | move 0
+AJ Barner Receiving Yards 17.5 | O -114 / U -110 | NV over 50.4% | open 19.5 | move -2 (last 03:46 PM)
+AJ Barner Receptions 2.5 | O -101 / U -126 | NV over 47.4% | open 2.5 | move 0
 AJ Barner Touchdowns 0.5 | O +210 / U -276 | NV over 30.5% | open 0.5 | move 0
 Blake Corum Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 10.5 | move 0
 Blake Corum Receptions 1.5 | O -126 / U +100 | NV over 52.7% | open 1.5 | move 0
 Blake Corum Rush Attempts 16.5 | O -117 / U -107 | NV over 51.1% | open 17.5 | move -1 (last 10:21 AM)
 Blake Corum Rushing Yards 71.5 | O -114 / U -110 | NV over 50.4% | open 73.5 | move -2 (last 10:21 AM)
-Blake Corum Touchdowns 0.5 | O +135 / U -171 | NV over 40.3% | open 0.5 | move 0
+Blake Corum Touchdowns 0.5 | O +133 / U -168 | NV over 40.6% | open 0.5 | move 0
 Brandon McManus Field Goals 1.5 | O -113 / U -107 | NV over 50.6% | open 1.5 | move 0
 CJ Daniels Receiving Yards 5.5 | O -121 / U -104 | NV over 51.8% | open 5.5 | move 0
 CJ Daniels Receptions 0.5 | O -195 / U +153 | NV over 62.6% | open 0.5 | move 0
@@ -100,7 +100,7 @@ Emanuel Wilson Touchdowns 0.5 | O +142 / U -180 | NV over 39.1% | open 0.5 | mov
 Jason Myers Field Goals 1.5 | O -155 / U +128 | NV over 58.1% | open 1.5 | move 0
 Jaxon Smith-Njigba Receiving Yards 97.5 | O -112 / U -112 | NV over 50.0% | open 96.5 | move +1 (last 08:53 AM)
 Jaxon Smith-Njigba Receptions 6.5 | O -125 / U -100 | NV over 52.6% | open 6.5 | move 0
-Jaxon Smith-Njigba Touchdowns 0.5 | O -103 / U -122 | NV over 48.0% | open 0.5 | move 0
+Jaxon Smith-Njigba Touchdowns 0.5 | O -107 / U -117 | NV over 48.9% | open 0.5 | move 0
 Konata Mumpfield Receiving Yards 42.5 | O -112 / U -112 | NV over 50.0% | open 43.5 | move -1 (last 08:53 AM)
 Konata Mumpfield Receptions 3.5 | O -112 / U -112 | NV over 50.0% | open 3.5 | move 0
 Konata Mumpfield Touchdowns 0.5 | O +336 / U -479 | NV over 21.7% | open 0.5 | move 0
@@ -501,7 +501,7 @@ Tony Pollard Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 
 Tony Pollard Receptions 3.5 | O +134 / U -180 | NV over 39.9% | open 3.5 | move 0
 Tony Pollard Rush Attempts 20.5 | O -102 / U -130 | NV over 47.2% | open 20.5 | move 0
 Tony Pollard Rushing Yards 87.5 | O -126 / U -105 | NV over 52.1% | open 87.5 | move 0
-Tre Tucker Receiving Yards 30.5 | O -124 / U -107 | NV over 51.7% | open 30.5 | move 0
+Tre Tucker Receiving Yards 30.5 | O -154 / U +115 | NV over 56.6% | open 30.5 | move 0
 Tre Tucker Receptions 2.5 | O -106 / U -125 | NV over 48.1% | open 2.5 | move 0
 
 == Sun 12/27 03:25 PM | San Francisco 49ers @ Kansas City Chiefs ==
@@ -520,7 +520,6 @@ Cyrus Allen Receptions 1.5 | O -108 / U -123 | NV over 48.5% | open 1.5 | move 0
 Emmett Johnson Receiving Yards 8.5 | O -120 / U -108 | NV over 51.2% | open 8.5 | move 0
 Emmett Johnson Receptions 1.5 | O +118 / U -158 | NV over 42.8% | open 1.5 | move 0
 Emmett Johnson Rushing Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
-George Kittle Receiving Yards 60.5 | O -148 / U +112 | NV over 55.9% | open 60.5 | move 0
 George Kittle Receptions 5.5 | O -110 / U -121 | NV over 48.9% | open 5.5 | move 0
 Josh Downs Receiving Yards 36.5 | O -114 / U -114 | NV over 50.0% | open 36.5 | move 0
 Josh Downs Receptions 3.5 | O +120 / U -160 | NV over 42.5% | open 3.5 | move 0
