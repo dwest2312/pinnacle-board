@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 04:14 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 04:22 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -93,7 +93,7 @@ Jacory Croskey-Merritt Touchdowns 0.5 | O +123 / U -155 | NV over 42.5% | open 0
 Jayden Daniels Interceptions 0.5 | O +100 / U -126 | NV over 47.3% | open 0.5 | move 0
 Jayden Daniels Pass Attempts 29.5 | O -104 / U -121 | NV over 48.2% | open 30.5 | move -1 (last 12:36 PM)
 Jayden Daniels Pass Completions 18.5 | O -106 / U -118 | NV over 48.7% | open 19.5 | move -1 (last 08:45 AM)
-Jayden Daniels Passing Yards 187.5 | O -113 / U -111 | NV over 50.2% | open 193.5 | move -6 (last 08:45 AM)
+Jayden Daniels Passing Yards 184.5 | O -113 / U -111 | NV over 50.2% | open 193.5 | move -9 (last 04:22 PM)
 Jayden Daniels Rush Attempts 4.5 | O -163 / U +129 | NV over 58.7% | open 4.5 | move 0
 Jayden Daniels Rushing Yards 28.5 | O +102 / U -128 | NV over 46.9% | open 28.5 | move 0
 Jayden Daniels Touchdown Passes 0.5 | O -203 / U +159 | NV over 63.4% | open 0.5 | move 0
@@ -112,7 +112,7 @@ Justin Jefferson Touchdowns 0.5 | O -122 / U -103 | NV over 52.0% | open 0.5 | m
 Kirk Cousins Interceptions 0.5 | O -153 / U +122 | NV over 57.3% | open 0.5 | move 0
 Kirk Cousins Pass Attempts 33.5 | O -101 / U -124 | NV over 47.6% | open 34.5 | move -1 (last 11:55 AM)
 Kirk Cousins Pass Completions 22.5 | O -114 / U -110 | NV over 50.4% | open 22.5 | move 0
-Kirk Cousins Passing Yards 244.5 | O -113 / U -111 | NV over 50.2% | open 241.5 | move +3 (last 04:06 PM)
+Kirk Cousins Passing Yards 244.5 | O -118 / U -106 | NV over 51.3% | open 241.5 | move +3 (last 04:06 PM)
 Kirk Cousins Rushing Yards 0.5 | O -103 / U -122 | NV over 48.0% | open 0.5 | move 0
 Kirk Cousins Touchdown Passes 1.5 | O -153 / U +121 | NV over 57.2% | open 1.5 | move 0
 Myles Price Receiving Yards 13.5 | O -114 / U -110 | NV over 50.4% | open 13.5 | move 0
@@ -232,7 +232,7 @@ Omarion Hampton Rushing Yards 70.5 | O -114 / U -114 | NV over 50.0% | open 70.5
 Audric Estime Rush Attempts 8.5 | O -103 / U -128 | NV over 47.5% | open 8.5 | move 0
 Audric Estime Rushing Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
 Carson Beck Pass Attempts 30.5 | O -136 / U +103 | NV over 53.9% | open 30.5 | move 0
-Carson Beck Pass Completions 19.5 | O +104 / U -137 | NV over 45.9% | open 19.5 | move 0
+Carson Beck Pass Completions 19.5 | O +103 / U -136 | NV over 46.1% | open 19.5 | move 0
 Carson Beck Passing Yards 213.5 | O -114 / U -114 | NV over 50.0% | open 213.5 | move 0
 Carson Beck Rushing Yards 4.5 | O -120 / U -108 | NV over 51.2% | open 4.5 | move 0
 Carson Beck Touchdown Passes 1.5 | O +158 / U -215 | NV over 36.2% | open 1.5 | move 0
@@ -381,7 +381,7 @@ Brock Purdy Touchdown Passes 1.5 | O -140 / U +106 | NV over 54.6% | open 1.5 | 
 Christian McCaffrey Receiving Yards 38.5 | O -123 / U -108 | NV over 51.5% | open 38.5 | move 0
 Christian McCaffrey Receptions 3.5 | O -228 / U +167 | NV over 65.0% | open 3.5 | move 0
 Christian McCaffrey Rush Attempts 13.5 | O -130 / U -102 | NV over 52.8% | open 13.5 | move 0
-Christian McCaffrey Rushing Yards 53.5 | O -120 / U -111 | NV over 50.9% | open 53.5 | move 0
+Christian McCaffrey Rushing Yards 57.5 | O -115 / U -115 | NV over 50.0% | open 53.5 | move +4 (last 04:22 PM)
 Cyrus Allen Receiving Yards 17.5 | O -115 / U -115 | NV over 50.0% | open 17.5 | move 0
 Cyrus Allen Receptions 1.5 | O -108 / U -123 | NV over 48.5% | open 1.5 | move 0
 Emmett Johnson Receiving Yards 8.5 | O -120 / U -108 | NV over 51.2% | open 8.5 | move 0
@@ -415,7 +415,7 @@ Xavier Worthy Receptions 1.5 | O +139 / U -187 | NV over 39.1% | open 1.5 | move
 
 == Mon 12/28 07:15 PM | New York Giants @ Detroit Lions ==
 Amon-Ra St. Brown Receiving Yards 74.5 | O -114 / U -114 | NV over 50.0% | open 74.5 | move 0
-Amon-Ra St. Brown Receptions 6.5 | O +105 / U -140 | NV over 45.5% | open 6.5 | move 0
+Amon-Ra St. Brown Receptions 6.5 | O -107 / U -124 | NV over 48.3% | open 6.5 | move 0
 Cam Skattebo Receiving Yards 9.5 | O -108 / U -120 | NV over 48.8% | open 9.5 | move 0
 Cam Skattebo Receptions 1.5 | O +102 / U -136 | NV over 46.2% | open 1.5 | move 0
 Cam Skattebo Rush Attempts 12.5 | O -140 / U +106 | NV over 54.6% | open 12.5 | move 0
@@ -438,8 +438,8 @@ Jared Goff Pass Completions 22.5 | O -104 / U -128 | NV over 47.6% | open 22.5 |
 Jared Goff Passing Yards 257.5 | O -114 / U -114 | NV over 50.0% | open 257.5 | move 0
 Jared Goff Rushing Yards 2.5 | O -128 / U -102 | NV over 52.6% | open 2.5 | move 0
 Jared Goff Touchdown Passes 1.5 | O -235 / U +172 | NV over 65.6% | open 1.5 | move 0
-Malachi Fields Receiving Yards 36.5 | O -114 / U -114 | NV over 50.0% | open 36.5 | move 0
-Malachi Fields Receptions 2.5 | O -128 / U -104 | NV over 52.4% | open 2.5 | move 0
+Malachi Fields Receiving Yards 40.5 | O -115 / U -115 | NV over 50.0% | open 36.5 | move +4 (last 04:22 PM)
+Malachi Fields Receptions 2.5 | O -146 / U +110 | NV over 55.5% | open 2.5 | move 0
 Malik Nabers Receiving Yards 64.5 | O -115 / U -115 | NV over 50.0% | open 64.5 | move 0
 Malik Nabers Receptions 5.5 | O -104 / U -128 | NV over 47.6% | open 5.5 | move 0
 Tyrone Tracy Jr. Receiving Yards 7.5 | O -121 / U -109 | NV over 51.2% | open 7.5 | move 0
