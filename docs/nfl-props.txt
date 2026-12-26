@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 08:09 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 08:18 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -10,7 +10,7 @@ Anthony Gould Receiving Yards 33.5 | O -112 / U -112 | NV over 50.0% | open 33.5
 Anthony Gould Receptions 2.5 | O -113 / U -111 | NV over 50.2% | open 2.5 | move 0
 Anthony Gould Touchdowns 0.5 | O +423 / U -643 | NV over 18.1% | open 0.5 | move 0
 Anthony Richardson Interceptions 0.5 | O -172 / U +136 | NV over 59.9% | open 0.5 | move 0
-Anthony Richardson Pass Attempts 30.5 | O +122 / U -154 | NV over 42.6% | open 30.5 | move 0
+Anthony Richardson Pass Attempts 30.5 | O +122 / U -153 | NV over 42.7% | open 30.5 | move 0
 Anthony Richardson Pass Completions 17.5 | O -106 / U -118 | NV over 48.7% | open 17.5 | move 0
 Anthony Richardson Passing Yards 198.5 | O -112 / U -112 | NV over 50.0% | open 198.5 | move 0
 Anthony Richardson Rush Attempts 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
@@ -46,7 +46,7 @@ Joe Burrow Touchdown Passes 2.5 | O -113 / U -111 | NV over 50.2% | open 2.5 | m
 Joe Burrow Touchdowns 0.5 | O +327 / U -462 | NV over 22.2% | open 0.5 | move 0
 Jonathan Taylor Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 24.5 | move 0
 Jonathan Taylor Receptions 3.5 | O +107 / U -134 | NV over 45.8% | open 3.5 | move 0
-Jonathan Taylor Rush Attempts 14.5 | O +101 / U -126 | NV over 47.2% | open 15.5 | move -1 (last 08:45 AM)
+Jonathan Taylor Rush Attempts 14.5 | O +101 / U -127 | NV over 47.1% | open 15.5 | move -1 (last 08:45 AM)
 Jonathan Taylor Rushing Yards 57.5 | O -116 / U -108 | NV over 50.8% | open 59.5 | move -2 (last 08:45 AM)
 Jonathan Taylor Touchdowns 0.5 | O -149 / U +118 | NV over 56.6% | open 0.5 | move 0
 Laquon Treadwell Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 33.5 | move -4 (last 08:45 AM)
@@ -308,7 +308,7 @@ Tommy DeVito Touchdown Passes 1.5 | O +182 / U -250 | NV over 33.2% | open 1.5 |
 
 == Sun 12/27 12:00 PM | Carolina Panthers @ Pittsburgh Steelers ==
 Bryce Young Pass Attempts 32.5 | O -116 / U -114 | NV over 50.2% | open 32.5 | move 0
-Bryce Young Pass Completions 21.5 | O -110 / U -120 | NV over 49.0% | open 21.5 | move 0
+Bryce Young Pass Completions 21.5 | O -109 / U -122 | NV over 48.7% | open 21.5 | move 0
 Bryce Young Passing Yards 228.5 | O -114 / U -114 | NV over 50.0% | open 228.5 | move 0
 Bryce Young Rushing Yards 3.5 | O -128 / U -102 | NV over 52.6% | open 3.5 | move 0
 Bryce Young Touchdown Passes 1.5 | O -108 / U -122 | NV over 48.6% | open 1.5 | move 0
