@@ -1,5 +1,5 @@
 {
- "updated_ct": "Fri Dec 25, 09:41 PM CT",
+ "updated_ct": "Fri Dec 25, 09:49 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -1051,6 +1051,27 @@
    "line_move": 3.0,
    "changes": 11,
    "last_line_move_ct": "08:45 PM",
+   "max_risk": 500
+  },
+  {
+   "id": "1642594512",
+   "league": "NBA",
+   "player": "Derrick Jones Jr.",
+   "stat": "Threes Made",
+   "away": "Denver Nuggets",
+   "home": "Golden State Warriors",
+   "start": "2026-12-26T03:40:00Z",
+   "start_ct": "Fri 12/25 09:40 PM",
+   "line": 1.5,
+   "over_price": 158,
+   "under_price": -202,
+   "nv_over_pct": 36.7,
+   "open_line": 1.5,
+   "open_over_price": 158,
+   "open_under_price": -202,
+   "line_move": 0.0,
+   "changes": 0,
+   "last_line_move_ct": null,
    "max_risk": 500
   },
   {
