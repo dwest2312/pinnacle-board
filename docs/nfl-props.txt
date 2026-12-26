@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 04:46 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 04:54 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -74,7 +74,7 @@ Aaron Jones Receiving Yards 16.5 | O -112 / U -112 | NV over 50.0% | open 16.5 |
 Aaron Jones Receptions 2.5 | O -104 / U -120 | NV over 48.3% | open 2.5 | move 0
 Aaron Jones Rush Attempts 9.5 | O -113 / U -111 | NV over 50.2% | open 10.5 | move -1 (last 08:53 AM)
 Aaron Jones Rushing Yards 33.5 | O -121 / U -103 | NV over 51.9% | open 35.5 | move -2 (last 08:53 AM)
-Aaron Jones Touchdowns 0.5 | O +163 / U -209 | NV over 36.0% | open 0.5 | move 0
+Aaron Jones Touchdowns 0.5 | O +158 / U -202 | NV over 36.7% | open 0.5 | move 0
 Antonio Williams Receiving Yards 42.5 | O -114 / U -110 | NV over 50.4% | open 42.5 | move 0
 Antonio Williams Receptions 3.5 | O -160 / U +127 | NV over 58.3% | open 3.5 | move 0
 Antonio Williams Touchdowns 0.5 | O +376 / U -551 | NV over 19.9% | open 0.5 | move 0
@@ -93,7 +93,7 @@ Jacory Croskey-Merritt Touchdowns 0.5 | O +123 / U -155 | NV over 42.5% | open 0
 Jayden Daniels Interceptions 0.5 | O +100 / U -126 | NV over 47.3% | open 0.5 | move 0
 Jayden Daniels Pass Attempts 29.5 | O -104 / U -121 | NV over 48.2% | open 30.5 | move -1 (last 12:36 PM)
 Jayden Daniels Pass Completions 18.5 | O -106 / U -118 | NV over 48.7% | open 19.5 | move -1 (last 08:45 AM)
-Jayden Daniels Passing Yards 184.5 | O -113 / U -111 | NV over 50.2% | open 193.5 | move -9 (last 04:22 PM)
+Jayden Daniels Passing Yards 184.5 | O -108 / U -116 | NV over 49.2% | open 193.5 | move -9 (last 04:22 PM)
 Jayden Daniels Rush Attempts 4.5 | O -163 / U +129 | NV over 58.7% | open 4.5 | move 0
 Jayden Daniels Rushing Yards 28.5 | O +102 / U -128 | NV over 46.9% | open 28.5 | move 0
 Jayden Daniels Touchdown Passes 0.5 | O -203 / U +159 | NV over 63.4% | open 0.5 | move 0
@@ -112,7 +112,7 @@ Justin Jefferson Touchdowns 0.5 | O -122 / U -103 | NV over 52.0% | open 0.5 | m
 Kirk Cousins Interceptions 0.5 | O -153 / U +122 | NV over 57.3% | open 0.5 | move 0
 Kirk Cousins Pass Attempts 33.5 | O -101 / U -124 | NV over 47.6% | open 34.5 | move -1 (last 11:55 AM)
 Kirk Cousins Pass Completions 22.5 | O -114 / U -110 | NV over 50.4% | open 22.5 | move 0
-Kirk Cousins Passing Yards 244.5 | O -118 / U -106 | NV over 51.3% | open 241.5 | move +3 (last 04:06 PM)
+Kirk Cousins Passing Yards 245.5 | O -117 / U -107 | NV over 51.1% | open 241.5 | move +4 (last 04:54 PM)
 Kirk Cousins Rushing Yards 0.5 | O -103 / U -122 | NV over 48.0% | open 0.5 | move 0
 Kirk Cousins Touchdown Passes 1.5 | O -153 / U +121 | NV over 57.2% | open 1.5 | move 0
 Myles Price Receiving Yards 13.5 | O -114 / U -110 | NV over 50.4% | open 13.5 | move 0
@@ -378,8 +378,8 @@ Brock Purdy Passing Yards 259.5 | O -101 / U -131 | NV over 47.0% | open 259.5 |
 Brock Purdy Rush Attempts 3.5 | O -138 / U +104 | NV over 54.2% | open 3.5 | move 0
 Brock Purdy Rushing Yards 16.5 | O -118 / U -112 | NV over 50.6% | open 16.5 | move 0
 Brock Purdy Touchdown Passes 1.5 | O -140 / U +106 | NV over 54.6% | open 1.5 | move 0
-Christian McCaffrey Receiving Yards 38.5 | O -123 / U -108 | NV over 51.5% | open 38.5 | move 0
-Christian McCaffrey Receptions 3.5 | O -228 / U +167 | NV over 65.0% | open 3.5 | move 0
+Christian McCaffrey Receiving Yards 41.5 | O -115 / U -115 | NV over 50.0% | open 38.5 | move +3 (last 04:54 PM)
+Christian McCaffrey Receptions 4.5 | O +118 / U -157 | NV over 42.9% | open 3.5 | move +1 (last 04:54 PM)
 Christian McCaffrey Rush Attempts 13.5 | O -130 / U -102 | NV over 52.8% | open 13.5 | move 0
 Christian McCaffrey Rushing Yards 57.5 | O -115 / U -115 | NV over 50.0% | open 53.5 | move +4 (last 04:22 PM)
 Cyrus Allen Receiving Yards 17.5 | O -115 / U -115 | NV over 50.0% | open 17.5 | move 0
