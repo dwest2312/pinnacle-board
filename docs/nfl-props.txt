@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 06:19 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Dec 25, 06:27 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -77,7 +77,7 @@ Wil Lutz Field Goals 1.5 | O -124 / U -101 | NV over 52.4% | open 1.5 | move 0
 == Fri 12/25 07:15 PM | Los Angeles Rams @ Seattle Seahawks ==
 AJ Barner Receiving Yards 17.5 | O -114 / U -110 | NV over 50.4% | open 19.5 | move -2 (last 03:46 PM)
 AJ Barner Receptions 2.5 | O -101 / U -126 | NV over 47.4% | open 2.5 | move 0
-AJ Barner Touchdowns 0.5 | O +210 / U -276 | NV over 30.5% | open 0.5 | move 0
+AJ Barner Touchdowns 0.5 | O +184 / U -239 | NV over 33.3% | open 0.5 | move 0
 Blake Corum Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 10.5 | move 0
 Blake Corum Receptions 1.5 | O -126 / U +100 | NV over 52.7% | open 1.5 | move 0
 Blake Corum Rush Attempts 16.5 | O -117 / U -107 | NV over 51.1% | open 17.5 | move -1 (last 10:21 AM)
@@ -94,7 +94,7 @@ Cooper Kupp Receiving Yards 20.5 | O -118 / U -106 | NV over 51.3% | open 21.5 |
 Cooper Kupp Receptions 2.5 | O +129 / U -164 | NV over 41.3% | open 2.5 | move 0
 Cooper Kupp Touchdowns 0.5 | O +331 / U -471 | NV over 22.0% | open 0.5 | move 0
 Emanuel Wilson Receiving Yards 12.5 | O -105 / U -120 | NV over 48.4% | open 13.5 | move -1 (last 08:53 AM)
-Emanuel Wilson Receptions 2.5 | O +149 / U -190 | NV over 38.0% | open 2.5 | move 0
+Emanuel Wilson Receptions 2.5 | O +149 / U -189 | NV over 38.0% | open 2.5 | move 0
 Emanuel Wilson Rushing Yards 47.5 | O -127 / U +101 | NV over 52.9% | open 47.5 | move 0
 Emanuel Wilson Touchdowns 0.5 | O +142 / U -180 | NV over 39.1% | open 0.5 | move 0
 Jason Myers Field Goals 1.5 | O -155 / U +128 | NV over 58.1% | open 1.5 | move 0
@@ -109,15 +109,15 @@ Kyren Williams Receptions 2.5 | O -116 / U -109 | NV over 50.7% | open 2.5 | mov
 Kyren Williams Rush Attempts 5.5 | O -112 / U -112 | NV over 50.0% | open 6.5 | move -1 (last 02:46 PM)
 Kyren Williams Rushing Yards 20.5 | O -112 / U -112 | NV over 50.0% | open 23.5 | move -3 (last 02:30 PM)
 Kyren Williams Touchdowns 0.5 | O +282 / U -388 | NV over 24.8% | open 0.5 | move 0
-Matthew Stafford Interceptions 0.5 | O -136 / U +106 | NV over 54.3% | open 0.5 | move 0
+Matthew Stafford Interceptions 0.5 | O -138 / U +108 | NV over 54.7% | open 0.5 | move 0
 Matthew Stafford Pass Attempts 30.5 | O -105 / U -119 | NV over 48.5% | open 32.5 | move -2 (last 04:55 PM)
 Matthew Stafford Pass Completions 19.5 | O -107 / U -117 | NV over 48.9% | open 20.5 | move -1 (last 02:54 PM)
-Matthew Stafford Passing Yards 200.5 | O +101 / U -127 | NV over 47.1% | open 213.5 | move -13 (last 09:09 AM)
+Matthew Stafford Passing Yards 200.5 | O +102 / U -128 | NV over 46.9% | open 213.5 | move -13 (last 09:09 AM)
 Matthew Stafford Rushing Yards 0.5 | O -104 / U -121 | NV over 48.2% | open 0.5 | move 0
 Matthew Stafford Touchdown Passes 1.5 | O +186 / U -241 | NV over 33.1% | open 1.5 | move 0
 Rashid Shaheed Receiving Yards 16.5 | O -113 / U -111 | NV over 50.2% | open 15.5 | move +1 (last 09:49 AM)
 Rashid Shaheed Receptions 1.5 | O -134 / U +107 | NV over 54.2% | open 1.5 | move 0
-Rashid Shaheed Touchdowns 0.5 | O +552 / U -934 | NV over 14.5% | open 0.5 | move 0
+Rashid Shaheed Touchdowns 0.5 | O +550 / U -929 | NV over 14.6% | open 0.5 | move 0
 Sam Darnold Interceptions 0.5 | O -127 / U +101 | NV over 52.9% | open 0.5 | move 0
 Sam Darnold Pass Attempts 29.5 | O -118 / U -106 | NV over 51.3% | open 28.5 | move +1 (last 08:53 AM)
 Sam Darnold Pass Completions 19.5 | O +100 / U -125 | NV over 47.4% | open 19.5 | move 0
@@ -303,7 +303,7 @@ Dylan Sampson Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5
 Dylan Sampson Receptions 2.5 | O -154 / U +116 | NV over 56.7% | open 2.5 | move 0
 Dylan Sampson Rushing Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 13.5 | move 0
 Harold Fannin Jr. Receiving Yards 52.5 | O -115 / U -115 | NV over 50.0% | open 52.5 | move 0
-Harold Fannin Jr. Receptions 4.5 | O -154 / U +116 | NV over 56.7% | open 4.5 | move 0
+Harold Fannin Jr. Receptions 4.5 | O -156 / U +117 | NV over 56.9% | open 4.5 | move 0
 Ja'Kobi Lane Receiving Yards 35.5 | O -114 / U -114 | NV over 50.0% | open 35.5 | move 0
 Ja'Kobi Lane Receptions 2.5 | O -129 / U -102 | NV over 52.7% | open 2.5 | move 0
 Jacoby Brissett Pass Attempts 33.5 | O -110 / U -120 | NV over 49.0% | open 33.5 | move 0
