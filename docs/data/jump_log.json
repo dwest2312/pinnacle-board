@@ -946,7 +946,7 @@
 "at": "2026-12-25T14:45:22+00:00",
 "last": [
 36.5,
--135
+-129
 ]
 },
 "1642573480|jump|under": {
@@ -965,7 +965,7 @@
 "at": "2026-12-26T15:55:00+00:00",
 "last": [
 25.5,
--118
+-116
 ]
 },
 "1642573369|jump|under": {
@@ -1479,6 +1479,44 @@
 "last": [
 192.5,
 -114
+]
+},
+"1642573357|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cincinnati Bengals",
+"h": "Indianapolis Colts",
+"t": "2026-12-26T21:30:00Z",
+"what": "Receiving Yards",
+"p": "Andrei Iosivas",
+"side": "over",
+"line": 11.5,
+"price": -118,
+"f": 0.5127,
+"open": 10.5,
+"at": "2026-12-26T20:21:15+00:00",
+"last": [
+11.5,
+-118
+]
+},
+"1642596436|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Arizona Cardinals",
+"h": "New Orleans Saints",
+"t": "2026-12-27T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Harrison Wallace",
+"side": "under",
+"line": 52.5,
+"price": -117,
+"f": 0.504,
+"open": 53.5,
+"at": "2026-12-26T20:21:15+00:00",
+"last": [
+52.5,
+-117
 ]
 }
 }
