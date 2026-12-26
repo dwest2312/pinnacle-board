@@ -14,7 +14,7 @@
 "title": "Under 236.5, Nuggets at Warriors",
 "last": [
 236.0,
--104
+-103
 ]
 },
 "1642563602|prop|False": {
@@ -104,7 +104,35 @@
 "title": "Over 53.5, Bengals at Colts",
 "last": [
 53.5,
--118
+-104
 ]
+},
+"1642460948|total|heavy|False": {
+"kind": "heavy",
+"l": "NBA",
+"a": "Phoenix Suns",
+"h": "Dallas Mavericks",
+"t": "2026-12-27T01:10:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 223.5,
+"price": -114,
+"sent": "2026-12-26T02:29:12+00:00",
+"title": "Under 223.5, Suns at Mavericks"
+},
+"1642466378|total|heavy|True": {
+"kind": "heavy",
+"l": "NBA",
+"a": "Memphis Grizzlies",
+"h": "Los Angeles Clippers",
+"t": "2026-12-27T03:40:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 220.0,
+"price": -117,
+"sent": "2026-12-26T02:29:12+00:00",
+"title": "Over 220, Grizzlies at Clippers"
 }
 }
