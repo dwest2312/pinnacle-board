@@ -1670,5 +1670,62 @@
 184.5,
 -116
 ]
+},
+"1642625160|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Brooklyn Nets",
+"t": "2026-12-26T23:10:00Z",
+"what": "Rebounds",
+"p": "Derik Queen",
+"side": "under",
+"line": 5.5,
+"price": -117,
+"f": 0.504,
+"open": 6.5,
+"at": "2026-12-26T23:02:26+00:00",
+"last": [
+5.5,
+-117
+]
+},
+"1642625157|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Brooklyn Nets",
+"t": "2026-12-26T23:10:00Z",
+"what": "Points",
+"p": "Derik Queen",
+"side": "under",
+"line": 9.5,
+"price": -137,
+"f": 0.5399,
+"open": 10.5,
+"at": "2026-12-26T23:02:26+00:00",
+"last": [
+9.5,
+-137
+]
+},
+"1642624967|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Toronto Raptors",
+"h": "Orlando Magic",
+"t": "2026-12-27T00:10:00Z",
+"what": "Points",
+"p": "Jakob Poeltl",
+"side": "under",
+"line": 10.5,
+"price": -125,
+"f": 0.5192,
+"open": 11.5,
+"at": "2026-12-26T23:02:26+00:00",
+"last": [
+10.5,
+-125
+]
 }
 }
