@@ -73,9 +73,13 @@ def extra(name, w, rows):
 def college(old):
     sys.path.insert(0, f"{HERE}/cbb"); import cbb, pandas as pd
     c = f"{CACHE}/cbb"; os.makedirs(c, exist_ok=True); u = "https://raw.githubusercontent.com/sportsdataverse/hoopR-mbb-data/main/mbb/"
-    fetch_all = [(f"{u}{d}/parquet/{f}_{y}.parquet", f"{c}/{f}_{y}.parquet", y == NBA_Y) for y in (NBA_Y - 1, NBA_Y) for d, f in (("schedules", "mbb_schedule"), ("team_box", "team_box"))]
+    fetch_all = [(f"{u}{d}/parquet/{f}_{y}.parquet", f"{c}/{f}_{y}.parquet", y == NBA_Y) for y in (NBA_Y - 1, NBA_Y) for d, f in (("schedules", "mbb_schedule"), ("team_box", "team_box"))] + [(f"{u}player_box/parquet/player_box_{NBA_Y}.parquet", f"{c}/player_box_{NBA_Y}.parquet", True)]
     with ThreadPoolExecutor(4) as ex: list(ex.map(fetch, fetch_all))
-    return cbb.build(c, NBA_Y, json.load(open(os.path.join(ROOT, "docs/data/state.json"))), old, pd.Timestamp(now))
+    res = cbb.build(c, NBA_Y, json.load(open(os.path.join(ROOT, "docs/data/state.json"))), old, pd.Timestamp(now))
+    try:
+        with open(os.path.join(ROOT, "docs/data/cbb_players.json"), "w") as f: json.dump(cbb.players(c, NBA_Y, res, pd.Timestamp(now)), f, separators=(",", ":"))
+    except Exception as e: print("no college player facts", repr(e)[:300])
+    return res
 
 def main():
     try: old = json.load(open(OUT))
