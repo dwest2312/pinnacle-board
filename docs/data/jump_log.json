@@ -1,0 +1,1465 @@
+{
+"1642563596|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Pass Attempts",
+"p": "Bo Nix",
+"side": "over",
+"line": 34.5,
+"price": -125,
+"f": 0.5239,
+"open": 33.5,
+"at": "2026-12-24T15:49:05+00:00",
+"last": [
+35.5,
+-110
+]
+},
+"1642563662|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Receiving Yards",
+"p": "Dalton Kincaid",
+"side": "over",
+"line": 39.5,
+"price": -134,
+"f": 0.5388,
+"open": 37.5,
+"at": "2026-12-24T20:38:55+00:00",
+"last": [
+41.5,
+-109
+]
+},
+"1642563821|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Passing Yards",
+"p": "Josh Allen",
+"side": "over",
+"line": 238.5,
+"price": -116,
+"f": 0.5062,
+"open": 235.5,
+"at": "2026-12-24T16:05:11+00:00",
+"last": [
+236.5,
+-113
+]
+},
+"1642556528|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Pass Attempts",
+"p": "Tanner McKee",
+"side": "under",
+"line": 30.5,
+"price": -120,
+"f": 0.5157,
+"open": 31.5,
+"at": "2026-12-24T21:03:03+00:00",
+"last": [
+30.5,
+-119
+]
+},
+"1642563713|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Rush Attempts",
+"p": "Kyren Williams",
+"side": "under",
+"line": 5.5,
+"price": -117,
+"f": 0.5083,
+"open": 6.5,
+"at": "2026-12-24T18:06:07+00:00",
+"last": [
+5.5,
+-106
+]
+},
+"1642563551|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Rush Attempts",
+"p": "Woody Marks",
+"side": "over",
+"line": 14.5,
+"price": -121,
+"f": 0.5178,
+"open": 11.5,
+"at": "2026-12-24T21:03:03+00:00",
+"last": [
+14.5,
+-147
+]
+},
+"1642556510|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Nico Collins",
+"side": "under",
+"line": 48.5,
+"price": -117,
+"f": 0.504,
+"open": 50.5,
+"at": "2026-12-24T16:53:44+00:00",
+"last": [
+48.5,
+103
+]
+},
+"1642563584|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Pass Completions",
+"p": "Bo Nix",
+"side": "over",
+"line": 22.5,
+"price": -116,
+"f": 0.5062,
+"open": 21.5,
+"at": "2026-12-24T16:05:11+00:00",
+"last": [
+22.5,
+-125
+]
+},
+"1642563764|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Passing Yards",
+"p": "Matthew Stafford",
+"side": "under",
+"line": 207.5,
+"price": -136,
+"f": 0.5391,
+"open": 213.5,
+"at": "2026-12-23T20:54:38+00:00",
+"last": [
+200.5,
+-128
+]
+},
+"1642563755|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Pass Completions",
+"p": "Matthew Stafford",
+"side": "under",
+"line": 19.5,
+"price": -117,
+"f": 0.504,
+"open": 20.5,
+"at": "2026-12-23T20:54:38+00:00",
+"last": [
+19.5,
+-117
+]
+},
+"1642556534|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Woody Marks",
+"side": "over",
+"line": 50.5,
+"price": -115,
+"f": 0.5063,
+"open": 38.5,
+"at": "2026-12-24T21:03:03+00:00",
+"last": [
+50.5,
+-132
+]
+},
+"1642563659|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Passing Yards",
+"p": "Jordan Love",
+"side": "under",
+"line": 263.5,
+"price": -114,
+"f": 0.5021,
+"open": 264.5,
+"at": "2026-12-24T16:05:11+00:00",
+"last": [
+265.5,
+-112
+]
+},
+"1642563659|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Passing Yards",
+"p": "Jordan Love",
+"side": "over",
+"line": 265.5,
+"price": -113,
+"f": 0.5021,
+"open": 264.5,
+"at": "2026-12-25T15:58:01+00:00",
+"last": [
+265.5,
+-112
+]
+},
+"1642563890|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Receiving Yards",
+"p": "RJ Harvey",
+"side": "over",
+"line": 31.5,
+"price": -114,
+"f": 0.5021,
+"open": 30.5,
+"at": "2026-12-24T17:50:02+00:00",
+"last": [
+32.5,
+-127
+]
+},
+"1642563590|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Passing Yards",
+"p": "Bo Nix",
+"side": "over",
+"line": 232.5,
+"price": -119,
+"f": 0.5081,
+"open": 226.5,
+"at": "2026-12-23T22:47:22+00:00",
+"last": [
+239.5,
+-125
+]
+},
+"1642563719|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Kyren Williams",
+"side": "under",
+"line": 20.5,
+"price": -114,
+"f": 0.5021,
+"open": 23.5,
+"at": "2026-12-25T19:33:55+00:00",
+"last": [
+20.5,
+-112
+]
+},
+"1642556546|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Xavier Hutchinson",
+"side": "over",
+"line": 28.5,
+"price": -114,
+"f": 0.5021,
+"open": 27.5,
+"at": "2026-12-24T14:52:46+00:00",
+"last": [
+30.5,
+-127
+]
+},
+"1642563611|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Receiving Yards",
+"p": "AJ Barner",
+"side": "under",
+"line": 17.5,
+"price": -115,
+"f": 0.5063,
+"open": 19.5,
+"at": "2026-12-25T21:46:49+00:00",
+"last": [
+17.5,
+-110
+]
+},
+"1642563641|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Jordan Love",
+"side": "over",
+"line": 6.5,
+"price": -116,
+"f": 0.5084,
+"open": 4.5,
+"at": "2026-12-25T16:28:41+00:00",
+"last": [
+6.5,
+116
+]
+},
+"1642563854|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Savion Williams",
+"side": "over",
+"line": 34.5,
+"price": -115,
+"f": 0.5042,
+"open": 29.5,
+"at": "2026-12-24T18:22:12+00:00",
+"last": [
+32.5,
+-116
+]
+},
+"1642563803|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Rushing Yards",
+"p": "Josh Allen",
+"side": "over",
+"line": 40.5,
+"price": -129,
+"f": 0.531,
+"open": 39.5,
+"at": "2026-12-24T19:02:25+00:00",
+"last": [
+41.5,
+-111
+]
+},
+"1642556498|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Jawhar Jordan",
+"side": "over",
+"line": 35.5,
+"price": -117,
+"f": 0.5083,
+"open": 33.5,
+"at": "2026-12-23T22:55:25+00:00",
+"last": [
+35.5,
+-116
+]
+},
+"1642563521|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Caleb Williams",
+"side": "over",
+"line": 21.5,
+"price": -113,
+"f": 0.5021,
+"open": 20.5,
+"at": "2026-12-25T17:33:07+00:00",
+"last": [
+21.5,
+-113
+]
+},
+"1642563773|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Pass Attempts",
+"p": "Matthew Stafford",
+"side": "under",
+"line": 31.5,
+"price": -131,
+"f": 0.5302,
+"open": 32.5,
+"at": "2026-12-23T20:54:38+00:00",
+"last": [
+30.5,
+-119
+]
+},
+"1642556477|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Passing Yards",
+"p": "C.J. Stroud",
+"side": "under",
+"line": 219.5,
+"price": -133,
+"f": 0.5404,
+"open": 221.5,
+"at": "2026-12-24T16:21:18+00:00",
+"last": [
+215.5,
+-122
+]
+},
+"1642563533|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Passing Yards",
+"p": "Caleb Williams",
+"side": "under",
+"line": 231.5,
+"price": -113,
+"f": 0.5021,
+"open": 233.5,
+"at": "2026-12-25T16:28:41+00:00",
+"last": [
+231.5,
+-115
+]
+},
+"1642563599|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Rushing Yards",
+"p": "D'Andre Swift",
+"side": "over",
+"line": 47.5,
+"price": -113,
+"f": 0.5021,
+"open": 46.5,
+"at": "2026-12-25T15:25:37+00:00",
+"last": [
+47.5,
+-128
+]
+},
+"1642563614|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Receiving Yards",
+"p": "D'Andre Swift",
+"side": "over",
+"line": 16.5,
+"price": -124,
+"f": 0.5242,
+"open": 15.5,
+"at": "2026-12-25T17:00:55+00:00",
+"last": [
+16.5,
+-124
+]
+},
+"1642556516|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Tank Dell",
+"side": "under",
+"line": 29.5,
+"price": -114,
+"f": 0.5042,
+"open": 31.5,
+"at": "2026-12-24T23:52:09+00:00",
+"last": [
+29.5,
+-114
+]
+},
+"1642563833|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Pass Attempts",
+"p": "Sam Darnold",
+"side": "over",
+"line": 29.5,
+"price": -121,
+"f": 0.5155,
+"open": 28.5,
+"at": "2026-12-25T17:00:55+00:00",
+"last": [
+29.5,
+-118
+]
+},
+"1642563539|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Pass Attempts",
+"p": "Caleb Williams",
+"side": "under",
+"line": 33.5,
+"price": -115,
+"f": 0.5042,
+"open": 34.5,
+"at": "2026-12-25T02:41:02+00:00",
+"last": [
+33.5,
+-130
+]
+},
+"1642563767|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Rushing Yards",
+"p": "Jonah Coleman",
+"side": "under",
+"line": 49.5,
+"price": -138,
+"f": 0.5419,
+"open": 55.5,
+"at": "2026-12-23T20:30:29+00:00",
+"last": [
+47.5,
+-112
+]
+},
+"1642556474|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Pass Completions",
+"p": "C.J. Stroud",
+"side": "under",
+"line": 20.5,
+"price": -125,
+"f": 0.5263,
+"open": 21.5,
+"at": "2026-12-24T15:49:05+00:00",
+"last": [
+20.5,
+-138
+]
+},
+"1642563809|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Matthew Golden",
+"side": "under",
+"line": 73.5,
+"price": -115,
+"f": 0.5042,
+"open": 75.5,
+"at": "2026-12-24T16:05:11+00:00",
+"last": [
+72.5,
+-106
+]
+},
+"1642556525|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Passing Yards",
+"p": "Tanner McKee",
+"side": "under",
+"line": 174.5,
+"price": -116,
+"f": 0.5084,
+"open": 177.5,
+"at": "2026-12-24T18:54:23+00:00",
+"last": [
+174.5,
+-129
+]
+},
+"1642563632|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Jonnu Smith",
+"side": "over",
+"line": 13.5,
+"price": -129,
+"f": 0.5273,
+"open": 12.5,
+"at": "2026-12-23T22:55:25+00:00",
+"last": [
+13.5,
+-129
+]
+},
+"1642556495|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Receiving Yards",
+"p": "DeVonta Smith",
+"side": "over",
+"line": 55.5,
+"price": -115,
+"f": 0.5042,
+"open": 54.5,
+"at": "2026-12-23T23:11:45+00:00",
+"last": [
+55.5,
+-106
+]
+},
+"1642563797|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Rashid Shaheed",
+"side": "over",
+"line": 16.5,
+"price": -113,
+"f": 0.5021,
+"open": 15.5,
+"at": "2026-12-26T00:03:44+00:00",
+"last": [
+16.5,
+-113
+]
+},
+"1642563788|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Luther Burden",
+"side": "over",
+"line": 53.5,
+"price": -116,
+"f": 0.5084,
+"open": 52.5,
+"at": "2026-12-25T15:09:31+00:00",
+"last": [
+53.5,
+-115
+]
+},
+"1642563758|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Rush Attempts",
+"p": "Jonah Coleman",
+"side": "under",
+"line": 13.5,
+"price": -117,
+"f": 0.504,
+"open": 14.5,
+"at": "2026-12-23T20:30:29+00:00",
+"last": [
+13.5,
+-130
+]
+},
+"1642563878|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Receiving Yards",
+"p": "Pat Bryant",
+"side": "over",
+"line": 59.5,
+"price": -123,
+"f": 0.5162,
+"open": 57.5,
+"at": "2026-12-23T23:11:45+00:00",
+"last": [
+60.5,
+-113
+]
+},
+"1642563620|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Rush Attempts",
+"p": "Blake Corum",
+"side": "under",
+"line": 16.5,
+"price": -114,
+"f": 0.5021,
+"open": 17.5,
+"at": "2026-12-25T15:09:31+00:00",
+"last": [
+16.5,
+-106
+]
+},
+"1642556504|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Philadelphia Eagles",
+"t": "2026-12-25T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Marvin Harrison Jr.",
+"side": "over",
+"line": 28.5,
+"price": -115,
+"f": 0.5063,
+"open": 26.5,
+"at": "2026-12-24T17:33:57+00:00",
+"last": [
+28.5,
+-158
+]
+},
+"1642563692|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Josh Jacobs",
+"side": "over",
+"line": 55.5,
+"price": -113,
+"f": 0.5021,
+"open": 54.5,
+"at": "2026-12-25T16:28:41+00:00",
+"last": [
+55.5,
+-119
+]
+},
+"1642563575|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Chris Brooks",
+"side": "over",
+"line": 11.5,
+"price": -116,
+"f": 0.5084,
+"open": 9.5,
+"at": "2026-12-25T17:08:59+00:00",
+"last": [
+11.5,
+-115
+]
+},
+"1642563827|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Rome Odunze",
+"side": "under",
+"line": 56.5,
+"price": -115,
+"f": 0.5042,
+"open": 58.5,
+"at": "2026-12-25T05:06:01+00:00",
+"last": [
+56.5,
+-107
+]
+},
+"1642563857|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Receiving Yards",
+"p": "Keon Coleman",
+"side": "over",
+"line": 18.5,
+"price": -143,
+"f": 0.5551,
+"open": 16.5,
+"at": "2026-12-24T16:37:38+00:00",
+"last": [
+18.5,
+-133
+]
+},
+"1642563587|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Green Bay Packers",
+"h": "Chicago Bears",
+"t": "2026-12-25T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Christian Watson",
+"side": "under",
+"line": 71.5,
+"price": -120,
+"f": 0.5169,
+"open": 74.5,
+"at": "2026-12-25T15:09:31+00:00",
+"last": [
+73.5,
+-112
+]
+},
+"1642563884|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Buffalo Bills",
+"h": "Denver Broncos",
+"t": "2026-12-25T21:30:00Z",
+"what": "Rushing Yards",
+"p": "RJ Harvey",
+"side": "under",
+"line": 18.5,
+"price": -128,
+"f": 0.5314,
+"open": 19.5,
+"at": "2026-12-25T19:58:06+00:00",
+"last": [
+18.5,
+-128
+]
+},
+"1642573492|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cincinnati Bengals",
+"h": "Indianapolis Colts",
+"t": "2026-12-26T21:30:00Z",
+"what": "Pass Attempts",
+"p": "Joe Burrow",
+"side": "under",
+"line": 36.5,
+"price": -122,
+"f": 0.5164,
+"open": 37.5,
+"at": "2026-12-25T14:45:22+00:00",
+"last": [
+36.5,
+-135
+]
+},
+"1642573480|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cincinnati Bengals",
+"h": "Indianapolis Colts",
+"t": "2026-12-26T21:30:00Z",
+"what": "Pass Completions",
+"p": "Joe Burrow",
+"side": "under",
+"line": 25.5,
+"price": -128,
+"f": 0.5314,
+"open": 26.5,
+"at": "2026-12-26T15:55:00+00:00",
+"last": [
+25.5,
+-128
+]
+},
+"1642573369|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Washington Commanders",
+"h": "Minnesota Vikings",
+"t": "2026-12-27T01:00:00Z",
+"what": "Receiving Yards",
+"p": "Chig Okonkwo",
+"side": "under",
+"line": 30.5,
+"price": -116,
+"f": 0.5084,
+"open": 31.5,
+"at": "2026-12-26T03:33:34+00:00",
+"last": [
+31.5,
+-108
+]
+},
+"1642573579|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Washington Commanders",
+"h": "Minnesota Vikings",
+"t": "2026-12-27T01:00:00Z",
+"what": "Receiving Yards",
+"p": "T.J. Hockenson",
+"side": "over",
+"line": 48.5,
+"price": -118,
+"f": 0.5127,
+"open": 46.5,
+"at": "2026-12-26T18:12:04+00:00",
+"last": [
+48.5,
+-118
+]
+},
+"1642573507|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Washington Commanders",
+"h": "Minnesota Vikings",
+"t": "2026-12-27T01:00:00Z",
+"what": "Pass Attempts",
+"p": "Kirk Cousins",
+"side": "under",
+"line": 33.5,
+"price": -115,
+"f": 0.5063,
+"open": 34.5,
+"at": "2026-12-26T17:55:54+00:00",
+"last": [
+33.5,
+-124
+]
+},
+"1642573411|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Washington Commanders",
+"h": "Minnesota Vikings",
+"t": "2026-12-27T01:00:00Z",
+"what": "Pass Attempts",
+"p": "Jayden Daniels",
+"side": "under",
+"line": 29.5,
+"price": -122,
+"f": 0.5142,
+"open": 30.5,
+"at": "2026-12-25T14:45:22+00:00",
+"last": [
+29.5,
+-118
+]
+},
+"1642573294|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Rush Attempts",
+"p": "Emanuel Wilson",
+"side": "under",
+"line": 18.5,
+"price": -125,
+"f": 0.5239,
+"open": 19.5,
+"at": "2026-12-24T19:02:25+00:00",
+"last": [
+18.5,
+-150
+]
+},
+"1642573504|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cincinnati Bengals",
+"h": "Indianapolis Colts",
+"t": "2026-12-26T21:30:00Z",
+"what": "Rush Attempts",
+"p": "Jonathan Taylor",
+"side": "under",
+"line": 14.5,
+"price": -118,
+"f": 0.5061,
+"open": 15.5,
+"at": "2026-12-25T14:45:22+00:00",
+"last": [
+13.5,
+-114
+]
+},
+"1642573534|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cincinnati Bengals",
+"h": "Indianapolis Colts",
+"t": "2026-12-26T21:30:00Z",
+"what": "Receiving Yards",
+"p": "Laquon Treadwell",
+"side": "under",
+"line": 29.5,
+"price": -114,
+"f": 0.5042,
+"open": 33.5,
+"at": "2026-12-26T16:51:24+00:00",
+"last": [
+29.5,
+-114
+]
+},
+"1642573309|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Seattle Seahawks",
+"t": "2026-12-26T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Emanuel Wilson",
+"side": "under",
+"line": 12.5,
+"price": -124,
+"f": 0.5218,
+"open": 13.5,
+"at": "2026-12-25T17:00:55+00:00",
+"last": [
+12.5,
+-116
+]
+},
+"1642573399|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Washington Commanders",
+"h": "Minnesota Vikings",
+"t": "2026-12-27T01:00:00Z",
+"what": "Pass Completions",
+"p": "Jayden Daniels",
+"side": "under",
+"line": 18.5,
+"price": -122,
+"f": 0.5142,
+"open": 19.5,
+"at": "2026-12-25T14:45:22+00:00",
+"last": [
+18.5,
+-117
+]
+},
+"1642573459|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Washington Commanders",
+"h": "Minnesota Vikings",
+"t": "2026-12-27T01:00:00Z",
+"what": "Rushing Yards",
+"p": "Jordan Mason",
+"side": "over",
+"line": 45.5,
+"price": -115,
+"f": 0.5063,
+"open": 39.5,
+"at": "2026-12-26T16:51:24+00:00",
+"last": [
+45.5,
+-116
+]
+},
+"1642574114|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Los Angeles Lakers",
+"t": "2026-12-25T22:10:00Z",
+"what": "Points",
+"p": "Austin Reaves",
+"side": "over",
+"line": 28.5,
+"price": -119,
+"f": 0.5081,
+"open": 23.5,
+"at": "2026-12-25T12:04:26+00:00",
+"last": [
+28.5,
+-111
+]
+},
+"1642574108|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Los Angeles Lakers",
+"t": "2026-12-25T22:10:00Z",
+"what": "Assists",
+"p": "Austin Reaves",
+"side": "over",
+"line": 6.5,
+"price": -130,
+"f": 0.5282,
+"open": 4.5,
+"at": "2026-12-25T03:37:21+00:00",
+"last": [
+6.5,
+-106
+]
+},
+"1642574255|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Miami Heat",
+"h": "Boston Celtics",
+"t": "2026-12-25T19:47:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Payton Pritchard",
+"side": "under",
+"line": 22.5,
+"price": -121,
+"f": 0.519,
+"open": 23.5,
+"at": "2026-12-25T18:53:40+00:00",
+"last": [
+22.5,
+-121
+]
+},
+"1642574120|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Los Angeles Lakers",
+"t": "2026-12-25T22:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Austin Reaves",
+"side": "over",
+"line": 40.5,
+"price": -125,
+"f": 0.5263,
+"open": 32.5,
+"at": "2026-12-25T21:22:38+00:00",
+"last": [
+40.5,
+-125
+]
+},
+"1642574207|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Miami Heat",
+"h": "Boston Celtics",
+"t": "2026-12-25T19:47:00Z",
+"what": "Points",
+"p": "Klay Thompson",
+"side": "under",
+"line": 12.5,
+"price": -128,
+"f": 0.5314,
+"open": 13.5,
+"at": "2026-12-25T18:21:27+00:00",
+"last": [
+12.5,
+-128
+]
+},
+"1642574084|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Miami Heat",
+"h": "Boston Celtics",
+"t": "2026-12-25T19:47:00Z",
+"what": "Rebounds",
+"p": "Bam Adebayo",
+"side": "under",
+"line": 8.5,
+"price": -115,
+"f": 0.5063,
+"open": 9.5,
+"at": "2026-12-25T14:37:19+00:00",
+"last": [
+8.5,
+-115
+]
+},
+"1642574225|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Miami Heat",
+"h": "Boston Celtics",
+"t": "2026-12-25T19:47:00Z",
+"what": "Points",
+"p": "Paul George",
+"side": "over",
+"line": 19.5,
+"price": -117,
+"f": 0.5105,
+"open": 18.5,
+"at": "2026-12-25T19:09:45+00:00",
+"last": [
+19.5,
+-116
+]
+},
+"1642574174|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Los Angeles Lakers",
+"t": "2026-12-25T22:10:00Z",
+"what": "Points",
+"p": "LeBron James",
+"side": "over",
+"line": 19.5,
+"price": -116,
+"f": 0.5084,
+"open": 18.5,
+"at": "2026-12-25T21:38:46+00:00",
+"last": [
+19.5,
+-119
+]
+},
+"1642574435|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Denver Nuggets",
+"h": "Golden State Warriors",
+"t": "2026-12-26T03:40:00Z",
+"what": "Points",
+"p": "Jamal Murray",
+"side": "over",
+"line": 24.5,
+"price": -114,
+"f": 0.5042,
+"open": 22.5,
+"at": "2026-12-26T02:45:20+00:00",
+"last": [
+24.5,
+-119
+]
+},
+"1642574231|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Miami Heat",
+"h": "Boston Celtics",
+"t": "2026-12-25T19:47:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Paul George",
+"side": "over",
+"line": 28.5,
+"price": -113,
+"f": 0.5021,
+"open": 27.5,
+"at": "2026-12-25T14:53:25+00:00",
+"last": [
+28.5,
+-119
+]
+},
+"1642576404|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Los Angeles Lakers",
+"t": "2026-12-25T22:10:00Z",
+"what": "Threes Made",
+"p": "Collin Sexton",
+"side": "under",
+"line": 1.5,
+"price": -134,
+"f": 0.5424,
+"open": 2.5,
+"at": "2026-12-25T14:37:19+00:00",
+"last": [
+1.5,
+-142
+]
+},
+"1642594413|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Los Angeles Lakers",
+"t": "2026-12-25T22:10:00Z",
+"what": "Threes Made",
+"p": "Matisse Thybulle",
+"side": "under",
+"line": 1.5,
+"price": -160,
+"f": 0.5828,
+"open": 2.5,
+"at": "2026-12-25T15:25:37+00:00",
+"last": [
+1.5,
+-160
+]
+},
+"1642594437|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Oklahoma City Thunder",
+"h": "Minnesota Timberwolves",
+"t": "2026-12-26T01:10:00Z",
+"what": "Threes Made",
+"p": "Alex Caruso",
+"side": "under",
+"line": 1.5,
+"price": -159,
+"f": 0.5811,
+"open": 2.5,
+"at": "2026-12-25T15:25:37+00:00",
+"last": [
+1.5,
+-146
+]
+},
+"1642594737|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cincinnati Bengals",
+"h": "Indianapolis Colts",
+"t": "2026-12-26T21:30:00Z",
+"what": "Rushing Yards",
+"p": "Samaje Perine",
+"side": "over",
+"line": 24.5,
+"price": -114,
+"f": 0.5042,
+"open": 22.5,
+"at": "2026-12-26T16:11:08+00:00",
+"last": [
+26.5,
+-116
+]
+},
+"1642624607|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Portland Trail Blazers",
+"h": "Washington Wizards",
+"t": "2026-12-26T18:10:00Z",
+"what": "Points",
+"p": "Trae Young",
+"side": "over",
+"line": 18.5,
+"price": -143,
+"f": 0.5504,
+"open": 17.5,
+"at": "2026-12-26T17:23:40+00:00",
+"last": [
+18.5,
+-141
+]
+},
+"1642624520|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Portland Trail Blazers",
+"h": "Washington Wizards",
+"t": "2026-12-26T18:10:00Z",
+"what": "Points",
+"p": "Alex Sarr",
+"side": "over",
+"line": 12.5,
+"price": -129,
+"f": 0.5261,
+"open": 10.5,
+"at": "2026-12-26T17:31:45+00:00",
+"last": [
+12.5,
+-152
+]
+}
+}
