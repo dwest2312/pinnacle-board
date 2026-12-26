@@ -1725,7 +1725,26 @@
 "at": "2026-12-26T23:02:26+00:00",
 "last": [
 10.5,
--125
+-126
+]
+},
+"1642625012|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Toronto Raptors",
+"h": "Orlando Magic",
+"t": "2026-12-27T00:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "RJ Barrett",
+"side": "over",
+"line": 29.5,
+"price": -122,
+"f": 0.5142,
+"open": 28.5,
+"at": "2026-12-26T23:18:33+00:00",
+"last": [
+29.5,
+-122
 ]
 }
 }
