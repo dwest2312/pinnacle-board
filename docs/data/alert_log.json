@@ -122,7 +122,7 @@
 "title": "Under 223.5, Suns at Mavericks",
 "last": [
 221.5,
--107
+-106
 ]
 },
 "1642466378|total|heavy|True": {
@@ -155,7 +155,11 @@
 "line": 54.5,
 "price": -102,
 "sent": "2026-12-26T15:06:24+00:00",
-"title": "Over 54.5, Bengals at Colts"
+"title": "Over 54.5, Bengals at Colts",
+"last": [
+54.5,
+-102
+]
 },
 "1642100863|spread|heavy|False": {
 "kind": "heavy",
@@ -169,7 +173,11 @@
 "line": -2.5,
 "price": -124,
 "sent": "2026-12-26T15:06:24+00:00",
-"title": "Raiders -2.5, Titans at Raiders"
+"title": "Raiders -2.5, Titans at Raiders",
+"last": [
+-2.5,
+-124
+]
 },
 "1642065200|total|heavy|True": {
 "kind": "heavy",
@@ -183,7 +191,11 @@
 "line": 41.5,
 "price": -114,
 "sent": "2026-12-26T15:06:24+00:00",
-"title": "Over 41.5, Chargers at Dolphins"
+"title": "Over 41.5, Chargers at Dolphins",
+"last": [
+41.5,
+-114
+]
 },
 "1642077237|total|heavy|True": {
 "kind": "heavy",
@@ -197,7 +209,11 @@
 "line": 44.5,
 "price": -117,
 "sent": "2026-12-26T15:06:24+00:00",
-"title": "Over 44.5, Cardinals at Saints"
+"title": "Over 44.5, Cardinals at Saints",
+"last": [
+44.5,
+-117
+]
 },
 "1642100865|spread|heavy|False": {
 "kind": "heavy",
@@ -211,7 +227,11 @@
 "line": 3.0,
 "price": -120,
 "sent": "2026-12-26T15:06:24+00:00",
-"title": "Chiefs +3, 49ers at Chiefs"
+"title": "Chiefs +3, 49ers at Chiefs",
+"last": [
+3.0,
+-120
+]
 },
 "1642466378|spread|heavy|True": {
 "kind": "heavy",
@@ -225,7 +245,11 @@
 "line": -8.5,
 "price": -114,
 "sent": "2026-12-26T15:06:24+00:00",
-"title": "Grizzlies -8.5, Grizzlies at Clippers"
+"title": "Grizzlies -8.5, Grizzlies at Clippers",
+"last": [
+-8.5,
+-114
+]
 },
 "1642573501|prop|True": {
 "kind": "prop",
@@ -239,7 +263,11 @@
 "line": 241.5,
 "price": -150,
 "sent": "2026-12-26T15:06:24+00:00",
-"title": "Kirk Cousins over 241.5 passing yards"
+"title": "Kirk Cousins over 241.5 passing yards",
+"last": [
+241.5,
+-150
+]
 },
 "1642594713|prop|False": {
 "kind": "prop",
@@ -253,6 +281,10 @@
 "line": 3.5,
 "price": -138,
 "sent": "2026-12-26T15:06:24+00:00",
-"title": "Chase Brown under 3.5 receptions"
+"title": "Chase Brown under 3.5 receptions",
+"last": [
+3.5,
+-138
+]
 }
 }
