@@ -171,16 +171,16 @@ def num(x):
 
 def stat(row, what):
     """one player's number from an ESPN box score, or None if we do not grade that stat"""
-    nba = {"Points": ["PTS"], "Rebounds": ["REB"], "Assists": ["AST"], "Pts & Rebs & Asts": ["PTS", "REB", "AST"]}
+    nba = {"Points": ["PTS"], "Rebounds": ["REB"], "Assists": ["AST"], "Pts & Rebs & Asts": ["PTS", "REB", "AST"], "Threes Made": ["3PT"]}
     nfl = {"Receiving Yards": ["receiving YDS"], "Receptions": ["receiving REC"], "Rushing Yards": ["rushing YDS"], "Rush Attempts": ["rushing CAR"], "Passing Yards": ["passing YDS"], "Pass Completions": ["passing C/ATT"]}
     if what == "Pass Attempts": return float(row["passing C/ATT"].split("/")[1]) if "passing C/ATT" in row else 0.0
     keys = nba.get(what) or nfl.get(what)
     return sum(num(row.get(k, 0)) for k in keys) if keys else None
 
 
-def alert_results():
-    """Win or lose for every alert Dan was sent, at the number Pinnacle had when it went out"""
-    path = f"{OUT}/alert_results.json"; log = load("docs/data/alert_log.json", {}); old = load(path, {"alerts": {}})["alerts"]; now = datetime.now(timezone.utc); boards = {}; sheets = {}; last = lambda n: n.split()[-1]
+def alert_results(src="alert", key="alerts"):
+    """Win or lose for every alert Dan was sent, at the number Pinnacle had when it went out. Line jumps are graded the same way"""
+    path = f"{OUT}/{src}_results.json"; log = load(f"docs/data/{src}_log.json", {}); old = load(path, {key: {}})[key]; now = datetime.now(timezone.utc); boards = {}; sheets = {}; last = lambda n: n.split()[-1]
     def get(u):
         with urllib.request.urlopen(urllib.request.Request(f"{ESPN}/{u}", headers={"User-Agent": "courtline-history"}), timeout=30) as r: return json.load(r)
     for k, x in log.items():
@@ -208,13 +208,13 @@ def alert_results():
         elif x["what"] == "total": got = sum(pts.values()); d = (got - x["line"]) * s
         else: got = (pts[last(x["a"])] - pts[last(x["h"])]) * (1 if x["side"] == "away" else -1); d = got + x["line"]
         row["got"] = got; row["won"] = 1 if d > 0 else 0 if d < 0 else None
-    save(path, {"checked_utc": now.isoformat(timespec="seconds"), "alerts": old}); return sum("won" in v for v in old.values())
+    save(path, {"checked_utc": now.isoformat(timespec="seconds"), key: old}); return sum("won" in v for v in old.values())
 
 
 def main():
     os.makedirs(OUT, exist_ok=True)
     failed = []
-    for name, job in [("lines", lines), *((f"{s} injuries", lambda s=s: injuries(s)) for s in SPORTS), ("finished games", track), ("alert results", alert_results)]:
+    for name, job in [("lines", lines), *((f"{s} injuries", lambda s=s: injuries(s)) for s in SPORTS), ("finished games", track), ("alert results", alert_results), ("line jumps", lambda: alert_results("jump", "jumps"))]:
         try:
             print(f"{name}: {job()} changes saved")
         except Exception as e:  # one source failing must not stop the others

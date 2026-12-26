@@ -4,7 +4,8 @@ import json, os, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-CT = ZoneInfo("America/Chicago"); SENT = "docs/data/alerts.json"; LOG = "docs/data/alert_log.json"
+CT = ZoneInfo("America/Chicago"); SENT = "docs/data/alerts.json"; LOG = "docs/data/alert_log.json"; JUMP = "docs/data/jump_log.json"
+GRADED = {"Points", "Rebounds", "Assists", "Pts & Rebs & Asts", "Threes Made", "Receiving Yards", "Receptions", "Rushing Yards", "Rush Attempts", "Passing Yards", "Pass Completions", "Pass Attempts"}
 MOVE = {("NFL", "spread"): 1, ("NFL", "total"): 1, ("NBA", "spread"): 1.5, ("NBA", "total"): 1.5}
 DAY_MAX, PROP_MAX = 8, 3
 nick = lambda n: "Trail Blazers" if n.endswith("Blazers") else n.split()[-1]
@@ -71,6 +72,23 @@ def follow(log, state, now):
             first = x["side"] in ("over", "away"); x["last"] = [-c["line"] if x["side"] == "away" else c["line"], c["a"] if first else c["b"]]
 
 
+def jumps(state, log):
+    """props whose line moved a full point or more while Pinnacle's price still leans the same way. Kept at the first number that qualified, plus the last one before the game"""
+    for pid, p in state["props"].items():
+        if p["stat"] not in GRADED: continue
+        o = p["open"]; seen = [x for x in [*p["moves"], p["cur"]] if when(x["ts"]) < when(p["start"])]
+        for x in seen:
+            by = x["line"] - o["line"]
+            if abs(by) < 1: continue
+            over = by > 0; a, b = imp(x["a"]), imp(x["b"]); f = (a if over else b) / (a + b); k = f"{pid}|jump|{'over' if over else 'under'}"
+            if f <= .5 or k in log: continue
+            log[k] = {"kind": "prop", "l": p["league"], "a": p["away"], "h": p["home"], "t": p["start"], "what": p["stat"], "p": p["player"], "side": "over" if over else "under", "line": x["line"], "price": x["a"] if over else x["b"], "f": round(f, 4), "open": o["line"], "at": x["ts"]}
+        if seen:
+            for d in ("over", "under"):
+                if f"{pid}|jump|{d}" in log: log[f"{pid}|jump|{d}"]["last"] = [seen[-1]["line"], seen[-1]["a" if d == "over" else "b"]]
+    return log
+
+
 def check(state, weather, sent, now):
     out, day = [], now.astimezone(CT).date(); soon = lambda t: now + timedelta(minutes=10) < t and t.astimezone(CT).date() <= day + timedelta(days=1)
     for gid, g in state["games"].items():
@@ -118,6 +136,8 @@ def main():
     now = datetime.now(timezone.utc)
     state = json.load(open("docs/data/state.json")); log = json.load(open(LOG)) if os.path.exists(LOG) else {}
     follow(log, state, now); json.dump(log, open(LOG, "w"), indent=0)
+    J = jumps(state, json.load(open(JUMP)) if os.path.exists(JUMP) else {}); old = now - timedelta(days=10)
+    json.dump({k: v for k, v in J.items() if when(v["t"]) > old}, open(JUMP, "w"), indent=0)   # results are kept for good in docs/history/jump_results.json
     if not 9 <= now.astimezone(CT).hour < 22: return 0
     sent = json.load(open(SENT)) if os.path.exists(SENT) else {}
     try: weather = json.load(open("docs/history/weather_NFL_now.json"))["games"]
