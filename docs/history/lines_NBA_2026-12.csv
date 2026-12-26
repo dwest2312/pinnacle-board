@@ -3255,3 +3255,7 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-26T00:27:54+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,4.5,-110,100,223.5,-105,-107
 2026-12-26T01:00:08+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,4.0,-103,-107,223.5,-105,-107
 2026-12-26T01:00:08+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-4.5,-105,-107,235.5,-106,-108
+2026-12-26T01:16:15+00:00,1641448417,Fri 12/25 07:10 PM,Oklahoma City Thunder,Minnesota Timberwolves,4.0,-106,-104,223.5,-105,-107
+2026-12-26T01:16:15+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-4.5,-108,-104,235.5,-112,-102
+2026-12-26T01:24:17+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-4.5,-107,-105,235.5,-113,-101
+2026-12-26T01:40:22+00:00,1641448432,Fri 12/25 09:40 PM,Denver Nuggets,Golden State Warriors,-4.5,-108,-104,235.5,-110,-104
