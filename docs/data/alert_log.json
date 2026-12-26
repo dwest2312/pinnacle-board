@@ -119,7 +119,11 @@
 "line": 223.5,
 "price": -114,
 "sent": "2026-12-26T02:29:12+00:00",
-"title": "Under 223.5, Suns at Mavericks"
+"title": "Under 223.5, Suns at Mavericks",
+"last": [
+223.5,
+-114
+]
 },
 "1642466378|total|heavy|True": {
 "kind": "heavy",
@@ -133,6 +137,10 @@
 "line": 220.0,
 "price": -117,
 "sent": "2026-12-26T02:29:12+00:00",
-"title": "Over 220, Grizzlies at Clippers"
+"title": "Over 220, Grizzlies at Clippers",
+"last": [
+220.0,
+-117
+]
 }
 }
