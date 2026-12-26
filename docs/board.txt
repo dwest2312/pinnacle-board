@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 26, 02:55 AM CT
+PINNACLE BOARD - updated Sat Dec 26, 03:03 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -81,10 +81,10 @@ Sat 12/26 11:00 AM | Virginia @ Northwestern
   TOTAL: 42.5 O -114 / U -102 | open 42.5 | move 0 | last line move 01:41 PM
   ALT TOTALS (O/U): 40.5 -149/+122, 41 -137/+113, 41.5 -125/+103, 42 -121/-100, 43 -110/-110, 43.5 -104/-116, 44 +104/-126, 44.5 +111/-135
 Sat 12/26 01:00 PM | James Madison @ Pittsburgh
-  SPREAD: James Madison -7 (-106) / Pittsburgh +7 (-108) | open Pittsburgh +3 | move +4 | last line move 11:18 PM
-  ALT SPREADS (Pittsburgh): +5 +120/-144, +5.5 +115/-137, +6 +109/-130, +6.5 +102/-122, +7.5 -124/+104, +8 -133/+112, +8.5 -141/+118, +9 -145/+121
+  SPREAD: James Madison -7 (-108) / Pittsburgh +7 (-106) | open Pittsburgh +3 | move +4 | last line move 11:18 PM
+  ALT SPREADS (Pittsburgh): +5 +123/-147, +5.5 +117/-140, +6 +111/-133, +6.5 +105/-124, +7.5 -122/+103, +8 -131/+110, +8.5 -138/+116, +9 -142/+119
   TOTAL: 50 O -110 / U -106 | open 51.5 | move -1.5 | last line move 10:45 PM
-  ALT TOTALS (O/U): 48 -141/+116, 48.5 -129/+107, 49 -123/+102, 49.5 -117/-104, 50.5 -107/-113, 51 +102/-123, 51.5 +110/-133, 52 +117/-143
+  ALT TOTALS (O/U): 48 -141/+115, 48.5 -129/+107, 49 -123/+102, 49.5 -117/-104, 50.5 -107/-113, 51 +102/-123, 51.5 +110/-133, 52 +117/-143
 Sat 12/26 02:30 PM | Illinois @ North Carolina
   SPREAD: Illinois +7.5 (-109) / North Carolina -7.5 (-105) | open North Carolina -6.5 | move -1 | last line move 09:01 PM
   ALT SPREADS (North Carolina): -9.5 +110/-131, -9 +108/-128, -8.5 +105/-125, -8 -101/-118, -7 -121/+102, -6.5 -135/+113, -6 -144/+120, -5.5 -151/+126
@@ -213,10 +213,10 @@ Fri 12/25 09:40 PM | Denver Nuggets @ Golden State Warriors
   TOTAL: 236 O -113 / U +101 | open 236.5 | move -0.5 | last line move 08:13 PM
   ALT TOTALS (O/U): 233.5 -146/+127, 234 -140/+122, 234.5 -132/+115, 235 -126/+110, 235.5 -120/+105, 236.5 -108/-106, 237 -103/-111, 237.5 +101/-116, 238 +106/-122, 238.5 +111/-127
 Sat 12/26 12:10 PM | Portland Trail Blazers @ Washington Wizards
-  SPREAD: Portland Trail Blazers -5.5 (-112) / Washington Wizards +5.5 (-101) | open Washington Wizards +5.5 | move 0
-  ALT SPREADS (Washington Wizards): +3 +141/-167, +3.5 +132/-155, +4 +123/-145, +4.5 +115/-134, +5 +106/-124, +6 -112/-104, +6.5 -121/+104, +7 -130/+111, +7.5 -140/+119, +8 -150/+128
-  TOTAL: 223.5 O -104 / U -110 | open 222.5 | move +1 | last line move 08:13 PM
-  ALT TOTALS (O/U): 221 -135/+113, 221.5 -128/+107, 222 -122/+103, 222.5 -117/-102, 223 -111/-107, 224 -101/-118, 224.5 +104/-123, 225 +109/-130, 225.5 +113/-135, 226 +119/-143
+  SPREAD: Portland Trail Blazers -5.5 (-112) / Washington Wizards +5.5 (-100) | open Washington Wizards +5.5 | move 0
+  ALT SPREADS (Washington Wizards): +3 +142/-168, +3.5 +133/-156, +4 +124/-146, +4.5 +115/-135, +5 +107/-125, +6 -111/-105, +6.5 -120/+103, +7 -130/+111, +7.5 -139/+118, +8 -149/+127
+  TOTAL: 223.5 O -102 / U -112 | open 222.5 | move +1 | last line move 08:13 PM
+  ALT TOTALS (O/U): 221 -133/+111, 221.5 -126/+106, 222 -121/+101, 222.5 -115/-103, 223 -109/-109, 224 +101/-120, 224.5 +105/-125, 225 +110/-132, 225.5 +115/-137, 226 +121/-145
 Sat 12/26 02:40 PM | Charlotte Hornets @ Atlanta Hawks
   SPREAD: Charlotte Hornets +5.5 (-109) / Atlanta Hawks -5.5 (-103) | open Atlanta Hawks -4.5 | move -1 | last line move 09:57 PM
   ALT SPREADS (Atlanta Hawks): -8 +140/-162, -7.5 +130/-150, -7 +122/-140, -6.5 +113/-130, -6 +105/-120, -5 -113/-101, -4.5 -123/+107, -4 -132/+115, -3.5 -142/+123, -3 -152/+132
@@ -238,10 +238,10 @@ Sat 12/26 06:10 PM | Toronto Raptors @ Orlando Magic
   TOTAL: 215.5 O -107 / U -107 | open 215.5 | move 0
   ALT TOTALS (O/U): 213 -137/+117, 213.5 -130/+112, 214 -125/+107, 214.5 -119/+102, 215 -113/-103, 216 -103/-113, 216.5 +101/-118, 217 +106/-124, 217.5 +111/-130, 218 +117/-137
 Sat 12/26 07:10 PM | Detroit Pistons @ Chicago Bulls
-  SPREAD: Detroit Pistons -3.5 (-109) / Chicago Bulls +3.5 (-103) | open Chicago Bulls +3.5 | move 0
-  ALT SPREADS (Chicago Bulls): +1 +136/-157, +1.5 +130/-150, +2 +122/-140, +2.5 +113/-130, +3 +105/-120, +4 -113/-101, +4.5 -123/+107, +5 -132/+115, +5.5 -142/+123, +6 -152/+132
+  SPREAD: Detroit Pistons -3.5 (-108) / Chicago Bulls +3.5 (-104) | open Chicago Bulls +3.5 | move 0
+  ALT SPREADS (Chicago Bulls): +1 +135/-156, +1.5 +129/-149, +2 +121/-139, +2.5 +112/-129, +3 +104/-119, +4 -114/-100, +4.5 -124/+108, +5 -133/+116, +5.5 -143/+124, +6 -153/+133
   TOTAL: 226.5 O -108 / U -106 | open 226.5 | move 0
-  ALT TOTALS (O/U): 224 -138/+118, 224.5 -131/+112, 225 -126/+107, 225.5 -119/+102, 226 -114/-102, 227 -104/-112, 227.5 +101/-118, 228 +106/-124, 228.5 +111/-129, 229 +116/-136
+  ALT TOTALS (O/U): 224 -138/+117, 224.5 -131/+112, 225 -125/+107, 225.5 -119/+102, 226 -114/-103, 227 -104/-113, 227.5 +101/-118, 228 +106/-124, 228.5 +111/-130, 229 +117/-137
 Sat 12/26 07:10 PM | Phoenix Suns @ Dallas Mavericks
   SPREAD: Phoenix Suns +3 (-103) / Dallas Mavericks -3 (-109) | open Dallas Mavericks -4 | move +1 | last line move 01:26 AM
   ALT SPREADS (Dallas Mavericks): -5.5 +132/-153, -5 +123/-142, -4.5 +115/-132, -4 +107/-123, -3.5 -101/-114, -2.5 -120/+105, -2 -130/+113, -1.5 -140/+122, -1 -147/+127
