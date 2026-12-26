@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 10:43 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 10:51 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -13,17 +13,17 @@ Anthony Richardson Interceptions 0.5 | O -172 / U +136 | NV over 59.9% | open 0.
 Anthony Richardson Pass Attempts 30.5 | O +116 / U -146 | NV over 43.8% | open 30.5 | move 0
 Anthony Richardson Pass Completions 17.5 | O -106 / U -118 | NV over 48.7% | open 17.5 | move 0
 Anthony Richardson Passing Yards 198.5 | O -112 / U -112 | NV over 50.0% | open 198.5 | move 0
-Anthony Richardson Rush Attempts 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
-Anthony Richardson Rushing Yards 49.5 | O -114 / U -110 | NV over 50.4% | open 49.5 | move 0
+Anthony Richardson Rush Attempts 8.5 | O -113 / U -111 | NV over 50.2% | open 8.5 | move 0
+Anthony Richardson Rushing Yards 49.5 | O -115 / U -109 | NV over 50.6% | open 49.5 | move 0
 Anthony Richardson Touchdown Passes 1.5 | O +185 / U -240 | NV over 33.2% | open 1.5 | move 0
 Anthony Richardson Touchdowns 0.5 | O +146 / U -186 | NV over 38.5% | open 0.5 | move 0
 Ashton Dulin Receiving Yards 15.5 | O -108 / U -116 | NV over 49.2% | open 15.5 | move 0
 Ashton Dulin Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | move 0
 Ashton Dulin Touchdowns 0.5 | O +642 / U -1179 | NV over 12.8% | open 0.5 | move 0
 Chase Brown Receiving Yards 19.5 | O -116 / U -108 | NV over 50.8% | open 19.5 | move 0
-Chase Brown Receptions 3.5 | O +110 / U -138 | NV over 45.1% | open 3.5 | move 0
+Chase Brown Receptions 3.5 | O +112 / U -141 | NV over 44.6% | open 3.5 | move 0
 Chase Brown Rush Attempts 13.5 | O +113 / U -142 | NV over 44.4% | open 13.5 | move 0
-Chase Brown Rushing Yards 54.5 | O -112 / U -112 | NV over 50.0% | open 54.5 | move 0
+Chase Brown Rushing Yards 53.5 | O -112 / U -112 | NV over 50.0% | open 54.5 | move -1 (last 10:51 AM)
 Chase Brown Touchdowns 0.5 | O -133 / U +106 | NV over 54.0% | open 0.5 | move 0
 Deion Burks Receiving Yards 4.5 | O -126 / U +100 | NV over 52.7% | open 4.5 | move 0
 Deion Burks Receptions 0.5 | O -143 / U +114 | NV over 55.7% | open 0.5 | move 0
@@ -34,7 +34,7 @@ Evan McPherson Field Goals 1.5 | O -185 / U +146 | NV over 61.5% | open 1.5 | mo
 Ja'Marr Chase Receiving Yards 95.5 | O -120 / U -104 | NV over 51.7% | open 95.5 | move 0
 Ja'Marr Chase Receptions 6.5 | O -184 / U +145 | NV over 61.4% | open 6.5 | move 0
 Ja'Marr Chase Touchdowns 0.5 | O -194 / U +152 | NV over 62.4% | open 0.5 | move 0
-Jack Endries Receiving Yards 10.5 | O -112 / U -112 | NV over 50.0% | open 10.5 | move 0
+Jack Endries Receiving Yards 10.5 | O -104 / U -120 | NV over 48.3% | open 10.5 | move 0
 Jack Endries Receptions 1.5 | O +110 / U -138 | NV over 45.1% | open 1.5 | move 0
 Jack Endries Touchdowns 0.5 | O +507 / U -826 | NV over 15.6% | open 0.5 | move 0
 Joe Burrow Interceptions 0.5 | O +131 / U -175 | NV over 40.5% | open 0.5 | move 0
@@ -44,13 +44,13 @@ Joe Burrow Passing Yards 297.5 | O -114 / U -110 | NV over 50.4% | open 297.5 | 
 Joe Burrow Rushing Yards 7.5 | O -112 / U -112 | NV over 50.0% | open 7.5 | move 0
 Joe Burrow Touchdown Passes 2.5 | O -116 / U -108 | NV over 50.8% | open 2.5 | move 0
 Joe Burrow Touchdowns 0.5 | O +329 / U -466 | NV over 22.1% | open 0.5 | move 0
-Jonathan Taylor Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 24.5 | move 0
-Jonathan Taylor Receptions 3.5 | O +107 / U -134 | NV over 45.8% | open 3.5 | move 0
+Jonathan Taylor Receiving Yards 24.5 | O -104 / U -120 | NV over 48.3% | open 24.5 | move 0
+Jonathan Taylor Receptions 3.5 | O +110 / U -138 | NV over 45.1% | open 3.5 | move 0
 Jonathan Taylor Rush Attempts 14.5 | O -104 / U -120 | NV over 48.3% | open 15.5 | move -1 (last 08:45 AM)
 Jonathan Taylor Rushing Yards 57.5 | O -116 / U -108 | NV over 50.8% | open 59.5 | move -2 (last 08:45 AM)
 Jonathan Taylor Touchdowns 0.5 | O -149 / U +119 | NV over 56.7% | open 0.5 | move 0
-Laquon Treadwell Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 33.5 | move -4 (last 08:45 AM)
-Laquon Treadwell Receptions 2.5 | O -101 / U -124 | NV over 47.6% | open 2.5 | move 0
+Laquon Treadwell Receiving Yards 29.5 | O -110 / U -114 | NV over 49.6% | open 33.5 | move -4 (last 08:45 AM)
+Laquon Treadwell Receptions 2.5 | O +100 / U -126 | NV over 47.3% | open 2.5 | move 0
 Laquon Treadwell Touchdowns 0.5 | O +340 / U -485 | NV over 21.5% | open 0.5 | move 0
 Mike Gesicki Receiving Yards 22.5 | O -106 / U -118 | NV over 48.7% | open 22.5 | move 0
 Mike Gesicki Receptions 1.5 | O -166 / U +131 | NV over 59.0% | open 1.5 | move 0
@@ -104,7 +104,7 @@ Jordan Addison Touchdowns 0.5 | O +204 / U -267 | NV over 31.1% | open 0.5 | mov
 Jordan Mason Receiving Yards 1.5 | O +109 / U -138 | NV over 45.2% | open 1.5 | move 0
 Jordan Mason Receptions 0.5 | O -135 / U +108 | NV over 54.4% | open 0.5 | move 0
 Jordan Mason Rush Attempts 12.5 | O -101 / U -124 | NV over 47.6% | open 11.5 | move +1 (last 08:45 AM)
-Jordan Mason Rushing Yards 45.5 | O -112 / U -112 | NV over 50.0% | open 39.5 | move +6 (last 08:45 AM)
+Jordan Mason Rushing Yards 45.5 | O -115 / U -109 | NV over 50.6% | open 39.5 | move +6 (last 08:45 AM)
 Jordan Mason Touchdowns 0.5 | O +153 / U -195 | NV over 37.4% | open 0.5 | move 0
 Justin Jefferson Receiving Yards 79.5 | O -113 / U -111 | NV over 50.2% | open 79.5 | move 0
 Justin Jefferson Receptions 6.5 | O -143 / U +113 | NV over 55.6% | open 6.5 | move 0
@@ -197,7 +197,7 @@ Raheim Sanders Rushing Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 
 Shedeur Sanders Pass Attempts 31.5 | O -120 / U -110 | NV over 51.0% | open 31.5 | move 0
 Shedeur Sanders Pass Completions 19.5 | O -122 / U -108 | NV over 51.4% | open 19.5 | move 0
 Shedeur Sanders Passing Yards 209.5 | O -114 / U -114 | NV over 50.0% | open 209.5 | move 0
-Shedeur Sanders Rushing Yards 25.5 | O -114 / U -114 | NV over 50.0% | open 25.5 | move 0
+Shedeur Sanders Rushing Yards 25.5 | O -129 / U -102 | NV over 52.7% | open 25.5 | move 0
 Shedeur Sanders Touchdown Passes 1.5 | O +194 / U -270 | NV over 31.8% | open 1.5 | move 0
 Zay Flowers Receiving Yards 68.5 | O -114 / U -114 | NV over 50.0% | open 68.5 | move 0
 Zay Flowers Receptions 5.5 | O -143 / U +108 | NV over 55.0% | open 5.5 | move 0
