@@ -1518,5 +1518,43 @@
 52.5,
 -117
 ]
+},
+"1642573582|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cincinnati Bengals",
+"h": "Indianapolis Colts",
+"t": "2026-12-26T21:30:00Z",
+"what": "Receiving Yards",
+"p": "Tyler Warren",
+"side": "over",
+"line": 46.5,
+"price": -114,
+"f": 0.5042,
+"open": 44.5,
+"at": "2026-12-26T20:53:30+00:00",
+"last": [
+46.5,
+-114
+]
+},
+"1642573483|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Washington Commanders",
+"h": "Minnesota Vikings",
+"t": "2026-12-27T01:00:00Z",
+"what": "Receiving Yards",
+"p": "Justin Jefferson",
+"side": "over",
+"line": 81.5,
+"price": -114,
+"f": 0.5042,
+"open": 79.5,
+"at": "2026-12-26T20:53:30+00:00",
+"last": [
+81.5,
+-114
+]
 }
 }
