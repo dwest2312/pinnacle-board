@@ -103,8 +103,8 @@
 "sent": "2026-12-26T00:03:45+00:00",
 "title": "Over 53.5, Bengals at Colts",
 "last": [
-54.5,
-105
+53.0,
+-107
 ]
 },
 "1642460948|total|heavy|False": {
@@ -122,7 +122,7 @@
 "title": "Under 223.5, Suns at Mavericks",
 "last": [
 221.5,
--111
+-113
 ]
 },
 "1642466378|total|heavy|True": {
@@ -157,8 +157,8 @@
 "sent": "2026-12-26T15:06:24+00:00",
 "title": "Over 54.5, Bengals at Colts",
 "last": [
-54.5,
-105
+53.0,
+-107
 ]
 },
 "1642100863|spread|heavy|False": {
