@@ -3350,3 +3350,13 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-26T13:29:27+00:00,1642455982,Sat 12/26 05:10 PM,New Orleans Pelicans,Brooklyn Nets,2.0,101,-112,225.5,-107,-105
 2026-12-26T13:29:27+00:00,1642466378,Sat 12/26 09:40 PM,Memphis Grizzlies,Los Angeles Clippers,-8.5,-112,102,220.0,-102,-110
 2026-12-26T13:45:48+00:00,1642460947,Sat 12/26 07:10 PM,Detroit Pistons,Chicago Bulls,-3.5,-107,-103,225.5,-105,-107
+2026-12-26T14:18:02+00:00,1642378945,Sat 12/26 12:10 PM,Portland Trail Blazers,Washington Wizards,-6.0,-111,-102,223.5,-102,-112
+2026-12-26T14:18:02+00:00,1642465667,Sat 12/26 04:10 PM,Indiana Pacers,Utah Jazz,-2.5,-108,-103,233.0,-109,-103
+2026-12-26T14:18:02+00:00,1642460948,Sat 12/26 07:10 PM,Phoenix Suns,Dallas Mavericks,3.0,-109,-103,221.5,-108,-106
+2026-12-26T14:34:08+00:00,1642378945,Sat 12/26 12:10 PM,Portland Trail Blazers,Washington Wizards,-6.0,-111,-101,223.5,-101,-113
+2026-12-26T14:34:08+00:00,1642378946,Sat 12/26 02:40 PM,Charlotte Hornets,Atlanta Hawks,5.5,-103,-107,214.0,-111,-101
+2026-12-26T14:34:08+00:00,1642465667,Sat 12/26 04:10 PM,Indiana Pacers,Utah Jazz,-2.5,-107,-103,233.0,-111,-102
+2026-12-26T14:34:08+00:00,1642455982,Sat 12/26 05:10 PM,New Orleans Pelicans,Brooklyn Nets,2.0,101,-111,225.5,-106,-106
+2026-12-26T14:34:08+00:00,1642460947,Sat 12/26 07:10 PM,Detroit Pistons,Chicago Bulls,-3.5,-107,-103,225.5,-106,-106
+2026-12-26T14:34:08+00:00,1642460948,Sat 12/26 07:10 PM,Phoenix Suns,Dallas Mavericks,3.0,-108,-104,221.5,-107,-107
+2026-12-26T14:34:08+00:00,1642466378,Sat 12/26 09:40 PM,Memphis Grizzlies,Los Angeles Clippers,-8.5,-114,103,219.0,-105,-107
