@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 01:57 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 02:05 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -12,9 +12,9 @@ Anthony Gould Touchdowns 0.5 | O +422 / U -640 | NV over 18.1% | open 0.5 | move
 Anthony Richardson Interceptions 0.5 | O -168 / U +133 | NV over 59.4% | open 0.5 | move 0
 Anthony Richardson Pass Attempts 30.5 | O +106 / U -133 | NV over 46.0% | open 30.5 | move 0
 Anthony Richardson Pass Completions 17.5 | O +100 / U -126 | NV over 47.3% | open 17.5 | move 0
-Anthony Richardson Passing Yards 192.5 | O -112 / U -112 | NV over 50.0% | open 198.5 | move -6 (last 01:57 PM)
+Anthony Richardson Passing Yards 192.5 | O -110 / U -114 | NV over 49.6% | open 198.5 | move -6 (last 01:57 PM)
 Anthony Richardson Rush Attempts 8.5 | O -113 / U -111 | NV over 50.2% | open 8.5 | move 0
-Anthony Richardson Rushing Yards 49.5 | O -125 / U -100 | NV over 52.6% | open 49.5 | move 0
+Anthony Richardson Rushing Yards 49.5 | O -127 / U +101 | NV over 52.9% | open 49.5 | move 0
 Anthony Richardson Touchdown Passes 1.5 | O +191 / U -248 | NV over 32.5% | open 1.5 | move 0
 Anthony Richardson Touchdowns 0.5 | O +144 / U -183 | NV over 38.8% | open 0.5 | move 0
 Ashton Dulin Receiving Yards 15.5 | O -108 / U -116 | NV over 49.2% | open 15.5 | move 0
@@ -59,7 +59,7 @@ Samaje Perine Rush Attempts 6.5 | O -135 / U +107 | NV over 54.3% | open 6.5 | m
 Samaje Perine Rushing Yards 26.5 | O -116 / U -108 | NV over 50.8% | open 22.5 | move +4 (last 12:36 PM)
 Samaje Perine Touchdowns 0.5 | O +160 / U -205 | NV over 36.4% | open 0.5 | move 0
 Seth McGowan Rush Attempts 5.5 | O +102 / U -128 | NV over 46.9% | open 5.5 | move 0
-Seth McGowan Rushing Yards 21.5 | O -112 / U -112 | NV over 50.0% | open 23.5 | move -2 (last 10:19 AM)
+Seth McGowan Rushing Yards 21.5 | O -121 / U -104 | NV over 51.8% | open 23.5 | move -2 (last 10:19 AM)
 Seth McGowan Touchdowns 0.5 | O +334 / U -475 | NV over 21.8% | open 0.5 | move 0
 Spencer Shrader Field Goals 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
 Tee Higgins Receiving Yards 74.5 | O -114 / U -110 | NV over 50.4% | open 76.5 | move -2 (last 08:45 AM)
@@ -83,7 +83,7 @@ Austin Ekeler Receptions 1.5 | O -103 / U -122 | NV over 48.0% | open 1.5 | move
 Austin Ekeler Rushing Yards 15.5 | O -112 / U -112 | NV over 50.0% | open 15.5 | move 0
 Austin Ekeler Touchdowns 0.5 | O +609 / U -1084 | NV over 13.3% | open 0.5 | move 0
 Chig Okonkwo Receiving Yards 31.5 | O -116 / U -108 | NV over 50.8% | open 31.5 | move 0 (last 11:07 AM)
-Chig Okonkwo Receptions 3.5 | O -112 / U -112 | NV over 50.0% | open 3.5 | move 0
+Chig Okonkwo Receptions 3.5 | O -110 / U -114 | NV over 49.6% | open 3.5 | move 0
 Chig Okonkwo Touchdowns 0.5 | O +432 / U -660 | NV over 17.8% | open 0.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 3.5 | O +102 / U -128 | NV over 46.9% | open 3.5 | move 0
 Jacory Croskey-Merritt Receptions 0.5 | O -182 / U +143 | NV over 61.1% | open 0.5 | move 0
@@ -180,7 +180,7 @@ Jacoby Brissett Passing Yards 228.5 | O -105 / U -126 | NV over 47.9% | open 228
 Jacoby Brissett Rushing Yards 5.5 | O -114 / U -114 | NV over 50.0% | open 5.5 | move 0
 Jacoby Brissett Touchdown Passes 1.5 | O +149 / U -201 | NV over 37.6% | open 1.5 | move 0
 Jerry Jeudy Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 18.5 | move 0
-Jerry Jeudy Receptions 1.5 | O -172 / U +128 | NV over 59.0% | open 1.5 | move 0
+Jerry Jeudy Receptions 1.5 | O -152 / U +115 | NV over 56.5% | open 1.5 | move 0
 Justice Hill Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Justice Hill Receptions 2.5 | O -134 / U +101 | NV over 53.5% | open 2.5 | move 0
 Justice Hill Rush Attempts 5.5 | O -108 / U -122 | NV over 48.6% | open 5.5 | move 0
@@ -309,7 +309,7 @@ Tommy DeVito Touchdown Passes 1.5 | O +182 / U -250 | NV over 33.2% | open 1.5 |
 == Sun 12/27 12:00 PM | Carolina Panthers @ Pittsburgh Steelers ==
 Bryce Young Pass Attempts 32.5 | O -116 / U -114 | NV over 50.2% | open 32.5 | move 0
 Bryce Young Pass Completions 21.5 | O -108 / U -122 | NV over 48.6% | open 21.5 | move 0
-Bryce Young Passing Yards 228.5 | O -114 / U -116 | NV over 49.8% | open 228.5 | move 0
+Bryce Young Passing Yards 228.5 | O -118 / U -112 | NV over 50.6% | open 228.5 | move 0
 Bryce Young Rushing Yards 3.5 | O -106 / U -124 | NV over 48.2% | open 3.5 | move 0
 Bryce Young Touchdown Passes 1.5 | O -108 / U -122 | NV over 48.6% | open 1.5 | move 0
 Chuba Hubbard Receiving Yards 19.5 | O -116 / U -114 | NV over 50.2% | open 19.5 | move 0
@@ -366,7 +366,7 @@ Michael Mayer Receptions 3.5 | O +134 / U -180 | NV over 39.9% | open 3.5 | move
 Mike Washington Rush Attempts 9.5 | O -138 / U +104 | NV over 54.2% | open 9.5 | move 0
 Mike Washington Rushing Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 37.5 | move 0
 Tony Pollard Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
-Tony Pollard Receptions 3.5 | O +134 / U -180 | NV over 39.9% | open 3.5 | move 0
+Tony Pollard Receptions 3.5 | O +133 / U -178 | NV over 40.1% | open 3.5 | move 0
 Tony Pollard Rush Attempts 20.5 | O -102 / U -130 | NV over 47.2% | open 20.5 | move 0
 Tony Pollard Rushing Yards 87.5 | O -126 / U -105 | NV over 52.1% | open 87.5 | move 0
 Tre Tucker Receptions 2.5 | O -121 / U -109 | NV over 51.2% | open 2.5 | move 0
@@ -374,7 +374,7 @@ Tre Tucker Receptions 2.5 | O -121 / U -109 | NV over 51.2% | open 2.5 | move 0
 == Sun 12/27 03:25 PM | San Francisco 49ers @ Kansas City Chiefs ==
 Brock Purdy Pass Attempts 32.5 | O +119 / U -158 | NV over 42.7% | open 32.5 | move 0
 Brock Purdy Pass Completions 22.5 | O +126 / U -168 | NV over 41.4% | open 22.5 | move 0
-Brock Purdy Passing Yards 259.5 | O -103 / U -129 | NV over 47.4% | open 259.5 | move 0
+Brock Purdy Passing Yards 259.5 | O -101 / U -131 | NV over 47.0% | open 259.5 | move 0
 Brock Purdy Rush Attempts 3.5 | O -138 / U +104 | NV over 54.2% | open 3.5 | move 0
 Brock Purdy Rushing Yards 16.5 | O -118 / U -112 | NV over 50.6% | open 16.5 | move 0
 Brock Purdy Touchdown Passes 1.5 | O -140 / U +106 | NV over 54.6% | open 1.5 | move 0

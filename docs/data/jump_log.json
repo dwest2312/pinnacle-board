@@ -1461,5 +1461,24 @@
 12.5,
 -152
 ]
+},
+"1642573408|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cincinnati Bengals",
+"h": "Indianapolis Colts",
+"t": "2026-12-26T21:30:00Z",
+"what": "Passing Yards",
+"p": "Anthony Richardson",
+"side": "under",
+"line": 192.5,
+"price": -114,
+"f": 0.5042,
+"open": 198.5,
+"at": "2026-12-26T20:05:09+00:00",
+"last": [
+192.5,
+-114
+]
 }
 }
