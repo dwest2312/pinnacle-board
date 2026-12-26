@@ -1296,3 +1296,19 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-26T19:57:30+00:00,BAL,Nate Wiggins,CB,Out,Concussion,Concussion,2026-12-31,2026-12-25T19:54Z
 2026-12-26T19:57:30+00:00,TEN,Tommy Townsend,P,Injured Reserve,Achilles,Not Specified,2027-01-03,2026-12-20T02:21Z
 2026-12-26T19:57:30+00:00,TEN,James Williams Sr.,LB,Injured Reserve,Hamstring,Not Specified,2027-01-03,2026-12-20T02:17Z
+2026-12-26T20:29:49+00:00,CIN,Samaje Perine,RB,Active,,,,2026-12-26T20:14Z
+2026-12-26T20:29:49+00:00,CIN,Chase Brown,RB,Out,Ankle,Sprain,2026-12-31,2026-12-26T20:08Z
+2026-12-26T20:29:49+00:00,CIN,Colbie Young,WR,Out,Ribs,Not Specified,2026-12-26,2026-12-26T20:06Z
+2026-12-26T20:29:49+00:00,CIN,Landon Robinson,DT,Out,Coach's Decision,,,2026-12-26T20:06Z
+2026-12-26T20:29:49+00:00,CIN,Brian Parker II,OT,Out,Coach's Decision,,,2026-12-26T20:06Z
+2026-12-26T20:29:49+00:00,CIN,Cedric Johnson,DE,Out,Shoulder,Not Specified,2026-12-31,2026-12-26T20:06Z
+2026-12-26T20:29:49+00:00,CIN,Jonathan Allen,DT,Active,,,,2026-12-26T20:06Z
+2026-12-26T20:29:49+00:00,CIN,Jacob Bayer,C,Out,Coach's Decision,,,2026-12-26T20:06Z
+2026-12-26T20:29:49+00:00,CIN,Swayze Bozeman,LB,Out,Neck,Not Specified,2026-12-31,2026-12-26T20:06Z
+2026-12-26T20:29:49+00:00,CIN,Oren Burks,LB,Active,,,,2026-12-26T05:08Z
+2026-12-26T20:29:49+00:00,IND,Justin Walley,CB,Out,Concussion,Concussion,2027-01-03,2026-12-26T20:04Z
+2026-12-26T20:29:49+00:00,IND,C.J. Ravenell,DE,Out,Coach's Decision,,,2026-12-26T20:04Z
+2026-12-26T20:29:49+00:00,IND,Easton Kilty,G,Out,Coach's Decision,,,2026-12-26T20:04Z
+2026-12-26T20:29:49+00:00,IND,Wanya Morris,OT,Out,Coach's Decision,,,2026-12-26T20:04Z
+2026-12-26T20:29:49+00:00,IND,Shane Buechele,QB,Out,Coach's Decision,,2027-01-03,2026-12-26T20:04Z
+2026-12-26T20:29:49+00:00,IND,Will Mallory,TE,Off report,,,,
