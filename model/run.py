@@ -79,7 +79,18 @@ def college(old):
     try:
         with open(os.path.join(ROOT, "docs/data/cbb_players.json"), "w") as f: json.dump(cbb.players(c, NBA_Y, res, pd.Timestamp(now)), f, separators=(",", ":"))
     except Exception as e: print("no college player facts", repr(e)[:300])
+    try: football()
+    except Exception as e: print("no college football player facts", repr(e)[:300])
     return res
+
+def football():
+    sys.path.insert(0, HERE); import cfb, pandas as pd
+    c = f"{CACHE}/cfb"; os.makedirs(c, exist_ok=True); y = now.year - (now.month < 6)
+    fetch((f"{SD}espn_cfb_player_box/player_box_{y}.parquet", f"{c}/box_{y}.parquet", True)); fetch((f"https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_{y}.csv", f"{c}/sched_{y}.csv", True))
+    r = cfb.players(f"{c}/box_{y}.parquet", f"{c}/sched_{y}.csv", json.load(open(f"{HERE}/cbb/teams.json")), json.load(open(os.path.join(ROOT, "docs/data/latest.json")))["games"], pd.Timestamp(now))
+    if r["teams"]:
+        with open(os.path.join(ROOT, "docs/data/cfb_players.json"), "w") as f: json.dump(r, f, separators=(",", ":"))
+    print("cfb players", len(r["teams"]), "teams through", r["through"])
 
 def main():
     try: old = json.load(open(OUT))
