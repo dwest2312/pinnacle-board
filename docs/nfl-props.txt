@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 06:57 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Dec 26, 07:05 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -16,12 +16,12 @@ Anthony Richardson Passing Yards 198.5 | O -112 / U -112 | NV over 50.0% | open 
 Anthony Richardson Rush Attempts 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
 Anthony Richardson Rushing Yards 49.5 | O -108 / U -116 | NV over 49.2% | open 49.5 | move 0
 Anthony Richardson Touchdown Passes 1.5 | O +185 / U -240 | NV over 33.2% | open 1.5 | move 0
-Anthony Richardson Touchdowns 0.5 | O +148 / U -189 | NV over 38.1% | open 0.5 | move 0
+Anthony Richardson Touchdowns 0.5 | O +147 / U -187 | NV over 38.3% | open 0.5 | move 0
 Ashton Dulin Receiving Yards 15.5 | O -108 / U -116 | NV over 49.2% | open 15.5 | move 0
 Ashton Dulin Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | move 0
 Ashton Dulin Touchdowns 0.5 | O +642 / U -1179 | NV over 12.8% | open 0.5 | move 0
 Chase Brown Receiving Yards 19.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move 0
-Chase Brown Receptions 3.5 | O +112 / U -141 | NV over 44.6% | open 3.5 | move 0
+Chase Brown Receptions 3.5 | O +110 / U -138 | NV over 45.1% | open 3.5 | move 0
 Chase Brown Rush Attempts 13.5 | O +113 / U -142 | NV over 44.4% | open 13.5 | move 0
 Chase Brown Rushing Yards 54.5 | O -112 / U -112 | NV over 50.0% | open 54.5 | move 0
 Chase Brown Touchdowns 0.5 | O -133 / U +106 | NV over 54.0% | open 0.5 | move 0
@@ -62,10 +62,10 @@ Seth McGowan Rush Attempts 5.5 | O +102 / U -128 | NV over 46.9% | open 5.5 | mo
 Seth McGowan Rushing Yards 23.5 | O -104 / U -121 | NV over 48.2% | open 23.5 | move 0
 Seth McGowan Touchdowns 0.5 | O +335 / U -478 | NV over 21.8% | open 0.5 | move 0
 Spencer Shrader Field Goals 1.5 | O -147 / U +116 | NV over 56.2% | open 1.5 | move 0
-Tee Higgins Receiving Yards 74.5 | O -113 / U -111 | NV over 50.2% | open 76.5 | move -2 (last 08:45 AM)
+Tee Higgins Receiving Yards 74.5 | O -114 / U -110 | NV over 50.4% | open 76.5 | move -2 (last 08:45 AM)
 Tee Higgins Receptions 4.5 | O -129 / U +103 | NV over 53.3% | open 4.5 | move 0
 Tee Higgins Touchdowns 0.5 | O -117 / U -107 | NV over 51.1% | open 0.5 | move 0
-Tyler Warren Receiving Yards 44.5 | O -116 / U -108 | NV over 50.8% | open 44.5 | move 0
+Tyler Warren Receiving Yards 44.5 | O -117 / U -107 | NV over 51.1% | open 44.5 | move 0
 Tyler Warren Receptions 4.5 | O -145 / U +115 | NV over 56.0% | open 4.5 | move 0
 Tyler Warren Touchdowns 0.5 | O +189 / U -245 | NV over 32.8% | open 0.5 | move 0
 
@@ -321,7 +321,7 @@ DK Metcalf Receptions 3.5 | O -106 / U -125 | NV over 48.1% | open 3.5 | move 0
 Germie Bernard Receiving Yards 26.5 | O -114 / U -114 | NV over 50.0% | open 26.5 | move 0
 Germie Bernard Receptions 2.5 | O -198 / U +147 | NV over 62.1% | open 2.5 | move 0
 Jalen Coker Receiving Yards 44.5 | O -114 / U -114 | NV over 50.0% | open 44.5 | move 0
-Jalen Coker Receptions 3.5 | O -118 / U -112 | NV over 50.6% | open 3.5 | move 0
+Jalen Coker Receptions 3.5 | O -132 / U -101 | NV over 53.1% | open 3.5 | move 0
 Jaylen Warren Receiving Yards 17.5 | O -115 / U -115 | NV over 50.0% | open 17.5 | move 0
 Jaylen Warren Receptions 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | move 0
 Jaylen Warren Rush Attempts 12.5 | O -128 / U -104 | NV over 52.4% | open 12.5 | move 0

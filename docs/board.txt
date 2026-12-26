@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 26, 06:57 AM CT
+PINNACLE BOARD - updated Sat Dec 26, 07:05 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -71,10 +71,10 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
 
 == College Football (24 games) ==
 Sat 12/26 11:00 AM | Virginia @ Northwestern
-  SPREAD: Virginia +3 (-116) / Northwestern -3 (+101) | open Northwestern +1 | move -4 | last line move 01:59 AM
-  ALT SPREADS (Northwestern): -5 +135/-163, -4.5 +129/-155, -4 +122/-146, -3.5 +114/-136, -2.5 -117/-101, -2 -123/+104, -1.5 -129/+109, -1 -138/+115
-  TOTAL: 44 O -107 / U -109 | open 42.5 | move +1.5 | last line move 05:20 AM
-  ALT TOTALS (O/U): 42 -137/+113, 42.5 -132/+109, 43 -125/+104, 43.5 -118/-102, 44.5 -101/-120, 45 +108/-131, 45.5 +116/-141, 46 +120/-147
+  SPREAD: Virginia +2.5 (-101) / Northwestern -2.5 (-113) | open Northwestern +1 | move -3.5 | last line move 07:05 AM
+  ALT SPREADS (Northwestern): -4.5 +131/-158, -4 +125/-149, -3.5 +116/-139, -3 +101/-120, -2 -121/+102, -1.5 -127/+107, -1 -135/+113
+  TOTAL: 44 O -109 / U -107 | open 42.5 | move +1.5 | last line move 05:20 AM
+  ALT TOTALS (O/U): 42 -139/+114, 42.5 -134/+110, 43 -127/+105, 43.5 -120/-101, 44.5 -102/-119, 45 +107/-129, 45.5 +115/-139, 46 +119/-145
 Sat 12/26 01:00 PM | James Madison @ Pittsburgh
   SPREAD: James Madison -7 (-115) / Pittsburgh +7 (+101) | open Pittsburgh +3 | move +4 | last line move 11:18 PM
   ALT SPREADS (Pittsburgh): +5 +130/-156, +5.5 +124/-149, +6 +118/-141, +6.5 +111/-132, +7.5 -115/-104, +8 -123/+103, +8.5 -130/+109, +9 -134/+113
@@ -86,13 +86,13 @@ Sat 12/26 02:30 PM | Illinois @ North Carolina
   TOTAL: 47 O -107 / U -109 | open 48 | move -1 | last line move 10:57 PM
   ALT TOTALS (O/U): 45 -134/+110, 45.5 -123/+102, 46 -120/-101, 46.5 -116/-104, 47.5 -102/-119, 48 +106/-128, 48.5 +113/-137, 49 +119/-145
 Sat 12/26 04:30 PM | Marshall @ Central Michigan
-  SPREAD: Marshall -4.5 (-105) / Central Michigan +4.5 (-109) | open Central Michigan +2 | move +2.5 | last line move 10:29 PM
-  ALT SPREADS (Central Michigan): +2.5 +134/-161, +3 +119/-142, +3.5 +103/-122, +4 -104/-114, +5 -116/-103, +5.5 -121/+102, +6 -129/+109, +6.5 -137/+115
+  SPREAD: Marshall -4.5 (-105) / Central Michigan +4.5 (-107) | open Central Michigan +2 | move +2.5 | last line move 10:29 PM
+  ALT SPREADS (Central Michigan): +2.5 +136/-161, +3 +121/-142, +3.5 +104/-122, +4 -102/-114, +5 -114/-102, +5.5 -119/+102, +6 -127/+109, +6.5 -135/+115
   TOTAL: 44.5 O -100 / U -117 | open 49 | move -4.5 | last line move 12:45 PM
   ALT TOTALS (O/U): 42.5 -135/+111, 43 -128/+106, 43.5 -121/-100, 44 -111/-109, 45 +106/-129, 45.5 +114/-138, 46 +118/-144, 46.5 +121/-148
 Sat 12/26 06:30 PM | Minnesota @ Central Florida
-  SPREAD: Minnesota +3.5 (-105) / Central Florida -3.5 (-109) | open Central Florida -3.5 | move 0 | last line move 02:58 AM
-  ALT SPREADS (Central Florida): -5.5 +112/-133, -5 +107/-128, -4.5 +103/-122, -4 -104/-115, -3 -129/+108, -2.5 -147/+123, -2 -156/+130, -1.5 -162/+135
+  SPREAD: Minnesota +3.5 (-107) / Central Florida -3.5 (-105) | open Central Florida -3.5 | move 0 | last line move 02:58 AM
+  ALT SPREADS (Central Florida): -5.5 +115/-135, -5 +111/-130, -4.5 +106/-124, -4 -100/-116, -3 -125/+107, -2.5 -143/+122, -2 -151/+128, -1.5 -158/+134
   TOTAL: 41.5 O -108 / U -108 | open 41.5 | move 0
   ALT TOTALS (O/U): 39.5 -148/+121, 40 -141/+116, 40.5 -132/+108, 41 -121/-100, 42 -106/-114, 42.5 -102/-119, 43 +103/-125, 43.5 +108/-132
 Mon 12/28 01:00 PM | Army @ Virginia Tech
@@ -213,15 +213,15 @@ Sat 12/26 02:40 PM | Charlotte Hornets @ Atlanta Hawks
   TOTAL: 215.5 O -108 / U -106 | open 215.5 | move 0 | last line move 06:00 AM
   ALT TOTALS (O/U): 213 -139/+119, 213.5 -132/+113, 214 -126/+108, 214.5 -120/+103, 215 -115/-102, 216 -104/-112, 216.5 +100/-117, 217 +105/-123, 217.5 +110/-129, 218 +116/-135
 Sat 12/26 04:10 PM | Indiana Pacers @ Utah Jazz
-  SPREAD: Indiana Pacers -3.5 (-104) / Utah Jazz +3.5 (-108) | open Utah Jazz +3 | move +0.5 | last line move 06:49 AM
-  ALT SPREADS (Utah Jazz): +1 +130/-150, +1.5 +124/-143, +2 +116/-134, +2.5 +108/-124, +3 +100/-115, +4 -119/+104, +4.5 -129/+112, +5 -138/+120, +5.5 -148/+129, +6 -160/+138
+  SPREAD: Indiana Pacers -2.5 (-106) / Utah Jazz +2.5 (-106) | open Utah Jazz +3 | move -0.5 | last line move 07:05 AM
+  ALT SPREADS (Utah Jazz): +1 +116/-133, +1.5 +110/-126, +2 +102/-117, +3 -117/+102, +3.5 -126/+110, +4 -136/+118, +4.5 -146/+126, +5 -157/+136
   TOTAL: 233 O -105 / U -109 | open 233 | move 0
-  ALT TOTALS (O/U): 230.5 -133/+114, 231 -128/+109, 231.5 -122/+104, 232 -116/-100, 232.5 -111/-105, 233.5 -101/-115, 234 +104/-121, 234.5 +108/-126, 235 +113/-133, 235.5 +118/-138
+  ALT TOTALS (O/U): 230.5 -134/+114, 231 -128/+110, 231.5 -122/+104, 232 -116/-100, 232.5 -111/-105, 233.5 -101/-115, 234 +103/-121, 234.5 +108/-126, 235 +113/-132, 235.5 +118/-138
 Sat 12/26 05:10 PM | New Orleans Pelicans @ Brooklyn Nets
-  SPREAD: New Orleans Pelicans +2 (-101) / Brooklyn Nets -2 (-111) | open Brooklyn Nets -2 | move 0 | last line move 09:09 PM
-  ALT SPREADS (Brooklyn Nets): -4.5 +129/-149, -4 +120/-139, -3.5 +113/-129, -3 +105/-120, -2.5 -103/-111, -1.5 -123/+107, -1 -129/+113, +1 -143/+124
+  SPREAD: New Orleans Pelicans +2 (+101) / Brooklyn Nets -2 (-114) | open Brooklyn Nets -2 | move 0 | last line move 09:09 PM
+  ALT SPREADS (Brooklyn Nets): -4.5 +127/-146, -4 +118/-136, -3.5 +111/-127, -3 +103/-118, -2.5 -105/-109, -1.5 -125/+109, -1 -132/+115, +1 -146/+127
   TOTAL: 225.5 O +100 / U -115 | open 225.5 | move 0
-  ALT TOTALS (O/U): 223 -128/+109, 223.5 -122/+104, 224 -116/-101, 224.5 -110/-106, 225 -105/-111, 226 +104/-122, 226.5 +109/-127, 227 +114/-134, 227.5 +119/-140, 228 +125/-147
+  ALT TOTALS (O/U): 223 -128/+109, 223.5 -122/+104, 224 -116/-101, 224.5 -110/-106, 225 -105/-111, 226 +104/-122, 226.5 +109/-128, 227 +115/-134, 227.5 +119/-140, 228 +126/-148
 Sat 12/26 06:10 PM | Toronto Raptors @ Orlando Magic
   SPREAD: Toronto Raptors +3.5 (-102) / Orlando Magic -3.5 (-110) | open Orlando Magic -3.5 | move 0
   ALT SPREADS (Orlando Magic): -6 +130/-150, -5.5 +122/-140, -5 +114/-131, -4.5 +106/-121, -4 -102/-112, -3 -122/+106, -2.5 -132/+115, -2 -142/+123, -1.5 -152/+132, -1 -159/+138
