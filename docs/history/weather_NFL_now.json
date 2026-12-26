@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-26T21:01Z",
+"checked_utc": "2026-12-26T21:34Z",
 "failed": [],
 "games": {
 "2026_16_ARI_NO": {
@@ -17,12 +17,6 @@
 "status": "forecast",
 "temp_f": 46.2,
 "wind_mph": 7.2
-},
-"2026_16_CIN_IND": {
-"away": "CIN",
-"home": "IND",
-"kick_utc": "2026-12-26T21:30Z",
-"status": "indoors"
 },
 "2026_16_CLE_BAL": {
 "away": "CLE",
