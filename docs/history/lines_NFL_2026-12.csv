@@ -1316,3 +1316,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-26T21:09:37+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,-111,-101,55.0,-108,-106
 2026-12-26T21:25:43+00:00,1642077236,Sat 12/26 03:30 PM,Cincinnati Bengals,Indianapolis Colts,-10.0,103,-113,53.5,-102,-110
 2026-12-26T21:25:43+00:00,1642070131,Sat 12/26 07:00 PM,Washington Commanders,Minnesota Vikings,7.5,-118,107,42.0,-104,-108
+2026-12-26T21:41:50+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,2.5,-104,-108,41.0,-112,-102
+2026-12-26T21:57:58+00:00,1642070131,Sat 12/26 07:00 PM,Washington Commanders,Minnesota Vikings,7.5,-122,111,42.0,-104,-108
+2026-12-26T22:06:01+00:00,1642070130,Sun 12/27 12:00 PM,Cleveland Browns,Baltimore Ravens,3.0,-105,-107,41.5,-105,-109
