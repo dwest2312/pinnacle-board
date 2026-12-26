@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Dec 26, 06:41 AM CT
+PINNACLE BOARD - updated Sat Dec 26, 06:49 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -71,10 +71,10 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
 
 == College Football (24 games) ==
 Sat 12/26 11:00 AM | Virginia @ Northwestern
-  SPREAD: Virginia +3 (-110) / Northwestern -3 (-104) | open Northwestern +1 | move -4 | last line move 01:59 AM
-  ALT SPREADS (Northwestern): -5 +129/-155, -4.5 +123/-148, -4 +117/-140, -3.5 +109/-130, -2.5 -123/+103, -2 -130/+109, -1.5 -135/+113, -1 -144/+120
+  SPREAD: Virginia +3 (-116) / Northwestern -3 (+101) | open Northwestern +1 | move -4 | last line move 01:59 AM
+  ALT SPREADS (Northwestern): -5 +135/-163, -4.5 +129/-155, -4 +122/-146, -3.5 +114/-136, -2.5 -117/-101, -2 -123/+104, -1.5 -129/+109, -1 -138/+115
   TOTAL: 44 O -107 / U -109 | open 42.5 | move +1.5 | last line move 05:20 AM
-  ALT TOTALS (O/U): 42 -137/+113, 42.5 -132/+109, 43 -125/+103, 43.5 -118/-102, 44.5 -101/-120, 45 +108/-131, 45.5 +116/-141, 46 +120/-147
+  ALT TOTALS (O/U): 42 -137/+113, 42.5 -132/+109, 43 -125/+104, 43.5 -118/-102, 44.5 -101/-120, 45 +108/-131, 45.5 +116/-141, 46 +120/-147
 Sat 12/26 01:00 PM | James Madison @ Pittsburgh
   SPREAD: James Madison -7 (-115) / Pittsburgh +7 (+101) | open Pittsburgh +3 | move +4 | last line move 11:18 PM
   ALT SPREADS (Pittsburgh): +5 +130/-156, +5.5 +124/-149, +6 +118/-141, +6.5 +111/-132, +7.5 -115/-104, +8 -123/+103, +8.5 -130/+109, +9 -134/+113
@@ -111,10 +111,10 @@ Tue 12/29 01:00 PM | East Carolina @ South Carolina
   TOTAL: 47 O -109 / U -111 | open 45.5 | move +1.5 | last line move 04:53 PM
   ALT TOTALS (O/U): 45 -136/+108, 45.5 -126/+100, 46 -122/-103, 46.5 -118/-106, 47.5 -104/-121, 48 +105/-133, 48.5 +114/-144, 49 +120/-153
 Tue 12/29 04:30 PM | Oklahoma State @ Clemson
-  SPREAD: Oklahoma State +2 (-105) / Clemson -2 (-111) | open Clemson -1 | move -1 | last line move 01:41 PM
-  ALT SPREADS (Clemson): -4 +133/-164, -3.5 +124/-152, -3 +109/-132, -2.5 -108/-112, -1.5 -119/-102, -1 -127/+104, +1 -142/+116
-  TOTAL: 51.5 O -108 / U -112 | open 52 | move -0.5 | last line move 08:18 AM
-  ALT TOTALS (O/U): 49.5 -142/+112, 50 -136/+108, 50.5 -130/+103, 51 -120/-105, 52 -103/-122, 52.5 +103/-129, 53 +107/-134, 53.5 +110/-139
+  SPREAD: Oklahoma State +2 (-104) / Clemson -2 (-112) | open Clemson -1 | move -1 | last line move 01:41 PM
+  ALT SPREADS (Clemson): -4 +133/-163, -3.5 +124/-151, -3 +108/-131, -2.5 -108/-112, -1.5 -120/-101, -1 -127/+105, +1 -142/+117
+  TOTAL: 51.5 O -107 / U -114 | open 52 | move -0.5 | last line move 08:18 AM
+  ALT TOTALS (O/U): 49.5 -141/+111, 50 -135/+107, 50.5 -129/+103, 51 -119/-106, 52 -102/-123, 52.5 +104/-131, 53 +108/-136, 53.5 +111/-140
 Tue 12/29 08:00 PM | Houston @ Oregon
   SPREAD: Houston +3 (-100) / Oregon -3 (-117) | open Oregon -4 | move +1 | last line move 08:56 AM
   ALT SPREADS (Oregon): -5 +115/-139, -4.5 +110/-133, -4 +104/-126, -3.5 -102/-119, -2.5 -138/+113, -2 -146/+120, -1.5 -153/+125, -1 -165/+134
@@ -213,10 +213,10 @@ Sat 12/26 02:40 PM | Charlotte Hornets @ Atlanta Hawks
   TOTAL: 215.5 O -108 / U -106 | open 215.5 | move 0 | last line move 06:00 AM
   ALT TOTALS (O/U): 213 -139/+119, 213.5 -132/+113, 214 -126/+108, 214.5 -120/+103, 215 -115/-102, 216 -104/-112, 216.5 +100/-117, 217 +105/-123, 217.5 +110/-129, 218 +116/-135
 Sat 12/26 04:10 PM | Indiana Pacers @ Utah Jazz
-  SPREAD: Indiana Pacers -3 (-109) / Utah Jazz +3 (-103) | open Utah Jazz +3 | move 0
-  ALT SPREADS (Utah Jazz): +1 +127/-146, +1.5 +121/-140, +2 +113/-130, +2.5 +104/-120, +3.5 -114/-101, +4 -123/+107, +4.5 -133/+115, +5 -142/+123, +5.5 -153/+132
-  TOTAL: 233 O -104 / U -110 | open 233 | move 0
-  ALT TOTALS (O/U): 230.5 -133/+114, 231 -127/+109, 231.5 -121/+104, 232 -116/-101, 232.5 -110/-106, 233.5 -101/-116, 234 +104/-121, 234.5 +108/-127, 235 +114/-133, 235.5 +118/-139
+  SPREAD: Indiana Pacers -3.5 (-104) / Utah Jazz +3.5 (-108) | open Utah Jazz +3 | move +0.5 | last line move 06:49 AM
+  ALT SPREADS (Utah Jazz): +1 +130/-150, +1.5 +124/-143, +2 +116/-134, +2.5 +108/-124, +3 +100/-115, +4 -119/+104, +4.5 -129/+112, +5 -138/+120, +5.5 -148/+129, +6 -160/+138
+  TOTAL: 233 O -105 / U -109 | open 233 | move 0
+  ALT TOTALS (O/U): 230.5 -133/+114, 231 -128/+109, 231.5 -122/+104, 232 -116/-100, 232.5 -111/-105, 233.5 -101/-115, 234 +104/-121, 234.5 +108/-126, 235 +113/-133, 235.5 +118/-138
 Sat 12/26 05:10 PM | New Orleans Pelicans @ Brooklyn Nets
   SPREAD: New Orleans Pelicans +2 (-101) / Brooklyn Nets -2 (-111) | open Brooklyn Nets -2 | move 0 | last line move 09:09 PM
   ALT SPREADS (Brooklyn Nets): -4.5 +129/-149, -4 +120/-139, -3.5 +113/-129, -3 +105/-120, -2.5 -103/-111, -1.5 -123/+107, -1 -129/+113, +1 -143/+124
