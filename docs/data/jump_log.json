@@ -1746,5 +1746,24 @@
 29.5,
 -110
 ]
+},
+"1642596217|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cleveland Browns",
+"h": "Baltimore Ravens",
+"t": "2026-12-27T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Ja'Kobi Lane",
+"side": "over",
+"line": 39.5,
+"price": -116,
+"f": 0.502,
+"open": 35.5,
+"at": "2026-12-26T23:58:50+00:00",
+"last": [
+39.5,
+-116
+]
 }
 }
