@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Dec 25, 11:34 PM CT
+PINNACLE BOARD - updated Fri Dec 25, 11:42 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -24,10 +24,10 @@ Fri 12/25 09:40 PM | Denver Nuggets @ Golden State Warriors
   TOTAL: 236 O -113 / U +101 | open 236.5 | move -0.5 | last line move 08:13 PM
   ALT TOTALS (O/U): 233.5 -146/+127, 234 -140/+122, 234.5 -132/+115, 235 -126/+110, 235.5 -120/+105, 236.5 -108/-106, 237 -103/-111, 237.5 +101/-116, 238 +106/-122, 238.5 +111/-127
 Sat 12/26 12:10 PM | Portland Trail Blazers @ Washington Wizards
-  SPREAD: Portland Trail Blazers -5.5 (-106) / Washington Wizards +5.5 (-106) | open Washington Wizards +5.5 | move 0
-  ALT SPREADS (Washington Wizards): +3 +134/-159, +3.5 +126/-148, +4 +117/-138, +4.5 +109/-128, +5 +101/-118, +6 -118/+101, +6.5 -127/+109, +7 -137/+117, +7.5 -147/+125, +8 -158/+134
-  TOTAL: 223.5 O -104 / U -111 | open 222.5 | move +1 | last line move 08:13 PM
-  ALT TOTALS (O/U): 221 -134/+112, 221.5 -127/+107, 222 -122/+102, 222.5 -116/-102, 223 -111/-107, 224 -101/-118, 224.5 +104/-124, 225 +109/-130, 225.5 +114/-136, 226 +120/-144
+  SPREAD: Portland Trail Blazers -5.5 (-112) / Washington Wizards +5.5 (-101) | open Washington Wizards +5.5 | move 0
+  ALT SPREADS (Washington Wizards): +3 +141/-167, +3.5 +132/-155, +4 +123/-145, +4.5 +115/-134, +5 +106/-124, +6 -112/-104, +6.5 -121/+104, +7 -130/+111, +7.5 -140/+119, +8 -150/+128
+  TOTAL: 223.5 O -104 / U -110 | open 222.5 | move +1 | last line move 08:13 PM
+  ALT TOTALS (O/U): 221 -135/+113, 221.5 -128/+107, 222 -122/+103, 222.5 -117/-102, 223 -111/-107, 224 -101/-118, 224.5 +104/-123, 225 +109/-130, 225.5 +113/-135, 226 +119/-143
 Sat 12/26 02:40 PM | Charlotte Hornets @ Atlanta Hawks
   SPREAD: Charlotte Hornets +5.5 (-109) / Atlanta Hawks -5.5 (-103) | open Atlanta Hawks -4.5 | move -1 | last line move 09:57 PM
   ALT SPREADS (Atlanta Hawks): -8 +139/-161, -7.5 +130/-150, -7 +122/-140, -6.5 +113/-130, -6 +105/-120, -5 -114/-101, -4.5 -123/+107, -4 -132/+115, -3.5 -142/+123, -3 -152/+132
@@ -39,10 +39,10 @@ Sat 12/26 04:10 PM | Indiana Pacers @ Utah Jazz
   TOTAL: 233 O -106 / U -108 | open 233 | move 0
   ALT TOTALS (O/U): 230.5 -135/+116, 231 -130/+111, 231.5 -123/+106, 232 -118/+101, 232.5 -112/-104, 233.5 -103/-114, 234 +102/-119, 234.5 +107/-125, 235 +112/-131, 235.5 +116/-136
 Sat 12/26 05:10 PM | New Orleans Pelicans @ Brooklyn Nets
-  SPREAD: New Orleans Pelicans +2 (-101) / Brooklyn Nets -2 (-111) | open Brooklyn Nets -2 | move 0 | last line move 09:09 PM
-  ALT SPREADS (Brooklyn Nets): -4.5 +130/-150, -4 +121/-139, -3.5 +113/-130, -3 +105/-121, -2.5 -103/-111, -1.5 -122/+107, -1 -129/+112, +1 -143/+124
+  SPREAD: New Orleans Pelicans +2 (-102) / Brooklyn Nets -2 (-110) | open Brooklyn Nets -2 | move 0 | last line move 09:09 PM
+  ALT SPREADS (Brooklyn Nets): -4.5 +131/-151, -4 +122/-140, -3.5 +114/-131, -3 +106/-122, -2.5 -102/-112, -1.5 -121/+106, -1 -128/+111, +1 -141/+123
   TOTAL: 225.5 O -107 / U -107 | open 225.5 | move 0
-  ALT TOTALS (O/U): 223 -137/+117, 223.5 -130/+111, 224 -125/+107, 224.5 -118/+101, 225 -113/-103, 226 -103/-113, 226.5 +102/-119, 227 +107/-125, 227.5 +111/-130, 228 +117/-137
+  ALT TOTALS (O/U): 223 -137/+117, 223.5 -130/+111, 224 -124/+106, 224.5 -118/+101, 225 -113/-103, 226 -103/-114, 226.5 +102/-119, 227 +107/-125, 227.5 +112/-131, 228 +118/-138
 Sat 12/26 06:10 PM | Toronto Raptors @ Orlando Magic
   SPREAD: Toronto Raptors +3.5 (-106) / Orlando Magic -3.5 (-106) | open Orlando Magic -3.5 | move 0
   ALT SPREADS (Orlando Magic): -6 +135/-156, -5.5 +126/-145, -5 +118/-136, -4.5 +110/-126, -4 +101/-116, -3 -117/+102, -2.5 -127/+111, -2 -137/+119, -1.5 -146/+127, -1 -153/+132
@@ -58,3 +58,5 @@ Sat 12/26 09:40 PM | Memphis Grizzlies @ Los Angeles Clippers
   ALT SPREADS (Los Angeles Clippers): +6 +134/-155, +6.5 +125/-144, +7 +117/-135, +7.5 +109/-125, +8 +101/-115, +9 -118/+103, +9.5 -128/+111, +10 -138/+120, +10.5 -147/+128, +11 -159/+137
   TOTAL: 220 O -114 / U -101 | open 220 | move 0
   ALT TOTALS (O/U): 217.5 -145/+124, 218 -139/+119, 218.5 -132/+113, 219 -127/+108, 219.5 -120/+103, 220.5 -110/-106, 221 -104/-112, 221.5 +100/-117, 222 +105/-123, 222.5 +110/-129
+
+ERRORS: CBB: HTTP Error 403: Forbidden
