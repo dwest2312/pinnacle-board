@@ -133,7 +133,7 @@ def track():
                 try: rows = [("total", float(r["total"]), float(r["over_price"]), float(r["under_price"])), ("spread", float(r["away_spread"]), float(r["away_price"]), float(r["home_price"]))]
                 except (ValueError, KeyError): continue
                 for m, ln, a, b in rows:
-                    first = g.setdefault("o_" + m, ln); g["c_" + m] = ln
+                    first = g.setdefault("o_" + m, ln); g["c_" + m] = ln; ia, ib = (100 / (v + 100) if v > 0 else -v / (100 - v) for v in (a, b)); g["f_" + m] = round(ia / (ia + ib), 4)   # fair chance of the over, or of the away side
                     if ln == first and min(a, b) <= -114 and a != b and t - seen <= timedelta(hours=6): g.setdefault("hv", {}).setdefault(m, [1 if a < b else 2, ln])
     need = {}
     for k, g in G.items():
