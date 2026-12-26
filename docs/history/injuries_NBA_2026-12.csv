@@ -185,3 +185,8 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-26T02:37:40+00:00,GS,Stephen Curry,G,Off report,,,,
 2026-12-26T03:09:48+00:00,MIN,Jaylen Clark,G,Out,Hamstring,Soreness,2026-12-27,2026-12-26T02:50Z
 2026-12-26T03:41:58+00:00,IND,Braden Smith,G,Off report,,,,
+2026-12-26T04:14:03+00:00,GS,Draymond Green,F,Out,Undisclosed,,2026-12-25,2026-12-26T03:59Z
+2026-12-26T04:14:03+00:00,MIN,Jonathan Kuminga,F,Day-To-Day,Foot,,2026-12-27,2026-12-26T03:56Z
+2026-12-26T04:14:03+00:00,MIN,Jaylen Clark,G,Day-To-Day,Hamstring,Soreness,2026-12-27,2026-12-26T03:56Z
+2026-12-26T04:14:03+00:00,MIN,Terrence Shannon Jr.,G,Day-To-Day,Wrist,Bruise,2026-12-27,2026-12-26T03:55Z
+2026-12-26T04:14:03+00:00,MIN,Bones Hyland,G,Day-To-Day,Ankle,Sprain,2026-12-27,2026-12-26T03:55Z
