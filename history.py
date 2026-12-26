@@ -13,7 +13,9 @@ OUT = "docs/history"
 FEED = "docs/data/latest.json"
 ESPN = os.environ.get("ESPN_BASE", "https://site.api.espn.com/apis/site/v2/sports")
 SPORTS = {"NBA": ("basketball/nba", 5), "NFL": ("football/nfl", 10)}
-GAMES = {**{k: v[0] for k, v in SPORTS.items()}, "CBB": "basketball/mens-college-basketball"}   # leagues whose finished games are graded
+GAMES = {**{k: v[0] for k, v in SPORTS.items()}, "CBB": "basketball/mens-college-basketball", "CFB": "football/college-football"}   # leagues whose finished games are graded
+# schools Pinnacle spells one way for football and another for basketball
+FOOT = {"UL Lafayette": "UL - Lafayette", "UL Monroe": "UL - Monroe", "UTSA": "Texas San Antonio", "Kennesaw State": "Kennesaw St", "Charlotte": "Charlotte U", "Sam Houston": "Sam Houston State", "Southern Mississippi": "Southern Miss"}
 LINE_COLS = ["seen_utc", "game_id", "start_ct", "away", "home", "away_spread", "away_price", "home_price", "total", "over_price", "under_price"]
 INJURY_COLS = ["seen_utc", "team", "player", "position", "status", "injury", "detail", "return_date", "report_utc"]
 
@@ -142,8 +144,8 @@ def track():
         if timedelta(hours=4) < now - t < timedelta(days=25): need.setdefault((g["l"], t.astimezone(ET).strftime("%Y%m%d")), []).append(k)
     pin = load("model/cbb/teams.json", {}); first = load("docs/data/projections.json", {}).get("leagues", {}).get("CBB", {}).get("first", {})
     for (league, day), ids in sorted(need.items()):
-        with urllib.request.urlopen(urllib.request.Request(f"{ESPN}/{GAMES[league]}/scoreboard?dates={day}" + ("&groups=50&limit=500" if league == "CBB" else "&limit=100"), headers={"User-Agent": "courtline-history"}), timeout=30) as r: board = json.load(r)
-        fin = {}; last = (lambda n: n) if league == "CBB" else (lambda n: n.split()[-1]); team = (lambda t: pin.get(str(t["id"]), t["displayName"])) if league == "CBB" else (lambda t: last(t["displayName"]))
+        with urllib.request.urlopen(urllib.request.Request(f"{ESPN}/{GAMES[league]}/scoreboard?dates={day}" + {"CBB": "&groups=50&limit=500", "CFB": "&groups=80&limit=300"}.get(league, "&limit=100"), headers={"User-Agent": "courtline-history"}), timeout=30) as r: board = json.load(r)
+        fin = {}; last = (lambda n: FOOT.get(n, n)) if league in ("CBB", "CFB") else (lambda n: n.split()[-1]); team = (lambda t: pin.get(str(t["id"]), t["displayName"])) if league in ("CBB", "CFB") else (lambda t: last(t["displayName"]))
         for e in board.get("events", []):
             if (e.get("status") or {}).get("type", {}).get("completed"):
                 c = e["competitions"][0]["competitors"]; fin[frozenset(team(x["team"]) for x in c)] = {team(x["team"]): int(x["score"]) for x in c}
