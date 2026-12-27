@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 04:03 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 04:11 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -11,7 +11,7 @@ Baker Mayfield Rushing Yards 14.5 | O -112 / U -112 | NV over 50.0% | open 14.5 
 Baker Mayfield Touchdown Passes 1.5 | O +127 / U -160 | NV over 41.7% | open 1.5 | move 0
 Bijan Robinson Touchdowns 0.5 | O -138 / U +110 | NV over 54.9% | open 0.5 | move 0
 Brian Robinson Jr. Rush Attempts 15.5 | O -119 / U -106 | NV over 51.4% | open 15.5 | move 0
-Brian Robinson Jr. Rushing Yards 59.5 | O -129 / U +103 | NV over 53.3% | open 59.5 | move 0
+Brian Robinson Jr. Rushing Yards 59.5 | O -130 / U +103 | NV over 53.4% | open 59.5 | move 0
 Cade Otton Receiving Yards 25.5 | O -116 / U -108 | NV over 50.8% | open 27.5 | move -2 (last 10:24 PM)
 Cade Otton Receptions 3.5 | O +119 / U -151 | NV over 43.2% | open 3.5 | move 0
 Chase McLaughlin Field Goals 1.5 | O -186 / U +146 | NV over 61.5% | open 1.5 | move 0
@@ -161,7 +161,7 @@ Jeremiah Love Receptions 1.5 | O +137 / U -174 | NV over 39.9% | open 1.5 | move
 Jeremiah Love Rush Attempts 6.5 | O -146 / U +116 | NV over 56.2% | open 6.5 | move 0
 Jeremiah Love Rushing Yards 26.5 | O -112 / U -112 | NV over 50.0% | open 26.5 | move 0
 Jordyn Tyson Receiving Yards 38.5 | O -108 / U -116 | NV over 49.2% | open 38.5 | move 0
-Jordyn Tyson Receptions 3.5 | O -102 / U -123 | NV over 47.8% | open 3.5 | move 0
+Jordyn Tyson Receptions 3.5 | O -103 / U -121 | NV over 48.1% | open 3.5 | move 0
 Juwan Johnson Receiving Yards 33.5 | O -112 / U -112 | NV over 50.0% | open 33.5 | move 0
 Juwan Johnson Receptions 2.5 | O -196 / U +153 | NV over 62.6% | open 2.5 | move 0
 Reggie Virgil Receiving Yards 30.5 | O -115 / U -109 | NV over 50.6% | open 32.5 | move -2 (last 10:24 PM)
@@ -198,7 +198,7 @@ Braelon Allen Rushing Yards 58.5 | O -112 / U -112 | NV over 50.0% | open 58.5 |
 Braelon Allen Touchdowns 0.5 | O +158 / U -202 | NV over 36.7% | open 0.5 | move 0
 Breece Hall Receiving Yards 15.5 | O -112 / U -112 | NV over 50.0% | open 15.5 | move 0
 Breece Hall Receptions 2.5 | O +111 / U -139 | NV over 44.9% | open 2.5 | move 0
-Breece Hall Rush Attempts 11.5 | O -107 / U -117 | NV over 48.9% | open 10.5 | move +1 (last 10:24 PM)
+Breece Hall Rush Attempts 11.5 | O -108 / U -117 | NV over 49.1% | open 10.5 | move +1 (last 10:24 PM)
 Breece Hall Rushing Yards 42.5 | O -112 / U -112 | NV over 50.0% | open 42.5 | move 0
 Breece Hall Touchdowns 0.5 | O +153 / U -196 | NV over 37.4% | open 0.5 | move 0
 DeMario Douglas Receiving Yards 26.5 | O -112 / U -112 | NV over 50.0% | open 26.5 | move 0
@@ -321,7 +321,7 @@ Fernando Mendoza Rushing Yards 19.5 | O -115 / U -109 | NV over 50.6% | open 19.
 Fernando Mendoza Touchdown Passes 1.5 | O -149 / U +118 | NV over 56.6% | open 1.5 | move 0
 Gunnar Helm Receiving Yards 35.5 | O -112 / U -112 | NV over 50.0% | open 35.5 | move 0
 Gunnar Helm Receptions 4.5 | O +102 / U -129 | NV over 46.8% | open 4.5 | move 0
-Jack Bech Receiving Yards 24.5 | O -112 / U -112 | NV over 50.0% | open 24.5 | move 0
+Jack Bech Receiving Yards 24.5 | O -127 / U +101 | NV over 52.9% | open 24.5 | move 0
 Jack Bech Receptions 2.5 | O +112 / U -142 | NV over 44.6% | open 2.5 | move 0
 Jalen Nailor Receiving Yards 15.5 | O -112 / U -112 | NV over 50.0% | open 15.5 | move 0
 Jalen Nailor Receptions 1.5 | O -119 / U -105 | NV over 51.5% | open 1.5 | move 0
@@ -336,7 +336,7 @@ Tony Pollard Receptions 3.5 | O +116 / U -146 | NV over 43.8% | open 3.5 | move 
 Tony Pollard Rush Attempts 21.5 | O -101 / U -124 | NV over 47.6% | open 20.5 | move +1 (last 10:24 PM)
 Tony Pollard Rushing Yards 88.5 | O -112 / U -112 | NV over 50.0% | open 87.5 | move +1 (last 10:24 PM)
 Tony Pollard Touchdowns 0.5 | O -216 / U +168 | NV over 64.7% | open 0.5 | move 0
-Tre Tucker Receiving Yards 36.5 | O -118 / U -106 | NV over 51.3% | open 36.5 | move 0
+Tre Tucker Receiving Yards 36.5 | O -125 / U -100 | NV over 52.6% | open 36.5 | move 0
 Tre Tucker Receptions 2.5 | O -121 / U -103 | NV over 51.9% | open 2.5 | move 0
 Xavier Restrepo Receiving Yards 52.5 | O -110 / U -114 | NV over 49.6% | open 52.5 | move 0
 Xavier Restrepo Receptions 5.5 | O +108 / U -136 | NV over 45.5% | open 5.5 | move 0
@@ -362,12 +362,12 @@ Deebo Samuel Sr. Touchdowns 0.5 | O +194 / U -252 | NV over 32.2% | open 0.5 | m
 Demarcus Robinson Receiving Yards 19.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move 0
 Demarcus Robinson Receptions 1.5 | O -120 / U -104 | NV over 51.7% | open 1.5 | move 0
 Eddy Piñeiro Field Goals 1.5 | O -108 / U -116 | NV over 49.2% | open 1.5 | move 0
-Emmett Johnson Receiving Yards 8.5 | O -120 / U -105 | NV over 51.6% | open 8.5 | move 0
+Emmett Johnson Receiving Yards 8.5 | O -120 / U -104 | NV over 51.7% | open 8.5 | move 0
 Emmett Johnson Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | move 0
 Emmett Johnson Rushing Yards 9.5 | O -108 / U -116 | NV over 49.2% | open 10.5 | move -1 (last 10:24 PM)
 George Kittle Receiving Yards 65.5 | O -112 / U -112 | NV over 50.0% | open 65.5 | move 0
 George Kittle Receptions 5.5 | O -107 / U -117 | NV over 48.9% | open 5.5 | move 0
-George Kittle Touchdowns 0.5 | O +136 / U -172 | NV over 40.1% | open 0.5 | move 0
+George Kittle Touchdowns 0.5 | O +120 / U -151 | NV over 43.0% | open 0.5 | move 0
 Jordan Watkins Receiving Yards 31.5 | O -112 / U -112 | NV over 50.0% | open 31.5 | move 0
 Jordan Watkins Receptions 2.5 | O +106 / U -133 | NV over 46.0% | open 2.5 | move 0
 Josh Downs Receiving Yards 36.5 | O -119 / U -106 | NV over 51.4% | open 36.5 | move 0
@@ -464,7 +464,7 @@ Cam Skattebo Rush Attempts 12.5 | O -140 / U +106 | NV over 54.6% | open 12.5 | 
 Cam Skattebo Rushing Yards 49.5 | O -110 / U -120 | NV over 49.0% | open 49.5 | move 0
 Cam Skattebo Touchdowns 0.5 | O +135 / U -181 | NV over 39.8% | open 0.5 | move 0
 Isaiah Likely Receiving Yards 52.5 | O -116 / U -114 | NV over 50.2% | open 52.5 | move 0
-Isaiah Likely Receptions 4.5 | O -140 / U +106 | NV over 54.6% | open 4.5 | move 0
+Isaiah Likely Receptions 4.5 | O -138 / U +104 | NV over 54.2% | open 4.5 | move 0
 Isaiah Likely Touchdowns 0.5 | O +150 / U -203 | NV over 37.4% | open 0.5 | move 0
 J.J. McCarthy Interceptions 0.5 | O -136 / U +107 | NV over 54.4% | open 0.5 | move 0
 J.J. McCarthy Pass Attempts 31.5 | O -102 / U -130 | NV over 47.2% | open 31.5 | move 0
