@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 12:33 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 12:41 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -66,8 +66,8 @@ Will Reichard Field Goals 2.5 | O +155 / U -198 | NV over 37.1% | open 2.5 | mov
 
 == Sun 12/27 12:00 PM | Tampa Bay Buccaneers @ Atlanta Falcons ==
 Baker Mayfield Interceptions 0.5 | O -115 / U -109 | NV over 50.6% | open 0.5 | move 0
-Baker Mayfield Pass Attempts 31.5 | O -103 / U -122 | NV over 48.0% | open 31.5 | move 0
-Baker Mayfield Pass Completions 20.5 | O -103 / U -122 | NV over 48.0% | open 20.5 | move 0
+Baker Mayfield Pass Attempts 31.5 | O -101 / U -125 | NV over 47.5% | open 31.5 | move 0
+Baker Mayfield Pass Completions 20.5 | O +104 / U -131 | NV over 46.4% | open 20.5 | move 0
 Baker Mayfield Passing Yards 213.5 | O -112 / U -112 | NV over 50.0% | open 213.5 | move 0
 Baker Mayfield Rushing Yards 14.5 | O -112 / U -112 | NV over 50.0% | open 14.5 | move 0
 Baker Mayfield Touchdown Passes 1.5 | O +127 / U -160 | NV over 41.7% | open 1.5 | move 0
@@ -151,7 +151,7 @@ Shedeur Sanders Interceptions 0.5 | O -138 / U +110 | NV over 54.9% | open 0.5 |
 Shedeur Sanders Pass Attempts 31.5 | O -117 / U -107 | NV over 51.1% | open 31.5 | move 0
 Shedeur Sanders Pass Completions 19.5 | O -119 / U -105 | NV over 51.5% | open 19.5 | move 0
 Shedeur Sanders Passing Yards 209.5 | O -130 / U +104 | NV over 53.6% | open 209.5 | move 0
-Shedeur Sanders Rushing Yards 25.5 | O -132 / U +105 | NV over 53.8% | open 25.5 | move 0
+Shedeur Sanders Rushing Yards 25.5 | O -140 / U +111 | NV over 55.2% | open 25.5 | move 0
 Shedeur Sanders Touchdown Passes 1.5 | O +193 / U -251 | NV over 32.3% | open 1.5 | move 0
 Tyler Loop Field Goals 1.5 | O -177 / U +139 | NV over 60.4% | open 1.5 | move 0
 Zay Flowers Receiving Yards 68.5 | O -119 / U -106 | NV over 51.4% | open 68.5 | move 0
@@ -285,7 +285,7 @@ Mack Hollins Receiving Yards 31.5 | O -112 / U -112 | NV over 50.0% | open 31.5 
 Mack Hollins Receptions 3.5 | O +105 / U -132 | NV over 46.2% | open 3.5 | move 0
 Mason Taylor Receiving Yards 20.5 | O -112 / U -112 | NV over 50.0% | open 21.5 | move -1 (last 10:24 PM)
 Mason Taylor Receptions 2.5 | O +104 / U -131 | NV over 46.4% | open 2.5 | move 0
-Omar Cooper Jr. Receiving Yards 25.5 | O -114 / U -110 | NV over 50.4% | open 25.5 | move 0
+Omar Cooper Jr. Receiving Yards 25.5 | O -116 / U -109 | NV over 50.7% | open 25.5 | move 0
 Omar Cooper Jr. Receptions 2.5 | O +117 / U -147 | NV over 43.6% | open 2.5 | move 0
 Rhamondre Stevenson Receiving Yards 19.5 | O -112 / U -112 | NV over 50.0% | open 19.5 | move 0
 Rhamondre Stevenson Receptions 2.5 | O -182 / U +143 | NV over 61.1% | open 2.5 | move 0
@@ -298,15 +298,15 @@ Tommy DeVito Interceptions 0.5 | O -114 / U -110 | NV over 50.4% | open 0.5 | mo
 Tommy DeVito Pass Attempts 29.5 | O -109 / U -115 | NV over 49.4% | open 29.5 | move 0
 Tommy DeVito Pass Completions 18.5 | O -107 / U -117 | NV over 48.9% | open 18.5 | move 0
 Tommy DeVito Passing Yards 188.5 | O -112 / U -112 | NV over 50.0% | open 188.5 | move 0
-Tommy DeVito Rushing Yards 11.5 | O -118 / U -106 | NV over 51.3% | open 11.5 | move 0
+Tommy DeVito Rushing Yards 11.5 | O -120 / U -105 | NV over 51.6% | open 11.5 | move 0
 Tommy DeVito Touchdown Passes 1.5 | O +185 / U -240 | NV over 33.2% | open 1.5 | move 0
 
 == Sun 12/27 12:00 PM | Carolina Panthers @ Pittsburgh Steelers ==
 Bryce Young Interceptions 0.5 | O +101 / U -127 | NV over 47.1% | open 0.5 | move 0
-Bryce Young Pass Attempts 32.5 | O -113 / U -111 | NV over 50.2% | open 32.5 | move 0
+Bryce Young Pass Attempts 32.5 | O -111 / U -113 | NV over 49.8% | open 32.5 | move 0
 Bryce Young Pass Completions 21.5 | O -105 / U -119 | NV over 48.5% | open 21.5 | move 0
 Bryce Young Passing Yards 228.5 | O -118 / U -106 | NV over 51.3% | open 228.5 | move 0
-Bryce Young Rushing Yards 3.5 | O -103 / U -122 | NV over 48.0% | open 3.5 | move 0
+Bryce Young Rushing Yards 3.5 | O -105 / U -120 | NV over 48.4% | open 3.5 | move 0
 Bryce Young Touchdown Passes 1.5 | O -105 / U -119 | NV over 48.5% | open 1.5 | move 0
 Chris Boswell Field Goals 1.5 | O -155 / U +123 | NV over 57.5% | open 1.5 | move 0
 Chuba Hubbard Receiving Yards 19.5 | O -113 / U -111 | NV over 50.2% | open 19.5 | move 0
@@ -326,8 +326,8 @@ Jalen Coker Receptions 3.5 | O -116 / U -109 | NV over 50.7% | open 3.5 | move 0
 Jalen Coker Touchdowns 0.5 | O +229 / U -304 | NV over 28.8% | open 0.5 | move 0
 Jaylen Warren Receiving Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 17.5 | move 0
 Jaylen Warren Receptions 2.5 | O -119 / U -105 | NV over 51.5% | open 2.5 | move 0
-Jaylen Warren Rush Attempts 12.5 | O -126 / U +101 | NV over 52.8% | open 12.5 | move 0
-Jaylen Warren Rushing Yards 54.5 | O -120 / U -104 | NV over 51.7% | open 54.5 | move 0
+Jaylen Warren Rush Attempts 12.5 | O -133 / U +106 | NV over 54.0% | open 12.5 | move 0
+Jaylen Warren Rushing Yards 54.5 | O -127 / U +101 | NV over 52.9% | open 54.5 | move 0
 Jaylen Warren Touchdowns 0.5 | O +118 / U -148 | NV over 43.5% | open 0.5 | move 0
 Jonathon Brooks Rushing Yards 16.5 | O -110 / U -114 | NV over 49.6% | open 16.5 | move 0
 Michael Pittman Jr. Receiving Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
@@ -336,8 +336,8 @@ Mitchell Evans Receiving Yards 14.5 | O -112 / U -112 | NV over 50.0% | open 14.
 Mitchell Evans Receptions 1.5 | O -153 / U +121 | NV over 57.2% | open 1.5 | move 0
 Rico Dowdle Receiving Yards 8.5 | O -112 / U -112 | NV over 50.0% | open 8.5 | move 0
 Rico Dowdle Receptions 1.5 | O -117 / U -107 | NV over 51.1% | open 1.5 | move 0
-Rico Dowdle Rush Attempts 9.5 | O -106 / U -118 | NV over 48.7% | open 9.5 | move 0
-Rico Dowdle Rushing Yards 37.5 | O -117 / U -107 | NV over 51.1% | open 38.5 | move -1 (last 10:24 PM)
+Rico Dowdle Rush Attempts 9.5 | O -112 / U -112 | NV over 50.0% | open 9.5 | move 0
+Rico Dowdle Rushing Yards 37.5 | O -119 / U -105 | NV over 51.5% | open 38.5 | move -1 (last 10:24 PM)
 Roman Wilson Receiving Yards 5.5 | O -100 / U -125 | NV over 47.4% | open 5.5 | move 0
 Roman Wilson Receptions 0.5 | O -153 / U +121 | NV over 57.2% | open 0.5 | move 0
 Ryan Fitzgerald Field Goals 1.5 | O -131 / U +104 | NV over 53.6% | open 1.5 | move 0
@@ -346,11 +346,11 @@ Tetairoa McMillan Receptions 5.5 | O +101 / U -126 | NV over 47.2% | open 5.5 | 
 Tetairoa McMillan Touchdowns 0.5 | O +158 / U -202 | NV over 36.7% | open 0.5 | move 0
 Tommy Tremble Receiving Yards 37.5 | O -112 / U -112 | NV over 50.0% | open 37.5 | move 0
 Tommy Tremble Receptions 3.5 | O -142 / U +113 | NV over 55.6% | open 3.5 | move 0
-Will Howard Interceptions 0.5 | O -136 / U +108 | NV over 54.5% | open 0.5 | move 0
+Will Howard Interceptions 0.5 | O -150 / U +119 | NV over 56.8% | open 0.5 | move 0
 Will Howard Pass Attempts 27.5 | O -124 / U -101 | NV over 52.4% | open 27.5 | move 0
 Will Howard Pass Completions 17.5 | O -108 / U -116 | NV over 49.2% | open 17.5 | move 0
-Will Howard Passing Yards 176.5 | O -112 / U -112 | NV over 50.0% | open 174.5 | move +2 (last 10:24 PM)
-Will Howard Rushing Yards 17.5 | O -115 / U -109 | NV over 50.6% | open 17.5 | move 0
+Will Howard Passing Yards 176.5 | O -108 / U -117 | NV over 49.1% | open 174.5 | move +2 (last 10:24 PM)
+Will Howard Rushing Yards 17.5 | O -122 / U -103 | NV over 52.0% | open 17.5 | move 0
 Will Howard Touchdown Passes 1.5 | O +185 / U -240 | NV over 33.2% | open 1.5 | move 0
 
 == Sun 12/27 03:05 PM | Tennessee Titans @ Las Vegas Raiders ==
@@ -407,11 +407,11 @@ Xavier Restrepo Receptions 5.5 | O +108 / U -136 | NV over 45.5% | open 5.5 | mo
 Brandin Cooks Receiving Yards 8.5 | O +102 / U -128 | NV over 46.9% | open 8.5 | move 0
 Brandin Cooks Receptions 1.5 | O +181 / U -235 | NV over 33.7% | open 1.5 | move 0
 Brock Purdy Interceptions 0.5 | O -110 / U -114 | NV over 49.6% | open 0.5 | move 0
-Brock Purdy Pass Attempts 31.5 | O -115 / U -109 | NV over 50.6% | open 32.5 | move -1 (last 10:24 PM)
+Brock Purdy Pass Attempts 31.5 | O -113 / U -111 | NV over 50.2% | open 32.5 | move -1 (last 10:24 PM)
 Brock Purdy Pass Completions 21.5 | O -115 / U -109 | NV over 50.6% | open 22.5 | move -1 (last 10:24 PM)
-Brock Purdy Passing Yards 255.5 | O -109 / U -115 | NV over 49.4% | open 259.5 | move -4 (last 10:24 PM)
-Brock Purdy Rush Attempts 3.5 | O -134 / U +107 | NV over 54.2% | open 3.5 | move 0
-Brock Purdy Rushing Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 16.5 | move +1 (last 10:24 PM)
+Brock Purdy Passing Yards 255.5 | O -107 / U -117 | NV over 48.9% | open 259.5 | move -4 (last 10:24 PM)
+Brock Purdy Rush Attempts 3.5 | O -132 / U +105 | NV over 53.8% | open 3.5 | move 0
+Brock Purdy Rushing Yards 17.5 | O -110 / U -114 | NV over 49.6% | open 16.5 | move +1 (last 10:24 PM)
 Brock Purdy Touchdown Passes 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
 Christian McCaffrey Receiving Yards 42.5 | O -112 / U -112 | NV over 50.0% | open 38.5 | move +4 (last 10:24 PM)
 Christian McCaffrey Receptions 4.5 | O -102 / U -123 | NV over 47.8% | open 3.5 | move +1 (last 04:54 PM)
@@ -467,8 +467,8 @@ Xavier Worthy Receptions 1.5 | O +127 / U -160 | NV over 41.7% | open 1.5 | move
 == Sun 12/27 07:20 PM | Jacksonville Jaguars @ Dallas Cowboys ==
 Bhayshul Tuten Receiving Yards 13.5 | O -112 / U -112 | NV over 50.0% | open 13.5 | move 0
 Bhayshul Tuten Receptions 1.5 | O -147 / U +117 | NV over 56.4% | open 1.5 | move 0
-Bhayshul Tuten Rush Attempts 15.5 | O +101 / U -126 | NV over 47.2% | open 15.5 | move 0
-Bhayshul Tuten Rushing Yards 65.5 | O -114 / U -110 | NV over 50.4% | open 65.5 | move 0
+Bhayshul Tuten Rush Attempts 15.5 | O -101 / U -124 | NV over 47.6% | open 15.5 | move 0
+Bhayshul Tuten Rushing Yards 65.5 | O -116 / U -108 | NV over 50.8% | open 65.5 | move 0
 Bhayshul Tuten Touchdowns 0.5 | O -183 / U +144 | NV over 61.2% | open 0.5 | move 0
 Brandon Aubrey Field Goals 1.5 | O -138 / U +110 | NV over 54.9% | open 1.5 | move 0
 Brenton Strange Receiving Yards 27.5 | O -112 / U -112 | NV over 50.0% | open 27.5 | move 0
@@ -506,14 +506,14 @@ KaVontae Turpin Receiving Yards 5.5 | O -112 / U -112 | NV over 50.0% | open 5.5
 KaVontae Turpin Receptions 0.5 | O -160 / U +127 | NV over 58.3% | open 0.5 | move 0
 Parker Washington Receiving Yards 73.5 | O -112 / U -112 | NV over 50.0% | open 73.5 | move 0
 Parker Washington Receptions 5.5 | O +132 / U -167 | NV over 40.8% | open 5.5 | move 0
-Parker Washington Touchdowns 0.5 | O +113 / U -142 | NV over 44.4% | open 0.5 | move 0
+Parker Washington Touchdowns 0.5 | O +110 / U -139 | NV over 45.0% | open 0.5 | move 0
 Ryan Flournoy Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 29.5 | move 0
-Ryan Flournoy Receptions 2.5 | O -191 / U +150 | NV over 62.1% | open 2.5 | move 0
+Ryan Flournoy Receptions 2.5 | O -188 / U +148 | NV over 61.8% | open 2.5 | move 0
 Trevor Lawrence Interceptions 0.5 | O +130 / U -164 | NV over 41.2% | open 0.5 | move 0
 Trevor Lawrence Pass Attempts 30.5 | O -101 / U -124 | NV over 47.6% | open 30.5 | move 0
 Trevor Lawrence Pass Completions 19.5 | O -134 / U +107 | NV over 54.2% | open 19.5 | move 0
-Trevor Lawrence Passing Yards 252.5 | O -112 / U -112 | NV over 50.0% | open 252.5 | move 0
-Trevor Lawrence Rushing Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
+Trevor Lawrence Passing Yards 252.5 | O -110 / U -114 | NV over 49.6% | open 252.5 | move 0
+Trevor Lawrence Rushing Yards 11.5 | O -110 / U -114 | NV over 49.6% | open 11.5 | move 0
 Trevor Lawrence Touchdown Passes 1.5 | O -168 / U +133 | NV over 59.4% | open 1.5 | move 0
 
 == Mon 12/28 07:15 PM | New York Giants @ Detroit Lions ==
