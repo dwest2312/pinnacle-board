@@ -319,8 +319,8 @@
 "sent": "2026-12-27T15:01:25+00:00",
 "title": "Over 219.5, Thunder at Rockets",
 "last": [
-219.5,
-100
+219.0,
+-104
 ]
 },
 "1642480876|total|move|False": {
@@ -356,7 +356,7 @@
 "title": "Over 229, Timberwolves at Warriors",
 "last": [
 229.0,
--113
+-114
 ]
 },
 "1642100587|spread|heavy|False": {
