@@ -1442,3 +1442,25 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-27T06:01:46+00:00,MIN,Aaron Jones Sr.,RB,Active,,,,2026-12-27T05:12Z
 2026-12-27T06:01:46+00:00,MIN,James Pierre,CB,Out,Concussion,Concussion,2027-01-03,2026-12-26T23:53Z
 2026-12-27T06:01:46+00:00,WSH,Stefon Diggs,WR,Active,,,,2026-12-27T05:25Z
+2026-12-27T06:34:00+00:00,CIN,Dax Hill,CB,Questionable,Concussion,Concussion,2026-12-31,2026-12-27T00:29Z
+2026-12-27T06:34:00+00:00,CIN,Shemar Stewart,DE,Questionable,Knee,Not Specified,2026-12-31,2026-12-26T23:47Z
+2026-12-27T06:34:00+00:00,CIN,Colbie Young,WR,Out,Ribs,Not Specified,2026-12-31,2026-12-26T20:17Z
+2026-12-27T06:34:00+00:00,CIN,Landon Robinson,DT,Out,Coach's Decision,Not Specified,2026-12-31,2026-12-26T20:06Z
+2026-12-27T06:34:00+00:00,CIN,Brian Parker II,OT,Out,Coach's Decision,Not Specified,2026-12-31,2026-12-26T20:06Z
+2026-12-27T06:34:00+00:00,CIN,Jacob Bayer,C,Out,Coach's Decision,Not Specified,2026-12-31,2026-12-26T20:06Z
+2026-12-27T06:34:00+00:00,IND,Bernhard Raimann,OT,Questionable,Hip,Not Specified,2027-01-03,2026-12-27T00:26Z
+2026-12-27T06:34:00+00:00,IND,Shane Buechele,QB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T20:20Z
+2026-12-27T06:34:00+00:00,IND,C.J. Ravenell,DE,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T20:04Z
+2026-12-27T06:34:00+00:00,IND,Easton Kilty,G,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T20:04Z
+2026-12-27T06:34:00+00:00,IND,Wanya Morris,OT,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T20:04Z
+2026-12-27T06:34:00+00:00,MIN,Carson Wentz,QB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T23:57Z
+2026-12-27T06:34:00+00:00,MIN,Josh Ross,LB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T23:45Z
+2026-12-27T06:34:00+00:00,MIN,Jeshaun Jones,WR,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T23:45Z
+2026-12-27T06:34:00+00:00,MIN,Max Brosmer,QB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T23:45Z
+2026-12-27T06:34:00+00:00,MIN,Kenny Dyson Jr.,LB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-26T23:45Z
+2026-12-27T06:34:00+00:00,WSH,Percy Butler,S,Questionable,Hamstring,Not Specified,2027-01-02,2026-12-27T03:33Z
+2026-12-27T06:34:00+00:00,WSH,Deatrich Wise Jr.,DE,Questionable,Shoulder,Not Specified,2027-01-02,2026-12-27T02:41Z
+2026-12-27T06:34:00+00:00,WSH,Athan Kaliakmanis,QB,Out,Coach's Decision,Not Specified,2027-01-02,2026-12-27T00:01Z
+2026-12-27T06:34:00+00:00,WSH,Esa Pole,OT,Out,Coach's Decision,Not Specified,2027-01-02,2026-12-26T23:47Z
+2026-12-27T06:34:00+00:00,WSH,Tanoa Togiai,G,Out,Coach's Decision,Not Specified,2027-01-02,2026-12-26T23:47Z
+2026-12-27T06:34:00+00:00,WSH,Robert Henry Jr.,RB,Out,Coach's Decision,Not Specified,2027-01-02,2026-12-26T23:47Z
