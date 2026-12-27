@@ -1763,7 +1763,7 @@
 "at": "2026-12-26T23:58:50+00:00",
 "last": [
 39.5,
--122
+-126
 ]
 },
 "1642596544|jump|over": {
@@ -1896,7 +1896,7 @@
 "at": "2026-12-27T07:46:23+00:00",
 "last": [
 9.5,
--116
+-120
 ]
 },
 "1642596205|jump|under": {
@@ -2028,8 +2028,8 @@
 "open": 242.5,
 "at": "2026-12-27T14:53:20+00:00",
 "last": [
-233.5,
--114
+239.5,
+-112
 ]
 },
 "1642651036|jump|under": {
@@ -2105,7 +2105,7 @@
 "at": "2026-12-27T15:17:46+00:00",
 "last": [
 266.5,
--118
+-115
 ]
 },
 "1642596496|jump|over": {
@@ -2219,7 +2219,7 @@
 "at": "2026-12-27T16:14:10+00:00",
 "last": [
 200.5,
--116
+-118
 ]
 },
 "1642667235|jump|under": {
@@ -2295,7 +2295,7 @@
 "at": "2026-12-27T16:30:15+00:00",
 "last": [
 74.5,
--114
+-115
 ]
 },
 "1642596310|jump|over": {
@@ -2353,6 +2353,101 @@
 "last": [
 67.5,
 -114
+]
+},
+"1642596712|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Tennessee Titans",
+"h": "Las Vegas Raiders",
+"t": "2026-12-27T21:05:00Z",
+"what": "Pass Attempts",
+"p": "Fernando Mendoza",
+"side": "under",
+"line": 31.5,
+"price": -116,
+"f": 0.5084,
+"open": 32.5,
+"at": "2026-12-27T16:46:22+00:00",
+"last": [
+31.5,
+-116
+]
+},
+"1642596175|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "New England Patriots",
+"h": "New York Jets",
+"t": "2026-12-27T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Mason Taylor",
+"side": "over",
+"line": 22.5,
+"price": -126,
+"f": 0.5272,
+"open": 21.5,
+"at": "2026-12-27T16:46:22+00:00",
+"last": [
+22.5,
+-126
+]
+},
+"1642596322|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cleveland Browns",
+"h": "Baltimore Ravens",
+"t": "2026-12-27T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Zay Flowers",
+"side": "over",
+"line": 70.5,
+"price": -114,
+"f": 0.5042,
+"open": 68.5,
+"at": "2026-12-27T16:46:22+00:00",
+"last": [
+70.5,
+-114
+]
+},
+"1642596991|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "New York Giants",
+"h": "Detroit Lions",
+"t": "2026-12-29T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Malik Nabers",
+"side": "over",
+"line": 66.5,
+"price": -143,
+"f": 0.5504,
+"open": 64.5,
+"at": "2026-12-27T16:46:22+00:00",
+"last": [
+66.5,
+-143
+]
+},
+"1642648171|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Arizona Cardinals",
+"h": "New Orleans Saints",
+"t": "2026-12-27T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Tyler Allgeier",
+"side": "under",
+"line": 45.5,
+"price": -119,
+"f": 0.5136,
+"open": 49.5,
+"at": "2026-12-27T16:46:22+00:00",
+"last": [
+45.5,
+-119
 ]
 }
 }
