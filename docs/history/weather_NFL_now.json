@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-27T12:20Z",
+"checked_utc": "2026-12-27T12:44Z",
 "failed": [],
 "games": {
 "2026_16_ARI_NO": {
@@ -16,7 +16,7 @@
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 46.4,
-"wind_mph": 4.0
+"wind_mph": 4.8
 },
 "2026_16_CLE_BAL": {
 "away": "CLE",
@@ -26,7 +26,7 @@
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 45.3,
-"wind_mph": 2.6
+"wind_mph": 2.5
 },
 "2026_16_JAX_DAL": {
 "away": "JAX",
@@ -42,7 +42,7 @@
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 80.6,
-"wind_mph": 7.0
+"wind_mph": 6.5
 },
 "2026_16_NE_NYJ": {
 "away": "NE",
@@ -52,7 +52,7 @@
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 47.4,
-"wind_mph": 3.0
+"wind_mph": 2.6
 },
 "2026_16_NYG_DET": {
 "away": "NYG",
@@ -68,7 +68,7 @@
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 42.5,
-"wind_mph": 2.2
+"wind_mph": 2.4
 },
 "2026_16_TB_ATL": {
 "away": "TB",
