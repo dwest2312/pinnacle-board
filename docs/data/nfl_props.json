@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 27, 11:58 AM CT",
+ "updated_ct": "Sun Dec 27, 12:06 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -3592,27 +3592,6 @@
    "line_move": -2.0,
    "changes": 4,
    "last_line_move_ct": "09:17 AM",
-   "max_risk": 500
-  },
-  {
-   "id": "1642648177",
-   "league": "NFL",
-   "player": "Tyler Allgeier",
-   "stat": "Receptions",
-   "away": "Arizona Cardinals",
-   "home": "New Orleans Saints",
-   "start": "2026-12-27T18:00:00Z",
-   "start_ct": "Sun 12/27 12:00 PM",
-   "line": 1.5,
-   "over_price": 112,
-   "under_price": -140,
-   "nv_over_pct": 44.7,
-   "open_line": 1.5,
-   "open_over_price": -116,
-   "open_under_price": -108,
-   "line_move": 0.0,
-   "changes": 5,
-   "last_line_move_ct": null,
    "max_risk": 500
   },
   {
