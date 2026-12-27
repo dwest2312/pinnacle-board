@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 05:29 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 05:37 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -408,7 +408,7 @@ CeeDee Lamb Touchdowns 0.5 | O -116 / U -108 | NV over 50.8% | open 0.5 | move 0
 Chris Rodriguez Jr. Rushing Yards 9.5 | O -112 / U -112 | NV over 50.0% | open 9.5 | move 0
 Dak Prescott Interceptions 0.5 | O -125 / U -100 | NV over 52.6% | open 0.5 | move 0
 Dak Prescott Pass Attempts 34.5 | O -106 / U -118 | NV over 48.7% | open 34.5 | move 0
-Dak Prescott Pass Completions 22.5 | O -129 / U +102 | NV over 53.2% | open 22.5 | move 0
+Dak Prescott Pass Completions 22.5 | O -130 / U +104 | NV over 53.6% | open 22.5 | move 0
 Dak Prescott Passing Yards 266.5 | O -116 / U -108 | NV over 50.8% | open 261.5 | move +5 (last 09:17 AM)
 Dak Prescott Rushing Yards 12.5 | O -112 / U -112 | NV over 50.0% | open 12.5 | move 0
 Dak Prescott Touchdown Passes 1.5 | O -162 / U +128 | NV over 58.5% | open 1.5 | move 0
@@ -424,15 +424,15 @@ Javonte Williams Receptions 2.5 | O +112 / U -141 | NV over 44.6% | open 2.5 | m
 Javonte Williams Rush Attempts 15.5 | O -115 / U -109 | NV over 50.6% | open 16.5 | move -1 (last 08:45 AM)
 Javonte Williams Rushing Yards 52.5 | O -120 / U -104 | NV over 51.7% | open 55.5 | move -3 (last 08:45 AM)
 Javonte Williams Touchdowns 0.5 | O -178 / U +140 | NV over 60.6% | open 0.5 | move 0
-Josh Cameron Receiving Yards 16.5 | O -112 / U -112 | NV over 50.0% | open 16.5 | move 0
-Josh Cameron Receptions 1.5 | O -126 / U +100 | NV over 52.7% | open 1.5 | move 0
+Josh Cameron Receiving Yards 16.5 | O +100 / U -126 | NV over 47.3% | open 16.5 | move 0
+Josh Cameron Receptions 1.5 | O -107 / U -117 | NV over 48.9% | open 1.5 | move 0
 KaVontae Turpin Receiving Yards 5.5 | O -112 / U -112 | NV over 50.0% | open 5.5 | move 0
 KaVontae Turpin Receptions 0.5 | O -135 / U +108 | NV over 54.4% | open 0.5 | move 0
-Parker Washington Receiving Yards 79.5 | O -112 / U -112 | NV over 50.0% | open 73.5 | move +6 (last 05:05 PM)
+Parker Washington Receiving Yards 79.5 | O -105 / U -120 | NV over 48.4% | open 73.5 | move +6 (last 05:05 PM)
 Parker Washington Receptions 5.5 | O +133 / U -168 | NV over 40.6% | open 5.5 | move 0
 Parker Washington Touchdowns 0.5 | O +107 / U -134 | NV over 45.8% | open 0.5 | move 0
 Ryan Flournoy Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 29.5 | move 0
-Ryan Flournoy Receptions 2.5 | O -156 / U +123 | NV over 57.6% | open 2.5 | move 0
+Ryan Flournoy Receptions 2.5 | O -168 / U +133 | NV over 59.4% | open 2.5 | move 0
 Trevor Lawrence Interceptions 0.5 | O +130 / U -164 | NV over 41.2% | open 0.5 | move 0
 Trevor Lawrence Pass Attempts 30.5 | O -105 / U -119 | NV over 48.5% | open 30.5 | move 0
 Trevor Lawrence Pass Completions 20.5 | O -105 / U -119 | NV over 48.5% | open 19.5 | move +1 (last 08:45 AM)
@@ -454,7 +454,7 @@ Isaiah Likely Receptions 4.5 | O -138 / U +104 | NV over 54.2% | open 4.5 | move
 Isaiah Likely Touchdowns 0.5 | O +150 / U -203 | NV over 37.4% | open 0.5 | move 0
 J.J. McCarthy Interceptions 0.5 | O -136 / U +107 | NV over 54.4% | open 0.5 | move 0
 J.J. McCarthy Pass Attempts 31.5 | O -102 / U -130 | NV over 47.2% | open 31.5 | move 0
-J.J. McCarthy Pass Completions 18.5 | O -101 / U -131 | NV over 47.0% | open 18.5 | move 0
+J.J. McCarthy Pass Completions 18.5 | O -108 / U -122 | NV over 48.6% | open 18.5 | move 0
 J.J. McCarthy Passing Yards 223.5 | O -114 / U -114 | NV over 50.0% | open 223.5 | move 0
 J.J. McCarthy Rush Attempts 2.5 | O -130 / U -102 | NV over 52.8% | open 2.5 | move 0
 J.J. McCarthy Rushing Yards 12.5 | O -115 / U -115 | NV over 50.0% | open 12.5 | move 0
