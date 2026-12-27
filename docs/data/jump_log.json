@@ -2770,7 +2770,26 @@
 "at": "2026-12-27T18:31:21+00:00",
 "last": [
 14.5,
--131
+-124
+]
+},
+"1642666977|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Brooklyn Nets",
+"h": "New York Knicks",
+"t": "2026-12-27T23:10:00Z",
+"what": "Points",
+"p": "Trey Murphy III",
+"side": "under",
+"line": 16.5,
+"price": -125,
+"f": 0.5192,
+"open": 17.5,
+"at": "2026-12-27T18:39:26+00:00",
+"last": [
+16.5,
+-125
 ]
 }
 }
