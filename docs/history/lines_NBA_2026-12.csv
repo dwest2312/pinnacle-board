@@ -3578,3 +3578,10 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T13:08:39+00:00,1642486159,Sun 12/27 06:10 PM,Atlanta Hawks,San Antonio Spurs,6.0,-111,101,221.0,-107,-105
 2026-12-27T13:08:39+00:00,1642486169,Sun 12/27 07:10 PM,Indiana Pacers,Denver Nuggets,10.0,-105,-105,231.5,-109,-103
 2026-12-27T13:08:39+00:00,1642486168,Sun 12/27 08:10 PM,Memphis Grizzlies,Los Angeles Lakers,2.5,-107,-103,221.5,-106,-106
+2026-12-27T13:24:46+00:00,1642465683,Sun 12/27 02:40 PM,Oklahoma City Thunder,Houston Rockets,16.5,-102,-108,219.5,-111,-101
+2026-12-27T13:24:46+00:00,1642480876,Sun 12/27 05:10 PM,Brooklyn Nets,New York Knicks,11.5,-102,-110,212.5,-107,-107
+2026-12-27T13:24:46+00:00,1642480252,Sun 12/27 05:10 PM,Milwaukee Bucks,Orlando Magic,8.0,-103,-107,220.5,-105,-107
+2026-12-27T13:24:46+00:00,1642480250,Sun 12/27 05:10 PM,Utah Jazz,Sacramento Kings,-2.0,-106,-104,233.5,-113,100
+2026-12-27T13:40:52+00:00,1642465683,Sun 12/27 02:40 PM,Oklahoma City Thunder,Houston Rockets,16.5,-104,-106,219.5,-111,-101
+2026-12-27T13:40:52+00:00,1642480252,Sun 12/27 05:10 PM,Milwaukee Bucks,Orlando Magic,8.0,-103,-107,220.5,-106,-106
+2026-12-27T13:40:52+00:00,1642486169,Sun 12/27 07:10 PM,Indiana Pacers,Denver Nuggets,10.0,-100,-110,231.5,-109,-103
