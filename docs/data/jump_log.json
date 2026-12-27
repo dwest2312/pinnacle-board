@@ -1516,7 +1516,7 @@
 "at": "2026-12-26T20:21:15+00:00",
 "last": [
 50.5,
--112
+-115
 ]
 },
 "1642573582|jump|over": {
@@ -1802,6 +1802,25 @@
 "last": [
 31.5,
 -115
+]
+},
+"1642596853|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "San Francisco 49ers",
+"h": "Kansas City Chiefs",
+"t": "2026-12-27T21:25:00Z",
+"what": "Rushing Yards",
+"p": "Kenneth Walker III",
+"side": "under",
+"line": 80.5,
+"price": -114,
+"f": 0.5042,
+"open": 81.5,
+"at": "2026-12-27T04:40:59+00:00",
+"last": [
+80.5,
+-114
 ]
 }
 }
