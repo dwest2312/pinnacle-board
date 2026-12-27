@@ -299,7 +299,11 @@
 "line": 55.5,
 "price": -108,
 "sent": "2026-12-27T15:01:25+00:00",
-"title": "Over 55.5, Jaguars at Cowboys"
+"title": "Over 55.5, Jaguars at Cowboys",
+"last": [
+55.5,
+-108
+]
 },
 "1642465683|total|move|True": {
 "kind": "move",
@@ -313,7 +317,11 @@
 "line": 219.5,
 "price": -110,
 "sent": "2026-12-27T15:01:25+00:00",
-"title": "Over 219.5, Thunder at Rockets"
+"title": "Over 219.5, Thunder at Rockets",
+"last": [
+219.5,
+-111
+]
 },
 "1642480876|total|move|False": {
 "kind": "move",
@@ -327,7 +335,11 @@
 "line": 212.5,
 "price": -108,
 "sent": "2026-12-27T15:01:25+00:00",
-"title": "Under 212.5, Nets at Knicks"
+"title": "Under 212.5, Nets at Knicks",
+"last": [
+212.5,
+-108
+]
 },
 "1642480258|total|move|True": {
 "kind": "move",
@@ -341,7 +353,11 @@
 "line": 229.0,
 "price": -105,
 "sent": "2026-12-27T15:01:25+00:00",
-"title": "Over 229, Timberwolves at Warriors"
+"title": "Over 229, Timberwolves at Warriors",
+"last": [
+228.0,
+-105
+]
 },
 "1642100587|spread|heavy|False": {
 "kind": "heavy",
@@ -355,7 +371,11 @@
 "line": 3.5,
 "price": -123,
 "sent": "2026-12-27T15:01:25+00:00",
-"title": "Cowboys +3.5, Jaguars at Cowboys"
+"title": "Cowboys +3.5, Jaguars at Cowboys",
+"last": [
+3.5,
+-123
+]
 },
 "1642100865|total|heavy|True": {
 "kind": "heavy",
@@ -369,7 +389,11 @@
 "line": 47.0,
 "price": -115,
 "sent": "2026-12-27T15:01:25+00:00",
-"title": "Over 47, 49ers at Chiefs"
+"title": "Over 47, 49ers at Chiefs",
+"last": [
+47.0,
+-115
+]
 },
 "1642651174|prop|False": {
 "kind": "prop",
@@ -383,7 +407,11 @@
 "line": 25.5,
 "price": -156,
 "sent": "2026-12-27T15:01:25+00:00",
-"title": "Nikola Jokic under 25.5 points"
+"title": "Nikola Jokic under 25.5 points",
+"last": [
+25.5,
+-156
+]
 },
 "1642596169|prop|True": {
 "kind": "prop",
@@ -397,6 +425,10 @@
 "line": 70.5,
 "price": -157,
 "sent": "2026-12-27T15:01:25+00:00",
-"title": "Omarion Hampton over 70.5 rushing yards"
+"title": "Omarion Hampton over 70.5 rushing yards",
+"last": [
+70.5,
+-157
+]
 }
 }
