@@ -2791,5 +2791,24 @@
 16.5,
 -125
 ]
+},
+"1642596637|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "New York Giants",
+"h": "Detroit Lions",
+"t": "2026-12-29T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Amon-Ra St. Brown",
+"side": "under",
+"line": 69.5,
+"price": -117,
+"f": 0.504,
+"open": 74.5,
+"at": "2026-12-27T19:35:47+00:00",
+"last": [
+69.5,
+-117
+]
 }
 }
