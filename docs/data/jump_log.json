@@ -1763,7 +1763,7 @@
 "at": "2026-12-26T23:58:50+00:00",
 "last": [
 39.5,
--115
+-109
 ]
 },
 "1642596544|jump|over": {
@@ -1859,6 +1859,25 @@
 "last": [
 230.5,
 -124
+]
+},
+"1642596286|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cleveland Browns",
+"h": "Baltimore Ravens",
+"t": "2026-12-27T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Mark Andrews",
+"side": "under",
+"line": 22.5,
+"price": -118,
+"f": 0.5127,
+"open": 23.5,
+"at": "2026-12-27T07:30:17+00:00",
+"last": [
+22.5,
+-118
 ]
 }
 }
