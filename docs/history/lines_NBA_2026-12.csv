@@ -3605,3 +3605,16 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T14:53:20+00:00,1642486159,Sun 12/27 06:10 PM,Atlanta Hawks,San Antonio Spurs,6.0,-111,101,222.0,-101,-111
 2026-12-27T14:53:20+00:00,1642480258,Sun 12/27 07:40 PM,Minnesota Timberwolves,Golden State Warriors,-1.5,-105,-107,229.0,-105,-109
 2026-12-27T14:53:20+00:00,1642486168,Sun 12/27 08:10 PM,Memphis Grizzlies,Los Angeles Lakers,2.5,-108,-102,221.5,-106,-106
+2026-12-27T15:09:43+00:00,1642465683,Sun 12/27 02:40 PM,Oklahoma City Thunder,Houston Rockets,17.0,-108,-102,219.5,-111,-102
+2026-12-27T15:09:43+00:00,1642486157,Sun 12/27 05:10 PM,Charlotte Hornets,Miami Heat,9.5,-103,-109,218.5,-110,-104
+2026-12-27T15:09:43+00:00,1642480252,Sun 12/27 05:10 PM,Milwaukee Bucks,Orlando Magic,9.0,-108,-102,220.5,-109,-103
+2026-12-27T15:09:43+00:00,1642480250,Sun 12/27 05:10 PM,Utah Jazz,Sacramento Kings,-2.5,-109,-101,234.5,-109,-104
+2026-12-27T15:09:43+00:00,1642486158,Sun 12/27 06:10 PM,Portland Trail Blazers,Detroit Pistons,3.0,-102,-110,217.5,-112,-102
+2026-12-27T15:09:43+00:00,1642480258,Sun 12/27 07:40 PM,Minnesota Timberwolves,Golden State Warriors,-1.5,-105,-107,228.0,-105,-109
+2026-12-27T15:09:43+00:00,1642480257,Sun 12/27 08:10 PM,Philadelphia 76ers,Los Angeles Clippers,-8.5,-113,101,222.0,-102,-112
+2026-12-27T15:25:48+00:00,1642465683,Sun 12/27 02:40 PM,Oklahoma City Thunder,Houston Rockets,17.0,-108,-102,219.5,-114,102
+2026-12-27T15:25:48+00:00,1642480250,Sun 12/27 05:10 PM,Utah Jazz,Sacramento Kings,-2.5,-106,-104,234.5,-109,-104
+2026-12-27T15:25:48+00:00,1642486158,Sun 12/27 06:10 PM,Portland Trail Blazers,Detroit Pistons,2.5,-106,-106,217.5,-116,101
+2026-12-27T15:25:48+00:00,1642486159,Sun 12/27 06:10 PM,Atlanta Hawks,San Antonio Spurs,6.0,-110,100,222.0,-103,-109
+2026-12-27T15:25:48+00:00,1642486169,Sun 12/27 07:10 PM,Indiana Pacers,Denver Nuggets,10.0,-101,-109,231.5,-109,-103
+2026-12-27T15:25:48+00:00,1642480257,Sun 12/27 08:10 PM,Philadelphia 76ers,Los Angeles Clippers,-9.5,-106,-106,222.0,-102,-112
