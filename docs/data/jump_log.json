@@ -1877,7 +1877,7 @@
 "at": "2026-12-27T07:30:17+00:00",
 "last": [
 22.5,
--118
+-104
 ]
 },
 "1642596718|jump|under": {
@@ -2086,7 +2086,7 @@
 "at": "2026-12-27T15:17:46+00:00",
 "last": [
 12.5,
--120
+-125
 ]
 },
 "1642596547|jump|over": {
@@ -2162,7 +2162,45 @@
 "at": "2026-12-27T15:33:53+00:00",
 "last": [
 27.5,
--122
+-144
+]
+},
+"1642596631|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "San Francisco 49ers",
+"h": "Kansas City Chiefs",
+"t": "2026-12-27T21:25:00Z",
+"what": "Rushing Yards",
+"p": "Christian McCaffrey",
+"side": "over",
+"line": 58.5,
+"price": -113,
+"f": 0.5021,
+"open": 53.5,
+"at": "2026-12-27T15:49:58+00:00",
+"last": [
+58.5,
+-113
+]
+},
+"1642648078|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Chargers",
+"h": "Miami Dolphins",
+"t": "2026-12-27T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Quentin Johnston",
+"side": "over",
+"line": 44.5,
+"price": -114,
+"f": 0.5042,
+"open": 41.5,
+"at": "2026-12-27T15:49:58+00:00",
+"last": [
+44.5,
+-114
 ]
 }
 }

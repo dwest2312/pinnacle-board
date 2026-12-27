@@ -229,8 +229,8 @@
 "sent": "2026-12-26T15:06:24+00:00",
 "title": "Chiefs +3, 49ers at Chiefs",
 "last": [
-3.0,
--122
+2.5,
+102
 ]
 },
 "1642466378|spread|heavy|True": {
@@ -392,7 +392,7 @@
 "title": "Over 47, 49ers at Chiefs",
 "last": [
 47.0,
--115
+-114
 ]
 },
 "1642651174|prop|False": {
@@ -428,7 +428,7 @@
 "title": "Omarion Hampton over 70.5 rushing yards",
 "last": [
 74.5,
--112
+-110
 ]
 }
 }
