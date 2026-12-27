@@ -1822,5 +1822,24 @@
 80.5,
 -114
 ]
+},
+"1642596571|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "San Francisco 49ers",
+"h": "Kansas City Chiefs",
+"t": "2026-12-27T21:25:00Z",
+"what": "Passing Yards",
+"p": "Brock Purdy",
+"side": "under",
+"line": 255.5,
+"price": -115,
+"f": 0.5063,
+"open": 259.5,
+"at": "2026-12-27T04:57:03+00:00",
+"last": [
+255.5,
+-115
+]
 }
 }
