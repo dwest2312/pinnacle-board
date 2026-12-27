@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 27, 07:24 AM CT
+PINNACLE BOARD - updated Sun Dec 27, 07:32 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -68,5 +68,3 @@ Sun 12/27 08:10 PM | Memphis Grizzlies @ Los Angeles Lakers
   ALT SPREADS (Los Angeles Lakers): -5 +140/-158, -4.5 +130/-147, -4 +122/-137, -3.5 +113/-128, -3 +105/-118, -2 -113/+101, -1.5 -123/+109, -1 -129/+115
   TOTAL: 221.5 O -106 / U -106 | open 221.5 | move 0
   ALT TOTALS (O/U): 219 -137/+119, 219.5 -130/+113, 220 -124/+108, 220.5 -118/+103, 221 -113/-102, 222 -102/-112, 222.5 +102/-117, 223 +107/-123, 223.5 +112/-128, 224 +118/-135
-
-ERRORS: CFB: HTTP Error 403: Forbidden
