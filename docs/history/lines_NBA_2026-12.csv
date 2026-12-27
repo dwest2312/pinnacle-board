@@ -3602,3 +3602,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T14:37:15+00:00,1642480252,Sun 12/27 05:10 PM,Milwaukee Bucks,Orlando Magic,8.0,-105,-105,220.5,-109,-103
 2026-12-27T14:37:15+00:00,1642486169,Sun 12/27 07:10 PM,Indiana Pacers,Denver Nuggets,10.0,-105,-105,231.5,-109,-103
 2026-12-27T14:37:15+00:00,1642480258,Sun 12/27 07:40 PM,Minnesota Timberwolves,Golden State Warriors,-1.5,-105,-107,228.0,-102,-113
+2026-12-27T14:53:20+00:00,1642486159,Sun 12/27 06:10 PM,Atlanta Hawks,San Antonio Spurs,6.0,-111,101,222.0,-101,-111
+2026-12-27T14:53:20+00:00,1642480258,Sun 12/27 07:40 PM,Minnesota Timberwolves,Golden State Warriors,-1.5,-105,-107,229.0,-105,-109
+2026-12-27T14:53:20+00:00,1642486168,Sun 12/27 08:10 PM,Memphis Grizzlies,Los Angeles Lakers,2.5,-108,-102,221.5,-106,-106
