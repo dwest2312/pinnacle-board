@@ -1465,3 +1465,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T19:59:57+00:00,1642100863,Sun 12/27 03:05 PM,Tennessee Titans,Las Vegas Raiders,2.5,107,-118,51.5,-110,-102
 2026-12-27T19:59:57+00:00,1642100865,Sun 12/27 03:25 PM,San Francisco 49ers,Kansas City Chiefs,-2.5,-102,-108,47.0,-113,101
 2026-12-27T19:59:57+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,112,-124,56.5,-108,-104
+2026-12-27T20:16:04+00:00,1642100865,Sun 12/27 03:25 PM,San Francisco 49ers,Kansas City Chiefs,-2.5,-102,-108,47.0,-106,-106
+2026-12-27T20:32:09+00:00,1642100863,Sun 12/27 03:05 PM,Tennessee Titans,Las Vegas Raiders,2.5,-102,-108,51.5,-110,-102
+2026-12-27T20:32:09+00:00,1642100865,Sun 12/27 03:25 PM,San Francisco 49ers,Kansas City Chiefs,-2.5,103,-114,47.0,-107,-105
