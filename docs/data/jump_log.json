@@ -2240,5 +2240,43 @@
 6.5,
 -120
 ]
+},
+"1642650555|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Oklahoma City Thunder",
+"h": "Houston Rockets",
+"t": "2026-12-27T20:40:00Z",
+"what": "Points",
+"p": "Aday Mara",
+"side": "under",
+"line": 15.5,
+"price": -123,
+"f": 0.5162,
+"open": 17.5,
+"at": "2026-12-27T16:22:12+00:00",
+"last": [
+15.5,
+-123
+]
+},
+"1642650588|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Oklahoma City Thunder",
+"h": "Houston Rockets",
+"t": "2026-12-27T20:40:00Z",
+"what": "Points",
+"p": "Fred VanVleet",
+"side": "under",
+"line": 11.5,
+"price": -117,
+"f": 0.504,
+"open": 12.5,
+"at": "2026-12-27T16:22:12+00:00",
+"last": [
+11.5,
+-117
+]
 }
 }
