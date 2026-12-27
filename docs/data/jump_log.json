@@ -1841,5 +1841,24 @@
 255.5,
 -115
 ]
+},
+"1642596604|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Tennessee Titans",
+"h": "Las Vegas Raiders",
+"t": "2026-12-27T21:05:00Z",
+"what": "Passing Yards",
+"p": "Cam Ward",
+"side": "over",
+"line": 230.5,
+"price": -124,
+"f": 0.5242,
+"open": 229.5,
+"at": "2026-12-27T05:29:15+00:00",
+"last": [
+230.5,
+-124
+]
 }
 }
