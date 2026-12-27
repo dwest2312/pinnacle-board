@@ -2012,5 +2012,43 @@
 15.5,
 -118
 ]
+},
+"1642596565|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Arizona Cardinals",
+"h": "New Orleans Saints",
+"t": "2026-12-27T18:00:00Z",
+"what": "Passing Yards",
+"p": "Spencer Rattler",
+"side": "under",
+"line": 240.5,
+"price": -120,
+"f": 0.5169,
+"open": 242.5,
+"at": "2026-12-27T14:53:20+00:00",
+"last": [
+240.5,
+-120
+]
+},
+"1642651036|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Charlotte Hornets",
+"h": "Miami Heat",
+"t": "2026-12-27T23:10:00Z",
+"what": "Points",
+"p": "Giannis Antetokounmpo",
+"side": "under",
+"line": 25.5,
+"price": -116,
+"f": 0.502,
+"open": 26.5,
+"at": "2026-12-27T14:53:20+00:00",
+"last": [
+25.5,
+-116
+]
 }
 }
