@@ -1516,7 +1516,7 @@
 "at": "2026-12-26T20:21:15+00:00",
 "last": [
 50.5,
--100
+101
 ]
 },
 "1642573582|jump|over": {
@@ -1763,7 +1763,7 @@
 "at": "2026-12-26T23:58:50+00:00",
 "last": [
 39.5,
--120
+-116
 ]
 },
 "1642596544|jump|over": {
@@ -1972,7 +1972,7 @@
 "at": "2026-12-27T13:48:54+00:00",
 "last": [
 229.5,
--117
+-118
 ]
 },
 "1642596523|jump|under": {
@@ -1991,7 +1991,7 @@
 "at": "2026-12-27T14:13:05+00:00",
 "last": [
 37.5,
--112
+101
 ]
 },
 "1642596697|jump|under": {
@@ -2124,7 +2124,7 @@
 "at": "2026-12-27T15:33:53+00:00",
 "last": [
 34.5,
--114
+-112
 ]
 },
 "1642596838|jump|under": {
@@ -2219,7 +2219,7 @@
 "at": "2026-12-27T16:14:10+00:00",
 "last": [
 200.5,
--119
+-122
 ]
 },
 "1642667235|jump|under": {
@@ -2352,7 +2352,7 @@
 "at": "2026-12-27T16:30:15+00:00",
 "last": [
 67.5,
--114
+-115
 ]
 },
 "1642596712|jump|under": {
@@ -2446,8 +2446,8 @@
 "open": 49.5,
 "at": "2026-12-27T16:46:22+00:00",
 "last": [
-45.5,
--118
+42.5,
+-128
 ]
 },
 "1642596490|jump|over": {
@@ -2504,7 +2504,7 @@
 "at": "2026-12-27T17:18:37+00:00",
 "last": [
 4.5,
--113
+-115
 ]
 },
 "1642596670|jump|over": {
@@ -2523,7 +2523,7 @@
 "at": "2026-12-27T17:18:37+00:00",
 "last": [
 176.5,
--136
+-129
 ]
 },
 "1642650618|jump|under": {
@@ -2600,6 +2600,158 @@
 "last": [
 35.5,
 -113
+]
+},
+"1642596664|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "San Francisco 49ers",
+"h": "Kansas City Chiefs",
+"t": "2026-12-27T21:25:00Z",
+"what": "Receiving Yards",
+"p": "Christian McCaffrey",
+"side": "over",
+"line": 42.5,
+"price": -114,
+"f": 0.5042,
+"open": 38.5,
+"at": "2026-12-27T17:58:53+00:00",
+"last": [
+42.5,
+-114
+]
+},
+"1642596802|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Tennessee Titans",
+"h": "Las Vegas Raiders",
+"t": "2026-12-27T21:05:00Z",
+"what": "Rushing Yards",
+"p": "Tony Pollard",
+"side": "over",
+"line": 90.5,
+"price": -113,
+"f": 0.5021,
+"open": 87.5,
+"at": "2026-12-27T17:58:53+00:00",
+"last": [
+90.5,
+-113
+]
+},
+"1642648150|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Arizona Cardinals",
+"h": "New Orleans Saints",
+"t": "2026-12-27T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Jeremiah Love",
+"side": "over",
+"line": 32.5,
+"price": -114,
+"f": 0.5042,
+"open": 26.5,
+"at": "2026-12-27T17:58:53+00:00",
+"last": [
+32.5,
+-114
+]
+},
+"1642650603|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Oklahoma City Thunder",
+"h": "Houston Rockets",
+"t": "2026-12-27T20:40:00Z",
+"what": "Points",
+"p": "Jared McCain",
+"side": "under",
+"line": 20.5,
+"price": -125,
+"f": 0.5192,
+"open": 21.5,
+"at": "2026-12-27T17:58:53+00:00",
+"last": [
+20.5,
+-125
+]
+},
+"1642666926|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Brooklyn Nets",
+"h": "New York Knicks",
+"t": "2026-12-27T23:10:00Z",
+"what": "Points",
+"p": "Julius Randle",
+"side": "under",
+"line": 21.5,
+"price": -127,
+"f": 0.5232,
+"open": 22.5,
+"at": "2026-12-27T17:58:53+00:00",
+"last": [
+21.5,
+-127
+]
+},
+"1642666575|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Washington Wizards",
+"h": "Cleveland Cavaliers",
+"t": "2026-12-27T23:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Trae Young",
+"side": "over",
+"line": 30.5,
+"price": -116,
+"f": 0.502,
+"open": 29.5,
+"at": "2026-12-27T17:58:53+00:00",
+"last": [
+30.5,
+-116
+]
+},
+"1642666962|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Brooklyn Nets",
+"h": "New York Knicks",
+"t": "2026-12-27T23:10:00Z",
+"what": "Points",
+"p": "Mikel Brown",
+"side": "under",
+"line": 16.5,
+"price": -130,
+"f": 0.5282,
+"open": 17.5,
+"at": "2026-12-27T17:58:53+00:00",
+"last": [
+16.5,
+-130
+]
+},
+"1642666929|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Brooklyn Nets",
+"h": "New York Knicks",
+"t": "2026-12-27T23:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Julius Randle",
+"side": "under",
+"line": 32.5,
+"price": -121,
+"f": 0.5122,
+"open": 33.5,
+"at": "2026-12-27T17:58:53+00:00",
+"last": [
+32.5,
+-121
 ]
 }
 }
