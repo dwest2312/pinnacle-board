@@ -1473,3 +1473,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T21:04:22+00:00,1642170385,Mon 12/28 07:15 PM,New York Giants,Detroit Lions,6.0,-102,-110,50.0,-110,-104
 2026-12-27T21:20:28+00:00,1642100865,Sun 12/27 03:25 PM,San Francisco 49ers,Kansas City Chiefs,-2.5,114,-126,47.0,-114,102
 2026-12-27T22:00:44+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,113,-125,56.5,-108,-104
+2026-12-27T22:32:56+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,113,-125,56.5,-110,-102
+2026-12-27T22:49:00+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,116,-128,56.5,-116,103
