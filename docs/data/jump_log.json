@@ -1782,7 +1782,7 @@
 "at": "2026-12-27T04:24:50+00:00",
 "last": [
 79.5,
--117
+-112
 ]
 },
 "1642596379|jump|over": {
@@ -1878,6 +1878,44 @@
 "last": [
 22.5,
 -118
+]
+},
+"1642596718|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "San Francisco 49ers",
+"h": "Kansas City Chiefs",
+"t": "2026-12-27T21:25:00Z",
+"what": "Rushing Yards",
+"p": "Emmett Johnson",
+"side": "under",
+"line": 9.5,
+"price": -116,
+"f": 0.5084,
+"open": 10.5,
+"at": "2026-12-27T07:46:23+00:00",
+"last": [
+9.5,
+-116
+]
+},
+"1642596205|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "New England Patriots",
+"h": "New York Jets",
+"t": "2026-12-27T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Rhamondre Stevenson",
+"side": "under",
+"line": 67.5,
+"price": -132,
+"f": 0.5384,
+"open": 69.5,
+"at": "2026-12-27T07:46:23+00:00",
+"last": [
+67.5,
+-132
 ]
 }
 }
