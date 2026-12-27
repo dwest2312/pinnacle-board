@@ -3152,5 +3152,24 @@
 22.5,
 -112
 ]
+},
+"1642596406|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Jacksonville Jaguars",
+"h": "Dallas Cowboys",
+"t": "2026-12-28T01:20:00Z",
+"what": "Rushing Yards",
+"p": "Bhayshul Tuten",
+"side": "over",
+"line": 69.5,
+"price": -126,
+"f": 0.5272,
+"open": 65.5,
+"at": "2026-12-27T22:32:56+00:00",
+"last": [
+69.5,
+-126
+]
 }
 }
