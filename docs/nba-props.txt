@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Sun Dec 27, 04:08 PM CT
+PINNACLE NBA PLAYER PROPS - updated Sun Dec 27, 04:16 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -71,7 +71,7 @@ James Harden Pts & Rebs & Asts 30.5 | O -122 / U -108 | NV over 51.4% | open 30.
 James Harden Rebounds 4.5 | O +100 / U -132 | NV over 46.8% | open 4.5 | move 0
 James Harden Threes Made 2.5 | O -117 / U -113 | NV over 50.4% | open 2.5 | move 0
 Jarrett Allen Points 12.5 | O -132 / U +100 | NV over 53.2% | open 12.5 | move 0
-Jarrett Allen Rebounds 8.5 | O +100 / U -132 | NV over 46.8% | open 8.5 | move 0
+Jarrett Allen Rebounds 8.5 | O -101 / U -131 | NV over 47.0% | open 8.5 | move 0
 Peyton Watson Assists 1.5 | O -104 / U -128 | NV over 47.6% | open 1.5 | move 0
 Peyton Watson Points 10.5 | O -116 / U -114 | NV over 50.2% | open 10.5 | move 0
 Sam Merrill Points 9.5 | O -125 / U -106 | NV over 51.9% | open 9.5 | move 0
@@ -96,7 +96,7 @@ Brandon Miller Threes Made 3.5 | O +124 / U -165 | NV over 41.8% | open 3.5 | mo
 Davion Mitchell Assists 7.5 | O +104 / U -138 | NV over 45.8% | open 7.5 | move 0
 Davion Mitchell Points 12.5 | O -102 / U -130 | NV over 47.2% | open 12.5 | move 0
 Davion Mitchell Threes Made 1.5 | O -114 / U -116 | NV over 49.8% | open 1.5 | move 0
-Dennis Schroder Assists 5.5 | O +110 / U -146 | NV over 44.5% | open 5.5 | move 0
+Dennis Schroder Assists 5.5 | O +116 / U -154 | NV over 43.3% | open 5.5 | move 0
 Dennis Schroder Points 12.5 | O -118 / U -112 | NV over 50.6% | open 12.5 | move 0
 Giannis Antetokounmpo Assists 4.5 | O -165 / U +124 | NV over 58.2% | open 4.5 | move 0
 Giannis Antetokounmpo Points 25.5 | O -125 / U -106 | NV over 51.9% | open 26.5 | move -1 (last 08:29 AM)
@@ -107,7 +107,7 @@ Grayson Allen Threes Made 2.5 | O -131 / U -101 | NV over 53.0% | open 2.5 | mov
 Klay Thompson Points 12.5 | O -115 / U -115 | NV over 50.0% | open 13.5 | move -1 (last 08:29 AM)
 Klay Thompson Threes Made 3.5 | O +115 / U -152 | NV over 43.5% | open 3.5 | move 0
 Pelle Larsson Points 9.5 | O -122 / U -108 | NV over 51.4% | open 9.5 | move 0
-Ryan Kalkbrenner Rebounds 8.5 | O +116 / U -154 | NV over 43.3% | open 7.5 | move +1 (last 12:39 PM)
+Ryan Kalkbrenner Rebounds 8.5 | O +118 / U -157 | NV over 42.9% | open 7.5 | move +1 (last 12:39 PM)
 
 == Sun 12/27 05:10 PM | Brooklyn Nets @ New York Knicks ==
 Danny Wolf Points 7.5 | O -113 / U -117 | NV over 49.6% | open 7.5 | move 0
@@ -156,7 +156,7 @@ Desmond Bane Points 22.5 | O +100 / U -132 | NV over 46.8% | open 22.5 | move 0
 Desmond Bane Pts & Rebs & Asts 30.5 | O -128 / U -104 | NV over 52.4% | open 30.5 | move 0
 Desmond Bane Rebounds 4.5 | O +111 / U -148 | NV over 44.3% | open 4.5 | move 0
 Desmond Bane Threes Made 3.5 | O -137 / U +103 | NV over 54.0% | open 3.5 | move 0
-Jalen Suggs Assists 6.5 | O -114 / U -116 | NV over 49.8% | open 6.5 | move 0
+Jalen Suggs Assists 6.5 | O -104 / U -127 | NV over 47.7% | open 6.5 | move 0
 Jalen Suggs Points 16.5 | O -108 / U -122 | NV over 48.6% | open 16.5 | move 0
 Jalen Suggs Pts & Rebs & Asts 28.5 | O -112 / U -118 | NV over 49.4% | open 28.5 | move 0
 Jalen Suggs Rebounds 5.5 | O +102 / U -136 | NV over 46.2% | open 5.5 | move 0
@@ -186,8 +186,8 @@ Ace Bailey Points 13.5 | O -133 / U +100 | NV over 53.3% | open 13.5 | move 0
 Ace Bailey Rebounds 5.5 | O +116 / U -154 | NV over 43.3% | open 5.5 | move 0
 Brice Sensabaugh Points 12.5 | O +122 / U -163 | NV over 42.1% | open 12.5 | move 0
 Brice Sensabaugh Threes Made 1.5 | O -152 / U +114 | NV over 56.3% | open 1.5 | move 0
-Darius Acuff Assists 7.5 | O -107 / U -123 | NV over 48.4% | open 7.5 | move 0
-Darius Acuff Points 25.5 | O -118 / U -112 | NV over 50.6% | open 25.5 | move 0
+Darius Acuff Assists 7.5 | O -110 / U -120 | NV over 49.0% | open 7.5 | move 0
+Darius Acuff Points 25.5 | O -120 / U -111 | NV over 50.9% | open 25.5 | move 0
 Darius Acuff Pts & Rebs & Asts 36.5 | O -118 / U -112 | NV over 50.6% | open 36.5 | move 0
 Darius Acuff Rebounds 3.5 | O +106 / U -140 | NV over 45.4% | open 3.5 | move 0
 Darius Acuff Threes Made 2.5 | O -125 / U -104 | NV over 52.1% | open 2.5 | move 0
@@ -199,7 +199,7 @@ Domantas Sabonis Points 14.5 | O -125 / U -106 | NV over 51.9% | open 14.5 | mov
 Domantas Sabonis Pts & Rebs & Asts 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
 Domantas Sabonis Rebounds 12.5 | O -103 / U -129 | NV over 47.4% | open 12.5 | move 0
 Jaren Jackson Jr. Points 13.5 | O -105 / U -126 | NV over 47.9% | open 13.5 | move 0
-Keyonte George Assists 7.5 | O -117 / U -113 | NV over 50.4% | open 7.5 | move 0
+Keyonte George Assists 7.5 | O -135 / U +102 | NV over 53.7% | open 7.5 | move 0
 Keyonte George Points 20.5 | O -109 / U -121 | NV over 48.8% | open 20.5 | move 0
 Keyonte George Pts & Rebs & Asts 31.5 | O -122 / U -108 | NV over 51.4% | open 31.5 | move 0
 Keyonte George Rebounds 3.5 | O -123 / U -108 | NV over 51.5% | open 3.5 | move 0
@@ -242,7 +242,7 @@ Toumani Camara Rebounds 4.5 | O -146 / U +110 | NV over 55.5% | open 4.5 | move 
 
 == Sun 12/27 06:10 PM | Atlanta Hawks @ San Antonio Spurs ==
 Devin Vassell Points 15.5 | O -113 / U -117 | NV over 49.6% | open 14.5 | move +1 (last 03:12 PM)
-Devin Vassell Rebounds 4.5 | O -106 / U -125 | NV over 48.1% | open 4.5 | move 0
+Devin Vassell Rebounds 4.5 | O -103 / U -128 | NV over 47.5% | open 4.5 | move 0
 Devin Vassell Threes Made 2.5 | O +138 / U -186 | NV over 39.2% | open 2.5 | move 0
 Dylan Harper Assists 5.5 | O -143 / U +108 | NV over 55.0% | open 6.5 | move -1 (last 03:12 PM)
 Dylan Harper Points 23.5 | O -132 / U -100 | NV over 53.2% | open 24.5 | move -1 (last 03:12 PM)
@@ -251,19 +251,19 @@ Dylan Harper Rebounds 5.5 | O -117 / U -113 | NV over 50.4% | open 5.5 | move 0
 Dylan Harper Threes Made 1.5 | O +106 / U -141 | NV over 45.3% | open 1.5 | move 0
 Dyson Daniels Assists 6.5 | O +110 / U -146 | NV over 44.5% | open 6.5 | move 0
 Dyson Daniels Points 10.5 | O -116 / U -114 | NV over 50.2% | open 10.5 | move 0
-Dyson Daniels Rebounds 7.5 | O -146 / U +110 | NV over 55.5% | open 7.5 | move 0
+Dyson Daniels Rebounds 7.5 | O -147 / U +110 | NV over 55.6% | open 7.5 | move 0
 Julian Champagnie Points 13.5 | O -108 / U -122 | NV over 48.6% | open 12.5 | move +1 (last 03:12 PM)
 Julian Champagnie Rebounds 5.5 | O -154 / U +116 | NV over 56.7% | open 5.5 | move 0
 Julian Champagnie Threes Made 2.5 | O -142 / U +107 | NV over 54.8% | open 2.5 | move 0
 Kingston Flemings Assists 6.5 | O -102 / U -130 | NV over 47.2% | open 6.5 | move 0
-Kingston Flemings Points 11.5 | O -143 / U +107 | NV over 54.9% | open 11.5 | move 0
+Kingston Flemings Points 11.5 | O -144 / U +108 | NV over 55.1% | open 11.5 | move 0
 Luguentz Dort Points 12.5 | O +101 / U -133 | NV over 46.6% | open 12.5 | move 0
 Luguentz Dort Rebounds 4.5 | O +120 / U -160 | NV over 42.5% | open 4.5 | move 0
 Luguentz Dort Threes Made 2.5 | O +162 / U -220 | NV over 35.7% | open 2.5 | move 0
 Luke Kornet Points 6.5 | O -138 / U +104 | NV over 54.2% | open 6.5 | move 0
 Luke Kornet Rebounds 6.5 | O -100 / U -132 | NV over 46.8% | open 6.5 | move 0
-Nickeil Alexander-Walker Points 21.5 | O -143 / U +108 | NV over 55.0% | open 21.5 | move 0
-Nickeil Alexander-Walker Threes Made 3.5 | O +138 / U -186 | NV over 39.2% | open 3.5 | move 0
+Nickeil Alexander-Walker Points 22.5 | O -124 / U -107 | NV over 51.7% | open 21.5 | move +1 (last 04:16 PM)
+Nickeil Alexander-Walker Threes Made 3.5 | O +130 / U -174 | NV over 40.6% | open 3.5 | move 0
 Onyeka Okongwu Points 15.5 | O -132 / U -100 | NV over 53.2% | open 15.5 | move 0
 Onyeka Okongwu Rebounds 7.5 | O -123 / U -108 | NV over 51.5% | open 7.5 | move 0
 Onyeka Okongwu Threes Made 2.5 | O +139 / U -187 | NV over 39.1% | open 2.5 | move 0
@@ -341,7 +341,7 @@ Stephen Curry Assists 3.5 | O -172 / U +129 | NV over 59.2% | open 3.5 | move 0
 Stephen Curry Points 25.5 | O -135 / U +102 | NV over 53.7% | open 25.5 | move 0
 Stephen Curry Pts & Rebs & Asts 33.5 | O -120 / U -110 | NV over 51.0% | open 33.5 | move 0
 Stephen Curry Rebounds 3.5 | O -137 / U +103 | NV over 54.0% | open 3.5 | move 0
-Stephen Curry Threes Made 4.5 | O +119 / U -158 | NV over 42.7% | open 4.5 | move 0
+Stephen Curry Threes Made 4.5 | O +113 / U -150 | NV over 43.9% | open 4.5 | move 0
 Yaxel Lendeborg Assists 4.5 | O +117 / U -155 | NV over 43.1% | open 4.5 | move 0
 Yaxel Lendeborg Points 17.5 | O -103 / U -128 | NV over 47.5% | open 17.5 | move 0
 Yaxel Lendeborg Pts & Rebs & Asts 29.5 | O +104 / U -138 | NV over 45.8% | open 29.5 | move 0
@@ -359,9 +359,9 @@ Brandon Ingram Rebounds 4.5 | O -114 / U -114 | NV over 50.0% | open 4.5 | move 
 Brandon Ingram Threes Made 1.5 | O +120 / U -160 | NV over 42.5% | open 1.5 | move 0
 Brook Lopez Points 10.5 | O -122 / U -108 | NV over 51.4% | open 10.5 | move 0
 Brook Lopez Rebounds 4.5 | O +116 / U -155 | NV over 43.2% | open 4.5 | move 0
-Brook Lopez Threes Made 1.5 | O +104 / U -138 | NV over 45.8% | open 1.5 | move 0
+Brook Lopez Threes Made 1.5 | O +107 / U -142 | NV over 45.2% | open 1.5 | move 0
 Jaylen Brown Assists 3.5 | O -152 / U +114 | NV over 56.3% | open 3.5 | move 0
-Jaylen Brown Points 22.5 | O -113 / U -117 | NV over 49.6% | open 20.5 | move +2 (last 03:28 PM)
+Jaylen Brown Points 22.5 | O -115 / U -115 | NV over 50.0% | open 20.5 | move +2 (last 03:28 PM)
 Jaylen Brown Pts & Rebs & Asts 31.5 | O -124 / U -107 | NV over 51.7% | open 28.5 | move +3 (last 03:28 PM)
 Jaylen Brown Rebounds 5.5 | O +109 / U -145 | NV over 44.7% | open 5.5 | move 0
 Jaylen Brown Threes Made 1.5 | O +113 / U -150 | NV over 43.9% | open 1.5 | move 0
@@ -378,9 +378,9 @@ LeBron James Points 17.5 | O -120 / U -110 | NV over 51.0% | open 17.5 | move 0
 LeBron James Pts & Rebs & Asts 31.5 | O -106 / U -125 | NV over 48.1% | open 31.5 | move 0
 LeBron James Rebounds 6.5 | O -106 / U -125 | NV over 48.1% | open 6.5 | move 0
 LeBron James Threes Made 1.5 | O -124 / U -107 | NV over 51.7% | open 1.5 | move 0
-Max Strus Points 9.5 | O -125 / U -106 | NV over 51.9% | open 8.5 | move +1 (last 03:28 PM)
-Max Strus Threes Made 1.5 | O -163 / U +122 | NV over 57.9% | open 1.5 | move 0
-Tyrese Maxey Assists 5.5 | O +101 / U -133 | NV over 46.6% | open 4.5 | move +1 (last 03:28 PM)
+Max Strus Points 9.5 | O -128 / U -103 | NV over 52.5% | open 8.5 | move +1 (last 03:28 PM)
+Max Strus Threes Made 1.5 | O -180 / U +134 | NV over 60.1% | open 1.5 | move 0
+Tyrese Maxey Assists 5.5 | O +100 / U -132 | NV over 46.8% | open 4.5 | move +1 (last 03:28 PM)
 Tyrese Maxey Points 26.5 | O +103 / U -136 | NV over 46.1% | open 24.5 | move +2 (last 03:28 PM)
 Tyrese Maxey Pts & Rebs & Asts 34.5 | O -125 / U -106 | NV over 51.9% | open 33.5 | move +1 (last 03:28 PM)
 Tyrese Maxey Rebounds 3.5 | O -115 / U -115 | NV over 50.0% | open 3.5 | move 0
@@ -393,7 +393,7 @@ VJ Edgecombe Threes Made 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | move
 
 == Sun 12/27 08:10 PM | Memphis Grizzlies @ Los Angeles Lakers ==
 Austin Reaves Assists 6.5 | O +104 / U -138 | NV over 45.8% | open 6.5 | move 0
-Austin Reaves Points 28.5 | O -106 / U -125 | NV over 48.1% | open 28.5 | move 0
+Austin Reaves Points 28.5 | O -107 / U -124 | NV over 48.3% | open 28.5 | move 0
 Austin Reaves Pts & Rebs & Asts 39.5 | O -110 / U -120 | NV over 49.0% | open 39.5 | move 0
 Austin Reaves Rebounds 4.5 | O +106 / U -140 | NV over 45.4% | open 4.5 | move 0
 Austin Reaves Threes Made 2.5 | O -112 / U -118 | NV over 49.4% | open 2.5 | move 0
