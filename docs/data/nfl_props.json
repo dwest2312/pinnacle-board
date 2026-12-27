@@ -1,5 +1,5 @@
 {
- "updated_ct": "Sun Dec 27, 02:48 PM CT",
+ "updated_ct": "Sun Dec 27, 02:56 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -695,27 +695,6 @@
    "changes": 9,
    "last_line_move_ct": "09:58 AM",
    "max_risk": 1000
-  },
-  {
-   "id": "1642648405",
-   "league": "NFL",
-   "player": "Sean Tucker",
-   "stat": "Touchdowns",
-   "away": "Tampa Bay Buccaneers",
-   "home": "Atlanta Falcons",
-   "start": "2026-12-27T18:00:00Z",
-   "start_ct": "Sun 12/27 12:00 PM",
-   "line": 0.5,
-   "over_price": -148,
-   "under_price": 118,
-   "nv_over_pct": 56.5,
-   "open_line": 0.5,
-   "open_over_price": -136,
-   "open_under_price": 108,
-   "line_move": 0.0,
-   "changes": 11,
-   "last_line_move_ct": null,
-   "max_risk": 500
   },
   {
    "id": "1642597024",
@@ -2542,27 +2521,6 @@
    "line_move": 0.0,
    "changes": 5,
    "last_line_move_ct": null,
-   "max_risk": 500
-  },
-  {
-   "id": "1642648078",
-   "league": "NFL",
-   "player": "Quentin Johnston",
-   "stat": "Receiving Yards",
-   "away": "Los Angeles Chargers",
-   "home": "Miami Dolphins",
-   "start": "2026-12-27T18:00:00Z",
-   "start_ct": "Sun 12/27 12:00 PM",
-   "line": 44.5,
-   "over_price": -110,
-   "under_price": -114,
-   "nv_over_pct": 49.6,
-   "open_line": 41.5,
-   "open_over_price": -112,
-   "open_under_price": -112,
-   "line_move": 3.0,
-   "changes": 3,
-   "last_line_move_ct": "09:49 AM",
    "max_risk": 500
   },
   {
