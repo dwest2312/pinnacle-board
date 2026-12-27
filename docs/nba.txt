@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 27, 01:03 PM CT
+PINNACLE BOARD - updated Sun Dec 27, 01:11 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -9,10 +9,10 @@ Sun 12/27 02:40 PM | Oklahoma City Thunder @ Houston Rockets
   TOTAL: 219 O -113 / U +100 | open 217 | move +2 | last line move 11:26 AM
   ALT TOTALS (O/U): 216.5 -146/+126, 217 -140/+122, 217.5 -133/+116, 218 -127/+110, 218.5 -120/+105, 219.5 -108/-106, 220 -102/-112, 220.5 +103/-118, 221 +109/-124, 221.5 +114/-130
 Sun 12/27 05:10 PM | Washington Wizards @ Cleveland Cavaliers
-  SPREAD: Washington Wizards +10 (-109) / Cleveland Cavaliers -10 (-101) | open Cleveland Cavaliers -11.5 | move +1.5 | last line move 11:42 AM
-  ALT SPREADS (Cleveland Cavaliers): -12.5 +142/-162, -12 +133/-150, -11.5 +124/-140, -11 +115/-130, -10.5 +107/-120, -9.5 -111/-101, -9 -120/+107, -8.5 -130/+115, -8 -139/+123, -7.5 -149/+132
-  TOTAL: 228.5 O +100 / U -113 | open 227.5 | move +1 | last line move 07:51 PM
-  ALT TOTALS (O/U): 226 -128/+111, 226.5 -121/+106, 227 -116/+101, 227.5 -111/-103, 228 -106/-109, 229 +104/-120, 229.5 +109/-125, 230 +115/-131, 230.5 +119/-137, 231 +126/-145
+  SPREAD: Washington Wizards +10 (-108) / Cleveland Cavaliers -10 (-102) | open Cleveland Cavaliers -11.5 | move +1.5 | last line move 11:42 AM
+  ALT SPREADS (Cleveland Cavaliers): -12.5 +141/-160, -12 +132/-149, -11.5 +123/-139, -11 +115/-129, -10.5 +106/-119, -9.5 -112/-100, -9 -121/+108, -8.5 -131/+116, -8 -140/+124, -7.5 -150/+133
+  TOTAL: 228.5 O -103 / U -110 | open 227.5 | move +1 | last line move 07:51 PM
+  ALT TOTALS (O/U): 226 -132/+115, 226.5 -126/+109, 227 -120/+105, 227.5 -114/-100, 228 -109/-105, 229 +101/-116, 229.5 +106/-122, 230 +111/-128, 230.5 +116/-133, 231 +122/-141
 Sun 12/27 05:10 PM | Charlotte Hornets @ Miami Heat
   SPREAD: Charlotte Hornets +10 (-105) / Miami Heat -10 (-105) | open Miami Heat -9.5 | move -0.5 | last line move 12:55 PM
   ALT SPREADS (Miami Heat): -12.5 +137/-155, -12 +128/-144, -11.5 +119/-135, -11 +111/-125, -10.5 +103/-115, -9.5 -116/+103, -9 -125/+111, -8.5 -135/+120, -8 -145/+128, -7.5 -155/+137
@@ -25,9 +25,9 @@ Sun 12/27 05:10 PM | Brooklyn Nets @ New York Knicks
   ALT TOTALS (O/U): 210 -142/+123, 210.5 -134/+117, 211 -129/+112, 211.5 -122/+106, 212 -117/+102, 213 -106/-108, 213.5 -101/-113, 214 +104/-119, 214.5 +109/-125, 215 +114/-131
 Sun 12/27 05:10 PM | Milwaukee Bucks @ Orlando Magic
   SPREAD: Milwaukee Bucks +8.5 (-105) / Orlando Magic -8.5 (-105) | open Orlando Magic -8 | move -0.5 | last line move 12:39 PM
-  ALT SPREADS (Orlando Magic): -11 +137/-155, -10.5 +128/-144, -10 +119/-135, -9.5 +111/-125, -9 +103/-115, -8 -116/+103, -7.5 -125/+111, -7 -135/+120, -6.5 -145/+128, -6 -155/+137
-  TOTAL: 221.5 O -113 / U +101 | open 220.5 | move +1 | last line move 11:26 AM
-  ALT TOTALS (O/U): 219 -145/+126, 219.5 -138/+120, 220 -132/+115, 220.5 -126/+109, 221 -120/+105, 222 -109/-105, 222.5 -104/-110, 223 +101/-116, 223.5 +106/-121, 224 +111/-128
+  ALT SPREADS (Orlando Magic): -11 +137/-155, -10.5 +127/-144, -10 +119/-134, -9.5 +111/-125, -9 +102/-115, -8 -116/+103, -7.5 -126/+112, -7 -135/+120, -6.5 -145/+128, -6 -156/+137
+  TOTAL: 221.5 O -106 / U -106 | open 220.5 | move +1 | last line move 11:26 AM
+  ALT TOTALS (O/U): 219 -136/+118, 219.5 -129/+113, 220 -124/+108, 220.5 -118/+103, 221 -112/-102, 222 -102/-113, 222.5 +103/-118, 223 +109/-124, 223.5 +113/-130, 224 +119/-137
 Sun 12/27 05:10 PM | Utah Jazz @ Sacramento Kings
   SPREAD: Utah Jazz -2.5 (-111) / Sacramento Kings +2.5 (+101) | open Sacramento Kings +2.5 | move 0 | last line move 09:09 AM
   ALT SPREADS (Sacramento Kings): +1 +124/-139, +1.5 +118/-133, +2 +109/-122, +3 -109/-103, +3.5 -118/+105, +4 -127/+113, +4.5 -136/+121, +5 -146/+129
@@ -39,20 +39,20 @@ Sun 12/27 06:10 PM | Portland Trail Blazers @ Detroit Pistons
   TOTAL: 217.5 O -116 / U +103 | open 217.5 | move 0
   ALT TOTALS (O/U): 215 -149/+129, 215.5 -141/+122, 216 -135/+118, 216.5 -128/+112, 217 -123/+107, 218 -112/-102, 218.5 -107/-107, 219 -102/-113, 219.5 +103/-118, 220 +108/-124
 Sun 12/27 06:10 PM | Atlanta Hawks @ San Antonio Spurs
-  SPREAD: Atlanta Hawks +5 (-109) / San Antonio Spurs -5 (-101) | open San Antonio Spurs -6 | move +1 | last line move 12:15 PM
-  ALT SPREADS (San Antonio Spurs): -7.5 +143/-162, -7 +133/-150, -6.5 +124/-140, -6 +116/-130, -5.5 +107/-120, -4.5 -111/-101, -4 -120/+107, -3.5 -130/+115, -3 -139/+123, -2.5 -149/+132
-  TOTAL: 221 O -103 / U -109 | open 219 | move +2 | last line move 12:55 PM
-  ALT TOTALS (O/U): 218.5 -133/+116, 219 -127/+111, 219.5 -121/+106, 220 -115/+101, 220.5 -110/-104, 221.5 +101/-115, 222 +106/-121, 222.5 +111/-127, 223 +116/-134, 223.5 +121/-139
+  SPREAD: Atlanta Hawks +5 (-106) / San Antonio Spurs -5 (-104) | open San Antonio Spurs -6 | move +1 | last line move 12:15 PM
+  ALT SPREADS (San Antonio Spurs): -7.5 +138/-156, -7 +129/-145, -6.5 +120/-136, -6 +112/-126, -5.5 +103/-116, -4.5 -115/+102, -4 -124/+111, -3.5 -134/+119, -3 -144/+127, -2.5 -154/+136
+  TOTAL: 219.5 O -112 / U -100 | open 219 | move +0.5 | last line move 01:11 PM
+  ALT TOTALS (O/U): 217 -145/+125, 217.5 -137/+119, 218 -131/+114, 218.5 -125/+109, 219 -119/+104, 220 -108/-106, 220.5 -103/-111, 221 +102/-117, 221.5 +107/-123, 222 +113/-130
 Sun 12/27 07:10 PM | Indiana Pacers @ Denver Nuggets
   SPREAD: Indiana Pacers +11 (-106) / Denver Nuggets -11 (-104) | open Denver Nuggets -9.5 | move -1.5 | last line move 10:14 AM
   ALT SPREADS (Denver Nuggets): -13.5 +138/-156, -13 +129/-145, -12.5 +120/-136, -12 +112/-126, -11.5 +103/-116, -10.5 -115/+102, -10 -124/+110, -9.5 -134/+119, -9 -144/+127, -8.5 -154/+136
   TOTAL: 234 O -105 / U -107 | open 231.5 | move +2.5 | last line move 11:42 AM
   ALT TOTALS (O/U): 231.5 -134/+117, 232 -128/+112, 232.5 -122/+107, 233 -117/+102, 233.5 -111/-103, 234.5 -101/-113, 235 +104/-119, 235.5 +109/-125, 236 +115/-131, 236.5 +119/-137
 Sun 12/27 07:40 PM | Minnesota Timberwolves @ Golden State Warriors
-  SPREAD: Minnesota Timberwolves -1.5 (+102) / Golden State Warriors +1.5 (-114) | open Golden State Warriors +2 | move -0.5 | last line move 08:37 AM
-  ALT SPREADS (Golden State Warriors): -1.5 +107/-123, -1 +102/-117, +1 -109/-105, +2 -126/+110, +2.5 -136/+119, +3 -147/+128, +3.5 -158/+136, +4 -170/+146
-  TOTAL: 230.5 O -105 / U -109 | open 225.5 | move +5 | last line move 11:58 AM
-  ALT TOTALS (O/U): 228 -135/+115, 228.5 -128/+109, 229 -122/+105, 229.5 -116/-100, 230 -111/-105, 231 -101/-116, 231.5 +104/-121, 232 +109/-128, 232.5 +114/-133, 233 +120/-140
+  SPREAD: Minnesota Timberwolves -1.5 (+101) / Golden State Warriors +1.5 (-114) | open Golden State Warriors +2 | move -0.5 | last line move 08:37 AM
+  ALT SPREADS (Golden State Warriors): -1.5 +108/-123, -1 +102/-117, +1 -109/-105, +2 -126/+110, +2.5 -136/+118, +3 -147/+127, +3.5 -158/+136, +4 -170/+146
+  TOTAL: 230.5 O -104 / U -110 | open 225.5 | move +5 | last line move 11:58 AM
+  ALT TOTALS (O/U): 228 -135/+115, 228.5 -127/+109, 229 -122/+104, 229.5 -116/-101, 230 -111/-106, 231 -100/-116, 231.5 +104/-122, 232 +109/-128, 232.5 +114/-134, 233 +120/-141
 Sun 12/27 08:10 PM | Philadelphia 76ers @ Los Angeles Clippers
   SPREAD: Philadelphia 76ers -9.5 (-107) / Los Angeles Clippers +9.5 (-105) | open Los Angeles Clippers +8.5 | move +1 | last line move 09:25 AM
   ALT SPREADS (Los Angeles Clippers): +7 +137/-158, +7.5 +128/-147, +8 +119/-137, +8.5 +111/-127, +9 +103/-118, +10 -116/+101, +10.5 -125/+109, +11 -135/+117, +11.5 -145/+126, +12 -155/+134
