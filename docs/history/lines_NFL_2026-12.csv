@@ -1371,3 +1371,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T11:15:43+00:00,1642100865,Sun 12/27 03:25 PM,San Francisco 49ers,Kansas City Chiefs,-3.0,106,-120,47.0,-104,-110
 2026-12-27T11:47:55+00:00,1642065200,Sun 12/27 12:00 PM,Los Angeles Chargers,Miami Dolphins,-4.0,-110,-102,41.5,-114,-100
 2026-12-27T11:47:55+00:00,1642077237,Sun 12/27 12:00 PM,Arizona Cardinals,New Orleans Saints,7.5,-114,101,44.5,-107,-107
+2026-12-27T12:12:03+00:00,1642077237,Sun 12/27 12:00 PM,Arizona Cardinals,New Orleans Saints,7.5,-115,103,44.5,-107,-107
+2026-12-27T12:12:03+00:00,1642100863,Sun 12/27 03:05 PM,Tennessee Titans,Las Vegas Raiders,2.5,110,-123,51.5,-105,-110
