@@ -1781,7 +1781,7 @@
 "open": 78.5,
 "at": "2026-12-27T04:24:50+00:00",
 "last": [
-79.5,
+82.5,
 -112
 ]
 },
@@ -1820,7 +1820,7 @@
 "at": "2026-12-27T04:40:59+00:00",
 "last": [
 77.5,
--115
+-123
 ]
 },
 "1642596571|jump|under": {
@@ -1839,7 +1839,7 @@
 "at": "2026-12-27T04:57:03+00:00",
 "last": [
 255.5,
--115
+-123
 ]
 },
 "1642596604|jump|over": {
@@ -2049,6 +2049,63 @@
 "last": [
 25.5,
 -116
+]
+},
+"1642596349|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Arizona Cardinals",
+"h": "New Orleans Saints",
+"t": "2026-12-27T18:00:00Z",
+"what": "Rush Attempts",
+"p": "Audric Estime",
+"side": "under",
+"line": 7.5,
+"price": -133,
+"f": 0.5404,
+"open": 8.5,
+"at": "2026-12-27T15:17:46+00:00",
+"last": [
+7.5,
+-133
+]
+},
+"1642596479|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Tennessee Titans",
+"h": "Las Vegas Raiders",
+"t": "2026-12-27T21:05:00Z",
+"what": "Rush Attempts",
+"p": "Ashton Jeanty",
+"side": "over",
+"line": 12.5,
+"price": -120,
+"f": 0.5157,
+"open": 11.5,
+"at": "2026-12-27T15:17:46+00:00",
+"last": [
+12.5,
+-120
+]
+},
+"1642596547|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Jacksonville Jaguars",
+"h": "Dallas Cowboys",
+"t": "2026-12-28T01:20:00Z",
+"what": "Passing Yards",
+"p": "Dak Prescott",
+"side": "over",
+"line": 266.5,
+"price": -118,
+"f": 0.5127,
+"open": 261.5,
+"at": "2026-12-27T15:17:46+00:00",
+"last": [
+266.5,
+-118
 ]
 }
 }
