@@ -1358,3 +1358,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T04:40:59+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,2.5,-103,-109,41.0,-111,-103
 2026-12-27T04:57:03+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,2.5,101,-113,41.0,-111,-103
 2026-12-27T04:57:03+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,102,-115,54.5,-109,-105
+2026-12-27T06:01:28+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,2.5,101,-114,41.0,-114,-100
+2026-12-27T06:01:28+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,102,-114,54.5,-109,-105
