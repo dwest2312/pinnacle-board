@@ -1782,7 +1782,7 @@
 "at": "2026-12-27T04:24:50+00:00",
 "last": [
 79.5,
--113
+-112
 ]
 },
 "1642596379|jump|over": {
@@ -1916,6 +1916,25 @@
 "last": [
 67.5,
 -132
+]
+},
+"1642596058|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Chargers",
+"h": "Miami Dolphins",
+"t": "2026-12-27T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Justin Herbert",
+"side": "under",
+"line": 23.5,
+"price": -130,
+"f": 0.5343,
+"open": 26.5,
+"at": "2026-12-27T12:28:10+00:00",
+"last": [
+23.5,
+-130
 ]
 }
 }
