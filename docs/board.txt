@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sun Dec 27, 02:32 PM CT
+PINNACLE BOARD - updated Sun Dec 27, 02:40 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -169,9 +169,9 @@ Sun 12/27 05:10 PM | Charlotte Hornets @ Miami Heat
   ALT TOTALS (O/U): 214 -136/+119, 214.5 -129/+113, 215 -123/+108, 215.5 -117/+102, 216 -112/-103, 217 -101/-114, 217.5 +104/-119, 218 +109/-125, 218.5 +114/-131, 219 +120/-138
 Sun 12/27 05:10 PM | Brooklyn Nets @ New York Knicks
   SPREAD: Brooklyn Nets +10.5 (-104) / New York Knicks -10.5 (-106) | open New York Knicks -10 | move -0.5 | last line move 12:15 PM
-  ALT SPREADS (New York Knicks): -13 +136/-154, -12.5 +127/-143, -12 +119/-134, -11.5 +110/-124, -11 +102/-115, -10 -116/+104, -9.5 -126/+112, -9 -136/+121, -8.5 -146/+129, -8 -157/+138
+  ALT SPREADS (New York Knicks): -13 +136/-154, -12.5 +127/-143, -12 +119/-134, -11.5 +110/-124, -11 +102/-115, -10 -117/+104, -9.5 -126/+112, -9 -136/+121, -8.5 -146/+129, -8 -157/+138
   TOTAL: 212.5 O +101 / U -114 | open 214 | move -1.5 | last line move 06:28 AM
-  ALT TOTALS (O/U): 210 -128/+112, 210.5 -121/+106, 211 -116/+101, 211.5 -110/-104, 212 -105/-109, 213 +105/-121, 213.5 +110/-126, 214 +116/-133, 214.5 +121/-139, 215 +127/-146
+  ALT TOTALS (O/U): 210 -129/+112, 210.5 -123/+107, 211 -117/+102, 211.5 -111/-103, 212 -105/-109, 213 +105/-121, 213.5 +110/-126, 214 +116/-133, 214.5 +120/-138, 215 +127/-146
 Sun 12/27 05:10 PM | Milwaukee Bucks @ Orlando Magic
   SPREAD: Milwaukee Bucks +8.5 (-105) / Orlando Magic -8.5 (-105) | open Orlando Magic -8 | move -0.5 | last line move 12:39 PM
   ALT SPREADS (Orlando Magic): -11 +137/-155, -10.5 +128/-144, -10 +119/-135, -9.5 +111/-125, -9 +103/-115, -8 -116/+103, -7.5 -125/+111, -7 -135/+120, -6.5 -145/+128, -6 -156/+137
@@ -193,10 +193,10 @@ Sun 12/27 06:10 PM | Atlanta Hawks @ San Antonio Spurs
   TOTAL: 219.5 O -102 / U -110 | open 219 | move +0.5 | last line move 01:11 PM
   ALT TOTALS (O/U): 217 -131/+114, 217.5 -125/+109, 218 -119/+104, 218.5 -113/-101, 219 -108/-106, 220 +103/-118, 220.5 +108/-124, 221 +114/-131, 221.5 +119/-137, 222 +125/-144
 Sun 12/27 07:10 PM | Indiana Pacers @ Denver Nuggets
-  SPREAD: Indiana Pacers +12 (-109) / Denver Nuggets -12 (-104) | open Denver Nuggets -9.5 | move -2.5 | last line move 02:16 PM
-  ALT SPREADS (Denver Nuggets): -14.5 +139/-161, -14 +130/-150, -13.5 +121/-139, -13 +113/-129, -12.5 +104/-119, -11.5 -114/-101, -11 -123/+108, -10.5 -133/+116, -10 -142/+124, -9.5 -153/+132
+  SPREAD: Indiana Pacers +12 (-110) / Denver Nuggets -12 (-102) | open Denver Nuggets -9.5 | move -2.5 | last line move 02:16 PM
+  ALT SPREADS (Denver Nuggets): -14.5 +141/-163, -14 +131/-152, -13.5 +123/-141, -13 +114/-131, -12.5 +106/-121, -11.5 -113/-102, -11 -122/+106, -10.5 -131/+114, -10 -141/+122, -9.5 -151/+131
   TOTAL: 232 O -106 / U -108 | open 231.5 | move +0.5 | last line move 02:16 PM
-  ALT TOTALS (O/U): 229.5 -136/+116, 230 -130/+111, 230.5 -123/+106, 231 -118/+101, 231.5 -112/-104, 232.5 -102/-114, 233 +103/-120, 233.5 +108/-126, 234 +113/-132, 234.5 +118/-138
+  ALT TOTALS (O/U): 229.5 -135/+115, 230 -129/+111, 230.5 -123/+105, 231 -117/+101, 231.5 -112/-104, 232.5 -102/-115, 233 +103/-121, 233.5 +108/-126, 234 +114/-133, 234.5 +118/-139
 Sun 12/27 07:40 PM | Minnesota Timberwolves @ Golden State Warriors
   SPREAD: Minnesota Timberwolves -1.5 (+101) / Golden State Warriors +1.5 (-114) | open Golden State Warriors +2 | move -0.5 | last line move 08:37 AM
   ALT SPREADS (Golden State Warriors): -1.5 +108/-124, -1 +103/-118, +1 -108/-106, +2 -125/+109, +2.5 -136/+118, +3 -146/+127, +3.5 -157/+136, +4 -169/+146
@@ -210,7 +210,7 @@ Sun 12/27 08:10 PM | Philadelphia 76ers @ Los Angeles Clippers
 Sun 12/27 08:10 PM | Memphis Grizzlies @ Los Angeles Lakers
   SPREAD: Memphis Grizzlies +2.5 (-107) / Los Angeles Lakers -2.5 (-103) | open Los Angeles Lakers -2.5 | move 0
   ALT SPREADS (Los Angeles Lakers): -5 +140/-159, -4.5 +131/-148, -4 +122/-138, -3.5 +114/-128, -3 +105/-118, -2 -113/+101, -1.5 -123/+109, -1 -129/+114
-  TOTAL: 221.5 O -112 / U -100 | open 221.5 | move 0 | last line move 01:43 PM
-  ALT TOTALS (O/U): 219 -144/+125, 219.5 -137/+119, 220 -131/+114, 220.5 -124/+108, 221 -119/+104, 222 -108/-106, 222.5 -103/-111, 223 +102/-117, 223.5 +107/-123, 224 +113/-129
+  TOTAL: 222.5 O -108 / U -104 | open 221.5 | move +1 | last line move 02:40 PM
+  ALT TOTALS (O/U): 220 -139/+121, 220.5 -132/+115, 221 -126/+110, 221.5 -120/+105, 222 -114/-100, 223 -103/-111, 223.5 +101/-116, 224 +107/-122, 224.5 +111/-128, 225 +117/-135
 
 == College Basketball (0 games) ==
