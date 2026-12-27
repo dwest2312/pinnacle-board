@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 02:08 PM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 02:16 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -127,7 +127,6 @@ Ollie Gordon II Rushing Yards 57.5 | O +102 / U -128 | NV over 46.9% | open 57.5
 Omarion Hampton Receiving Yards 8.5 | O -100 / U -126 | NV over 47.3% | open 8.5 | move 0
 Omarion Hampton Receptions 1.5 | O -157 / U +124 | NV over 57.8% | open 1.5 | move 0
 Omarion Hampton Rush Attempts 17.5 | O -136 / U +108 | NV over 54.5% | open 17.5 | move 0
-Omarion Hampton Rushing Yards 74.5 | O -123 / U -102 | NV over 52.2% | open 70.5 | move +4 (last 09:33 AM)
 Omarion Hampton Touchdowns 0.5 | O -124 / U -101 | NV over 52.4% | open 0.5 | move 0
 Quentin Johnston Receiving Yards 44.5 | O -110 / U -114 | NV over 49.6% | open 41.5 | move +3 (last 09:49 AM)
 Quentin Johnston Receptions 2.5 | O -206 / U +160 | NV over 63.6% | open 2.5 | move 0
@@ -337,7 +336,7 @@ Xavier Restrepo Receptions 5.5 | O +106 / U -133 | NV over 46.0% | open 5.5 | mo
 Brock Purdy Interceptions 0.5 | O -108 / U -116 | NV over 49.2% | open 0.5 | move 0
 Brock Purdy Pass Attempts 31.5 | O -113 / U -111 | NV over 50.2% | open 32.5 | move -1 (last 10:24 PM)
 Brock Purdy Pass Completions 21.5 | O -128 / U +102 | NV over 53.1% | open 22.5 | move -1 (last 10:24 PM)
-Brock Purdy Passing Yards 255.5 | O -102 / U -123 | NV over 47.8% | open 259.5 | move -4 (last 10:24 PM)
+Brock Purdy Passing Yards 255.5 | O +105 / U -132 | NV over 46.2% | open 259.5 | move -4 (last 10:24 PM)
 Brock Purdy Rush Attempts 3.5 | O -132 / U +105 | NV over 53.8% | open 3.5 | move 0
 Brock Purdy Rushing Yards 17.5 | O -110 / U -114 | NV over 49.6% | open 16.5 | move +1 (last 10:24 PM)
 Brock Purdy Touchdown Passes 1.5 | O -136 / U +108 | NV over 54.5% | open 1.5 | move 0
@@ -353,8 +352,8 @@ Demarcus Robinson Receiving Yards 19.5 | O +105 / U -132 | NV over 46.2% | open 
 Demarcus Robinson Receptions 1.5 | O -120 / U -104 | NV over 51.7% | open 1.5 | move 0
 Eddy Piñeiro Field Goals 1.5 | O -108 / U -116 | NV over 49.2% | open 1.5 | move 0
 Emmett Johnson Receiving Yards 8.5 | O -120 / U -104 | NV over 51.7% | open 8.5 | move 0
-Emmett Johnson Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | move 0
-Emmett Johnson Rushing Yards 9.5 | O -104 / U -120 | NV over 48.3% | open 10.5 | move -1 (last 10:24 PM)
+Emmett Johnson Receptions 1.5 | O +122 / U -154 | NV over 42.6% | open 1.5 | move 0
+Emmett Johnson Rushing Yards 9.5 | O -104 / U -121 | NV over 48.2% | open 10.5 | move -1 (last 10:24 PM)
 George Kittle Receiving Yards 67.5 | O -115 / U -110 | NV over 50.5% | open 65.5 | move +2 (last 10:30 AM)
 George Kittle Receptions 5.5 | O -107 / U -117 | NV over 48.9% | open 5.5 | move 0
 George Kittle Touchdowns 0.5 | O +119 / U -150 | NV over 43.2% | open 0.5 | move 0
@@ -365,8 +364,8 @@ Josh Downs Receptions 3.5 | O +112 / U -141 | NV over 44.6% | open 3.5 | move 0
 Justin Tucker Field Goals 1.5 | O -110 / U -114 | NV over 49.6% | open 1.5 | move 0
 Kaelon Black Rush Attempts 7.5 | O +119 / U -150 | NV over 43.2% | open 7.5 | move 0
 Kaelon Black Rushing Yards 27.5 | O -112 / U -112 | NV over 50.0% | open 26.5 | move +1 (last 10:24 PM)
-Keenan Allen Receiving Yards 46.5 | O -112 / U -112 | NV over 50.0% | open 43.5 | move +3 (last 08:29 AM)
-Keenan Allen Receptions 4.5 | O -111 / U -113 | NV over 49.8% | open 4.5 | move 0
+Keenan Allen Receiving Yards 46.5 | O -101 / U -124 | NV over 47.6% | open 43.5 | move +3 (last 08:29 AM)
+Keenan Allen Receptions 4.5 | O +101 / U -127 | NV over 47.1% | open 4.5 | move 0
 Kenneth Walker III Receiving Yards 16.5 | O -117 / U -107 | NV over 51.1% | open 16.5 | move 0
 Kenneth Walker III Receptions 2.5 | O -141 / U +112 | NV over 55.4% | open 2.5 | move 0
 Kenneth Walker III Rush Attempts 18.5 | O -109 / U -115 | NV over 49.4% | open 19.5 | move -1 (last 08:45 AM)
