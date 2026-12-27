@@ -212,7 +212,7 @@
 "title": "Over 44.5, Cardinals at Saints",
 "last": [
 45.5,
--103
+103
 ]
 },
 "1642100865|spread|heavy|False": {
@@ -286,5 +286,117 @@
 3.5,
 -133
 ]
+},
+"1642100587|total|move|True": {
+"kind": "move",
+"l": "NFL",
+"a": "Jacksonville Jaguars",
+"h": "Dallas Cowboys",
+"t": "2026-12-28T01:20:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 55.5,
+"price": -108,
+"sent": "2026-12-27T15:01:25+00:00",
+"title": "Over 55.5, Jaguars at Cowboys"
+},
+"1642465683|total|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Oklahoma City Thunder",
+"h": "Houston Rockets",
+"t": "2026-12-27T20:40:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 219.5,
+"price": -110,
+"sent": "2026-12-27T15:01:25+00:00",
+"title": "Over 219.5, Thunder at Rockets"
+},
+"1642480876|total|move|False": {
+"kind": "move",
+"l": "NBA",
+"a": "Brooklyn Nets",
+"h": "New York Knicks",
+"t": "2026-12-27T23:10:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 212.5,
+"price": -108,
+"sent": "2026-12-27T15:01:25+00:00",
+"title": "Under 212.5, Nets at Knicks"
+},
+"1642480258|total|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Minnesota Timberwolves",
+"h": "Golden State Warriors",
+"t": "2026-12-28T01:40:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 229.0,
+"price": -105,
+"sent": "2026-12-27T15:01:25+00:00",
+"title": "Over 229, Timberwolves at Warriors"
+},
+"1642100587|spread|heavy|False": {
+"kind": "heavy",
+"l": "NFL",
+"a": "Jacksonville Jaguars",
+"h": "Dallas Cowboys",
+"t": "2026-12-28T01:20:00Z",
+"what": "spread",
+"p": null,
+"side": "home",
+"line": 3.5,
+"price": -123,
+"sent": "2026-12-27T15:01:25+00:00",
+"title": "Cowboys +3.5, Jaguars at Cowboys"
+},
+"1642100865|total|heavy|True": {
+"kind": "heavy",
+"l": "NFL",
+"a": "San Francisco 49ers",
+"h": "Kansas City Chiefs",
+"t": "2026-12-27T21:25:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 47.0,
+"price": -115,
+"sent": "2026-12-27T15:01:25+00:00",
+"title": "Over 47, 49ers at Chiefs"
+},
+"1642651174|prop|False": {
+"kind": "prop",
+"l": "NBA",
+"a": "Indiana Pacers",
+"h": "Denver Nuggets",
+"t": "2026-12-28T01:10:00Z",
+"what": "Points",
+"p": "Nikola Jokic",
+"side": "under",
+"line": 25.5,
+"price": -156,
+"sent": "2026-12-27T15:01:25+00:00",
+"title": "Nikola Jokic under 25.5 points"
+},
+"1642596169|prop|True": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Chargers",
+"h": "Miami Dolphins",
+"t": "2026-12-27T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Omarion Hampton",
+"side": "over",
+"line": 70.5,
+"price": -157,
+"sent": "2026-12-27T15:01:25+00:00",
+"title": "Omarion Hampton over 70.5 rushing yards"
 }
 }
