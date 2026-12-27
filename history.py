@@ -211,10 +211,46 @@ def alert_results(src="alert", key="alerts"):
     save(path, {"checked_utc": now.isoformat(timespec="seconds"), key: old}); return sum("won" in v for v in old.values())
 
 
+def back_to_back():
+    """Points + rebounds + assists unders for NBA players whose team played the night before. Pinnacle's last number before tip, bet blind, to see if it holds up"""
+    path = f"{OUT}/b2b_results.json"; d = load(path, {}); log = d.get("props", {}); now = datetime.now(timezone.utc); when = lambda t: datetime.fromisoformat(t.replace("Z", "+00:00")); last = lambda n: n.split()[-1]; boards = {}
+    def get(u):
+        with urllib.request.urlopen(urllib.request.Request(f"{ESPN}/basketball/nba/{u}", headers={"User-Agent": "courtline-history"}), timeout=30) as r: return json.load(r)
+    def board(day): return boards.get(day) or boards.setdefault(day, get(f"scoreboard?dates={day}&limit=100").get("events", []))
+    def teams(e): return {last(c["team"]["displayName"]) for c in e["competitions"][0]["competitors"]}
+    games = {(g["away"], g["home"]): g for g in load(FEED, {}).get("games", []) if g["league"] == "NBA" and not g.get("live")}
+    P = load("docs/data/nba_props.json", {}); P = P.get("props", P) if isinstance(P, dict) else P
+    for p in P:
+        if p["stat"] != "Pts & Rebs & Asts" or not now < when(p["start"]) < now + timedelta(hours=20): continue
+        t = when(p["start"]); yday = (t.astimezone(ET) - timedelta(days=1)).strftime("%Y%m%d"); played = set().union(*[teams(e) for e in board(yday)] or [set()])
+        tired = [x for x in (p["away"], p["home"]) if last(x) in played]
+        if not tired: continue
+        g = games.get((p["away"], p["home"]), {}); k = f"{p['start'][:10]}|{clean(p['player'])}"
+        log[k] = {"p": p["player"], "a": p["away"], "h": p["home"], "t": p["start"], "line": p["line"], "price": p["under_price"], "spread": g.get("away_spread", log.get(k, {}).get("spread")), "tired": tired}
+    sheets = {}
+    for k, x in log.items():
+        t = when(x["t"])
+        if "won" in x or not timedelta(hours=2, minutes=30) < now - t < timedelta(days=20): continue
+        day = t.astimezone(ET).strftime("%Y%m%d"); e = next((e for e in board(day) if teams(e) == {last(x["a"]), last(x["h"])}), None)
+        if not e or not (e.get("status") or {}).get("type", {}).get("completed"): continue
+        if e["id"] not in sheets:
+            B = sheets[e["id"]] = {}
+            for team in get(f"summary?event={e['id']}").get("boxscore", {}).get("players", []):
+                for c in team.get("statistics", []):
+                    for a in c.get("athletes", []):
+                        if not a.get("didNotPlay") and a.get("stats"): B[clean(a["athlete"]["displayName"])] = (last(team["team"]["displayName"]), dict(zip(c.get("labels") or c.get("names"), a["stats"])))
+        if not sheets[e["id"]]: continue
+        me = sheets[e["id"]].get(clean(x["p"]))
+        if not me: x["won"] = None; continue   # did not play
+        x["got"] = stat(me[1], "Pts & Rebs & Asts"); x["team"] = me[0]
+        x["won"] = "rested" if me[0] not in {last(q) for q in x["tired"]} else 1 if x["got"] < x["line"] else 0 if x["got"] > x["line"] else None
+    save(path, {"checked_utc": now.isoformat(timespec="seconds"), "props": log}); return len(log)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     failed = []
-    for name, job in [("lines", lines), *((f"{s} injuries", lambda s=s: injuries(s)) for s in SPORTS), ("finished games", track), ("alert results", alert_results), ("line jumps", lambda: alert_results("jump", "jumps"))]:
+    for name, job in [("lines", lines), *((f"{s} injuries", lambda s=s: injuries(s)) for s in SPORTS), ("finished games", track), ("alert results", alert_results), ("line jumps", lambda: alert_results("jump", "jumps")), ("back-to-backs", back_to_back)]:
         try:
             print(f"{name}: {job()} changes saved")
         except Exception as e:  # one source failing must not stop the others
