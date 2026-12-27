@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 03:55 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sun Dec 27, 04:03 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -92,7 +92,7 @@ Shedeur Sanders Passing Yards 209.5 | O -131 / U +104 | NV over 53.6% | open 209
 Shedeur Sanders Rushing Yards 25.5 | O -134 / U +107 | NV over 54.2% | open 25.5 | move 0
 Shedeur Sanders Touchdown Passes 1.5 | O +193 / U -251 | NV over 32.3% | open 1.5 | move 0
 Tyler Loop Field Goals 1.5 | O -177 / U +139 | NV over 60.4% | open 1.5 | move 0
-Zay Flowers Receiving Yards 68.5 | O -120 / U -105 | NV over 51.6% | open 68.5 | move 0
+Zay Flowers Receiving Yards 68.5 | O -120 / U -104 | NV over 51.7% | open 68.5 | move 0
 Zay Flowers Receptions 5.5 | O -134 / U +107 | NV over 54.2% | open 5.5 | move 0
 Zay Flowers Touchdowns 0.5 | O +199 / U -259 | NV over 31.7% | open 0.5 | move 0
 
@@ -149,7 +149,7 @@ Carson Beck Rushing Yards 4.5 | O -121 / U -104 | NV over 51.8% | open 4.5 | mov
 Carson Beck Touchdown Passes 1.5 | O +161 / U -207 | NV over 36.2% | open 1.5 | move 0
 Chad Ryland Field Goals 1.5 | O -103 / U -122 | NV over 48.0% | open 1.5 | move 0
 Charlie Smyth Field Goals 1.5 | O -177 / U +139 | NV over 60.4% | open 1.5 | move 0
-Chris Olave Receiving Yards 69.5 | O -112 / U -112 | NV over 50.0% | open 69.5 | move 0
+Chris Olave Receiving Yards 69.5 | O -127 / U +101 | NV over 52.9% | open 69.5 | move 0
 Chris Olave Receptions 5.5 | O +108 / U -136 | NV over 45.5% | open 5.5 | move 0
 Chris Olave Touchdowns 0.5 | O +120 / U -151 | NV over 43.0% | open 0.5 | move 0
 Devaughn Vele Receiving Yards 26.5 | O -112 / U -112 | NV over 50.0% | open 26.5 | move 0
@@ -260,7 +260,7 @@ Darnell Washington Receptions 2.5 | O +117 / U -147 | NV over 43.6% | open 2.5 |
 Germie Bernard Receiving Yards 26.5 | O -127 / U +101 | NV over 52.9% | open 26.5 | move 0
 Germie Bernard Receptions 2.5 | O -183 / U +144 | NV over 61.2% | open 2.5 | move 0
 Jalen Coker Receiving Yards 44.5 | O -112 / U -112 | NV over 50.0% | open 44.5 | move 0
-Jalen Coker Receptions 3.5 | O -116 / U -109 | NV over 50.7% | open 3.5 | move 0
+Jalen Coker Receptions 3.5 | O -103 / U -122 | NV over 48.0% | open 3.5 | move 0
 Jalen Coker Touchdowns 0.5 | O +229 / U -304 | NV over 28.8% | open 0.5 | move 0
 Jaylen Warren Receiving Yards 17.5 | O -112 / U -112 | NV over 50.0% | open 17.5 | move 0
 Jaylen Warren Receptions 2.5 | O -119 / U -105 | NV over 51.5% | open 2.5 | move 0
@@ -367,10 +367,10 @@ Emmett Johnson Receptions 1.5 | O +121 / U -153 | NV over 42.8% | open 1.5 | mov
 Emmett Johnson Rushing Yards 9.5 | O -108 / U -116 | NV over 49.2% | open 10.5 | move -1 (last 10:24 PM)
 George Kittle Receiving Yards 65.5 | O -112 / U -112 | NV over 50.0% | open 65.5 | move 0
 George Kittle Receptions 5.5 | O -107 / U -117 | NV over 48.9% | open 5.5 | move 0
-George Kittle Touchdowns 0.5 | O +141 / U -179 | NV over 39.3% | open 0.5 | move 0
+George Kittle Touchdowns 0.5 | O +136 / U -172 | NV over 40.1% | open 0.5 | move 0
 Jordan Watkins Receiving Yards 31.5 | O -112 / U -112 | NV over 50.0% | open 31.5 | move 0
 Jordan Watkins Receptions 2.5 | O +106 / U -133 | NV over 46.0% | open 2.5 | move 0
-Josh Downs Receiving Yards 36.5 | O -112 / U -112 | NV over 50.0% | open 36.5 | move 0
+Josh Downs Receiving Yards 36.5 | O -119 / U -106 | NV over 51.4% | open 36.5 | move 0
 Josh Downs Receptions 3.5 | O +112 / U -141 | NV over 44.6% | open 3.5 | move 0
 Justin Tucker Field Goals 1.5 | O -107 / U -117 | NV over 48.9% | open 1.5 | move 0
 Kaelon Black Rush Attempts 7.5 | O +119 / U -149 | NV over 43.3% | open 7.5 | move 0
