@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-27T00:54Z",
+"checked_utc": "2026-12-27T01:12Z",
 "failed": [],
 "games": {
 "2026_16_ARI_NO": {
@@ -80,12 +80,6 @@
 "away": "TEN",
 "home": "LV",
 "kick_utc": "2026-12-27T21:05Z",
-"status": "indoors"
-},
-"2026_16_WAS_MIN": {
-"away": "WAS",
-"home": "MIN",
-"kick_utc": "2026-12-27T01:00Z",
 "status": "indoors"
 },
 "2026_17_BAL_CIN": {

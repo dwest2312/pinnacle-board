@@ -3484,3 +3484,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T00:39:07+00:00,1642460948,Sat 12/26 07:10 PM,Phoenix Suns,Dallas Mavericks,2.5,-100,-110,220.5,-104,-108
 2026-12-27T00:47:10+00:00,1642460948,Sat 12/26 07:10 PM,Phoenix Suns,Dallas Mavericks,2.5,-100,-110,220.5,-101,-112
 2026-12-27T00:47:10+00:00,1642466378,Sat 12/26 09:40 PM,Memphis Grizzlies,Los Angeles Clippers,-9.5,-104,-106,221.5,-114,102
+2026-12-27T01:03:19+00:00,1642460947,Sat 12/26 07:10 PM,Detroit Pistons,Chicago Bulls,-4.5,-113,102,225.0,-114,102
+2026-12-27T01:03:19+00:00,1642460948,Sat 12/26 07:10 PM,Phoenix Suns,Dallas Mavericks,2.5,100,-110,220.5,-103,-109
+2026-12-27T01:03:19+00:00,1642466378,Sat 12/26 09:40 PM,Memphis Grizzlies,Los Angeles Clippers,-9.5,-104,-106,222.5,-106,-106
