@@ -1763,7 +1763,7 @@
 "at": "2026-12-26T23:58:50+00:00",
 "last": [
 39.5,
--114
+-122
 ]
 },
 "1642596544|jump|over": {
@@ -1782,7 +1782,7 @@
 "at": "2026-12-27T04:24:50+00:00",
 "last": [
 82.5,
--112
+-108
 ]
 },
 "1642596379|jump|over": {
@@ -1952,8 +1952,8 @@
 "open": 27.5,
 "at": "2026-12-27T13:48:54+00:00",
 "last": [
-24.5,
--103
+27.5,
+-114
 ]
 },
 "1642596694|jump|over": {
@@ -2143,7 +2143,7 @@
 "at": "2026-12-27T15:33:53+00:00",
 "last": [
 18.5,
--114
+-115
 ]
 },
 "1642596142|jump|under": {
@@ -2277,6 +2277,82 @@
 "last": [
 11.5,
 -117
+]
+},
+"1642596169|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Chargers",
+"h": "Miami Dolphins",
+"t": "2026-12-27T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Omarion Hampton",
+"side": "over",
+"line": 74.5,
+"price": -114,
+"f": 0.5042,
+"open": 70.5,
+"at": "2026-12-27T16:30:15+00:00",
+"last": [
+74.5,
+-114
+]
+},
+"1642596310|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Cleveland Browns",
+"h": "Baltimore Ravens",
+"t": "2026-12-27T18:00:00Z",
+"what": "Passing Yards",
+"p": "Shedeur Sanders",
+"side": "over",
+"line": 214.5,
+"price": -118,
+"f": 0.5127,
+"open": 209.5,
+"at": "2026-12-27T16:30:15+00:00",
+"last": [
+214.5,
+-118
+]
+},
+"1642597006|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Tampa Bay Buccaneers",
+"h": "Atlanta Falcons",
+"t": "2026-12-27T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Sean Tucker",
+"side": "over",
+"line": 77.5,
+"price": -113,
+"f": 0.5021,
+"open": 75.5,
+"at": "2026-12-27T16:30:15+00:00",
+"last": [
+77.5,
+-113
+]
+},
+"1642596763|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "San Francisco 49ers",
+"h": "Kansas City Chiefs",
+"t": "2026-12-27T21:25:00Z",
+"what": "Receiving Yards",
+"p": "George Kittle",
+"side": "over",
+"line": 67.5,
+"price": -114,
+"f": 0.5042,
+"open": 65.5,
+"at": "2026-12-27T16:30:15+00:00",
+"last": [
+67.5,
+-114
 ]
 }
 }

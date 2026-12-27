@@ -212,7 +212,7 @@
 "title": "Over 44.5, Cardinals at Saints",
 "last": [
 44.5,
-102
+100
 ]
 },
 "1642100865|spread|heavy|False": {
@@ -230,7 +230,7 @@
 "title": "Chiefs +3, 49ers at Chiefs",
 "last": [
 2.5,
-102
+100
 ]
 },
 "1642466378|spread|heavy|True": {
@@ -428,7 +428,7 @@
 "title": "Omarion Hampton over 70.5 rushing yards",
 "last": [
 74.5,
--110
+-114
 ]
 }
 }
