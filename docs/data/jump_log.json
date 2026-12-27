@@ -2753,5 +2753,24 @@
 32.5,
 -141
 ]
+},
+"1642667031|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Charlotte Hornets",
+"h": "Miami Heat",
+"t": "2026-12-27T23:10:00Z",
+"what": "Points",
+"p": "Grayson Allen",
+"side": "over",
+"line": 14.5,
+"price": -131,
+"f": 0.5302,
+"open": 13.5,
+"at": "2026-12-27T18:31:21+00:00",
+"last": [
+14.5,
+-131
+]
 }
 }
