@@ -3529,3 +3529,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T06:25:37+00:00,1642480251,Sun 12/27 05:10 PM,Washington Wizards,Cleveland Cavaliers,11.5,-104,-108,228.5,-107,-107
 2026-12-27T06:25:37+00:00,1642480250,Sun 12/27 05:10 PM,Utah Jazz,Sacramento Kings,-2.5,-110,-102,233.5,-116,101
 2026-12-27T06:25:37+00:00,1642486169,Sun 12/27 07:10 PM,Indiana Pacers,Denver Nuggets,9.5,-101,-111,231.5,-114,-100
+2026-12-27T06:49:47+00:00,1642480251,Sun 12/27 05:10 PM,Washington Wizards,Cleveland Cavaliers,11.5,-103,-109,228.5,-107,-107
+2026-12-27T06:49:47+00:00,1642480250,Sun 12/27 05:10 PM,Utah Jazz,Sacramento Kings,-2.5,-102,-110,233.5,-116,101
+2026-12-27T06:49:47+00:00,1642486169,Sun 12/27 07:10 PM,Indiana Pacers,Denver Nuggets,9.5,103,-116,231.5,-114,-100
