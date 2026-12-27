@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-27T19:51Z",
+"checked_utc": "2026-12-27T20:08Z",
 "failed": [],
 "games": {
 "2026_16_JAX_DAL": {
@@ -16,13 +16,13 @@
 },
 "2026_16_SF_KC": {
 "away": "SF",
-"gust_mph": 3.8,
+"gust_mph": 3.4,
 "home": "KC",
 "kick_utc": "2026-12-27T21:25Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 43.4,
-"wind_mph": 2.8
+"temp_f": 44.5,
+"wind_mph": 2.3
 },
 "2026_16_TEN_LV": {
 "away": "TEN",
