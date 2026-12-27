@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-27T13:49Z",
+"checked_utc": "2026-12-27T14:21Z",
 "failed": [],
 "games": {
 "2026_16_ARI_NO": {
@@ -10,23 +10,23 @@
 },
 "2026_16_CAR_PIT": {
 "away": "CAR",
-"gust_mph": 8.4,
+"gust_mph": 11.3,
 "home": "PIT",
 "kick_utc": "2026-12-27T18:00Z",
-"rain_in": 0.0,
+"rain_in": 0.02,
 "status": "forecast",
-"temp_f": 45.7,
-"wind_mph": 4.1
+"temp_f": 47.0,
+"wind_mph": 5.2
 },
 "2026_16_CLE_BAL": {
 "away": "CLE",
-"gust_mph": 3.8,
+"gust_mph": 6.0,
 "home": "BAL",
 "kick_utc": "2026-12-27T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 44.3,
-"wind_mph": 2.4
+"wind_mph": 3.1
 },
 "2026_16_JAX_DAL": {
 "away": "JAX",
@@ -36,23 +36,23 @@
 },
 "2026_16_LAC_MIA": {
 "away": "LAC",
-"gust_mph": 10.4,
+"gust_mph": 10.3,
 "home": "MIA",
 "kick_utc": "2026-12-27T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 80.2,
-"wind_mph": 6.8
+"temp_f": 78.9,
+"wind_mph": 7.0
 },
 "2026_16_NE_NYJ": {
 "away": "NE",
-"gust_mph": 7.2,
+"gust_mph": 7.0,
 "home": "NYJ",
 "kick_utc": "2026-12-27T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 46.6,
-"wind_mph": 2.6
+"temp_f": 46.9,
+"wind_mph": 2.5
 },
 "2026_16_NYG_DET": {
 "away": "NYG",
@@ -62,13 +62,13 @@
 },
 "2026_16_SF_KC": {
 "away": "SF",
-"gust_mph": 3.3,
+"gust_mph": 2.9,
 "home": "KC",
 "kick_utc": "2026-12-27T21:25Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 43.0,
-"wind_mph": 2.3
+"temp_f": 42.8,
+"wind_mph": 2.5
 },
 "2026_16_TB_ATL": {
 "away": "TB",

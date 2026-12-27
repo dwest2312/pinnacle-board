@@ -1388,3 +1388,14 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-27T13:16:42+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,2.5,101,-111,41.0,-110,-102
 2026-12-27T13:32:49+00:00,1642070130,Sun 12/27 12:00 PM,Cleveland Browns,Baltimore Ravens,3.0,-103,-107,41.5,-118,105
 2026-12-27T13:32:49+00:00,1642100865,Sun 12/27 03:25 PM,San Francisco 49ers,Kansas City Chiefs,-3.0,109,-120,47.0,-117,104
+2026-12-27T13:56:58+00:00,1642077234,Sun 12/27 12:00 PM,Tampa Bay Buccaneers,Atlanta Falcons,-3.5,104,-115,41.0,-105,-107
+2026-12-27T13:56:58+00:00,1642065200,Sun 12/27 12:00 PM,Los Angeles Chargers,Miami Dolphins,-4.0,-113,103,43.0,-102,-110
+2026-12-27T13:56:58+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,2.5,102,-113,41.0,-110,-102
+2026-12-27T13:56:58+00:00,1642077235,Sun 12/27 12:00 PM,Carolina Panthers,Pittsburgh Steelers,-3.0,104,-115,43.0,-104,-108
+2026-12-27T13:56:58+00:00,1642100865,Sun 12/27 03:25 PM,San Francisco 49ers,Kansas City Chiefs,-3.0,109,-121,47.0,-116,104
+2026-12-27T13:56:58+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,111,-122,54.5,-116,104
+2026-12-27T14:13:05+00:00,1642065200,Sun 12/27 12:00 PM,Los Angeles Chargers,Miami Dolphins,-4.5,-104,-106,43.0,-102,-110
+2026-12-27T14:13:05+00:00,1642065199,Sun 12/27 12:00 PM,New England Patriots,New York Jets,2.5,102,-112,41.0,-110,-102
+2026-12-27T14:13:05+00:00,1642100863,Sun 12/27 03:05 PM,Tennessee Titans,Las Vegas Raiders,2.5,111,-123,51.5,-104,-108
+2026-12-27T14:13:05+00:00,1642100865,Sun 12/27 03:25 PM,San Francisco 49ers,Kansas City Chiefs,-3.0,111,-122,47.0,-116,104
+2026-12-27T14:13:05+00:00,1642100587,Sun 12/27 07:20 PM,Jacksonville Jaguars,Dallas Cowboys,-3.5,111,-123,55.5,-108,-104
