@@ -2789,7 +2789,7 @@
 "at": "2026-12-27T18:39:26+00:00",
 "last": [
 14.5,
--116
+-127
 ]
 },
 "1642596637|jump|under": {
@@ -2940,8 +2940,8 @@
 "open": 28.5,
 "at": "2026-12-27T21:28:31+00:00",
 "last": [
-31.5,
--124
+33.5,
+-117
 ]
 },
 "1642666809|jump|over": {
@@ -3131,7 +3131,7 @@
 "at": "2026-12-27T22:00:44+00:00",
 "last": [
 2.5,
--130
+-126
 ]
 },
 "1642651114|jump|over": {
@@ -3170,6 +3170,63 @@
 "last": [
 69.5,
 -126
+]
+},
+"1642666479|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Washington Wizards",
+"h": "Cleveland Cavaliers",
+"t": "2026-12-27T23:10:00Z",
+"what": "Points",
+"p": "Anthony Davis",
+"side": "under",
+"line": 22.5,
+"price": -122,
+"f": 0.5142,
+"open": 23.5,
+"at": "2026-12-27T22:40:58+00:00",
+"last": [
+22.5,
+-122
+]
+},
+"1642666959|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Brooklyn Nets",
+"h": "New York Knicks",
+"t": "2026-12-27T23:10:00Z",
+"what": "Assists",
+"p": "Mikel Brown",
+"side": "under",
+"line": 3.5,
+"price": -117,
+"f": 0.504,
+"open": 4.5,
+"at": "2026-12-27T22:40:58+00:00",
+"last": [
+3.5,
+-117
+]
+},
+"1642666740|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Los Angeles Clippers",
+"t": "2026-12-28T02:10:00Z",
+"what": "Points",
+"p": "Jaylen Brown",
+"side": "over",
+"line": 22.5,
+"price": -142,
+"f": 0.5485,
+"open": 20.5,
+"at": "2026-12-27T22:40:58+00:00",
+"last": [
+22.5,
+-142
 ]
 }
 }
