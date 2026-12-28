@@ -482,7 +482,21 @@
 "title": "Isaiah Likely over 4.5 receptions",
 "last": [
 4.5,
--155
+-150
 ]
+},
+"1642596982|prop|True": {
+"kind": "prop",
+"l": "NFL",
+"a": "New York Giants",
+"h": "Detroit Lions",
+"t": "2026-12-29T01:15:00Z",
+"what": "Receptions",
+"p": "Malik Nabers",
+"side": "over",
+"line": 5.5,
+"price": -151,
+"sent": "2026-12-28T15:28:37+00:00",
+"title": "Malik Nabers over 5.5 receptions"
 }
 }
