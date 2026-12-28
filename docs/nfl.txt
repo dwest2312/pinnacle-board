@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Sun Dec 27, 06:34 PM CT
+PINNACLE BOARD - updated Sun Dec 27, 06:42 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NFL (10 games) ==
+== NFL (11 games) ==
 Sun 12/27 12:00 PM | Tampa Bay Buccaneers @ Atlanta Falcons
   SPREAD: Tampa Bay Buccaneers -3.5 (+106) / Atlanta Falcons +3.5 (-117) | open Atlanta Falcons +2.5 | move +1 | last line move 07:59 PM
   ALT SPREADS (Atlanta Falcons): +1 +142/-163, +1.5 +135/-155, +2 +129/-147, +2.5 +125/-141, +3 +105/-117, +4 -126/+113, +4.5 -136/+121, +5 -144/+127, +5.5 -152/+133, +6 -163/+142
@@ -53,3 +53,8 @@ Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
   ALT SPREADS (Detroit Lions): -8.5 +131/-153, -8 +125/-145, -7.5 +117/-135, -7 +107/-123, -6.5 -103/-110, -5.5 -118/+104, -5 -125/+109, -4.5 -131/+113, -4 -140/+121, -3.5 -148/+127
   TOTAL: 50 O -110 / U -104 | open 49 | move +1 | last line move 11:48 AM
   ALT TOTALS (O/U): 47.5 -159/+134, 48 -148/+126, 48.5 -138/+118, 49 -129/+110, 49.5 -120/+103, 50.5 -103/-113, 51 +104/-122, 51.5 +111/-130, 52 +119/-140, 52.5 +127/-149
+Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
+  SPREAD: Baltimore Ravens +7.5 (-115) / Cincinnati Bengals -7.5 (+103) | open Cincinnati Bengals -7.5 | move 0
+  ALT SPREADS (Cincinnati Bengals): -10 +134/-157, -9.5 +122/-142, -9 +119/-138, -8.5 +115/-132, -8 +109/-124, -7 -109/-104, -6.5 -120/+105, -6 -131/+113, -5.5 -140/+120, -5 -147/+127
+  TOTAL: 50.5 O -108 / U -108 | open 50.5 | move 0
+  ALT TOTALS (O/U): 48 -155/+129, 48.5 -145/+121, 49 -135/+113, 49.5 -126/+106, 50 -117/-101, 51 -101/-118, 51.5 +107/-127, 52 +114/-136, 52.5 +122/-146, 53 +130/-156
