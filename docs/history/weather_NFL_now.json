@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-28T11:27Z",
+"checked_utc": "2026-12-28T11:51Z",
 "failed": [],
 "games": {
 "2026_16_NYG_DET": {
@@ -43,7 +43,7 @@
 "gust_mph": 26.1,
 "home": "CHI",
 "kick_utc": "2027-01-03T21:25Z",
-"rain_in": 0.06,
+"rain_in": 0.0,
 "status": "forecast",
 "temp_f": 43.6,
 "wind_mph": 11.2
@@ -53,7 +53,7 @@
 "gust_mph": 14.1,
 "home": "GB",
 "kick_utc": "2027-01-05T01:15Z",
-"rain_in": 0.15,
+"rain_in": 0.0,
 "status": "forecast",
 "temp_f": 40.5,
 "wind_mph": 9.9
