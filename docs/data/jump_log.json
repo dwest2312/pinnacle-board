@@ -3340,7 +3340,7 @@
 "at": "2026-12-28T15:20:34+00:00",
 "last": [
 19.5,
-109
+108
 ]
 },
 "1642675139|jump|under": {
@@ -3569,6 +3569,25 @@
 "last": [
 45.5,
 -116
+]
+},
+"1642675115|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Golden State Warriors",
+"h": "Phoenix Suns",
+"t": "2026-12-29T02:10:00Z",
+"what": "Points",
+"p": "Brandon Williams",
+"side": "under",
+"line": 11.5,
+"price": -120,
+"f": 0.5101,
+"open": 12.5,
+"at": "2026-12-28T23:07:48+00:00",
+"last": [
+11.5,
+-120
 ]
 }
 }
