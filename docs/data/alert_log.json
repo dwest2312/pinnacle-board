@@ -497,6 +497,10 @@
 "line": 5.5,
 "price": -151,
 "sent": "2026-12-28T15:28:37+00:00",
-"title": "Malik Nabers over 5.5 receptions"
+"title": "Malik Nabers over 5.5 receptions",
+"last": [
+5.5,
+-151
+]
 }
 }
