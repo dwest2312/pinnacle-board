@@ -446,7 +446,7 @@
 "title": "Over 231.5, Timberwolves at Nuggets",
 "last": [
 229.5,
--109
+-106
 ]
 },
 "1642675300|prop|True": {
@@ -536,7 +536,21 @@
 "title": "Under 229.5, Timberwolves at Nuggets",
 "last": [
 229.5,
--104
+-106
 ]
+},
+"1642509067|spread|heavy|False": {
+"kind": "heavy",
+"l": "NBA",
+"a": "Minnesota Timberwolves",
+"h": "Denver Nuggets",
+"t": "2026-12-29T03:40:00Z",
+"what": "spread",
+"p": null,
+"side": "home",
+"line": -5.5,
+"price": -114,
+"sent": "2026-12-28T21:07:04+00:00",
+"title": "Nuggets -5.5, Timberwolves at Nuggets"
 }
 }
