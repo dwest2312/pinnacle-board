@@ -2041,3 +2041,7 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-28T17:38:06+00:00,DET,Trevor Nowaske,LB,Questionable,Illness,Not Specified,2026-12-28,2026-12-26T21:13Z
 2026-12-28T17:38:06+00:00,MIA,Jaylen Wright,RB,Active,,,,2026-12-28T17:20Z
 2026-12-28T17:38:06+00:00,TB,Jalen McMillan,WR,Active,,,,2026-12-28T17:13Z
+2026-12-28T17:54:54+00:00,ARI,Reggie Virgil,WR,Active,,,,2026-12-28T17:35Z
+2026-12-28T17:54:54+00:00,LAR,Davante Adams,WR,Injured Reserve,Hamstring,Surgery,2027-01-03,2026-12-28T17:35Z
+2026-12-28T17:54:54+00:00,MIA,Malik Willis,QB,Questionable,Groin,,2027-01-03,2026-12-28T17:50Z
+2026-12-28T17:54:54+00:00,ARI,Teagan Quitoriano,TE,Off report,,,,
