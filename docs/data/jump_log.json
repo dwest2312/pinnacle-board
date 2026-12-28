@@ -3418,5 +3418,24 @@
 17.5,
 -132
 ]
+},
+"1642675169|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Golden State Warriors",
+"h": "Phoenix Suns",
+"t": "2026-12-29T02:10:00Z",
+"what": "Points",
+"p": "Miles Bridges",
+"side": "over",
+"line": 17.5,
+"price": -116,
+"f": 0.502,
+"open": 16.5,
+"at": "2026-12-28T19:06:17+00:00",
+"last": [
+17.5,
+-116
+]
 }
 }
