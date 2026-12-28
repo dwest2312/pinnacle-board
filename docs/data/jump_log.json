@@ -3323,5 +3323,24 @@
 8.5,
 -130
 ]
+},
+"1642675184|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Golden State Warriors",
+"h": "Phoenix Suns",
+"t": "2026-12-29T02:10:00Z",
+"what": "Points",
+"p": "Yaxel Lendeborg",
+"side": "over",
+"line": 19.5,
+"price": -116,
+"f": 0.502,
+"open": 18.5,
+"at": "2026-12-28T15:20:34+00:00",
+"last": [
+19.5,
+-116
+]
 }
 }
