@@ -3456,5 +3456,43 @@
 39.5,
 -113
 ]
+},
+"1642675130|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Golden State Warriors",
+"h": "Phoenix Suns",
+"t": "2026-12-29T02:10:00Z",
+"what": "Points",
+"p": "Dejounte Murray",
+"side": "under",
+"line": 12.5,
+"price": -116,
+"f": 0.502,
+"open": 13.5,
+"at": "2026-12-28T20:18:43+00:00",
+"last": [
+12.5,
+-116
+]
+},
+"1642680037|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Minnesota Timberwolves",
+"h": "Denver Nuggets",
+"t": "2026-12-29T03:40:00Z",
+"what": "Points",
+"p": "Christian Braun",
+"side": "over",
+"line": 10.5,
+"price": -125,
+"f": 0.5192,
+"open": 9.5,
+"at": "2026-12-28T20:18:43+00:00",
+"last": [
+10.5,
+-125
+]
 }
 }
