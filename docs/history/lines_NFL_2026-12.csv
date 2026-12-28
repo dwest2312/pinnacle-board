@@ -1580,3 +1580,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-28T17:13:16+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,7.5,-100,-112,51.5,-113,-103
 2026-12-28T17:13:16+00:00,1642327016,Sat 01/02 07:00 PM,Kansas City Chiefs,Los Angeles Chargers,-6.5,-116,103,44.5,104,-121
 2026-12-28T17:13:16+00:00,1642371472,Sun 01/03 12:00 PM,Minnesota Vikings,New York Jets,-3.5,-119,105,37.5,-110,-106
+2026-12-28T17:29:24+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-111,-101,44.5,100,-117
+2026-12-28T17:37:41+00:00,1642327016,Sat 01/02 07:00 PM,Kansas City Chiefs,Los Angeles Chargers,-6.5,-116,103,44.0,-103,-113
+2026-12-28T17:37:41+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-114,101,43.5,103,-120
