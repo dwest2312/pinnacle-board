@@ -445,8 +445,8 @@
 "sent": "2026-12-28T15:04:20+00:00",
 "title": "Over 231.5, Timberwolves at Nuggets",
 "last": [
-230.5,
-104
+229.5,
+-109
 ]
 },
 "1642675300|prop|True": {
@@ -520,5 +520,19 @@
 223.5,
 -115
 ]
+},
+"1642509067|total|move|False": {
+"kind": "move",
+"l": "NBA",
+"a": "Minnesota Timberwolves",
+"h": "Denver Nuggets",
+"t": "2026-12-29T03:40:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 229.5,
+"price": -104,
+"sent": "2026-12-28T20:50:54+00:00",
+"title": "Under 229.5, Timberwolves at Nuggets"
 }
 }

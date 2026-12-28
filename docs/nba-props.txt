@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Mon Dec 28, 02:42 PM CT
+PINNACLE NBA PLAYER PROPS - updated Mon Dec 28, 02:50 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -8,7 +8,7 @@ Allen Graves Rebounds 5.5 | O +116 / U -154 | NV over 43.3% | open 5.5 | move 0
 Allen Graves Threes Made 1.5 | O +182 / U -250 | NV over 33.2% | open 1.5 | move 0
 Collin Murray-Boyles Assists 2.5 | O -118 / U -112 | NV over 50.6% | open 2.5 | move 0
 Collin Murray-Boyles Points 14.5 | O -106 / U -125 | NV over 48.1% | open 14.5 | move 0
-Collin Murray-Boyles Rebounds 6.5 | O -149 / U +112 | NV over 55.9% | open 6.5 | move 0
+Collin Murray-Boyles Rebounds 6.5 | O -154 / U +116 | NV over 56.7% | open 6.5 | move 0
 Derik Queen Points 8.5 | O +100 / U -133 | NV over 46.7% | open 8.5 | move 0
 Derik Queen Rebounds 5.5 | O -107 / U -124 | NV over 48.3% | open 5.5 | move 0
 Immanuel Quickley Assists 7.5 | O +113 / U -150 | NV over 43.9% | open 7.5 | move 0
@@ -38,7 +38,7 @@ RJ Barrett Threes Made 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
 Saddiq Bey Points 11.5 | O +108 / U -143 | NV over 45.0% | open 10.5 | move +1 (last 09:04 AM)
 Saddiq Bey Threes Made 1.5 | O -105 / U -127 | NV over 47.8% | open 1.5 | move 0
 Yves Missi Points 5.5 | O +102 / U -135 | NV over 46.3% | open 5.5 | move 0
-Yves Missi Rebounds 5.5 | O -132 / U -100 | NV over 53.2% | open 5.5 | move 0
+Yves Missi Rebounds 5.5 | O -116 / U -114 | NV over 50.2% | open 5.5 | move 0
 Zion Williamson Points 22.5 | O -107 / U -123 | NV over 48.4% | open 21.5 | move +1 (last 09:04 AM)
 Zion Williamson Pts & Rebs & Asts 30.5 | O -113 / U -117 | NV over 49.6% | open 30.5 | move 0
 Zion Williamson Rebounds 4.5 | O -158 / U +119 | NV over 57.3% | open 4.5 | move 0
@@ -87,7 +87,7 @@ Payton Pritchard Rebounds 2.5 | O -140 / U +106 | NV over 54.6% | open 2.5 | mov
 Payton Pritchard Threes Made 2.5 | O +105 / U -139 | NV over 45.6% | open 2.5 | move 0
 Peyton Watson Points 10.5 | O +108 / U -143 | NV over 45.0% | open 10.5 | move 0
 Sam Merrill Points 9.5 | O -108 / U -123 | NV over 48.5% | open 9.5 | move 0
-Sam Merrill Threes Made 2.5 | O +104 / U -137 | NV over 45.9% | open 2.5 | move 0
+Sam Merrill Threes Made 2.5 | O +107 / U -143 | NV over 45.1% | open 2.5 | move 0
 
 == Mon 12/28 08:10 PM | Golden State Warriors @ Phoenix Suns ==
 Brandin Podziemski Assists 4.5 | O -140 / U +106 | NV over 54.6% | open 4.5 | move 0
@@ -136,11 +136,11 @@ Ayo Dosunmu Rebounds 4.5 | O +114 / U -151 | NV over 43.7% | open 4.5 | move 0
 Ayo Dosunmu Threes Made 2.5 | O +158 / U -215 | NV over 36.2% | open 2.5 | move 0
 Cameron Johnson Points 11.5 | O -122 / U -108 | NV over 51.4% | open 11.5 | move 0
 Cameron Johnson Threes Made 1.5 | O -180 / U +134 | NV over 60.1% | open 1.5 | move 0
-Christian Braun Points 10.5 | O -126 / U -105 | NV over 52.1% | open 9.5 | move +1 (last 02:18 PM)
+Christian Braun Points 10.5 | O -128 / U -103 | NV over 52.5% | open 9.5 | move +1 (last 02:18 PM)
 Christian Braun Rebounds 4.5 | O +118 / U -157 | NV over 42.9% | open 4.5 | move 0
 Christian Braun Threes Made 1.5 | O +118 / U -157 | NV over 42.9% | open 1.5 | move 0
 Jaden McDaniels Assists 3.5 | O -122 / U -108 | NV over 51.4% | open 3.5 | move 0
-Jaden McDaniels Points 18.5 | O -111 / U -119 | NV over 49.2% | open 18.5 | move 0
+Jaden McDaniels Points 18.5 | O -112 / U -118 | NV over 49.4% | open 18.5 | move 0
 Jaden McDaniels Pts & Rebs & Asts 28.5 | O -115 / U -115 | NV over 50.0% | open 27.5 | move +1 (last 02:26 PM)
 Jaden McDaniels Rebounds 5.5 | O -144 / U +109 | NV over 55.2% | open 5.5 | move 0
 Jaden McDaniels Threes Made 1.5 | O -109 / U -121 | NV over 48.8% | open 1.5 | move 0
@@ -153,7 +153,7 @@ LaMelo Ball Assists 7.5 | O -106 / U -124 | NV over 48.2% | open 7.5 | move 0
 LaMelo Ball Points 21.5 | O -110 / U -120 | NV over 49.0% | open 21.5 | move 0
 LaMelo Ball Pts & Rebs & Asts 34.5 | O -106 / U -125 | NV over 48.1% | open 34.5 | move 0
 LaMelo Ball Rebounds 4.5 | O -144 / U +109 | NV over 55.2% | open 4.5 | move 0
-LaMelo Ball Threes Made 3.5 | O +110 / U -146 | NV over 44.5% | open 3.5 | move 0
+LaMelo Ball Threes Made 3.5 | O -100 / U -132 | NV over 46.8% | open 3.5 | move 0
 Nikola Jokic Assists 9.5 | O +106 / U -140 | NV over 45.4% | open 8.5 | move +1 (last 02:26 PM)
 Nikola Jokic Points 24.5 | O -125 / U -106 | NV over 51.9% | open 24.5 | move 0
 Nikola Jokic Pts & Rebs & Asts 45.5 | O -108 / U -122 | NV over 48.6% | open 44.5 | move +1 (last 02:26 PM)
