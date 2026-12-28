@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Sun Dec 27, 07:22 PM CT
+PINNACLE BOARD - updated Sun Dec 27, 07:30 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NFL (13 games) ==
+== NFL (22 games) ==
 Sun 12/27 12:00 PM | Tampa Bay Buccaneers @ Atlanta Falcons
   SPREAD: Tampa Bay Buccaneers -3.5 (+106) / Atlanta Falcons +3.5 (-117) | open Atlanta Falcons +2.5 | move +1 | last line move 07:59 PM
   ALT SPREADS (Atlanta Falcons): +1 +142/-163, +1.5 +135/-155, +2 +129/-147, +2.5 +125/-141, +3 +105/-117, +4 -126/+113, +4.5 -136/+121, +5 -144/+127, +5.5 -152/+133, +6 -163/+142
@@ -63,8 +63,53 @@ Sat 01/02 07:00 PM | Kansas City Chiefs @ Los Angeles Chargers
   ALT SPREADS (Los Angeles Chargers): +6 +132/-154, +6.5 +122/-142, +7 +110/-127, +7.5 -100/-114, +8 -106/-107, +9 -117/+103, +9.5 -123/+107, +10 -136/+117, +10.5 -148/+127, +11 -158/+136
   TOTAL: 45.5 O -108 / U -108 | open 45.5 | move 0
   ALT TOTALS (O/U): 43 -156/+130, 43.5 -146/+122, 44 -136/+114, 44.5 -127/+107, 45 -118/-101, 46 -101/-117, 46.5 +106/-126, 47 +113/-135, 47.5 +121/-145, 48 +129/-155
+Sun 01/03 12:00 PM | New Orleans Saints @ Atlanta Falcons
+  SPREAD: New Orleans Saints -2.5 (-114) / Atlanta Falcons +2.5 (+101) | open Atlanta Falcons +2.5 | move 0
+  ALT SPREADS (Atlanta Falcons): +1 +117/-136, +1.5 +111/-127, +2 +107/-121, +3 -121/+107, +3.5 -145/+126, +4 -156/+133, +4.5 -166/+141, +5 -173/+148
+  TOTAL: 45 O -107 / U -109 | open 45 | move 0
+  ALT TOTALS (O/U): 42.5 -154/+128, 43 -144/+121, 43.5 -134/+113, 44 -126/+105, 44.5 -117/-102, 45.5 -100/-119, 46 +107/-128, 46.5 +114/-136, 47 +122/-147, 47.5 +130/-157
+Sun 01/03 12:00 PM | Seattle Seahawks @ Carolina Panthers
+  SPREAD: Seattle Seahawks -3.5 (+101) / Carolina Panthers +3.5 (-114) | open Carolina Panthers +3.5 | move 0
+  ALT SPREADS (Carolina Panthers): +1 +144/-169, +1.5 +137/-160, +2 +130/-152, +2.5 +126/-145, +3 +106/-121, +4 -123/+109, +4.5 -133/+115, +5 -140/+120, +5.5 -147/+126, +6 -158/+136
+  TOTAL: 45.5 O -108 / U -108 | open 45.5 | move 0
+  ALT TOTALS (O/U): 43 -155/+129, 43.5 -145/+121, 44 -135/+113, 44.5 -126/+106, 45 -117/-101, 46 -100/-118, 46.5 +107/-127, 47 +114/-136, 47.5 +122/-146, 48 +130/-156
+Sun 01/03 12:00 PM | Indianapolis Colts @ Cleveland Browns
+  SPREAD: Indianapolis Colts +6 (-110) / Cleveland Browns -6 (-102) | open Cleveland Browns -6 | move 0
+  ALT SPREADS (Cleveland Browns): -8.5 +142/-166, -8 +135/-158, -7.5 +128/-149, -7 +117/-134, -6.5 +105/-119, -5.5 -111/-102, -5 -118/+103, -4.5 -124/+107, -4 -134/+116, -3.5 -145/+124
+  TOTAL: 40 O -107 / U -109 | open 40 | move 0
+  ALT TOTALS (O/U): 37.5 -154/+128, 38 -144/+120, 38.5 -134/+113, 39 -125/+105, 39.5 -117/-102, 40.5 -100/-119, 41 +107/-128, 41.5 +114/-137, 42 +122/-147, 42.5 +130/-157
+Sun 01/03 12:00 PM | Buffalo Bills @ Miami Dolphins
+  SPREAD: Buffalo Bills -15.5 (+101) / Miami Dolphins +15.5 (-114) | open Miami Dolphins +15.5 | move 0
+  ALT SPREADS (Miami Dolphins): +13 +129/-150, +13.5 +121/-141, +14 +109/-126, +14.5 -103/-111, +15 -109/-104, +16 -119/+105, +16.5 -125/+109, +17 -136/+117, +17.5 -148/+127, +18 -156/+133
+  TOTAL: 46.5 O -107 / U -109 | open 46.5 | move 0
+  ALT TOTALS (O/U): 44 -154/+128, 44.5 -144/+120, 45 -134/+113, 45.5 -125/+105, 46 -117/-102, 47 -100/-119, 47.5 +107/-128, 48 +114/-137, 48.5 +123/-147, 49 +131/-157
 Sun 01/03 12:00 PM | Minnesota Vikings @ New York Jets
   SPREAD: Minnesota Vikings -3.5 (-107) / New York Jets +3.5 (-105) | open New York Jets +3.5 | move 0
   ALT SPREADS (New York Jets): +1 +161/-190, +1.5 +146/-171, +2 +139/-163, +2.5 +133/-154, +3 +113/-129, +4 -114/+101, +4.5 -124/+108, +5 -130/+112, +5.5 -135/+117, +6 -147/+126
   TOTAL: 39.5 O -108 / U -108 | open 39.5 | move 0
   ALT TOTALS (O/U): 37 -155/+129, 37.5 -145/+122, 38 -135/+113, 38.5 -127/+106, 39 -118/-101, 40 -101/-118, 40.5 +106/-127, 41 +113/-135, 41.5 +121/-145, 42 +129/-155
+Sun 01/03 12:00 PM | Pittsburgh Steelers @ Tennessee Titans
+  SPREAD: Pittsburgh Steelers -2 (-100) / Tennessee Titans +2 (-112) | open Tennessee Titans +2 | move 0
+  ALT SPREADS (Tennessee Titans): -1 +114/-132, +1 -102/-113, +1.5 -107/-106, +2.5 -118/+104, +3 -144/+125, +3.5 -169/+144, +4 -177/+151, +4.5 -186/+157
+  TOTAL: 38.5 O -107 / U -109 | open 38.5 | move 0
+  ALT TOTALS (O/U): 36 -154/+128, 36.5 -144/+121, 37 -134/+113, 37.5 -126/+106, 38 -117/-102, 39 -100/-119, 39.5 +107/-127, 40 +114/-136, 40.5 +122/-146, 41 +130/-157
+Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals
+  SPREAD: Las Vegas Raiders -5.5 (-110) / Arizona Cardinals +5.5 (-102) | open Arizona Cardinals +5.5 | move 0
+  ALT SPREADS (Arizona Cardinals): +3 +146/-171, +3.5 +124/-144, +4 +115/-133, +4.5 +108/-124, +5 +103/-117, +6 -112/-102, +6.5 -122/+106, +7 -136/+118, +7.5 -153/+131, +8 -161/+138
+  TOTAL: 46.5 O -108 / U -108 | open 46.5 | move 0
+  ALT TOTALS (O/U): 44 -156/+130, 44.5 -146/+122, 45 -136/+114, 45.5 -127/+107, 46 -118/-101, 47 -101/-117, 47.5 +106/-126, 48 +113/-135, 48.5 +121/-145, 49 +129/-155
+Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers
+  SPREAD: Philadelphia Eagles +17.5 (-106) / San Francisco 49ers -17.5 (-106) | open San Francisco 49ers -17.5 | move 0
+  ALT SPREADS (San Francisco 49ers): -20 +123/-143, -19.5 +115/-133, -19 +111/-128, -18.5 +107/-123, -18 +101/-114, -17 -115/+101, -16.5 -124/+108, -16 -129/+112, -15.5 -133/+115, -15 -141/+122
+  TOTAL: 45.5 O -109 / U -107 | open 45.5 | move 0
+  ALT TOTALS (O/U): 43 -156/+130, 43.5 -146/+122, 44 -136/+114, 44.5 -127/+107, 45 -118/-100, 46 -101/-117, 46.5 +106/-126, 47 +113/-135, 47.5 +121/-145, 48 +129/-155
+Sun 01/03 07:20 PM | Denver Broncos @ New England Patriots
+  SPREAD: Denver Broncos -3.5 (-106) / New England Patriots +3.5 (-106) | open New England Patriots +3.5 | move 0
+  ALT SPREADS (New England Patriots): +1 +154/-181, +1.5 +146/-171, +2 +139/-163, +2.5 +134/-154, +3 +114/-130, +4 -115/+102, +4.5 -125/+109, +5 -132/+114, +5.5 -139/+119, +6 -151/+130
+  TOTAL: 38.5 O -108 / U -108 | open 38.5 | move 0
+  ALT TOTALS (O/U): 36 -155/+129, 36.5 -145/+121, 37 -135/+113, 37.5 -127/+106, 38 -118/-101, 39 -101/-118, 39.5 +106/-127, 40 +113/-135, 40.5 +122/-145, 41 +129/-155
+Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers
+  SPREAD: Houston Texans +4.5 (-107) / Green Bay Packers -4.5 (-105) | open Green Bay Packers -4.5 | move 0
+  ALT SPREADS (Green Bay Packers): -7 +134/-157, -6.5 +120/-139, -6 +112/-130, -5.5 +104/-119, -5 +100/-114, -4 -114/+100, -3.5 -123/+107, -3 -149/+128, -2.5 -175/+149, -2 -185/+157
+  TOTAL: 45 O -108 / U -108 | open 45 | move 0
+  ALT TOTALS (O/U): 42.5 -156/+130, 43 -146/+122, 43.5 -136/+114, 44 -127/+107, 44.5 -118/-101, 45.5 -101/-117, 46 +106/-126, 46.5 +113/-135, 47 +121/-145, 47.5 +129/-155
