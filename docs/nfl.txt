@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 12:29 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 12:37 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -29,10 +29,10 @@ Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
   TOTAL: 51.5 O -112 / U -104 | open 50.5 | move +1 | last line move 10:52 PM
   ALT TOTALS (O/U): 49 -162/+134, 49.5 -151/+126, 50 -141/+118, 50.5 -131/+110, 51 -122/+103, 52 -105/-113, 52.5 +103/-122, 53 +109/-130, 53.5 +117/-140, 54 +125/-150
 Sat 01/02 07:00 PM | Kansas City Chiefs @ Los Angeles Chargers
-  SPREAD: Kansas City Chiefs -8.5 (+106) / Los Angeles Chargers +8.5 (-120) | open Los Angeles Chargers +8.5 | move 0
-  ALT SPREADS (Los Angeles Chargers): +6 +125/-146, +6.5 +116/-134, +7 +104/-120, +7.5 -106/-108, +8 -113/-100, +9 -125/+110, +9.5 -131/+114, +10 -145/+124, +10.5 -157/+134, +11 -169/+144
-  TOTAL: 44.5 O -102 / U -114 | open 45.5 | move -1 | last line move 11:24 PM
-  ALT TOTALS (O/U): 42 -146/+122, 42.5 -137/+115, 43 -128/+107, 43.5 -119/+100, 44 -111/-107, 45 +105/-125, 45.5 +113/-134, 46 +120/-144, 46.5 +129/-155, 47 +137/-165
+  SPREAD: Kansas City Chiefs -8.5 (+107) / Los Angeles Chargers +8.5 (-120) | open Los Angeles Chargers +8.5 | move 0
+  ALT SPREADS (Los Angeles Chargers): +6 +125/-145, +6.5 +116/-134, +7 +104/-120, +7.5 -106/-108, +8 -113/-100, +9 -125/+110, +9.5 -131/+114, +10 -145/+125, +10.5 -157/+135, +11 -169/+144
+  TOTAL: 44.5 O +103 / U -120 | open 45.5 | move -1 | last line move 11:24 PM
+  ALT TOTALS (O/U): 42 -139/+117, 42.5 -131/+110, 43 -122/+102, 43.5 -114/-104, 44 -106/-112, 45 +110/-131, 45.5 +118/-141, 46 +126/-151, 46.5 +135/-162, 47 +144/-174
 Sun 01/03 12:00 PM | New Orleans Saints @ Atlanta Falcons
   SPREAD: New Orleans Saints -2.5 (-126) / Atlanta Falcons +2.5 (+112) | open Atlanta Falcons +2.5 | move 0
   ALT SPREADS (Atlanta Falcons): +1 +128/-150, +1.5 +122/-140, +2 +118/-134, +3 -110/-103, +3.5 -134/+116, +4 -143/+123, +4.5 -153/+131, +5 -160/+137
@@ -79,8 +79,8 @@ Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers
   TOTAL: 45.5 O +103 / U -120 | open 45.5 | move 0
   ALT TOTALS (O/U): 43 -140/+117, 43.5 -131/+110, 44 -122/+103, 44.5 -114/-104, 45 -106/-112, 46 +110/-131, 46.5 +118/-141, 47 +126/-151, 47.5 +134/-162, 48 +143/-174
 Sun 01/03 07:20 PM | Denver Broncos @ New England Patriots
-  SPREAD: Denver Broncos -3.5 (+114) / New England Patriots +3.5 (-128) | open New England Patriots +3.5 | move 0
-  ALT SPREADS (New England Patriots): +1 +133/-155, +1.5 +125/-146, +2 +119/-138, +2.5 +114/-131, +3 -106/-107, +4 -140/+123, +4.5 -150/+130, +5 -158/+135, +5.5 -165/+141, +6 -181/+153
+  SPREAD: Denver Broncos -3.5 (+116) / New England Patriots +3.5 (-131) | open New England Patriots +3.5 | move 0
+  ALT SPREADS (New England Patriots): +1 +131/-152, +1.5 +123/-144, +2 +117/-136, +2.5 +112/-129, +3 -108/-105, +4 -142/+125, +4.5 -152/+132, +5 -161/+137, +5.5 -168/+143, +6 -183/+155
   TOTAL: 38.5 O -108 / U -108 | open 38.5 | move 0
   ALT TOTALS (O/U): 36 -155/+129, 36.5 -145/+121, 37 -135/+113, 37.5 -126/+106, 38 -117/-101, 39 -101/-118, 39.5 +107/-127, 40 +114/-136, 40.5 +122/-146, 41 +130/-156
 Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers
