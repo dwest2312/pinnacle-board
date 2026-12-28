@@ -430,5 +430,33 @@
 74.5,
 -123
 ]
+},
+"1642509067|total|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Minnesota Timberwolves",
+"h": "Denver Nuggets",
+"t": "2026-12-29T03:40:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 231.5,
+"price": -104,
+"sent": "2026-12-28T15:04:20+00:00",
+"title": "Over 231.5, Timberwolves at Nuggets"
+},
+"1642675300|prop|True": {
+"kind": "prop",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Toronto Raptors",
+"t": "2026-12-29T00:40:00Z",
+"what": "Assists",
+"p": "Jamal Shead",
+"side": "over",
+"line": 4.5,
+"price": -152,
+"sent": "2026-12-28T15:04:20+00:00",
+"title": "Jamal Shead over 4.5 assists"
 }
 }

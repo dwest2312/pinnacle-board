@@ -3304,5 +3304,24 @@
 25.5,
 -109
 ]
+},
+"1642675157|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Golden State Warriors",
+"h": "Phoenix Suns",
+"t": "2026-12-29T02:10:00Z",
+"what": "Points",
+"p": "Khaman Maluach",
+"side": "over",
+"line": 8.5,
+"price": -130,
+"f": 0.5282,
+"open": 7.5,
+"at": "2026-12-28T15:04:20+00:00",
+"last": [
+8.5,
+-130
+]
 }
 }
