@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Mon Dec 28, 10:57 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 11:05 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == College Football (19 games) ==
 Mon 12/28 01:00 PM | Army @ Virginia Tech
-  SPREAD: Army -6 (-111) / Virginia Tech +6 (-104) | open Virginia Tech -3.5 | move +9.5 | last line move 10:57 AM
-  ALT SPREADS (Virginia Tech): +4 +121/-145, +4.5 +112/-134, +5 +108/-128, +5.5 +103/-122, +6.5 -115/-104, +7 -136/+114, +7.5 -157/+131, +8 -173/+143
-  TOTAL: 41.5 O -108 / U -108 | open 49.5 | move -8 | last line move 10:57 AM
-  ALT TOTALS (O/U): 39.5 -160/+130, 40 -150/+123, 40.5 -138/+113, 41 -124/+102, 42 -105/-115, 42.5 -100/-121, 43 +106/-128, 43.5 +111/-135
+  SPREAD: Army -6 (-110) / Virginia Tech +6 (-104) | open Virginia Tech -3.5 | move +9.5 | last line move 10:57 AM
+  ALT SPREADS (Virginia Tech): +4 +121/-145, +4.5 +112/-134, +5 +108/-128, +5.5 +103/-122, +6.5 -115/-103, +7 -137/+115, +7.5 -158/+131, +8 -173/+143
+  TOTAL: 41 O -108 / U -108 | open 49.5 | move -8.5 | last line move 11:05 AM
+  ALT TOTALS (O/U): 39 -150/+123, 39.5 -143/+118, 40 -134/+110, 40.5 -123/+102, 41.5 +102/-123, 42 +107/-129, 42.5 +111/-135, 43 +118/-143
 Mon 12/28 04:00 PM | Duke @ Arizona
   SPREAD: Duke +10.5 (-108) / Arizona -10.5 (-106) | open Arizona -5 | move -5.5 | last line move 10:57 AM
   ALT SPREADS (Arizona): -12.5 +110/-131, -12 +107/-127, -11.5 +103/-122, -11 -102/-116, -10 -118/-101, -9.5 -128/+108, -9 -132/+111, -8.5 -135/+113
@@ -54,8 +54,8 @@ Thu 12/31 01:00 PM | SMU @ UCLA
   TOTAL: 49 O -103 / U -115 | open 49 | move 0
   ALT TOTALS (O/U): 47 -138/+111, 47.5 -128/+104, 48 -120/-103, 48.5 -111/-111, 49.5 -100/-123, 50 +104/-129, 50.5 +108/-133, 51 +118/-146
 Thu 12/31 02:45 PM | USC @ Mississippi
-  SPREAD: USC -1 (-105) / Mississippi +1 (-111) | open Mississippi -1 | move +2 | last line move 03:48 PM
-  ALT SPREADS (Mississippi): -2 +112/-136, -1.5 +106/-128, -1 +100/-121, +1.5 -120/-101, +2 -126/+104, +2.5 -133/+109, +3 -160/+130
+  SPREAD: USC -1 (-101) / Mississippi +1 (-116) | open Mississippi -1 | move +2 | last line move 03:48 PM
+  ALT SPREADS (Mississippi): -2 +107/-130, -1.5 +102/-123, -1 -104/-116, +1.5 -125/+103, +2 -132/+109, +2.5 -138/+114, +3 -167/+135
   TOTAL: 65 O -118 / U -101 | open 58.5 | move +6.5 | last line move 07:03 AM
   ALT TOTALS (O/U): 63 -155/+125, 63.5 -145/+117, 64 -138/+112, 64.5 -131/+106, 65.5 -109/-113, 66 -102/-121, 66.5 +105/-129, 67 +110/-136
 Thu 12/31 06:30 PM | Baylor @ Missouri
@@ -75,9 +75,9 @@ Fri 01/01 03:00 PM | BYU @ Georgia
   ALT TOTALS (O/U): 47.5 -152/+122, 48 -141/+114, 48.5 -129/+105, 49 -123/-100, 50 -113/-109, 50.5 -108/-114, 51 +101/-124, 51.5 +109/-134
 Fri 01/01 07:00 PM | Texas @ Wake Forest
   SPREAD: Texas -3 (-115) / Wake Forest +3 (-102) | open Wake Forest +3.5 | move -0.5 | last line move 11:07 AM
-  ALT SPREADS (Wake Forest): +1 +130/-159, +1.5 +122/-149, +2 +117/-142, +2.5 +111/-134, +3.5 -120/-101, +4 -128/+106, +4.5 -135/+111, +5 -142/+117
-  TOTAL: 50.5 O -105 / U -114 | open 51.5 | move -1 | last line move 06:23 PM
-  ALT TOTALS (O/U): 48.5 -128/+103, 49 -122/-101, 49.5 -116/-107, 50 -111/-111, 51 +102/-126, 51.5 +110/-137, 52 +118/-147, 52.5 +125/-155
+  ALT SPREADS (Wake Forest): +1 +130/-160, +1.5 +122/-149, +2 +117/-142, +2.5 +111/-135, +3.5 -120/-101, +4 -128/+105, +4.5 -135/+111, +5 -142/+116
+  TOTAL: 49 O -110 / U -108 | open 51.5 | move -2.5 | last line move 11:05 AM
+  ALT TOTALS (O/U): 47 -146/+118, 47.5 -136/+110, 48 -127/+103, 48.5 -118/-105, 49.5 -106/-116, 50 -102/-121, 50.5 +102/-126, 51 +111/-137
 Sat 01/02 11:00 AM | Oklahoma @ Wisconsin
   SPREAD: Oklahoma -3 (-100) / Wisconsin +3 (-116) | open Wisconsin +3.5 | move -0.5 | last line move 07:33 PM
   ALT SPREADS (Wisconsin): +1 +119/-145, +1.5 +111/-135, +2 +105/-128, +2.5 -101/-120, +3.5 -138/+114, +4 -149/+122, +4.5 -158/+129, +5 -165/+134

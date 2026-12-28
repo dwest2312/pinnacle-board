@@ -464,7 +464,7 @@
 "title": "Jamal Shead over 4.5 assists",
 "last": [
 4.5,
--153
+-156
 ]
 },
 "1642596721|prop|True": {
@@ -502,5 +502,19 @@
 5.5,
 -151
 ]
+},
+"1642509066|total|heavy|False": {
+"kind": "heavy",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Toronto Raptors",
+"t": "2026-12-29T00:40:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 223.5,
+"price": -114,
+"sent": "2026-12-28T17:05:13+00:00",
+"title": "Under 223.5, Pelicans at Raptors"
 }
 }
