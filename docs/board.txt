@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 07:43 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 07:51 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -77,14 +77,14 @@ Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers
 == College Football (19 games) ==
 Mon 12/28 01:00 PM | Army @ Virginia Tech
   SPREAD: Army -3.5 (-106) / Virginia Tech +3.5 (-106) | open Virginia Tech -3.5 | move +7 | last line move 09:31 PM
-  ALT SPREADS (Virginia Tech): +1.5 +137/-162, +2 +132/-156, +2.5 +125/-147, +3 +109/-128, +4 -116/-100, +4.5 -125/+107, +5 -132/+113, +5.5 -138/+117
-  TOTAL: 44 O -110 / U -106 | open 49.5 | move -5.5 | last line move 02:37 AM
-  ALT TOTALS (O/U): 42 -144/+118, 42.5 -138/+113, 43 -131/+108, 43.5 -123/+101, 44.5 -102/-118, 45 +105/-128, 45.5 +113/-137, 46 +116/-142
+  ALT SPREADS (Virginia Tech): +1.5 +137/-162, +2 +132/-156, +2.5 +125/-147, +3 +109/-128, +4 -117/-100, +4.5 -125/+107, +5 -132/+113, +5.5 -138/+117
+  TOTAL: 44 O -111 / U -105 | open 49.5 | move -5.5 | last line move 02:37 AM
+  ALT TOTALS (O/U): 42 -146/+119, 42.5 -139/+114, 43 -132/+109, 43.5 -124/+102, 44.5 -103/-117, 45 +105/-127, 45.5 +112/-136, 46 +115/-141
 Mon 12/28 04:00 PM | Duke @ Arizona
   SPREAD: Duke +10 (-103) / Arizona -10 (-109) | open Arizona -5 | move -5 | last line move 06:07 AM
   ALT SPREADS (Arizona): -12 +112/-131, -11.5 +108/-127, -11 +103/-121, -10.5 -102/-114, -9.5 -121/+104, -9 -125/+107, -8.5 -128/+109, -8 -137/+117
-  TOTAL: 51 O -101 / U -115 | open 51 | move 0
-  ALT TOTALS (O/U): 49 -129/+106, 49.5 -122/+101, 50 -117/-103, 50.5 -112/-108, 51.5 +105/-127, 52 +112/-136, 52.5 +119/-144, 53 +123/-150
+  TOTAL: 51 O -103 / U -113 | open 51 | move 0
+  ALT TOTALS (O/U): 49 -131/+108, 49.5 -124/+103, 50 -119/-102, 50.5 -114/-106, 51.5 +103/-125, 52 +110/-134, 52.5 +117/-142, 53 +121/-147
 Tue 12/29 01:00 PM | East Carolina @ South Carolina
   SPREAD: East Carolina +14.5 (-116) / South Carolina -14.5 (-101) | open South Carolina -11.5 | move -3 | last line move 07:16 AM
   ALT SPREADS (South Carolina): -16.5 +108/-131, -16 +106/-128, -15.5 +102/-124, -15 -100/-121, -14 -112/-108, -13.5 -122/+100, -13 -126/+104, -12.5 -130/+107
@@ -198,10 +198,10 @@ Mon 12/28 08:10 PM | Golden State Warriors @ Phoenix Suns
   TOTAL: 219.5 O -107 / U -105 | open 218.5 | move +1 | last line move 03:34 AM
   ALT TOTALS (O/U): 217 -136/+119, 217.5 -129/+113, 218 -124/+108, 218.5 -118/+103, 219 -113/-101, 220 -103/-112, 220.5 +102/-117, 221 +107/-123, 221.5 +112/-129, 222 +118/-136
 Mon 12/28 09:40 PM | Minnesota Timberwolves @ Denver Nuggets
-  SPREAD: Minnesota Timberwolves +5.5 (-108) / Denver Nuggets -5.5 (-102) | open Denver Nuggets -5.5 | move 0
-  ALT SPREADS (Denver Nuggets): -8 +141/-160, -7.5 +132/-149, -7 +123/-139, -6.5 +114/-129, -6 +106/-119, -5 -112/-100, -4.5 -122/+108, -4 -131/+116, -3.5 -140/+124, -3 -151/+133
-  TOTAL: 231.5 O -103 / U -110 | open 230 | move +1.5 | last line move 06:47 AM
-  ALT TOTALS (O/U): 229 -131/+114, 229.5 -125/+109, 230 -120/+104, 230.5 -114/-101, 231 -109/-106, 232 +101/-116, 232.5 +106/-121, 233 +111/-128, 233.5 +116/-133, 234 +122/-140
+  SPREAD: Minnesota Timberwolves +5.5 (-101) / Denver Nuggets -5.5 (-109) | open Denver Nuggets -5.5 | move 0
+  ALT SPREADS (Denver Nuggets): -8 +132/-149, -7.5 +123/-139, -7 +115/-130, -6.5 +107/-120, -6 -101/-111, -5 -120/+107, -4.5 -130/+116, -4 -140/+124, -3.5 -150/+133, -3 -162/+142
+  TOTAL: 231.5 O -102 / U -110 | open 230 | move +1.5 | last line move 06:47 AM
+  ALT TOTALS (O/U): 229 -131/+114, 229.5 -124/+108, 230 -119/+104, 230.5 -113/-101, 231 -108/-106, 232 +102/-117, 232.5 +106/-122, 233 +112/-128, 233.5 +116/-134, 234 +123/-141
 
 == College Basketball (4 games) ==
 Mon 12/28 06:30 PM | Campbell @ Mississippi State
@@ -210,10 +210,10 @@ Mon 12/28 06:30 PM | Campbell @ Mississippi State
   TOTAL: 153 O -114 / U -106 | open 153 | move 0
   ALT TOTALS (O/U): 151 -143/+115, 151.5 -135/+109, 152 -129/+104, 152.5 -122/-101, 153.5 -108/-114, 154 -102/-121, 154.5 +103/-127, 155 +109/-134
 Mon 12/28 07:00 PM | Washington State @ LSU
-  SPREAD: Washington State +21 (-113) / LSU -21 (-104) | open LSU -21 | move 0
-  ALT SPREADS (LSU): -22 +115/-137, -21.5 +105/-125, -20.5 -115/-103, -20 -125/+105
-  TOTAL: 152.5 O -112 / U -108 | open 152.5 | move 0
-  ALT TOTALS (O/U): 151.5 -126/+102, 152 -120/-103, 153 -107/-115, 153.5 -101/-122
+  SPREAD: Washington State +21 (-115) / LSU -21 (-102) | open LSU -21 | move 0
+  ALT SPREADS (LSU): -22 +117/-139, -21.5 +107/-127, -20.5 -113/-105, -20 -123/+104
+  TOTAL: 152.5 O -111 / U -109 | open 152.5 | move 0
+  ALT TOTALS (O/U): 151.5 -126/+102, 152 -119/-103, 153 -106/-116, 153.5 -101/-122
 Mon 12/28 07:00 PM | UL - Monroe @ Oklahoma
   SPREAD: UL - Monroe +27.5 (-117) / Oklahoma -27.5 (+100) | open Oklahoma -27.5 | move 0
   ALT SPREADS (Oklahoma): -28.5 +119/-142, -28 +109/-130, -27 -111/-107, -26.5 -121/+102
