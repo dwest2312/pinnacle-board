@@ -1606,3 +1606,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-28T21:39:16+00:00,1642460954,Mon 01/04 07:15 PM,Houston Texans,Green Bay Packers,3.5,-109,-103,44.0,101,-118
 2026-12-28T22:11:29+00:00,1642371471,Sun 01/03 12:00 PM,Buffalo Bills,Miami Dolphins,-17.0,-103,-109,44.0,-103,-113
 2026-12-28T22:11:29+00:00,1642378931,Sun 01/03 03:05 PM,Las Vegas Raiders,Arizona Cardinals,-5.5,-105,-107,46.5,-108,-108
+2026-12-28T22:43:40+00:00,1642170385,Mon 12/28 07:15 PM,New York Giants,Detroit Lions,7.5,-115,104,50.5,-107,-105
+2026-12-28T22:43:40+00:00,1642371471,Sun 01/03 12:00 PM,Buffalo Bills,Miami Dolphins,-17.0,-103,-109,44.0,-105,-111
+2026-12-28T22:59:44+00:00,1642170385,Mon 12/28 07:15 PM,New York Giants,Detroit Lions,7.5,-115,104,50.5,-112,-101
