@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Mon Dec 28, 05:48 PM CT
+PINNACLE BOARD - updated Mon Dec 28, 05:56 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (15 games) ==
 Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
   SPREAD: New York Giants +7.5 (-115) / Detroit Lions -7.5 (+104) | open Detroit Lions -6 | move -1.5 | last line move 10:08 AM
-  ALT SPREADS (Detroit Lions): -10 +139/-159, -9.5 +124/-142, -9 +121/-137, -8.5 +116/-131, -8 +110/-123, -7 -108/-103, -6.5 -121/+107, -6 -132/+116, -5.5 -139/+122, -5 -147/+129
+  ALT SPREADS (Detroit Lions): -10 +139/-159, -9.5 +124/-142, -9 +121/-137, -8.5 +117/-131, -8 +110/-123, -7 -108/-103, -6.5 -121/+107, -6 -132/+116, -5.5 -139/+122, -5 -147/+129
   TOTAL: 50.5 O -110 / U -102 | open 49 | move +1.5 | last line move 10:08 AM
-  ALT TOTALS (O/U): 48 -159/+137, 48.5 -148/+129, 49 -138/+120, 49.5 -129/+112, 50 -120/+105, 51 -103/-111, 51.5 +104/-120, 52 +111/-128, 52.5 +119/-137, 53 +127/-147
+  ALT TOTALS (O/U): 48 -158/+137, 48.5 -148/+128, 49 -138/+120, 49.5 -129/+112, 50 -120/+105, 51 -103/-112, 51.5 +105/-120, 52 +112/-128, 52.5 +120/-137, 53 +127/-147
 Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
   SPREAD: Baltimore Ravens +8 (-106) / Cincinnati Bengals -8 (-106) | open Cincinnati Bengals -7.5 | move -0.5 | last line move 03:23 PM
   ALT SPREADS (Cincinnati Bengals): -10.5 +126/-147, -10 +116/-135, -9.5 +107/-124, -9 +104/-119, -8.5 +101/-114, -7.5 -114/+101, -7 -128/+112, -6.5 -142/+122, -6 -153/+131, -5.5 -166/+141
@@ -44,10 +44,10 @@ Sun 01/03 12:00 PM | Buffalo Bills @ Miami Dolphins
   TOTAL: 44 O -105 / U -111 | open 46.5 | move -2.5 | last line move 04:11 PM
   ALT TOTALS (O/U): 41.5 -151/+126, 42 -141/+118, 42.5 -132/+110, 43 -123/+103, 43.5 -115/-104, 44.5 +102/-121, 45 +109/-130, 45.5 +117/-139, 46 +125/-150, 46.5 +133/-160
 Sun 01/03 12:00 PM | Minnesota Vikings @ New York Jets
-  SPREAD: Minnesota Vikings -4 (-109) / New York Jets +4 (-103) | open New York Jets +3.5 | move +0.5 | last line move 03:39 PM
-  ALT SPREADS (New York Jets): +1.5 +158/-186, +2 +151/-178, +2.5 +144/-169, +3 +125/-144, +3.5 +104/-119, +4.5 -112/-101, +5 -119/+104, +5.5 -125/+108, +6 -136/+117, +6.5 -147/+126
+  SPREAD: Minnesota Vikings -4 (-114) / New York Jets +4 (+102) | open New York Jets +3.5 | move +0.5 | last line move 03:39 PM
+  ALT SPREADS (New York Jets): +1.5 +163/-194, +2 +157/-185, +2.5 +150/-176, +3 +131/-151, +3.5 +109/-124, +4.5 -107/-106, +5 -114/-100, +5.5 -120/+104, +6 -130/+112, +6.5 -141/+121
   TOTAL: 37.5 O -110 / U -106 | open 39.5 | move -2 | last line move 11:08 PM
-  ALT TOTALS (O/U): 35 -158/+131, 35.5 -148/+123, 36 -138/+115, 36.5 -129/+108, 37 -120/+101, 38 -103/-116, 38.5 +105/-125, 39 +112/-133, 39.5 +120/-143, 40 +127/-153
+  ALT TOTALS (O/U): 35 -158/+132, 35.5 -148/+124, 36 -138/+115, 36.5 -129/+108, 37 -120/+101, 38 -103/-116, 38.5 +104/-124, 39 +112/-133, 39.5 +119/-143, 40 +127/-153
 Sun 01/03 12:00 PM | Los Angeles Rams @ Tampa Bay Buccaneers
   SPREAD: Los Angeles Rams -3.5 (-111) / Tampa Bay Buccaneers +3.5 (-101) | open Tampa Bay Buccaneers +3.5 | move 0
   ALT SPREADS (Tampa Bay Buccaneers): +1 +158/-186, +1.5 +150/-176, +2 +143/-168, +2.5 +139/-161, +3 +120/-136, +4 -110/-103, +4.5 -119/+104, +5 -126/+109, +5.5 -132/+114, +6 -144/+124
