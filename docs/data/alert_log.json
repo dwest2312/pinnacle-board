@@ -446,7 +446,7 @@
 "title": "Over 231.5, Timberwolves at Nuggets",
 "last": [
 229.5,
--106
+-105
 ]
 },
 "1642675300|prop|True": {
@@ -464,7 +464,7 @@
 "title": "Jamal Shead over 4.5 assists",
 "last": [
 4.5,
--158
+-167
 ]
 },
 "1642596721|prop|True": {
@@ -536,7 +536,7 @@
 "title": "Under 229.5, Timberwolves at Nuggets",
 "last": [
 229.5,
--106
+-107
 ]
 },
 "1642509067|spread|heavy|False": {
@@ -554,7 +554,7 @@
 "title": "Nuggets -5.5, Timberwolves at Nuggets",
 "last": [
 -6.0,
--108
+-109
 ]
 }
 }
