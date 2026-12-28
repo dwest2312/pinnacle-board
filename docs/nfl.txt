@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Sun Dec 27, 07:14 PM CT
+PINNACLE BOARD - updated Sun Dec 27, 07:22 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NFL (12 games) ==
+== NFL (13 games) ==
 Sun 12/27 12:00 PM | Tampa Bay Buccaneers @ Atlanta Falcons
   SPREAD: Tampa Bay Buccaneers -3.5 (+106) / Atlanta Falcons +3.5 (-117) | open Atlanta Falcons +2.5 | move +1 | last line move 07:59 PM
   ALT SPREADS (Atlanta Falcons): +1 +142/-163, +1.5 +135/-155, +2 +129/-147, +2.5 +125/-141, +3 +105/-117, +4 -126/+113, +4.5 -136/+121, +5 -144/+127, +5.5 -152/+133, +6 -163/+142
@@ -44,10 +44,10 @@ Sun 12/27 03:25 PM | San Francisco 49ers @ Kansas City Chiefs
   TOTAL: 47 O -114 / U +102 | open 47 | move 0
   ALT TOTALS (O/U): 44.5 -165/+143, 45 -155/+134, 45.5 -144/+125, 46 -134/+117, 46.5 -125/+109, 47.5 -107/-107, 48 +100/-115, 48.5 +107/-123, 49 +115/-132, 49.5 +122/-141
 Sun 12/27 07:20 PM | Jacksonville Jaguars @ Dallas Cowboys
-  SPREAD: Jacksonville Jaguars -3 (-101) / Dallas Cowboys +3 (-109) | open Dallas Cowboys +3.5 | move -0.5 | last line move 06:34 PM
-  ALT SPREADS (Dallas Cowboys): +1 +131/-149, +1.5 +124/-141, +2 +118/-133, +2.5 +112/-125, +3.5 -136/+121, +4 -147/+130, +4.5 -157/+137, +5 -165/+144, +5.5 -172/+150
-  TOTAL: 56.5 O -115 / U +102 | open 54 | move +2.5 | last line move 11:58 AM
-  ALT TOTALS (O/U): 54 -166/+143, 54.5 -155/+134, 55 -144/+125, 55.5 -135/+117, 56 -125/+109, 57 -107/-107, 57.5 -100/-115, 58 +107/-122, 58.5 +114/-131, 59 +122/-140
+  SPREAD: Jacksonville Jaguars -3 (+100) / Dallas Cowboys +3 (-110) | open Dallas Cowboys +3.5 | move -0.5 | last line move 06:34 PM
+  ALT SPREADS (Dallas Cowboys): +1 +129/-148, +1.5 +123/-140, +2 +116/-131, +2.5 +111/-124, +3.5 -137/+123, +4 -149/+131, +4.5 -158/+138, +5 -166/+145, +5.5 -174/+151
+  TOTAL: 56.5 O -111 / U -102 | open 54 | move +2.5 | last line move 11:58 AM
+  ALT TOTALS (O/U): 54 -159/+138, 54.5 -149/+129, 55 -139/+121, 55.5 -130/+113, 56 -121/+105, 57 -103/-111, 57.5 +104/-119, 58 +111/-127, 58.5 +119/-137, 59 +127/-146
 Mon 12/28 07:15 PM | New York Giants @ Detroit Lions
   SPREAD: New York Giants +6 (-102) / Detroit Lions -6 (-110) | open Detroit Lions -6 | move 0 | last line move 07:28 PM
   ALT SPREADS (Detroit Lions): -8.5 +131/-153, -8 +125/-145, -7.5 +117/-135, -7 +107/-123, -6.5 -103/-110, -5.5 -118/+104, -5 -125/+109, -4.5 -131/+113, -4 -140/+121, -3.5 -148/+127
@@ -63,3 +63,8 @@ Sat 01/02 07:00 PM | Kansas City Chiefs @ Los Angeles Chargers
   ALT SPREADS (Los Angeles Chargers): +6 +132/-154, +6.5 +122/-142, +7 +110/-127, +7.5 -100/-114, +8 -106/-107, +9 -117/+103, +9.5 -123/+107, +10 -136/+117, +10.5 -148/+127, +11 -158/+136
   TOTAL: 45.5 O -108 / U -108 | open 45.5 | move 0
   ALT TOTALS (O/U): 43 -156/+130, 43.5 -146/+122, 44 -136/+114, 44.5 -127/+107, 45 -118/-101, 46 -101/-117, 46.5 +106/-126, 47 +113/-135, 47.5 +121/-145, 48 +129/-155
+Sun 01/03 12:00 PM | Minnesota Vikings @ New York Jets
+  SPREAD: Minnesota Vikings -3.5 (-107) / New York Jets +3.5 (-105) | open New York Jets +3.5 | move 0
+  ALT SPREADS (New York Jets): +1 +161/-190, +1.5 +146/-171, +2 +139/-163, +2.5 +133/-154, +3 +113/-129, +4 -114/+101, +4.5 -124/+108, +5 -130/+112, +5.5 -135/+117, +6 -147/+126
+  TOTAL: 39.5 O -108 / U -108 | open 39.5 | move 0
+  ALT TOTALS (O/U): 37 -155/+129, 37.5 -145/+122, 38 -135/+113, 38.5 -127/+106, 39 -118/-101, 40 -101/-118, 40.5 +106/-127, 41 +113/-135, 41.5 +121/-145, 42 +129/-155
