@@ -517,8 +517,8 @@
 "sent": "2026-12-28T17:05:13+00:00",
 "title": "Under 223.5, Pelicans at Raptors",
 "last": [
-222.5,
-102
+223.5,
+-110
 ]
 },
 "1642509067|total|move|False": {
@@ -554,7 +554,7 @@
 "title": "Nuggets -5.5, Timberwolves at Nuggets",
 "last": [
 -6.5,
--107
+-109
 ]
 }
 }
