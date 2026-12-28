@@ -1505,3 +1505,13 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-28T02:02:41+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-108,-104,45.5,-108,-108
 2026-12-28T02:18:47+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,7.5,-115,102,50.5,-114,-102
 2026-12-28T02:18:47+00:00,1642362393,Sun 01/03 07:20 PM,Denver Broncos,New England Patriots,-3.5,102,-114,38.5,-108,-108
+2026-12-28T02:34:55+00:00,1642170385,Mon 12/28 07:15 PM,New York Giants,Detroit Lions,6.0,106,-119,50.0,-109,-105
+2026-12-28T02:34:55+00:00,1642327016,Sat 01/02 07:00 PM,Kansas City Chiefs,Los Angeles Chargers,-8.5,100,-113,45.5,-100,-116
+2026-12-28T02:34:55+00:00,1642371472,Sun 01/03 12:00 PM,Minnesota Vikings,New York Jets,-3.5,-108,-104,39.5,-103,-113
+2026-12-28T02:34:55+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-109,-103,45.5,-105,-112
+2026-12-28T02:34:55+00:00,1642362393,Sun 01/03 07:20 PM,Denver Broncos,New England Patriots,-3.5,103,-116,38.5,-108,-108
+2026-12-28T02:51:03+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,7.5,-108,-104,50.5,-114,-102
+2026-12-28T02:51:03+00:00,1642371473,Sun 01/03 12:00 PM,New Orleans Saints,Atlanta Falcons,-2.5,-126,112,45.0,-107,-109
+2026-12-28T02:51:03+00:00,1642371472,Sun 01/03 12:00 PM,Minnesota Vikings,New York Jets,-3.5,-107,-105,39.5,104,-122
+2026-12-28T02:51:03+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-109,-103,45.5,100,-117
+2026-12-28T02:51:03+00:00,1642362393,Sun 01/03 07:20 PM,Denver Broncos,New England Patriots,-3.5,105,-118,38.5,-108,-108
