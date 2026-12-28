@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 07:27 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 07:35 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -24,8 +24,8 @@ Sun 01/03 12:00 PM | New Orleans Saints @ Atlanta Falcons
   TOTAL: 45 O -107 / U -109 | open 45 | move 0
   ALT TOTALS (O/U): 42.5 -154/+128, 43 -144/+120, 43.5 -134/+113, 44 -125/+105, 44.5 -117/-102, 45.5 -100/-119, 46 +107/-128, 46.5 +114/-137, 47 +122/-147, 47.5 +130/-157
 Sun 01/03 12:00 PM | Seattle Seahawks @ Carolina Panthers
-  SPREAD: Seattle Seahawks -3.5 (+103) / Carolina Panthers +3.5 (-116) | open Carolina Panthers +3.5 | move 0
-  ALT SPREADS (Carolina Panthers): +1 +142/-167, +1.5 +135/-158, +2 +129/-150, +2.5 +124/-143, +3 +105/-119, +4 -126/+111, +4.5 -135/+118, +5 -143/+123, +5.5 -150/+128, +6 -161/+138
+  SPREAD: Seattle Seahawks -3.5 (+102) / Carolina Panthers +3.5 (-115) | open Carolina Panthers +3.5 | move 0
+  ALT SPREADS (Carolina Panthers): +1 +145/-170, +1.5 +137/-161, +2 +131/-152, +2.5 +126/-146, +3 +106/-121, +4 -124/+109, +4.5 -133/+116, +5 -141/+121, +5.5 -148/+127, +6 -159/+136
   TOTAL: 45.5 O -107 / U -109 | open 45.5 | move 0
   ALT TOTALS (O/U): 43 -155/+129, 43.5 -145/+121, 44 -135/+113, 44.5 -126/+106, 45 -117/-101, 46 -100/-118, 46.5 +107/-127, 47 +114/-136, 47.5 +122/-146, 48 +130/-156
 Sun 01/03 12:00 PM | Indianapolis Colts @ Cleveland Browns
@@ -116,8 +116,8 @@ Wed 12/30 06:30 PM | Miami Florida @ Utah
   TOTAL: 59.5 O -105 / U -113 | open 59.5 | move 0 | last line move 01:41 PM
   ALT TOTALS (O/U): 57.5 -137/+111, 58 -129/+105, 58.5 -121/-102, 59 -114/-108, 60 -103/-120, 60.5 +100/-124, 61 +106/-132, 61.5 +112/-139
 Thu 12/31 11:00 AM | Florida @ Nebraska
-  SPREAD: Florida -2.5 (-107) / Nebraska +2.5 (-109) | open Nebraska +3 | move -0.5 | last line move 06:07 AM
-  ALT SPREADS (Nebraska): +1 +106/-128, +1.5 -100/-121, +2 -105/-115, +3 -131/+108, +3.5 -152/+124, +4 -163/+133, +4.5 -171/+139
+  SPREAD: Florida -2.5 (-115) / Nebraska +2.5 (-101) | open Nebraska +3 | move -0.5 | last line move 06:07 AM
+  ALT SPREADS (Nebraska): +1 +113/-137, +1.5 +106/-129, +2 +102/-123, +3 -122/+101, +3.5 -143/+117, +4 -153/+125, +4.5 -161/+132
   TOTAL: 47 O -108 / U -110 | open 47 | move 0
   ALT TOTALS (O/U): 45 -135/+109, 45.5 -125/+101, 46 -121/-102, 46.5 -117/-105, 47.5 -103/-119, 48 +104/-128, 48.5 +110/-136, 49 +116/-144
 Thu 12/31 01:00 PM | SMU @ UCLA
@@ -188,10 +188,10 @@ Sun 12/27 08:10 PM | Memphis Grizzlies @ Los Angeles Lakers
   TOTAL: 223.5 O -106 / U -106 | open 221.5 | move +2 | last line move 07:30 PM
   ALT TOTALS (O/U): 221 -137/+120, 221.5 -130/+114, 222 -124/+108, 222.5 -118/+103, 223 -112/-102, 224 -102/-113, 224.5 +103/-118, 225 +108/-124, 225.5 +113/-130, 226 +119/-137
 Mon 12/28 06:40 PM | New Orleans Pelicans @ Toronto Raptors
-  SPREAD: New Orleans Pelicans +4.5 (-109) / Toronto Raptors -4.5 (-101) | open Toronto Raptors -6 | move +1.5 | last line move 01:17 AM
-  ALT SPREADS (Toronto Raptors): -7 +142/-162, -6.5 +133/-150, -6 +124/-140, -5.5 +116/-130, -5 +107/-120, -4 -111/-101, -3.5 -120/+107, -3 -130/+115, -2.5 -139/+123, -2 -148/+131
-  TOTAL: 223.5 O -102 / U -110 | open 223.5 | move 0
-  ALT TOTALS (O/U): 221 -131/+114, 221.5 -125/+109, 222 -119/+104, 222.5 -113/-101, 223 -108/-106, 224 +102/-116, 224.5 +106/-122, 225 +112/-128, 225.5 +116/-134, 226 +122/-141
+  SPREAD: New Orleans Pelicans +4.5 (-108) / Toronto Raptors -4.5 (-102) | open Toronto Raptors -6 | move +1.5 | last line move 01:17 AM
+  ALT SPREADS (Toronto Raptors): -7 +141/-160, -6.5 +131/-149, -6 +123/-139, -5.5 +114/-129, -5 +106/-119, -4 -112/-100, -3.5 -122/+108, -3 -131/+116, -2.5 -140/+124, -2 -150/+132
+  TOTAL: 223.5 O -103 / U -110 | open 223.5 | move 0
+  ALT TOTALS (O/U): 221 -132/+115, 221.5 -125/+109, 222 -120/+104, 222.5 -114/-101, 223 -109/-105, 224 +101/-116, 224.5 +106/-121, 225 +111/-128, 225.5 +116/-133, 226 +122/-141
 Mon 12/28 07:10 PM | Cleveland Cavaliers @ Boston Celtics
   SPREAD: Cleveland Cavaliers +10.5 (-106) / Boston Celtics -10.5 (-104) | open Boston Celtics -10.5 | move 0
   ALT SPREADS (Boston Celtics): -13 +138/-157, -12.5 +129/-146, -12 +121/-136, -11.5 +112/-126, -11 +104/-117, -10 -114/+102, -9.5 -124/+110, -9 -134/+118, -8.5 -143/+127, -8 -154/+136
