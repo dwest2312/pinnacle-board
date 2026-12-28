@@ -3361,5 +3361,24 @@
 29.5,
 -117
 ]
+},
+"1642596733|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "New York Giants",
+"h": "Detroit Lions",
+"t": "2026-12-29T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Isaiah Likely",
+"side": "over",
+"line": 53.5,
+"price": -115,
+"f": 0.5063,
+"open": 52.5,
+"at": "2026-12-28T16:41:04+00:00",
+"last": [
+53.5,
+-115
+]
 }
 }
