@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 03:58 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 04:06 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -69,14 +69,12 @@ Mon 12/28 07:10 PM | Cleveland Cavaliers @ Boston Celtics
   TOTAL: 222.5 O -107 / U -107 | open 223.5 | move -1 | last line move 01:33 AM
   ALT TOTALS (O/U): 220 -137/+117, 220.5 -130/+111, 221 -124/+107, 221.5 -118/+101, 222 -113/-103, 223 -103/-114, 223.5 +102/-119, 224 +107/-125, 224.5 +111/-130, 225 +117/-137
 Mon 12/28 08:10 PM | Golden State Warriors @ Phoenix Suns
-  SPREAD: Golden State Warriors +9.5 (-103) / Phoenix Suns -9.5 (-109) | open Phoenix Suns -9.5 | move 0
-  ALT SPREADS (Phoenix Suns): -12 +132/-153, -11.5 +123/-142, -11 +115/-133, -10.5 +107/-123, -10 -101/-114, -9 -120/+104, -8.5 -130/+113, -8 -140/+121, -7.5 -150/+130, -7 -161/+139
-  TOTAL: 219.5 O -106 / U -108 | open 218.5 | move +1 | last line move 03:34 AM
-  ALT TOTALS (O/U): 217 -135/+115, 217.5 -128/+110, 218 -123/+105, 218.5 -117/+100, 219 -112/-104, 220 -102/-115, 220.5 +103/-120, 221 +108/-127, 221.5 +113/-132, 222 +119/-140
+  SPREAD: Golden State Warriors +9.5 (-101) / Phoenix Suns -9.5 (-112) | open Phoenix Suns -9.5 | move 0
+  ALT SPREADS (Phoenix Suns): -12 +129/-149, -11.5 +120/-138, -11 +113/-129, -10.5 +105/-120, -10 -103/-111, -9 -123/+107, -8.5 -133/+116, -8 -144/+125, -7.5 -154/+133, -7 -166/+143
+  TOTAL: 219.5 O -105 / U -109 | open 218.5 | move +1 | last line move 03:34 AM
+  ALT TOTALS (O/U): 217 -135/+115, 217.5 -128/+110, 218 -123/+105, 218.5 -117/+100, 219 -112/-104, 220 -101/-115, 220.5 +103/-120, 221 +108/-127, 221.5 +113/-132, 222 +119/-140
 Mon 12/28 09:40 PM | Minnesota Timberwolves @ Denver Nuggets
   SPREAD: Minnesota Timberwolves +5.5 (-107) / Denver Nuggets -5.5 (-105) | open Denver Nuggets -5.5 | move 0
   ALT SPREADS (Denver Nuggets): -8 +137/-159, -7.5 +128/-148, -7 +120/-138, -6.5 +112/-128, -6 +103/-118, -5 -115/+101, -4.5 -125/+109, -4 -134/+117, -3.5 -144/+125, -3 -155/+134
   TOTAL: 230 O -106 / U -108 | open 230 | move 0
   ALT TOTALS (O/U): 227.5 -134/+115, 228 -129/+110, 228.5 -122/+105, 229 -117/+100, 229.5 -112/-104, 230.5 -102/-115, 231 +103/-120, 231.5 +107/-126, 232 +113/-132, 232.5 +117/-138
-
-ERRORS: NFL: HTTP Error 403: Forbidden

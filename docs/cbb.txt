@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 03:58 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 04:06 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -23,5 +23,3 @@ Mon 12/28 09:00 PM | Cornell @ Washington
   ALT SPREADS (Washington): -16.5 +124/-149, -16 +115/-137, -15.5 +106/-126, -15 -104/-114, -14 -128/+108, -13.5 -141/+118, -13 -154/+128, -12.5 -167/+139
   TOTAL: 159 O -114 / U -106 | open 159 | move 0
   ALT TOTALS (O/U): 157 -143/+115, 157.5 -135/+109, 158 -129/+104, 158.5 -122/-101, 159.5 -108/-114, 160 -102/-121, 160.5 +103/-127, 161 +109/-134
-
-ERRORS: NFL: HTTP Error 403: Forbidden

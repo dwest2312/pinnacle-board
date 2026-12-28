@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 03:58 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 04:06 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -55,9 +55,9 @@ Sun 01/03 12:00 PM | Los Angeles Rams @ Tampa Bay Buccaneers
   ALT TOTALS (O/U): 38 -147/+123, 38.5 -138/+115, 39 -128/+108, 39.5 -120/+101, 40 -112/-106, 41 +104/-124, 41.5 +112/-134, 42 +120/-143, 42.5 +128/-154, 43 +136/-165
 Sun 01/03 12:00 PM | Pittsburgh Steelers @ Tennessee Titans
   SPREAD: Pittsburgh Steelers -2 (+104) / Tennessee Titans +2 (-117) | open Tennessee Titans +2 | move 0
-  ALT SPREADS (Tennessee Titans): -1 +111/-129, +1 -105/-109, +1.5 -111/-102, +2.5 -123/+108, +3 -151/+130, +3.5 -176/+150, +4 -185/+156, +4.5 -193/+163
+  ALT SPREADS (Tennessee Titans): -1 +111/-128, +1 -106/-108, +1.5 -112/-101, +2.5 -123/+109, +3 -151/+131, +3.5 -177/+150, +4 -185/+157, +4.5 -194/+164
   TOTAL: 38.5 O -101 / U -116 | open 38.5 | move 0
-  ALT TOTALS (O/U): 36 -144/+121, 36.5 -135/+113, 37 -126/+106, 37.5 -118/-101, 38 -110/-108, 39 +106/-126, 39.5 +114/-136, 40 +122/-146, 40.5 +130/-157, 41 +139/-168
+  ALT TOTALS (O/U): 36 -145/+121, 36.5 -135/+114, 37 -126/+106, 37.5 -118/-101, 38 -110/-108, 39 +106/-126, 39.5 +114/-136, 40 +121/-145, 40.5 +130/-156, 41 +139/-167
 Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals
   SPREAD: Las Vegas Raiders -5.5 (-113) / Arizona Cardinals +5.5 (+101) | open Arizona Cardinals +5.5 | move 0
   ALT SPREADS (Arizona Cardinals): +3 +150/-176, +3.5 +127/-148, +4 +118/-137, +4.5 +111/-127, +5 +106/-120, +6 -109/-104, +6.5 -119/+104, +7 -133/+115, +7.5 -149/+128, +8 -157/+135
@@ -243,10 +243,10 @@ Mon 12/28 07:10 PM | Cleveland Cavaliers @ Boston Celtics
   TOTAL: 222.5 O -107 / U -107 | open 223.5 | move -1 | last line move 01:33 AM
   ALT TOTALS (O/U): 220 -137/+117, 220.5 -130/+111, 221 -124/+107, 221.5 -118/+101, 222 -113/-103, 223 -103/-114, 223.5 +102/-119, 224 +107/-125, 224.5 +111/-130, 225 +117/-137
 Mon 12/28 08:10 PM | Golden State Warriors @ Phoenix Suns
-  SPREAD: Golden State Warriors +9.5 (-103) / Phoenix Suns -9.5 (-109) | open Phoenix Suns -9.5 | move 0
-  ALT SPREADS (Phoenix Suns): -12 +132/-153, -11.5 +123/-142, -11 +115/-133, -10.5 +107/-123, -10 -101/-114, -9 -120/+104, -8.5 -130/+113, -8 -140/+121, -7.5 -150/+130, -7 -161/+139
-  TOTAL: 219.5 O -106 / U -108 | open 218.5 | move +1 | last line move 03:34 AM
-  ALT TOTALS (O/U): 217 -135/+115, 217.5 -128/+110, 218 -123/+105, 218.5 -117/+100, 219 -112/-104, 220 -102/-115, 220.5 +103/-120, 221 +108/-127, 221.5 +113/-132, 222 +119/-140
+  SPREAD: Golden State Warriors +9.5 (-101) / Phoenix Suns -9.5 (-112) | open Phoenix Suns -9.5 | move 0
+  ALT SPREADS (Phoenix Suns): -12 +129/-149, -11.5 +120/-138, -11 +113/-129, -10.5 +105/-120, -10 -103/-111, -9 -123/+107, -8.5 -133/+116, -8 -144/+125, -7.5 -154/+133, -7 -166/+143
+  TOTAL: 219.5 O -105 / U -109 | open 218.5 | move +1 | last line move 03:34 AM
+  ALT TOTALS (O/U): 217 -135/+115, 217.5 -128/+110, 218 -123/+105, 218.5 -117/+100, 219 -112/-104, 220 -101/-115, 220.5 +103/-120, 221 +108/-127, 221.5 +113/-132, 222 +119/-140
 Mon 12/28 09:40 PM | Minnesota Timberwolves @ Denver Nuggets
   SPREAD: Minnesota Timberwolves +5.5 (-107) / Denver Nuggets -5.5 (-105) | open Denver Nuggets -5.5 | move 0
   ALT SPREADS (Denver Nuggets): -8 +137/-159, -7.5 +128/-148, -7 +120/-138, -6.5 +112/-128, -6 +103/-118, -5 -115/+101, -4.5 -125/+109, -4 -134/+117, -3.5 -144/+125, -3 -155/+134
@@ -274,5 +274,3 @@ Mon 12/28 09:00 PM | Cornell @ Washington
   ALT SPREADS (Washington): -16.5 +124/-149, -16 +115/-137, -15.5 +106/-126, -15 -104/-114, -14 -128/+108, -13.5 -141/+118, -13 -154/+128, -12.5 -167/+139
   TOTAL: 159 O -114 / U -106 | open 159 | move 0
   ALT TOTALS (O/U): 157 -143/+115, 157.5 -135/+109, 158 -129/+104, 158.5 -122/-101, 159.5 -108/-114, 160 -102/-121, 160.5 +103/-127, 161 +109/-134
-
-ERRORS: NFL: HTTP Error 403: Forbidden

@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 03:58 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 04:06 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -55,9 +55,9 @@ Sun 01/03 12:00 PM | Los Angeles Rams @ Tampa Bay Buccaneers
   ALT TOTALS (O/U): 38 -147/+123, 38.5 -138/+115, 39 -128/+108, 39.5 -120/+101, 40 -112/-106, 41 +104/-124, 41.5 +112/-134, 42 +120/-143, 42.5 +128/-154, 43 +136/-165
 Sun 01/03 12:00 PM | Pittsburgh Steelers @ Tennessee Titans
   SPREAD: Pittsburgh Steelers -2 (+104) / Tennessee Titans +2 (-117) | open Tennessee Titans +2 | move 0
-  ALT SPREADS (Tennessee Titans): -1 +111/-129, +1 -105/-109, +1.5 -111/-102, +2.5 -123/+108, +3 -151/+130, +3.5 -176/+150, +4 -185/+156, +4.5 -193/+163
+  ALT SPREADS (Tennessee Titans): -1 +111/-128, +1 -106/-108, +1.5 -112/-101, +2.5 -123/+109, +3 -151/+131, +3.5 -177/+150, +4 -185/+157, +4.5 -194/+164
   TOTAL: 38.5 O -101 / U -116 | open 38.5 | move 0
-  ALT TOTALS (O/U): 36 -144/+121, 36.5 -135/+113, 37 -126/+106, 37.5 -118/-101, 38 -110/-108, 39 +106/-126, 39.5 +114/-136, 40 +122/-146, 40.5 +130/-157, 41 +139/-168
+  ALT TOTALS (O/U): 36 -145/+121, 36.5 -135/+114, 37 -126/+106, 37.5 -118/-101, 38 -110/-108, 39 +106/-126, 39.5 +114/-136, 40 +121/-145, 40.5 +130/-156, 41 +139/-167
 Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals
   SPREAD: Las Vegas Raiders -5.5 (-113) / Arizona Cardinals +5.5 (+101) | open Arizona Cardinals +5.5 | move 0
   ALT SPREADS (Arizona Cardinals): +3 +150/-176, +3.5 +127/-148, +4 +118/-137, +4.5 +111/-127, +5 +106/-120, +6 -109/-104, +6.5 -119/+104, +7 -133/+115, +7.5 -149/+128, +8 -157/+135
@@ -78,5 +78,3 @@ Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers
   ALT SPREADS (Green Bay Packers): -7 +149/-175, -6.5 +133/-155, -6 +125/-146, -5.5 +116/-134, -5 +112/-128, -4 -101/-112, -3.5 -110/-104, -3 -133/+115, -2.5 -159/+136, -2 -168/+143
   TOTAL: 45 O -108 / U -108 | open 45 | move 0
   ALT TOTALS (O/U): 42.5 -156/+129, 43 -145/+122, 43.5 -135/+114, 44 -127/+106, 44.5 -118/-101, 45.5 -101/-118, 46 +106/-126, 46.5 +113/-135, 47 +121/-145, 47.5 +129/-155
-
-ERRORS: NFL: HTTP Error 403: Forbidden
