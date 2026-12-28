@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 03:50 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 03:58 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -78,3 +78,5 @@ Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers
   ALT SPREADS (Green Bay Packers): -7 +149/-175, -6.5 +133/-155, -6 +125/-146, -5.5 +116/-134, -5 +112/-128, -4 -101/-112, -3.5 -110/-104, -3 -133/+115, -2.5 -159/+136, -2 -168/+143
   TOTAL: 45 O -108 / U -108 | open 45 | move 0
   ALT TOTALS (O/U): 42.5 -156/+129, 43 -145/+122, 43.5 -135/+114, 44 -127/+106, 44.5 -118/-101, 45.5 -101/-118, 46 +106/-126, 46.5 +113/-135, 47 +121/-145, 47.5 +129/-155
+
+ERRORS: NFL: HTTP Error 403: Forbidden

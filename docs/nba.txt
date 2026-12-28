@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 03:50 AM CT
+PINNACLE BOARD - updated Mon Dec 28, 03:58 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -78,3 +78,5 @@ Mon 12/28 09:40 PM | Minnesota Timberwolves @ Denver Nuggets
   ALT SPREADS (Denver Nuggets): -8 +137/-159, -7.5 +128/-148, -7 +120/-138, -6.5 +112/-128, -6 +103/-118, -5 -115/+101, -4.5 -125/+109, -4 -134/+117, -3.5 -144/+125, -3 -155/+134
   TOTAL: 230 O -106 / U -108 | open 230 | move 0
   ALT TOTALS (O/U): 227.5 -134/+115, 228 -129/+110, 228.5 -122/+105, 229 -117/+100, 229.5 -112/-104, 230.5 -102/-115, 231 +103/-120, 231.5 +107/-126, 232 +113/-132, 232.5 +117/-138
+
+ERRORS: NFL: HTTP Error 403: Forbidden
