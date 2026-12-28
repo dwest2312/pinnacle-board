@@ -443,7 +443,11 @@
 "line": 231.5,
 "price": -104,
 "sent": "2026-12-28T15:04:20+00:00",
-"title": "Over 231.5, Timberwolves at Nuggets"
+"title": "Over 231.5, Timberwolves at Nuggets",
+"last": [
+231.5,
+-104
+]
 },
 "1642675300|prop|True": {
 "kind": "prop",
@@ -457,6 +461,24 @@
 "line": 4.5,
 "price": -152,
 "sent": "2026-12-28T15:04:20+00:00",
-"title": "Jamal Shead over 4.5 assists"
+"title": "Jamal Shead over 4.5 assists",
+"last": [
+4.5,
+-152
+]
+},
+"1642596721|prop|True": {
+"kind": "prop",
+"l": "NFL",
+"a": "New York Giants",
+"h": "Detroit Lions",
+"t": "2026-12-29T01:15:00Z",
+"what": "Receptions",
+"p": "Isaiah Likely",
+"side": "over",
+"line": 4.5,
+"price": -155,
+"sent": "2026-12-28T15:12:29+00:00",
+"title": "Isaiah Likely over 4.5 receptions"
 }
 }
