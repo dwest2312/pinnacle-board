@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 09:09 PM CT
+PINNACLE BOARD - updated Mon Dec 28, 09:17 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -223,7 +223,7 @@ Tue 12/29 07:10 PM | Milwaukee Bucks @ Oklahoma City Thunder
   TOTAL: 224.5 O -108 / U -106 | open 224.5 | move 0
   ALT TOTALS (O/U): 222 -138/+118, 222.5 -131/+112, 223 -125/+107, 223.5 -119/+102, 224 -114/-102, 225 -104/-113, 225.5 +101/-118, 226 +106/-124, 226.5 +111/-129, 227 +116/-136
 
-== College Basketball (33 games) ==
+== College Basketball (40 games) ==
 Mon 12/28 04:00 PM | Charleston Southern @ Old Dominion
   SPREAD: Charleston Southern +11 (-106) / Old Dominion -11 (-110) | open Old Dominion -12.5 | move +1.5 | last line move 03:07 PM
   ALT SPREADS (Old Dominion): -13 +129/-155, -12.5 +119/-143, -12 +110/-131, -11.5 +100/-119, -10.5 -123/+103, -10 -135/+114, -9.5 -148/+124, -9 -161/+133
@@ -389,3 +389,38 @@ Tue 12/29 08:00 PM | Pacific @ Utah State
   ALT SPREADS (Utah State): -23.5 +110/-133, -23 +101/-122, -22 -120/-101, -21.5 -131/+108
   TOTAL: 153 O -107 / U -115 | open 153 | move 0
   ALT TOTALS (O/U): 152 -122/-103, 152.5 -115/-109, 153.5 -102/-123, 154 +103/-130
+Tue 12/29 09:00 PM | Samford @ Alabama
+  SPREAD: Samford +25.5 (-104) / Alabama -25.5 (-114) | open Alabama -25.5 | move 0
+  ALT SPREADS (Alabama): -26.5 +104/-126, -26 -105/-116, -25 -127/+105, -24.5 -139/+114
+  TOTAL: 168.5 O -111 / U -111 | open 168.5 | move 0
+  ALT TOTALS (O/U): 167.5 -126/+100, 168 -119/-105, 169 -106/-118, 169.5 -101/-124
+Tue 12/29 09:00 PM | Pepperdine @ Loyola Marymount
+  SPREAD: Pepperdine -2 (-105) / Loyola Marymount +2 (-113) | open Loyola Marymount +2 | move 0
+  ALT SPREADS (Loyola Marymount): -1 +115/-140, +1 +103/-125, +1.5 -103/-118, +2.5 -127/+105, +3 -140/+115, +3.5 -152/+125, +4 -166/+135
+  TOTAL: 145.5 O -120 / U -103 | open 145.5 | move 0
+  ALT TOTALS (O/U): 143.5 -150/+118, 144 -143/+113, 144.5 -135/+107, 145 -128/+102, 146 -114/-110, 146.5 -108/-117, 147 -102/-123, 147.5 +103/-130
+Tue 12/29 09:00 PM | South Dakota State @ Nevada
+  SPREAD: South Dakota State +18.5 (-109) / Nevada -18.5 (-109) | open Nevada -18.5 | move 0
+  ALT SPREADS (Nevada): -20.5 +129/-159, -20 +120/-146, -19.5 +110/-134, -19 +100/-122, -18 -123/+101, -17.5 -135/+111, -17 -147/+121, -16.5 -160/+130
+  TOTAL: 149 O -111 / U -111 | open 149 | move 0
+  ALT TOTALS (O/U): 147 -140/+111, 147.5 -132/+105, 148 -126/+100, 148.5 -119/-106, 149.5 -106/-119, 150 +100/-126, 150.5 +105/-132, 151 +111/-140
+Tue 12/29 09:00 PM | Princeton @ Saint Marys CA
+  SPREAD: Princeton +15 (-105) / Saint Marys CA -15 (-113) | open Saint Marys CA -15 | move 0
+  ALT SPREADS (Saint Marys CA): -17 +125/-153, -16.5 +116/-141, -16 +107/-129, -15.5 -103/-118, -14.5 -127/+105, -14 -140/+115, -13.5 -153/+125, -13 -166/+135
+  TOTAL: 153 O -115 / U -107 | open 153 | move 0
+  ALT TOTALS (O/U): 151 -145/+114, 151.5 -137/+109, 152 -131/+104, 152.5 -123/-102, 153.5 -110/-114, 154 -104/-121, 154.5 +102/-128, 155 +107/-135
+Tue 12/29 09:00 PM | Yale @ San Francisco
+  SPREAD: Yale +6 (-110) / San Francisco -6 (-108) | open San Francisco -6 | move 0
+  ALT SPREADS (San Francisco): -8 +130/-160, -7.5 +121/-148, -7 +111/-135, -6.5 +101/-123, -5.5 -122/+100, -5 -134/+110, -4.5 -146/+120, -4 -158/+129
+  TOTAL: 132.5 O -120 / U -103 | open 132.5 | move 0
+  ALT TOTALS (O/U): 130.5 -149/+118, 131 -142/+113, 131.5 -135/+107, 132 -128/+102, 133 -114/-110, 133.5 -107/-117, 134 -101/-124, 134.5 +104/-130
+Tue 12/29 09:00 PM | San Diego State @ UCLA
+  SPREAD: San Diego State +9.5 (-107) / UCLA -9.5 (-111) | open UCLA -9.5 | move 0
+  ALT SPREADS (UCLA): -11.5 +127/-156, -11 +118/-144, -10.5 +108/-132, -10 -101/-120, -9 -125/+103, -8.5 -137/+113, -8 -150/+123, -7.5 -163/+132
+  TOTAL: 148.5 O -109 / U -113 | open 148.5 | move 0
+  ALT TOTALS (O/U): 146.5 -137/+109, 147 -131/+104, 147.5 -124/-101, 148 -117/-107, 149 -104/-121, 149.5 +101/-127, 150 +107/-135, 150.5 +112/-141
+Tue 12/29 09:00 PM | Air Force @ Utah
+  SPREAD: Air Force +12 (-104) / Utah -12 (-115) | open Utah -12 | move 0
+  ALT SPREADS (Utah): -14 +123/-151, -13.5 +114/-139, -13 +105/-128, -12.5 -104/-116, -11.5 -129/+106, -11 -142/+116, -10.5 -155/+127, -10 -168/+137
+  TOTAL: 162 O -117 / U -106 | open 162 | move 0
+  ALT TOTALS (O/U): 160 -146/+116, 160.5 -139/+110, 161 -132/+105, 161.5 -125/-101, 162.5 -111/-113, 163 -105/-120, 163.5 +101/-126, 164 +106/-134
