@@ -569,6 +569,10 @@
 "line": -5.0,
 "price": -114,
 "sent": "2026-12-29T03:25:40+00:00",
-"title": "Hawks -5, Bulls at Hawks"
+"title": "Hawks -5, Bulls at Hawks",
+"last": [
+-5.0,
+-114
+]
 }
 }
