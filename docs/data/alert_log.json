@@ -446,7 +446,7 @@
 "title": "Over 231.5, Timberwolves at Nuggets",
 "last": [
 229.5,
--106
+-105
 ]
 },
 "1642675300|prop|True": {
@@ -536,7 +536,7 @@
 "title": "Under 229.5, Timberwolves at Nuggets",
 "last": [
 229.5,
--106
+-107
 ]
 },
 "1642509067|spread|heavy|False": {
@@ -554,7 +554,7 @@
 "title": "Nuggets -5.5, Timberwolves at Nuggets",
 "last": [
 -6.5,
--109
+-112
 ]
 }
 }
