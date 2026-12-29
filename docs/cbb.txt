@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 06:33 AM CT
+PINNACLE BOARD - updated Tue Dec 29, 06:41 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -29,15 +29,15 @@ Mon 12/28 09:00 PM | Cornell @ Washington
   TOTAL: 163.5 O -109 / U -111 | open 159 | move +4.5 | last line move 08:37 PM
   ALT TOTALS (O/U): 161.5 -134/+109, 162 -128/+104, 162.5 -121/-102, 163 -116/-107, 164 -105/-117, 164.5 -101/-123, 165 +104/-128, 165.5 +108/-133
 Tue 12/29 11:00 AM | Virginia @ Clemson
-  SPREAD: Virginia -10.5 (-102) / Clemson +10.5 (-115) | open Clemson +10 | move +0.5 | last line move 08:29 PM
-  ALT SPREADS (Clemson): +8.5 +124/-148, +9 +114/-137, +9.5 +105/-125, +10 -104/-114, +11 -129/+108, +11.5 -142/+119, +12 -155/+129, +12.5 -168/+139
-  TOTAL: 141.5 O -112 / U -108 | open 139 | move +2.5 | last line move 02:15 AM
-  ALT TOTALS (O/U): 139.5 -138/+111, 140 -131/+106, 140.5 -124/+100, 141 -118/-104, 142 -108/-114, 142.5 -104/-119, 143 +101/-125, 143.5 +105/-130
+  SPREAD: Virginia -10.5 (-101) / Clemson +10.5 (-116) | open Clemson +10 | move +0.5 | last line move 08:29 PM
+  ALT SPREADS (Clemson): +8.5 +122/-146, +9 +113/-135, +9.5 +104/-124, +10 -105/-113, +11 -130/+109, +11.5 -143/+120, +12 -157/+130, +12.5 -170/+141
+  TOTAL: 141.5 O -102 / U -119 | open 139 | move +2.5 | last line move 02:15 AM
+  ALT TOTALS (O/U): 139.5 -127/+103, 140 -120/-103, 140.5 -113/-109, 141 -108/-114, 142 +102/-126, 142.5 +106/-131, 143 +111/-138, 143.5 +115/-143
 Tue 12/29 05:00 PM | Syracuse @ Florida State
-  SPREAD: Syracuse -2 (-117) / Florida State +2 (+101) | open Florida State -1 | move +3 | last line move 10:38 PM
-  ALT SPREADS (Florida State): -1 +131/-158, +1 +117/-140, +1.5 +111/-132, +2.5 -111/-107, +3 -122/+103, +3.5 -133/+112, +4 -144/+121
-  TOTAL: 154 O -106 / U -114 | open 156 | move -2 | last line move 06:17 AM
-  ALT TOTALS (O/U): 152 -128/+104, 152.5 -122/-101, 153 -117/-106, 153.5 -111/-111, 154.5 -103/-120, 155 +103/-127, 155.5 +107/-133, 156 +114/-141
+  SPREAD: Syracuse -2 (-117) / Florida State +2 (+100) | open Florida State -1 | move +3 | last line move 10:38 PM
+  ALT SPREADS (Florida State): -1 +130/-156, +1 +117/-139, +1.5 +110/-131, +2.5 -112/-106, +3 -123/+103, +3.5 -134/+113, +4 -145/+121
+  TOTAL: 154 O -104 / U -116 | open 156 | move -2 | last line move 06:17 AM
+  ALT TOTALS (O/U): 152 -126/+102, 152.5 -120/-103, 153 -115/-108, 153.5 -109/-113, 154.5 -101/-122, 155 +104/-129, 155.5 +109/-135, 156 +115/-143
 Tue 12/29 06:00 PM | Northern Iowa @ Belmont
   SPREAD: Northern Iowa +6 (-104) / Belmont -6 (-113) | open Belmont -6 | move 0
   ALT SPREADS (Belmont): -8 +126/-151, -7.5 +116/-139, -7 +107/-128, -6.5 -102/-116, -5.5 -126/+106, -5 -139/+116, -4.5 -152/+127, -4 -165/+137
@@ -104,10 +104,10 @@ Tue 12/29 07:00 PM | Texas San Antonio @ Minnesota
   TOTAL: 147 O -108 / U -112 | open 147 | move 0
   ALT TOTALS (O/U): 146 -123/-101, 146.5 -116/-106, 147.5 -103/-119, 148 +103/-127
 Tue 12/29 07:00 PM | Illinois Chicago @ Murray State
-  SPREAD: Illinois Chicago +11.5 (-107) / Murray State -11.5 (-109) | open Murray State -12.5 | move +1 | last line move 11:59 PM
-  ALT SPREADS (Murray State): -13.5 +130/-157, -13 +121/-144, -12.5 +111/-132, -12 +101/-120, -11 -122/+102, -10.5 -134/+112, -10 -146/+122, -9.5 -159/+132
-  TOTAL: 149 O -117 / U -103 | open 151 | move -2 | last line move 07:57 PM
-  ALT TOTALS (O/U): 147 -145/+116, 147.5 -138/+111, 148 -132/+107, 148.5 -125/+101, 149.5 -112/-110, 150 -106/-116, 150.5 -101/-122, 151 +105/-130
+  SPREAD: Illinois Chicago +11.5 (-110) / Murray State -11.5 (-106) | open Murray State -12.5 | move +1 | last line move 11:59 PM
+  ALT SPREADS (Murray State): -13.5 +134/-161, -13 +124/-148, -12.5 +114/-136, -12 +104/-123, -11 -119/-100, -10.5 -131/+110, -10 -143/+119, -9.5 -155/+129
+  TOTAL: 149 O -117 / U -104 | open 151 | move -2 | last line move 07:57 PM
+  ALT TOTALS (O/U): 147 -144/+116, 147.5 -137/+111, 148 -131/+106, 148.5 -125/+101, 149.5 -111/-111, 150 -106/-117, 150.5 -101/-123, 151 +105/-130
 Tue 12/29 07:00 PM | Oral Roberts @ TCU
   SPREAD: Oral Roberts +23.5 (-111) / TCU -23.5 (-105) | open TCU -23.5 | move 0
   ALT SPREADS (TCU): -24.5 +112/-134, -24 +103/-123, -23 -117/-102, -22.5 -128/+107
@@ -173,3 +173,5 @@ Tue 12/29 09:00 PM | Air Force @ Utah
   ALT SPREADS (Utah): -14.5 +137/-165, -14 +127/-152, -13.5 +117/-139, -13 +106/-126, -12 -116/-103, -11.5 -127/+107, -11 -139/+116, -10.5 -151/+126
   TOTAL: 162 O -120 / U -101 | open 162 | move 0
   ALT TOTALS (O/U): 160 -149/+120, 160.5 -141/+114, 161 -135/+109, 161.5 -128/+103, 162.5 -114/-108, 163 -108/-115, 163.5 -102/-121, 164 +104/-128
+
+ERRORS: CFB: HTTP Error 403: Forbidden
