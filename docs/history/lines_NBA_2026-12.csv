@@ -3935,3 +3935,11 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-29T04:05:55+00:00,1642531935,Tue 12/29 09:10 PM,Brooklyn Nets,Portland Trail Blazers,5.5,103,-116,221.5,-104,-111
 2026-12-29T04:22:02+00:00,1642531935,Tue 12/29 09:10 PM,Brooklyn Nets,Portland Trail Blazers,5.5,102,-115,221.5,-104,-110
 2026-12-29T04:38:07+00:00,1642530011,Tue 12/29 06:10 PM,Orlando Magic,Charlotte Hornets,1.0,-106,-106,205.0,-102,-112
+2026-12-29T04:54:13+00:00,1642528352,Tue 12/29 06:10 PM,Chicago Bulls,Atlanta Hawks,5.5,-114,101,231.5,-107,-107
+2026-12-29T04:54:13+00:00,1642530011,Tue 12/29 06:10 PM,Orlando Magic,Charlotte Hornets,1.0,-106,-106,205.0,-104,-110
+2026-12-29T04:54:13+00:00,1642528374,Tue 12/29 07:10 PM,San Antonio Spurs,Memphis Grizzlies,-5.0,-101,-112,217.5,-107,-107
+2026-12-29T05:10:46+00:00,1642528352,Tue 12/29 06:10 PM,Chicago Bulls,Atlanta Hawks,5.5,-109,-103,231.5,-107,-107
+2026-12-29T05:10:46+00:00,1642528376,Tue 12/29 07:10 PM,Miami Heat,Dallas Mavericks,-1.5,-104,-108,232.0,-108,-106
+2026-12-29T05:10:46+00:00,1642528374,Tue 12/29 07:10 PM,San Antonio Spurs,Memphis Grizzlies,-5.0,101,-114,217.5,-107,-107
+2026-12-29T05:10:46+00:00,1642531935,Tue 12/29 09:10 PM,Brooklyn Nets,Portland Trail Blazers,7.0,-113,100,221.5,-104,-110
+2026-12-29T05:10:46+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-2.0,-109,-103,226.5,-106,-108
