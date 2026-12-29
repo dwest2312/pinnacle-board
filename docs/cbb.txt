@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 06:41 AM CT
+PINNACLE BOARD - updated Tue Dec 29, 06:50 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -173,5 +173,3 @@ Tue 12/29 09:00 PM | Air Force @ Utah
   ALT SPREADS (Utah): -14.5 +137/-165, -14 +127/-152, -13.5 +117/-139, -13 +106/-126, -12 -116/-103, -11.5 -127/+107, -11 -139/+116, -10.5 -151/+126
   TOTAL: 162 O -120 / U -101 | open 162 | move 0
   ALT TOTALS (O/U): 160 -149/+120, 160.5 -141/+114, 161 -135/+109, 161.5 -128/+103, 162.5 -114/-108, 163 -108/-115, 163.5 -102/-121, 164 +104/-128
-
-ERRORS: CFB: HTTP Error 403: Forbidden

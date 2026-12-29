@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 06:41 AM CT
+PINNACLE BOARD - updated Tue Dec 29, 06:50 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -63,5 +63,3 @@ Tue 12/29 09:40 PM | Houston Rockets @ Los Angeles Lakers
   ALT SPREADS (Los Angeles Lakers): +1 +122/-140, +1.5 +117/-134, +2 +109/-125, +2.5 +102/-116, +3 -107/-107, +4 -127/+110, +4.5 -137/+119, +5 -148/+128, +5.5 -159/+137, +6 -171/+147
   TOTAL: 226.5 O -105 / U -109 | open 225 | move +1.5 | last line move 11:10 PM
   ALT TOTALS (O/U): 224 -135/+115, 224.5 -128/+110, 225 -123/+105, 225.5 -117/+100, 226 -112/-104, 227 -102/-115, 227.5 +103/-120, 228 +108/-126, 228.5 +113/-132, 229 +119/-139
-
-ERRORS: CFB: HTTP Error 403: Forbidden

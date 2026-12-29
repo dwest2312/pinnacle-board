@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 06:41 AM CT
+PINNACLE BOARD - updated Tue Dec 29, 06:50 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -19,10 +19,10 @@ Tue 12/29 08:00 PM | Houston @ Oregon
   TOTAL: 60 O -110 / U -108 | open 56 | move +4 | last line move 04:06 PM
   ALT TOTALS (O/U): 58 -142/+114, 58.5 -131/+106, 59 -124/+100, 59.5 -116/-106, 60.5 -108/-114, 61 -102/-121, 61.5 +103/-127, 62 +110/-136
 Wed 12/30 10:30 AM | Louisville @ Auburn
-  SPREAD: Louisville +11 (-102) / Auburn -11 (-115) | open Auburn -7 | move -4 | last line move 12:26 PM
-  ALT SPREADS (Auburn): -13 -100/-121, -12.5 -104/-116, -12 -107/-113, -11.5 -111/-109, -10.5 -123/+101, -10 -133/+110, -9.5 -143/+117, -9 -147/+120
-  TOTAL: 50 O -106 / U -112 | open 50 | move 0
-  ALT TOTALS (O/U): 48 -135/+109, 48.5 -124/+101, 49 -119/-104, 49.5 -113/-109, 50.5 -104/-118, 51 +105/-129, 51.5 +113/-139, 52 +121/-151
+  SPREAD: Louisville +12.5 (-106) / Auburn -12.5 (-110) | open Auburn -7 | move -5.5 | last line move 06:50 AM
+  ALT SPREADS (Auburn): -14.5 +117/-142, -14 +107/-130, -13.5 -104/-117, -13 -108/-112, -12 -116/-104, -11.5 -120/-101, -11 -126/+104, -10.5 -132/+109
+  TOTAL: 50 O -107 / U -112 | open 50 | move 0
+  ALT TOTALS (O/U): 48 -135/+109, 48.5 -124/+101, 49 -119/-104, 49.5 -113/-109, 50.5 -104/-118, 51 +104/-129, 51.5 +112/-139, 52 +121/-151
 Wed 12/30 02:00 PM | Penn State @ Kentucky
   SPREAD: Penn State +4.5 (-105) / Kentucky -4.5 (-111) | open Kentucky -3 | move -1.5 | last line move 01:54 PM
   ALT SPREADS (Kentucky): -6.5 +109/-133, -6 +103/-125, -5.5 -103/-117, -5 -108/-112, -4 -120/-101, -3.5 -128/+105, -3 -150/+123, -2.5 -170/+138
@@ -88,5 +88,3 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   ALT SPREADS (LSU): -9 +119/-145, -8.5 +115/-140, -8 +109/-133, -7.5 +103/-124, -6.5 -125/+103, -6 -133/+109, -5.5 -140/+115, -5 -147/+120
   TOTAL: 52 O -116 / U -103 | open 52 | move 0 | last line move 01:41 PM
   ALT TOTALS (O/U): 50 -154/+124, 50.5 -147/+118, 51 -137/+111, 51.5 -125/+102, 52.5 -110/-112, 53 -107/-116, 53.5 -103/-120, 54 +103/-127
-
-ERRORS: CFB: HTTP Error 403: Forbidden
