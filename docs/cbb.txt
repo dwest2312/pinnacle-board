@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 01:03 AM CT
+PINNACLE BOARD - updated Tue Dec 29, 01:11 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -75,17 +75,17 @@ Tue 12/29 06:00 PM | Northern Iowa @ Belmont
   ALT TOTALS (O/U): 143 -131/+106, 143.5 -124/+100, 144 -117/-105, 144.5 -111/-111, 145.5 +101/-125, 146 +107/-132, 146.5 +112/-139, 147 +118/-146
 Tue 12/29 06:00 PM | Siena @ Fairfield
   SPREAD: Siena -3.5 (-103) / Fairfield +3.5 (-113) | open Fairfield +4 | move -0.5 | last line move 07:40 PM
-  ALT SPREADS (Fairfield): +1.5 +125/-150, +2 +116/-139, +2.5 +107/-127, +3 -103/-116, +4 -127/+107, +4.5 -140/+117, +5 -153/+127, +5.5 -166/+137
-  TOTAL: 167.5 O -111 / U -109 | open 166 | move +1.5 | last line move 10:54 PM
-  ALT TOTALS (O/U): 165.5 -139/+112, 166 -132/+107, 166.5 -125/+101, 167 -119/-104, 168 -107/-115, 168.5 -102/-121, 169 +103/-127, 169.5 +107/-132
+  ALT SPREADS (Fairfield): +1.5 +125/-150, +2 +116/-139, +2.5 +107/-127, +3 -103/-116, +4 -127/+106, +4.5 -139/+117, +5 -152/+127, +5.5 -165/+137
+  TOTAL: 167.5 O -118 / U -103 | open 166 | move +1.5 | last line move 10:54 PM
+  ALT TOTALS (O/U): 165.5 -146/+118, 166 -139/+112, 166.5 -131/+106, 167 -125/+102, 168 -113/-109, 168.5 -107/-115, 169 -102/-120, 169.5 +102/-126
 Tue 12/29 06:00 PM | Seattle U @ Illinois
   SPREAD: Seattle U +29 (-111) / Illinois -29 (-105) | open Illinois -28 | move -1 | last line move 12:55 AM
   ALT SPREADS (Illinois): -30 +113/-135, -29.5 +104/-123, -28.5 -117/-102, -28 -127/+107
   TOTAL: 168 O -106 / U -114 | open 168 | move 0
   ALT TOTALS (O/U): 167 -121/-102, 167.5 -114/-108, 168.5 -102/-121, 169 +104/-128
 Tue 12/29 06:00 PM | Drake @ Indiana State
-  SPREAD: Drake -4.5 (-102) / Indiana State +4.5 (-114) | open Indiana State +5 | move -0.5 | last line move 08:37 PM
-  ALT SPREADS (Indiana State): +2.5 +124/-149, +3 +115/-137, +3.5 +106/-126, +4 -104/-115, +5 -128/+107, +5.5 -141/+118, +6 -154/+128, +6.5 -167/+138
+  SPREAD: Drake -4.5 (-102) / Indiana State +4.5 (-115) | open Indiana State +5 | move -0.5 | last line move 08:37 PM
+  ALT SPREADS (Indiana State): +2.5 +123/-148, +3 +114/-136, +3.5 +105/-125, +4 -105/-114, +5 -129/+108, +5.5 -142/+119, +6 -155/+129, +6.5 -169/+140
   TOTAL: 140 O -102 / U -118 | open 140 | move 0
   ALT TOTALS (O/U): 138 -130/+105, 138.5 -123/-100, 139 -116/-106, 139.5 -110/-112, 140.5 +102/-126, 141 +108/-134, 141.5 +113/-140, 142 +119/-148
 Tue 12/29 06:00 PM | Iona @ Merrimack
@@ -149,10 +149,10 @@ Tue 12/29 07:30 PM | South Dakota @ Iowa
   TOTAL: 136 O -105 / U -115 | open 135 | move +1 | last line move 09:25 PM
   ALT TOTALS (O/U): 135 -119/-104, 135.5 -112/-110, 136.5 -100/-123, 137 +105/-130
 Tue 12/29 08:00 PM | Southern Illinois @ Arizona State
-  SPREAD: Southern Illinois +17 (-107) / Arizona State -17 (-109) | open Arizona State -16.5 | move -0.5 | last line move 12:55 AM
-  ALT SPREADS (Arizona State): -19 +130/-156, -18.5 +120/-144, -18 +111/-132, -17.5 +101/-120, -16.5 -122/+103, -16 -135/+113, -15.5 -147/+123, -15 -160/+133
-  TOTAL: 147 O -118 / U -103 | open 147 | move 0
-  ALT TOTALS (O/U): 145 -148/+119, 145.5 -140/+113, 146 -133/+108, 146.5 -126/+102, 147.5 -112/-110, 148 -106/-117, 148.5 -100/-123, 149 +105/-130
+  SPREAD: Southern Illinois +17 (-101) / Arizona State -17 (-116) | open Arizona State -16.5 | move -0.5 | last line move 12:55 AM
+  ALT SPREADS (Arizona State): -19 +122/-146, -18.5 +113/-135, -18 +104/-124, -17.5 -105/-113, -16.5 -130/+109, -16 -143/+120, -15.5 -157/+130, -15 -170/+141
+  TOTAL: 147 O -119 / U -102 | open 147 | move 0
+  ALT TOTALS (O/U): 145 -149/+120, 145.5 -141/+114, 146 -134/+109, 146.5 -127/+103, 147.5 -113/-109, 148 -107/-115, 148.5 -101/-122, 149 +104/-129
 Tue 12/29 08:00 PM | Valparaiso @ Bradley
   SPREAD: Valparaiso -5 (-116) / Bradley +5 (-101) | open Bradley +5 | move 0
   ALT SPREADS (Bradley): +3 +140/-170, +3.5 +130/-156, +4 +119/-143, +4.5 +109/-130, +5.5 -113/-105, +6 -124/+104, +6.5 -136/+114, +7 -147/+123
