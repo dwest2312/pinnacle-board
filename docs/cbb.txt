@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Mon Dec 28, 07:08 PM CT
+PINNACLE BOARD - updated Mon Dec 28, 07:16 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== College Basketball (20 games) ==
+== College Basketball (28 games) ==
 Mon 12/28 04:00 PM | Charleston Southern @ Old Dominion
   SPREAD: Charleston Southern +11 (-106) / Old Dominion -11 (-110) | open Old Dominion -12.5 | move +1.5 | last line move 03:07 PM
   ALT SPREADS (Old Dominion): -13 +129/-155, -12.5 +119/-143, -12 +110/-131, -11.5 +100/-119, -10.5 -123/+103, -10 -135/+114, -9.5 -148/+124, -9 -161/+133
@@ -103,3 +103,43 @@ Tue 12/29 06:00 PM | Quinnipiac @ Rider
   ALT SPREADS (Rider): +3.5 +125/-153, +4 +116/-141, +4.5 +106/-129, +5 -103/-117, +6 -127/+105, +6.5 -140/+115, +7 -153/+125, +7.5 -166/+135
   TOTAL: 142 O -107 / U -115 | open 142 | move 0
   ALT TOTALS (O/U): 140 -135/+107, 140.5 -128/+102, 141 -121/-104, 141.5 -114/-110, 142.5 -102/-123, 143 +104/-130, 143.5 +108/-137, 144 +114/-144
+Tue 12/29 07:00 PM | Denver @ Colorado
+  SPREAD: Denver +16.5 (-103) / Colorado -16.5 (-115) | open Colorado -16.5 | move 0
+  ALT SPREADS (Colorado): -18.5 +123/-151, -18 +114/-139, -17.5 +105/-127, -17 -104/-116, -16 -129/+106, -15.5 -142/+116, -15 -155/+127, -14.5 -168/+137
+  TOTAL: 145 O -117 / U -106 | open 145 | move 0
+  ALT TOTALS (O/U): 143 -146/+116, 143.5 -139/+110, 144 -132/+105, 144.5 -124/-101, 145.5 -111/-113, 146 -105/-119, 146.5 -100/-125, 147 +105/-132
+Tue 12/29 07:00 PM | Illinois State @ Evansville
+  SPREAD: Illinois State -7 (-112) / Evansville +7 (-107) | open Evansville +7 | move 0
+  ALT SPREADS (Evansville): +5 +133/-163, +5.5 +123/-150, +6 +113/-138, +6.5 +103/-125, +7.5 -119/-101, +8 -131/+108, +8.5 -143/+118, +9 -155/+127
+  TOTAL: 144.5 O -113 / U -109 | open 144.5 | move 0
+  ALT TOTALS (O/U): 142.5 -141/+112, 143 -135/+107, 143.5 -128/+101, 144 -121/-104, 145 -108/-116, 145.5 -102/-124, 146 +104/-131, 146.5 +109/-138
+Tue 12/29 07:00 PM | Nebraska Omaha @ Kansas State
+  SPREAD: Nebraska Omaha +18 (-113) / Kansas State -18 (-105) | open Kansas State -18 | move 0
+  ALT SPREADS (Kansas State): -20 +135/-166, -19.5 +125/-153, -19 +115/-140, -18.5 +105/-127, -17.5 -118/-103, -17 -129/+107, -16.5 -141/+116, -16 -153/+125
+  TOTAL: 149.5 O -105 / U -118 | open 149.5 | move 0
+  ALT TOTALS (O/U): 147.5 -132/+105, 148 -126/+100, 148.5 -119/-106, 149 -112/-112, 150 +100/-126, 150.5 +105/-133, 151 +111/-140, 151.5 +116/-147
+Tue 12/29 07:00 PM | NC State @ Miami Florida
+  SPREAD: NC State +10 (-108) / Miami Florida -10 (-110) | open Miami Florida -10 | move 0
+  ALT SPREADS (Miami Florida): -12 +129/-158, -11.5 +119/-146, -11 +110/-133, -10.5 +100/-121, -9.5 -123/+102, -9 -135/+111, -8.5 -148/+121, -8 -161/+131
+  TOTAL: 153.5 O -118 / U -104 | open 153.5 | move 0
+  ALT TOTALS (O/U): 151.5 -148/+117, 152 -141/+112, 152.5 -133/+106, 153 -127/+101, 154 -113/-111, 154.5 -107/-117, 155 -102/-124, 155.5 +103/-130
+Tue 12/29 07:00 PM | Pennsylvania @ Michigan State
+  SPREAD: Pennsylvania +24 (-103) / Michigan State -24 (-116) | open Michigan State -24 | move 0
+  ALT SPREADS (Michigan State): -25 +103/-125, -24.5 -106/-114, -23.5 -128/+106, -23 -140/+115
+  TOTAL: 151.5 O -112 / U -110 | open 151.5 | move 0
+  ALT TOTALS (O/U): 150.5 -127/+101, 151 -120/-105, 152 -107/-118, 152.5 -101/-124
+Tue 12/29 07:00 PM | Texas San Antonio @ Minnesota
+  SPREAD: Texas San Antonio +22.5 (-106) / Minnesota -22.5 (-113) | open Minnesota -22.5 | move 0
+  ALT SPREADS (Minnesota): -23.5 +105/-128, -23 -103/-117, -22 -125/+103, -21.5 -137/+112
+  TOTAL: 147 O -113 / U -109 | open 147 | move 0
+  ALT TOTALS (O/U): 146 -128/+102, 146.5 -121/-104, 147.5 -107/-117, 148 -102/-124
+Tue 12/29 07:00 PM | Illinois Chicago @ Murray State
+  SPREAD: Illinois Chicago +12.5 (-109) / Murray State -12.5 (-109) | open Murray State -12.5 | move 0
+  ALT SPREADS (Murray State): -14.5 +129/-159, -14 +120/-146, -13.5 +110/-134, -13 +101/-122, -12 -123/+101, -11.5 -135/+111, -11 -147/+121, -10.5 -160/+130
+  TOTAL: 151 O -108 / U -114 | open 151 | move 0
+  ALT TOTALS (O/U): 149 -136/+108, 149.5 -129/+103, 150 -122/-103, 150.5 -116/-109, 151.5 -103/-122, 152 +103/-129, 152.5 +108/-136, 153 +113/-143
+Tue 12/29 07:00 PM | Oral Roberts @ TCU
+  SPREAD: Oral Roberts +23.5 (-109) / TCU -23.5 (-109) | open TCU -23.5 | move 0
+  ALT SPREADS (TCU): -24.5 +109/-132, -24 -100/-121, -23 -121/+100, -22.5 -132/+109
+  TOTAL: 153 O -110 / U -112 | open 153 | move 0
+  ALT TOTALS (O/U): 152 -125/-101, 152.5 -118/-107, 153.5 -105/-120, 154 +101/-127
