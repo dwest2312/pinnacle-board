@@ -3646,5 +3646,24 @@
 20.5,
 -120
 ]
+},
+"1642700234|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "San Antonio Spurs",
+"h": "Memphis Grizzlies",
+"t": "2026-12-30T01:10:00Z",
+"what": "Points",
+"p": "Cameron Boozer",
+"side": "over",
+"line": 13.5,
+"price": -143,
+"f": 0.5504,
+"open": 12.5,
+"at": "2026-12-29T15:55:30+00:00",
+"last": [
+13.5,
+-143
+]
 }
 }
