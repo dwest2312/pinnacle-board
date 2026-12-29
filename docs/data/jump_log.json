@@ -3836,5 +3836,43 @@
 26.5,
 -121
 ]
+},
+"1642700020|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Chicago Bulls",
+"h": "Atlanta Hawks",
+"t": "2026-12-30T00:10:00Z",
+"what": "Points",
+"p": "CJ McCollum",
+"side": "over",
+"line": 11.5,
+"price": -125,
+"f": 0.5192,
+"open": 10.5,
+"at": "2026-12-29T22:14:51+00:00",
+"last": [
+11.5,
+-125
+]
+},
+"1642708091|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Sacramento Kings",
+"t": "2026-12-30T03:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Joel Embiid",
+"side": "over",
+"line": 34.5,
+"price": -130,
+"f": 0.5282,
+"open": 32.5,
+"at": "2026-12-29T22:14:51+00:00",
+"last": [
+34.5,
+-130
+]
 }
 }

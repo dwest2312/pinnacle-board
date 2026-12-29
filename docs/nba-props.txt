@@ -1,12 +1,12 @@
-PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 04:06 PM CT
+PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 04:14 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Tue 12/29 06:10 PM | Chicago Bulls @ Atlanta Hawks ==
-CJ McCollum Points 11.5 | O -108 / U -122 | NV over 48.6% | open 10.5 | move +1 (last 09:15 AM)
+CJ McCollum Points 11.5 | O -125 / U -106 | NV over 51.9% | open 10.5 | move +1 (last 09:15 AM)
 CJ McCollum Threes Made 1.5 | O +104 / U -138 | NV over 45.8% | open 1.5 | move 0
 Caleb Wilson Points 12.5 | O -153 / U +115 | NV over 56.5% | open 12.5 | move 0
-Caleb Wilson Rebounds 4.5 | O -120 / U -110 | NV over 51.0% | open 4.5 | move 0
+Caleb Wilson Rebounds 4.5 | O -121 / U -110 | NV over 51.1% | open 4.5 | move 0
 Caleb Wilson Threes Made 1.5 | O -106 / U -125 | NV over 48.1% | open 1.5 | move 0
 Dyson Daniels Assists 5.5 | O -140 / U +106 | NV over 54.6% | open 5.5 | move 0
 Dyson Daniels Points 10.5 | O -129 / U -102 | NV over 52.7% | open 10.5 | move 0
@@ -57,10 +57,10 @@ Grant Williams Points 7.5 | O +110 / U -146 | NV over 44.5% | open 7.5 | move 0
 Grant Williams Threes Made 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | move 0
 Grayson Allen Points 14.5 | O -114 / U -116 | NV over 49.8% | open 14.5 | move 0
 Grayson Allen Threes Made 2.5 | O -136 / U +102 | NV over 53.8% | open 2.5 | move 0
-Jalen Suggs Assists 5.5 | O +111 / U -147 | NV over 44.3% | open 5.5 | move 0
+Jalen Suggs Assists 5.5 | O +110 / U -146 | NV over 44.5% | open 5.5 | move 0
 Jalen Suggs Points 16.5 | O -103 / U -129 | NV over 47.4% | open 15.5 | move +1 (last 09:31 AM)
 Jalen Suggs Pts & Rebs & Asts 26.5 | O +102 / U -135 | NV over 46.3% | open 26.5 | move 0
-Jalen Suggs Rebounds 4.5 | O -113 / U -117 | NV over 49.6% | open 4.5 | move 0
+Jalen Suggs Rebounds 4.5 | O -142 / U +107 | NV over 54.8% | open 4.5 | move 0
 Jalen Suggs Threes Made 2.5 | O +154 / U -209 | NV over 36.8% | open 2.5 | move 0
 Kevin Porter Jr. Points 9.5 | O -130 / U -102 | NV over 52.8% | open 9.5 | move 0
 Moussa Diabaté Points 8.5 | O +100 / U -132 | NV over 46.8% | open 8.5 | move 0
@@ -110,7 +110,7 @@ Bam Adebayo Assists 3.5 | O +111 / U -148 | NV over 44.3% | open 3.5 | move 0
 Bam Adebayo Points 19.5 | O +109 / U -145 | NV over 44.7% | open 19.5 | move 0
 Bam Adebayo Pts & Rebs & Asts 31.5 | O -106 / U -125 | NV over 48.1% | open 31.5 | move 0
 Bam Adebayo Rebounds 8.5 | O -100 / U -132 | NV over 46.8% | open 8.5 | move 0
-Bobby Portis Points 7.5 | O +110 / U -146 | NV over 44.5% | open 7.5 | move 0
+Bobby Portis Points 7.5 | O +112 / U -148 | NV over 44.1% | open 7.5 | move 0
 Bobby Portis Threes Made 1.5 | O +120 / U -160 | NV over 42.5% | open 1.5 | move 0
 Caleb Martin Points 9.5 | O -111 / U -119 | NV over 49.2% | open 9.5 | move 0
 Caleb Martin Threes Made 1.5 | O -108 / U -123 | NV over 48.5% | open 1.5 | move 0
@@ -149,7 +149,7 @@ Cam Spencer Threes Made 2.5 | O +134 / U -180 | NV over 39.9% | open 2.5 | move 
 Cameron Boozer Assists 3.5 | O -138 / U +104 | NV over 54.2% | open 3.5 | move 0
 Cameron Boozer Points 13.5 | O -139 / U +104 | NV over 54.3% | open 12.5 | move +1 (last 09:31 AM)
 Cameron Boozer Rebounds 6.5 | O -129 / U -103 | NV over 52.6% | open 6.5 | move 0
-Cameron Boozer Threes Made 1.5 | O +135 / U -181 | NV over 39.8% | open 1.5 | move 0
+Cameron Boozer Threes Made 1.5 | O +134 / U -179 | NV over 40.0% | open 1.5 | move 0
 Cedric Coward Assists 3.5 | O +118 / U -158 | NV over 42.8% | open 3.5 | move 0
 Cedric Coward Points 17.5 | O -106 / U -125 | NV over 48.1% | open 17.5 | move 0
 Cedric Coward Rebounds 7.5 | O +105 / U -140 | NV over 45.5% | open 7.5 | move 0
@@ -191,7 +191,7 @@ Aday Mara Points 12.5 | O -116 / U -114 | NV over 50.2% | open 12.5 | move 0
 Aday Mara Rebounds 8.5 | O +110 / U -146 | NV over 44.5% | open 8.5 | move 0
 Alex Caruso Points 8.5 | O -126 / U -105 | NV over 52.1% | open 8.5 | move 0
 Alex Caruso Threes Made 1.5 | O +108 / U -143 | NV over 45.0% | open 1.5 | move 0
-Bennett Stirtz Points 8.5 | O -135 / U +102 | NV over 53.7% | open 8.5 | move 0
+Bennett Stirtz Points 8.5 | O -125 / U -106 | NV over 51.9% | open 8.5 | move 0
 Bennett Stirtz Threes Made 1.5 | O -152 / U +114 | NV over 56.3% | open 1.5 | move 0
 Brayden Burries Assists 3.5 | O -138 / U +104 | NV over 54.2% | open 3.5 | move 0
 Brayden Burries Points 15.5 | O -118 / U -112 | NV over 50.6% | open 12.5 | move +3 (last 12:29 PM)
@@ -233,7 +233,7 @@ Deni Avdija Points 23.5 | O -112 / U -118 | NV over 49.4% | open 23.5 | move 0
 Deni Avdija Pts & Rebs & Asts 36.5 | O -108 / U -122 | NV over 48.6% | open 36.5 | move 0
 Deni Avdija Rebounds 7.5 | O +110 / U -146 | NV over 44.5% | open 7.5 | move 0
 Deni Avdija Threes Made 1.5 | O -120 / U -110 | NV over 51.0% | open 1.5 | move 0
-Donovan Clingan Points 10.5 | O -107 / U -123 | NV over 48.4% | open 10.5 | move 0
+Donovan Clingan Points 10.5 | O -106 / U -124 | NV over 48.2% | open 10.5 | move 0
 Donovan Clingan Rebounds 10.5 | O +118 / U -157 | NV over 42.9% | open 10.5 | move 0
 Donovan Clingan Threes Made 0.5 | O -136 / U +103 | NV over 53.9% | open 0.5 | move 0
 Egor Demin Points 9.5 | O -114 / U -114 | NV over 50.0% | open 9.5 | move 0
@@ -278,7 +278,7 @@ Jaylen Brown Rebounds 5.5 | O +120 / U -160 | NV over 42.5% | open 5.5 | move 0
 Jaylen Brown Threes Made 1.5 | O +108 / U -143 | NV over 45.0% | open 1.5 | move 0
 Joel Embiid Assists 3.5 | O -146 / U +110 | NV over 55.5% | open 3.5 | move 0
 Joel Embiid Points 22.5 | O -115 / U -115 | NV over 50.0% | open 20.5 | move +2 (last 03:18 PM)
-Joel Embiid Pts & Rebs & Asts 34.5 | O -110 / U -120 | NV over 49.0% | open 32.5 | move +2 (last 12:12 PM)
+Joel Embiid Pts & Rebs & Asts 34.5 | O -130 / U -102 | NV over 52.8% | open 32.5 | move +2 (last 12:12 PM)
 Joel Embiid Rebounds 7.5 | O -150 / U +113 | NV over 56.1% | open 7.5 | move 0 (last 03:18 PM)
 LeBron James Assists 6.5 | O +110 / U -146 | NV over 44.5% | open 6.5 | move 0
 LeBron James Points 19.5 | O +105 / U -140 | NV over 45.5% | open 16.5 | move +3 (last 03:18 PM)
@@ -298,11 +298,11 @@ VJ Edgecombe Points 15.5 | O -115 / U -115 | NV over 50.0% | open 13.5 | move +2
 VJ Edgecombe Pts & Rebs & Asts 26.5 | O -115 / U -115 | NV over 50.0% | open 23.5 | move +3 (last 03:18 PM)
 VJ Edgecombe Rebounds 5.5 | O -115 / U -115 | NV over 50.0% | open 5.5 | move 0
 VJ Edgecombe Threes Made 1.5 | O -135 / U +102 | NV over 53.7% | open 1.5 | move 0
-Zach LaVine Points 17.5 | O -118 / U -112 | NV over 50.6% | open 17.5 | move 0
+Zach LaVine Points 17.5 | O -121 / U -109 | NV over 51.2% | open 17.5 | move 0
 Zach LaVine Threes Made 2.5 | O +100 / U -132 | NV over 46.8% | open 2.5 | move 0
 
 == Tue 12/29 09:40 PM | Houston Rockets @ Los Angeles Lakers ==
-Alperen Sengun Assists 6.5 | O -126 / U -105 | NV over 52.1% | open 6.5 | move 0
+Alperen Sengun Assists 6.5 | O -125 / U -106 | NV over 51.9% | open 6.5 | move 0
 Alperen Sengun Points 21.5 | O -106 / U -125 | NV over 48.1% | open 21.5 | move 0
 Alperen Sengun Pts & Rebs & Asts 37.5 | O -103 / U -129 | NV over 47.4% | open 37.5 | move 0
 Alperen Sengun Rebounds 8.5 | O -134 / U +101 | NV over 53.5% | open 8.5 | move 0
