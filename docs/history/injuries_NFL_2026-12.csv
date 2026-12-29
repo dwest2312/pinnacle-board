@@ -2499,3 +2499,90 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-29T06:15:27+00:00,CIN,Joe Burrow,QB,Off report,,,,
 2026-12-29T06:15:27+00:00,DET,Jake Bates,PK,Off report,,,,
 2026-12-29T06:47:44+00:00,DET,Jahmyr Gibbs,RB,Questionable,Hip,Bruise,2027-01-03,2026-12-29T05:15Z
+2026-12-29T12:34:21+00:00,ARI,Wydett Williams Jr.,S,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,ARI,Karson Sharar,LB,Questionable,Concussion,Concussion,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,ARI,Kedon Slovis,QB,Questionable,Abdomen,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,ATL,C.J. Henderson,CB,Questionable,Ankle,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,ATL,Billy Bowman Jr.,CB,Questionable,Hamstring,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,ATL,Drake London,WR,Questionable,Concussion,Concussion,2027-01-03,2026-12-28T18:26Z
+2026-12-29T12:34:21+00:00,ATL,Bijan Robinson,RB,Questionable,Knee,Not Specified,2027-01-03,2026-12-28T18:21Z
+2026-12-29T12:34:21+00:00,BAL,Nate Wiggins,CB,Questionable,Concussion,Concussion,2026-12-31,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,BAL,Keyon Martin,CB,Questionable,Concussion,Concussion,2026-12-31,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,BAL,Jaylinn Hawkins,S,Questionable,Back,Not Specified,2026-12-31,2026-12-29T00:28Z
+2026-12-29T12:34:21+00:00,BUF,Keleki Latu,TE,Questionable,Thumb,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,BUF,Landon Jackson,DE,Questionable,Concussion,Concussion,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CAR,Darren Waller,TE,Questionable,Knee,Soreness,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CAR,Patrick Jones II,LB,Questionable,Ankle,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CAR,Ikem Ekwonu,OT,Questionable,Knee,Surgery,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CHI,Clark Phillips III,CB,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CHI,Buddy Johnson,LB,Questionable,Hamstring,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CHI,Kyler Gordon,CB,Doubtful,Hamstring,Strain,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CIN,Swayze Bozeman,LB,Questionable,Neck,Not Specified,2026-12-31,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CIN,Cedric Johnson,DE,Questionable,Shoulder,Not Specified,2026-12-31,2026-12-28T18:20Z
+2026-12-29T12:34:21+00:00,CLE,Tyson Campbell,CB,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,CLE,Mike Hall Jr.,DT,Questionable,Concussion,Concussion,2027-01-03,2026-12-28T19:35Z
+2026-12-29T12:34:21+00:00,DAL,Otito Ogbonnia,DT,Questionable,Ankle,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,DEN,Jonathon Cooper,LB,Questionable,Ankle,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,DET,Blake Miller,OT,Doubtful,Knee,Not Specified,2027-01-16,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,DET,Ennis Rakestraw Jr.,CB,Active,,,,2026-12-29T12:05Z
+2026-12-29T12:34:21+00:00,DET,Tyrus Wheat,LB,Active,,,,2026-12-29T12:05Z
+2026-12-29T12:34:21+00:00,DET,Keith Abney II,CB,Active,,,,2026-12-29T12:05Z
+2026-12-29T12:34:21+00:00,DET,Isaac TeSlaa,WR,Active,,,,2026-12-29T05:22Z
+2026-12-29T12:34:21+00:00,DET,Tyler Lacy,DT,Questionable,Finger,,2027-01-03,2026-12-29T02:01Z
+2026-12-29T12:34:21+00:00,DET,Devin Cochran,OT,Questionable,Knee - Meniscus,Surgery,2027-01-03,2026-12-29T00:12Z
+2026-12-29T12:34:21+00:00,DET,Isiah Pacheco,RB,Questionable,Ankle,Sprain,2027-01-03,2026-12-28T23:58Z
+2026-12-29T12:34:21+00:00,GB,Kamal Hadden,CB,Questionable,Hamstring,Not Specified,2027-01-04,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,GB,Brandon Cisse,CB,Questionable,Ankle,Sprain,2027-01-04,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,HOU,Henry To'oTo'o,LB,Questionable,Hand,Not Specified,2027-01-04,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,HOU,Tommy Togiai,DT,Questionable,Hip,Not Specified,2027-01-04,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,HOU,Marlin Klein,TE,Questionable,Concussion,Concussion,2027-01-04,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,HOU,Ed Ingram,G,Questionable,Ankle,Not Specified,2027-01-04,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,HOU,Tank Dell,WR,Questionable,Abdomen,Not Specified,2027-01-04,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,IND,Justin Walley,CB,Questionable,Concussion,Concussion,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,JAX,Daniel Faalele,G,Questionable,Ankle,Not Specified,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,JAX,LeQuint Allen Jr.,RB,Questionable,Shoulder,Not Specified,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,JAX,Travis Hunter,WR,Questionable,Thumb,Not Specified,2027-01-02,2026-12-28T15:15Z
+2026-12-29T12:34:21+00:00,KC,Omarr Norman-Lott,DT,Questionable,Knee,Not Specified,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,KC,Felix Anudike-Uzomah,DE,Doubtful,Elbow,Dislocated,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,LV,Michael Mayer,TE,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,LV,Jeremy Chinn,S,Questionable,Back,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,LV,Maxx Crosby,DE,Questionable,Shoulder,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,LAC,RJ Mickens,S,Questionable,Shin,Not Specified,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,LAC,Tre' Harris,WR,Questionable,Back,Not Specified,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,LAC,Daiyan Henley,LB,Questionable,Knee,Soreness,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,LAR,Omar Speights,LB,Doubtful,Knee - MCL,Sprain,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,MIA,Jalen Reagor,WR,Questionable,Groin,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,MIA,Jonah Savaiinaea,G,Questionable,Ankle,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,MIA,JuJu Brents,CB,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,MIA,Zayne Anderson,S,Questionable,Neck,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,MIN,Kyle Van Noy,LB,Questionable,Hamstring,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,MIN,James Pierre,CB,Questionable,Concussion,Concussion,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,NO,Anfernee Jennings,LB,Questionable,Hamstring,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,NO,Barion Brown,WR,Doubtful,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,NYG,Jon Runyan,G,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,NYG,Darnell Mooney,WR,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,NYG,Paulson Adebo,CB,Questionable,Shoulder,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,NYG,Deonte Banks,CB,Questionable,Concussion,Concussion,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,NYG,J.C. Davis,OT,Active,,,,2026-12-29T12:06Z
+2026-12-29T12:34:21+00:00,NYG,Thomas Fidone II,TE,Active,,,,2026-12-29T12:06Z
+2026-12-29T12:34:21+00:00,NYG,Dominic Zvada,PK,Active,,,,2026-12-29T00:03Z
+2026-12-29T12:34:21+00:00,NYJ,Dylan Parham,G,Doubtful,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,PHI,Riq Woolen,CB,Questionable,Quadriceps,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,PHI,Will Shipley,RB,Questionable,Oblique,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,PHI,Jonathan Jones,CB,Questionable,Ankle,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,PHI,Darius Cooper,WR,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,PIT,Pat Freiermuth,TE,Questionable,Knee,Not Specified,2027-01-03,2026-12-28T16:52Z
+2026-12-29T12:34:21+00:00,SF,Dominick Puni,G,Questionable,Knee,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,SF,Deommodore Lenoir,CB,Questionable,Knee - MCL,Sprain,2027-01-03,2026-12-29T00:46Z
+2026-12-29T12:34:21+00:00,SF,Deebo Samuel Sr.,WR,Questionable,Shoulder,Not Specified,2027-01-03,2026-12-29T00:43Z
+2026-12-29T12:34:21+00:00,SF,Mike Evans,WR,Questionable,Achilles,Tendinitis,2027-01-03,2026-12-29T00:39Z
+2026-12-29T12:34:21+00:00,SEA,Josh Jobe,CB,Questionable,Knee - MCL,Sprain,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,SEA,Irv Charles,WR,Questionable,Ribs,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,SEA,Zach Charbonnet,RB,Questionable,Concussion,Concussion,2027-01-03,2026-12-28T18:12Z
+2026-12-29T12:34:21+00:00,TB,Antoine Winfield Jr.,S,Questionable,Ankle,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,TEN,Carnell Tate,WR,Questionable,Ankle,Sprain,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,TEN,Truman Jones,DE,Questionable,Hamstring,Not Specified,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,TEN,John Franklin-Myers,DE,Questionable,Concussion,Concussion,2027-01-03,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,WSH,Charles Omenihu,DE,Questionable,Calf,Not Specified,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,WSH,Quan Martin,S,Doubtful,Groin,Not Specified,2027-01-02,2026-12-29T12:07Z
+2026-12-29T12:34:21+00:00,WSH,Treylon Burks,WR,Questionable,Quadriceps,Not Specified,2027-01-02,2026-12-29T12:07Z
