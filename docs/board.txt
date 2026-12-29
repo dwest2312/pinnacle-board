@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 06:25 AM CT
+PINNACLE BOARD - updated Tue Dec 29, 06:33 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -15,9 +15,9 @@ Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
   ALT TOTALS (O/U): 49 -163/+135, 49.5 -153/+127, 50 -142/+119, 50.5 -133/+111, 51 -123/+104, 52 -106/-112, 52.5 +102/-121, 53 +108/-129, 53.5 +116/-139, 54 +124/-148
 Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars
   SPREAD: Washington Commanders +7 (-116) / Jacksonville Jaguars -7 (+103) | open Jacksonville Jaguars -7 | move 0
-  ALT SPREADS (Jacksonville Jaguars): -9.5 +135/-158, -9 +132/-154, -8.5 +127/-148, -8 +121/-139, -7.5 +114/-129, -6.5 -108/-105, -6 -117/+103, -5.5 -125/+108, -5 -132/+114, -4.5 -139/+120
-  TOTAL: 45.5 O -110 / U -106 | open 45.5 | move 0
-  ALT TOTALS (O/U): 43 -158/+131, 43.5 -148/+123, 44 -138/+115, 44.5 -129/+108, 45 -120/+101, 46 -103/-116, 46.5 +105/-124, 47 +112/-133, 47.5 +120/-143, 48 +127/-153
+  ALT SPREADS (Jacksonville Jaguars): -9.5 +136/-159, -9 +132/-154, -8.5 +127/-148, -8 +122/-140, -7.5 +114/-130, -6.5 -108/-105, -6 -117/+102, -5.5 -125/+108, -5 -131/+113, -4.5 -139/+119
+  TOTAL: 45.5 O -108 / U -108 | open 45.5 | move 0
+  ALT TOTALS (O/U): 43 -156/+130, 43.5 -146/+122, 44 -136/+114, 44.5 -127/+107, 45 -118/-101, 46 -101/-117, 46.5 +106/-126, 47 +113/-135, 47.5 +121/-145, 48 +129/-155
 Sat 01/02 07:00 PM | Kansas City Chiefs @ Los Angeles Chargers
   SPREAD: Kansas City Chiefs -7 (-101) / Los Angeles Chargers +7 (-112) | open Los Angeles Chargers +8.5 | move -1.5 | last line move 03:23 PM
   ALT SPREADS (Los Angeles Chargers): +4.5 +128/-149, +5 +123/-143, +5.5 +116/-135, +6 +109/-125, +6.5 +101/-115, +7.5 -125/+110, +8 -134/+117, +8.5 -143/+123, +9 -148/+127, +9.5 -154/+132
@@ -136,10 +136,10 @@ Fri 01/01 11:00 AM | Iowa @ Notre Dame
   TOTAL: 44 O +100 / U -119 | open 43 | move +1 | last line move 01:41 PM
   ALT TOTALS (O/U): 42 -127/+103, 42.5 -122/-101, 43 -116/-106, 43.5 -111/-111, 44.5 +106/-131, 45 +115/-143, 45.5 +122/-152, 46 +127/-158
 Fri 01/01 03:00 PM | BYU @ Georgia
-  SPREAD: BYU +17.5 (-113) / Georgia -17.5 (-103) | open Georgia -17.5 | move 0 | last line move 01:41 PM
-  ALT SPREADS (Georgia): -19.5 +113/-138, -19 +110/-134, -18.5 +107/-129, -18 +101/-122, -17 -112/-108, -16.5 -119/-102, -16 -123/+101, -15.5 -126/+104
-  TOTAL: 49.5 O -115 / U -103 | open 48.5 | move +1 | last line move 01:41 PM
-  ALT TOTALS (O/U): 47.5 -152/+122, 48 -141/+114, 48.5 -129/+105, 49 -123/-100, 50 -113/-109, 50.5 -108/-114, 51 +101/-124, 51.5 +109/-134
+  SPREAD: BYU +17.5 (-107) / Georgia -17.5 (-109) | open Georgia -17.5 | move 0 | last line move 01:41 PM
+  ALT SPREADS (Georgia): -19.5 +108/-131, -19 +105/-128, -18.5 +102/-123, -18 -104/-116, -17 -118/-103, -16.5 -125/+103, -16 -129/+106, -15.5 -133/+109
+  TOTAL: 49.5 O -116 / U -103 | open 48.5 | move +1 | last line move 01:41 PM
+  ALT TOTALS (O/U): 47.5 -153/+123, 48 -142/+115, 48.5 -130/+105, 49 -124/+100, 50 -113/-109, 50.5 -108/-114, 51 +100/-124, 51.5 +108/-134
 Fri 01/01 07:00 PM | Texas @ Wake Forest
   SPREAD: Texas -3 (-118) / Wake Forest +3 (+101) | open Wake Forest +3.5 | move -0.5 | last line move 11:07 AM
   ALT SPREADS (Wake Forest): +1 +132/-162, +1.5 +124/-152, +2 +119/-146, +2.5 +113/-138, +3.5 -117/-104, +4 -125/+103, +4.5 -132/+109, +5 -138/+114
@@ -233,22 +233,7 @@ Tue 12/29 09:40 PM | Houston Rockets @ Los Angeles Lakers
   TOTAL: 226.5 O -105 / U -109 | open 225 | move +1.5 | last line move 11:10 PM
   ALT TOTALS (O/U): 224 -135/+115, 224.5 -128/+110, 225 -123/+105, 225.5 -117/+100, 226 -112/-104, 227 -102/-115, 227.5 +103/-120, 228 +108/-126, 228.5 +113/-132, 229 +119/-139
 
-== College Basketball (37 games) ==
-Mon 12/28 06:30 PM | Stetson @ Central Arkansas
-  SPREAD: Stetson +13 (-108) / Central Arkansas -13 (-108) | open Central Arkansas -14 | move +1 | last line move 06:28 PM
-  ALT SPREADS (Central Arkansas): -15 +131/-158, -14.5 +122/-146, -14 +112/-133, -13.5 +102/-121, -12.5 -121/+102, -12 -133/+111, -11.5 -145/+121, -11 -157/+131
-  TOTAL: 156.5 O -112 / U -108 | open 157.5 | move -1 | last line move 01:06 PM
-  ALT TOTALS (O/U): 154.5 -142/+115, 155 -135/+109, 155.5 -128/+103, 156 -121/-102, 157 -107/-115, 157.5 -101/-122, 158 +105/-130, 158.5 +110/-136
-Mon 12/28 06:30 PM | Campbell @ Mississippi State
-  SPREAD: Campbell +18.5 (-103) / Mississippi State -18.5 (-113) | open Mississippi State -18.5 | move 0
-  ALT SPREADS (Mississippi State): -20.5 +125/-150, -20 +116/-138, -19.5 +106/-127, -19 -103/-115, -18 -127/+107, -17.5 -140/+117, -17 -153/+127, -16.5 -166/+138
-  TOTAL: 153 O -106 / U -114 | open 153 | move 0
-  ALT TOTALS (O/U): 151 -134/+109, 151.5 -127/+103, 152 -121/-102, 152.5 -114/-108, 153.5 -101/-122, 154 +105/-130, 154.5 +110/-136, 155 +116/-144
-Mon 12/28 06:30 PM | Mississippi Valley State @ Texas Tech
-  SPREAD: Mississippi Valley State +37.5 (-108) / Texas Tech -37.5 (-108) | open Texas Tech -37.5 | move 0 | last line move 05:07 PM
-  ALT SPREADS (Texas Tech): -38.5 +110/-131, -38 +101/-120, -37 -120/+101, -36.5 -131/+110
-  TOTAL: 133.5 O -101 / U -120 | open 132.5 | move +1 | last line move 10:49 AM
-  ALT TOTALS (O/U): 132.5 -114/-108, 133 -108/-114, 134 +105/-129, 134.5 +110/-137
+== College Basketball (34 games) ==
 Mon 12/28 07:00 PM | Washington State @ LSU
   SPREAD: Washington State +19 (-105) / LSU -19 (-111) | open LSU -21 | move +2 | last line move 06:52 PM
   ALT SPREADS (LSU): -20 +107/-128, -19.5 -102/-117, -18.5 -123/+104, -18 -135/+113
@@ -275,15 +260,15 @@ Mon 12/28 09:00 PM | Cornell @ Washington
   TOTAL: 163.5 O -109 / U -111 | open 159 | move +4.5 | last line move 08:37 PM
   ALT TOTALS (O/U): 161.5 -134/+109, 162 -128/+104, 162.5 -121/-102, 163 -116/-107, 164 -105/-117, 164.5 -101/-123, 165 +104/-128, 165.5 +108/-133
 Tue 12/29 11:00 AM | Virginia @ Clemson
-  SPREAD: Virginia -10.5 (-104) / Clemson +10.5 (-112) | open Clemson +10 | move +0.5 | last line move 08:29 PM
-  ALT SPREADS (Clemson): +8.5 +127/-152, +9 +117/-140, +9.5 +108/-128, +10 -102/-117, +11 -126/+105, +11.5 -138/+116, +12 -151/+126, +12.5 -164/+136
-  TOTAL: 141.5 O -113 / U -107 | open 139 | move +2.5 | last line move 02:15 AM
-  ALT TOTALS (O/U): 139.5 -139/+112, 140 -132/+107, 140.5 -125/+101, 141 -119/-103, 142 -109/-113, 142.5 -105/-118, 143 +100/-124, 143.5 +105/-129
+  SPREAD: Virginia -10.5 (-102) / Clemson +10.5 (-115) | open Clemson +10 | move +0.5 | last line move 08:29 PM
+  ALT SPREADS (Clemson): +8.5 +124/-148, +9 +114/-137, +9.5 +105/-125, +10 -104/-114, +11 -129/+108, +11.5 -142/+119, +12 -155/+129, +12.5 -168/+139
+  TOTAL: 141.5 O -112 / U -108 | open 139 | move +2.5 | last line move 02:15 AM
+  ALT TOTALS (O/U): 139.5 -138/+111, 140 -131/+106, 140.5 -124/+100, 141 -118/-104, 142 -108/-114, 142.5 -104/-119, 143 +101/-125, 143.5 +105/-130
 Tue 12/29 05:00 PM | Syracuse @ Florida State
-  SPREAD: Syracuse -2 (-118) / Florida State +2 (+101) | open Florida State -1 | move +3 | last line move 10:38 PM
+  SPREAD: Syracuse -2 (-117) / Florida State +2 (+101) | open Florida State -1 | move +3 | last line move 10:38 PM
   ALT SPREADS (Florida State): -1 +131/-158, +1 +117/-140, +1.5 +111/-132, +2.5 -111/-107, +3 -122/+103, +3.5 -133/+112, +4 -144/+121
-  TOTAL: 154 O -108 / U -112 | open 156 | move -2 | last line move 06:17 AM
-  ALT TOTALS (O/U): 152 -132/+107, 152.5 -125/+102, 153 -120/-103, 153.5 -114/-108, 154.5 -105/-118, 155 +101/-124, 155.5 +105/-130, 156 +112/-138
+  TOTAL: 154 O -106 / U -114 | open 156 | move -2 | last line move 06:17 AM
+  ALT TOTALS (O/U): 152 -128/+104, 152.5 -122/-101, 153 -117/-106, 153.5 -111/-111, 154.5 -103/-120, 155 +103/-127, 155.5 +107/-133, 156 +114/-141
 Tue 12/29 06:00 PM | Northern Iowa @ Belmont
   SPREAD: Northern Iowa +6 (-104) / Belmont -6 (-113) | open Belmont -6 | move 0
   ALT SPREADS (Belmont): -8 +126/-151, -7.5 +116/-139, -7 +107/-128, -6.5 -102/-116, -5.5 -126/+106, -5 -139/+116, -4.5 -152/+127, -4 -165/+137
