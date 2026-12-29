@@ -1,18 +1,18 @@
-PINNACLE BOARD - updated Tue Dec 29, 04:39 PM CT
+PINNACLE BOARD - updated Tue Dec 29, 04:47 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
-  SPREAD: Baltimore Ravens +10 (+107) / Cincinnati Bengals -10 (-120) | open Cincinnati Bengals -7.5 | move -2.5 | last line move 09:25 PM
-  ALT SPREADS (Cincinnati Bengals): -12.5 +116/-134, -12 +111/-129, -11.5 +107/-123, -11 -101/-113, -10.5 -107/-106, -9.5 -131/+116, -9 -137/+119, -8.5 -142/+122, -8 -153/+131, -7.5 -161/+138
+  SPREAD: Baltimore Ravens +10 (+103) / Cincinnati Bengals -10 (-116) | open Cincinnati Bengals -7.5 | move -2.5 | last line move 09:25 PM
+  ALT SPREADS (Cincinnati Bengals): -12.5 +119/-138, -12 +114/-132, -11.5 +110/-127, -11 +102/-117, -10.5 -104/-109, -9.5 -127/+112, -9 -133/+116, -8.5 -137/+118, -8 -148/+127, -7.5 -156/+134
   TOTAL: 51.5 O -114 / U -102 | open 50.5 | move +1 | last line move 10:52 PM
-  ALT TOTALS (O/U): 49 -165/+137, 49.5 -154/+129, 50 -144/+120, 50.5 -134/+112, 51 -125/+105, 52 -107/-111, 52.5 +100/-119, 53 +107/-128, 53.5 +115/-137, 54 +122/-146
+  ALT TOTALS (O/U): 49 -165/+137, 49.5 -154/+128, 50 -144/+120, 50.5 -134/+112, 51 -125/+105, 52 -107/-111, 52.5 +101/-120, 53 +107/-128, 53.5 +115/-137, 54 +122/-147
 Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars
   SPREAD: Washington Commanders +7 (-119) / Jacksonville Jaguars -7 (+106) | open Jacksonville Jaguars -7 | move 0
-  ALT SPREADS (Jacksonville Jaguars): -9.5 +139/-162, -9 +135/-158, -8.5 +130/-152, -8 +125/-143, -7.5 +117/-133, -6.5 -106/-107, -6 -116/+101, -5.5 -124/+107, -5 -131/+113, -4.5 -138/+119
-  TOTAL: 44 O -101 / U -115 | open 45.5 | move -1.5 | last line move 04:22 PM
-  ALT TOTALS (O/U): 41.5 -145/+121, 42 -136/+114, 42.5 -127/+107, 43 -119/-100, 43.5 -110/-108, 44.5 +106/-126, 45 +113/-135, 45.5 +121/-145, 46 +129/-155, 46.5 +138/-166
+  ALT SPREADS (Jacksonville Jaguars): -9.5 +139/-163, -9 +136/-159, -8.5 +131/-153, -8 +125/-144, -7.5 +118/-134, -6.5 -106/-107, -6 -115/+100, -5.5 -123/+107, -5 -130/+112, -4.5 -137/+118
+  TOTAL: 44 O -102 / U -114 | open 45.5 | move -1.5 | last line move 04:22 PM
+  ALT TOTALS (O/U): 41.5 -147/+123, 42 -138/+115, 42.5 -128/+108, 43 -120/+101, 43.5 -112/-106, 44.5 +104/-124, 45 +112/-134, 45.5 +120/-143, 46 +128/-154, 46.5 +137/-165
 Sat 01/02 07:00 PM | Kansas City Chiefs @ Los Angeles Chargers
   SPREAD: Kansas City Chiefs -7 (-123) / Los Angeles Chargers +7 (+109) | open Los Angeles Chargers +8.5 | move -1.5 | last line move 03:23 PM
   ALT SPREADS (Los Angeles Chargers): +4.5 +151/-178, +5 +146/-172, +5.5 +138/-162, +6 +131/-152, +6.5 +122/-139, +7.5 -104/-109, +8 -111/-103, +8.5 -119/+103, +9 -124/+107, +9.5 -129/+112
@@ -54,10 +54,10 @@ Sun 01/03 12:00 PM | Los Angeles Rams @ Tampa Bay Buccaneers
   TOTAL: 40.5 O -102 / U -114 | open 40.5 | move 0
   ALT TOTALS (O/U): 38 -147/+123, 38.5 -138/+115, 39 -128/+108, 39.5 -120/+101, 40 -112/-106, 41 +104/-124, 41.5 +112/-134, 42 +120/-143, 42.5 +128/-154, 43 +136/-165
 Sun 01/03 12:00 PM | Pittsburgh Steelers @ Tennessee Titans
-  SPREAD: Pittsburgh Steelers -1 (-114) / Tennessee Titans +1 (+101) | open Tennessee Titans +2 | move -1 | last line move 03:39 PM
-  ALT SPREADS (Tennessee Titans): -2 +128/-149, -1.5 +121/-140, -1 +116/-132, +1.5 -106/-107, +2 -112/-102, +2.5 -119/+103, +3 -144/+123, +3.5 -168/+144
-  TOTAL: 38.5 O -101 / U -116 | open 38.5 | move 0
-  ALT TOTALS (O/U): 36 -145/+121, 36.5 -135/+114, 37 -126/+106, 37.5 -118/-101, 38 -110/-108, 39 +106/-126, 39.5 +114/-136, 40 +121/-145, 40.5 +130/-156, 41 +139/-167
+  SPREAD: Pittsburgh Steelers -1 (-117) / Tennessee Titans +1 (+104) | open Tennessee Titans +2 | move -1 | last line move 03:39 PM
+  ALT SPREADS (Tennessee Titans): -2 +130/-152, -1.5 +124/-142, -1 +118/-135, +1.5 -103/-110, +2 -109/-105, +2.5 -117/+101, +3 -141/+121, +3.5 -165/+141
+  TOTAL: 38.5 O +100 / U -117 | open 38.5 | move 0
+  ALT TOTALS (O/U): 36 -143/+120, 36.5 -134/+112, 37 -125/+105, 37.5 -117/-102, 38 -109/-109, 39 +107/-128, 39.5 +115/-137, 40 +123/-147, 40.5 +131/-158, 41 +140/-169
 Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals
   SPREAD: Las Vegas Raiders -5.5 (-108) / Arizona Cardinals +5.5 (-104) | open Arizona Cardinals +5.5 | move 0
   ALT SPREADS (Arizona Cardinals): +3 +146/-171, +3.5 +123/-143, +4 +114/-132, +4.5 +107/-122, +5 +102/-115, +6 -113/-100, +6.5 -124/+108, +7 -139/+119, +7.5 -155/+133, +8 -164/+140
