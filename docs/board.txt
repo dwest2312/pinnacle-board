@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Mon Dec 28, 10:22 PM CT
+PINNACLE BOARD - updated Mon Dec 28, 10:30 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -305,10 +305,10 @@ Tue 12/29 11:00 AM | Virginia @ Clemson
   TOTAL: 140.5 O -120 / U -101 | open 139 | move +1.5 | last line move 08:53 PM
   ALT TOTALS (O/U): 138.5 -150/+121, 139 -143/+115, 139.5 -135/+109, 140 -128/+104, 141 -114/-108, 141.5 -108/-114, 142 -103/-120, 142.5 +102/-125
 Tue 12/29 05:00 PM | Syracuse @ Florida State
-  SPREAD: Syracuse -1.5 (-112) / Florida State +1.5 (-105) | open Florida State -1 | move +2.5 | last line move 07:24 PM
-  ALT SPREADS (Florida State): -1.5 +121/-145, -1 +114/-137, +1 +101/-121, +2 -117/-101, +2.5 -129/+108, +3 -141/+118, +3.5 -152/+127
-  TOTAL: 154.5 O -111 / U -109 | open 156 | move -1.5 | last line move 09:41 PM
-  ALT TOTALS (O/U): 152.5 -136/+110, 153 -130/+105, 153.5 -124/+100, 154 -118/-105, 155 -107/-116, 155.5 -101/-122, 156 +105/-129, 156.5 +110/-136
+  SPREAD: Syracuse -1.5 (-111) / Florida State +1.5 (-105) | open Florida State -1 | move +2.5 | last line move 07:24 PM
+  ALT SPREADS (Florida State): -1.5 +121/-145, -1 +114/-136, +1 +101/-120, +2 -117/-101, +2.5 -129/+108, +3 -141/+118, +3.5 -153/+127
+  TOTAL: 154.5 O -100 / U -121 | open 156 | move -1.5 | last line move 09:41 PM
+  ALT TOTALS (O/U): 152.5 -124/+100, 153 -118/-104, 153.5 -112/-110, 154 -107/-116, 155 +104/-128, 155.5 +108/-134, 156 +115/-142, 156.5 +120/-149
 Tue 12/29 06:00 PM | Northern Iowa @ Belmont
   SPREAD: Northern Iowa +6 (-111) / Belmont -6 (-105) | open Belmont -6 | move 0
   ALT SPREADS (Belmont): -8 +134/-162, -7.5 +124/-149, -7 +114/-136, -6.5 +104/-124, -5.5 -118/-101, -5 -130/+109, -4.5 -142/+119, -4 -154/+128
@@ -415,10 +415,10 @@ Tue 12/29 09:00 PM | Samford @ Alabama
   TOTAL: 168.5 O -110 / U -110 | open 168.5 | move 0
   ALT TOTALS (O/U): 167.5 -125/+101, 168 -118/-104, 169 -105/-117, 169.5 -100/-123
 Tue 12/29 09:00 PM | Pepperdine @ Loyola Marymount
-  SPREAD: Pepperdine -2.5 (-105) / Loyola Marymount +2.5 (-113) | open Loyola Marymount +2 | move +0.5 | last line move 09:41 PM
-  ALT SPREADS (Loyola Marymount): +1 +113/-137, +1.5 +107/-129, +2 -103/-118, +3 -127/+105, +3.5 -140/+115, +4 -153/+125, +4.5 -166/+135
-  TOTAL: 145.5 O -120 / U -102 | open 145.5 | move 0
-  ALT TOTALS (O/U): 143.5 -150/+118, 144 -144/+114, 144.5 -136/+108, 145 -129/+103, 146 -115/-109, 146.5 -108/-116, 147 -102/-123, 147.5 +103/-129
+  SPREAD: Pepperdine -2.5 (-104) / Loyola Marymount +2.5 (-112) | open Loyola Marymount +2 | move +0.5 | last line move 09:41 PM
+  ALT SPREADS (Loyola Marymount): +1 +114/-136, +1.5 +108/-128, +2 -102/-117, +3 -126/+106, +3.5 -138/+116, +4 -151/+126, +4.5 -164/+136
+  TOTAL: 145.5 O -119 / U -101 | open 145.5 | move 0
+  ALT TOTALS (O/U): 143.5 -149/+120, 144 -142/+115, 144.5 -134/+109, 145 -128/+103, 146 -114/-108, 146.5 -107/-115, 147 -101/-122, 147.5 +104/-128
 Tue 12/29 09:00 PM | South Dakota State @ Nevada
   SPREAD: South Dakota State +19 (-101) / Nevada -19 (-115) | open Nevada -18.5 | move -0.5 | last line move 09:25 PM
   ALT SPREADS (Nevada): -21 +123/-147, -20.5 +114/-136, -20 +105/-125, -19.5 -105/-114, -18.5 -129/+108, -18 -142/+119, -17.5 -155/+129, -17 -169/+140
@@ -435,10 +435,10 @@ Tue 12/29 09:00 PM | Yale @ San Francisco
   TOTAL: 134.5 O -111 / U -109 | open 132.5 | move +2 | last line move 09:57 PM
   ALT TOTALS (O/U): 132.5 -140/+113, 133 -133/+108, 133.5 -126/+102, 134 -119/-104, 135 -106/-116, 135.5 -101/-122, 136 +104/-128, 136.5 +109/-134
 Tue 12/29 09:00 PM | San Diego State @ UCLA
-  SPREAD: San Diego State +9.5 (-107) / UCLA -9.5 (-111) | open UCLA -9.5 | move 0
-  ALT SPREADS (UCLA): -11.5 +128/-157, -11 +119/-145, -10.5 +109/-132, -10 -101/-120, -9 -124/+102, -8.5 -136/+112, -8 -149/+122, -7.5 -162/+132
-  TOTAL: 148.5 O -103 / U -120 | open 148.5 | move 0
-  ALT TOTALS (O/U): 146.5 -128/+102, 147 -122/-103, 147.5 -116/-108, 148 -110/-114, 149 +102/-128, 149.5 +107/-135, 150 +113/-143, 150.5 +118/-149
+  SPREAD: San Diego State +9.5 (-106) / UCLA -9.5 (-110) | open UCLA -9.5 | move 0
+  ALT SPREADS (UCLA): -11.5 +129/-155, -11 +120/-143, -10.5 +110/-131, -10 +100/-119, -9 -123/+103, -8.5 -135/+113, -8 -148/+123, -7.5 -160/+133
+  TOTAL: 148.5 O -102 / U -119 | open 148.5 | move 0
+  ALT TOTALS (O/U): 146.5 -127/+103, 147 -121/-102, 147.5 -115/-107, 148 -109/-113, 149 +103/-127, 149.5 +108/-134, 150 +114/-141, 150.5 +119/-148
 Tue 12/29 09:00 PM | Air Force @ Utah
   SPREAD: Air Force +12 (+100) / Utah -12 (-117) | open Utah -12 | move 0
   ALT SPREADS (Utah): -14 +121/-145, -13.5 +112/-134, -13 +103/-123, -12.5 -106/-112, -11.5 -131/+110, -11 -144/+121, -10.5 -158/+131, -10 -172/+142
