@@ -590,7 +590,7 @@
 "title": "Over 226.5, Bucks at Thunder",
 "last": [
 226.5,
--103
+-105
 ]
 },
 "1642528376|total|move|True": {
@@ -608,7 +608,7 @@
 "title": "Over 233.5, Heat at Mavericks",
 "last": [
 233.5,
--101
+103
 ]
 },
 "1642530011|total|move|False": {
@@ -626,7 +626,7 @@
 "title": "Under 203.5, Magic at Hornets",
 "last": [
 203.0,
--113
+101
 ]
 },
 "1642531935|spread|move|False": {
