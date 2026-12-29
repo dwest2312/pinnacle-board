@@ -572,7 +572,7 @@
 "title": "Hawks -5, Bulls at Hawks",
 "last": [
 -5.5,
--106
+-105
 ]
 },
 "1642528373|total|move|True": {
@@ -587,7 +587,11 @@
 "line": 226.5,
 "price": -103,
 "sent": "2026-12-29T15:06:52+00:00",
-"title": "Over 226.5, Bucks at Thunder"
+"title": "Over 226.5, Bucks at Thunder",
+"last": [
+226.5,
+-103
+]
 },
 "1642528376|total|move|True": {
 "kind": "move",
@@ -601,7 +605,11 @@
 "line": 233.5,
 "price": -110,
 "sent": "2026-12-29T15:06:52+00:00",
-"title": "Over 233.5, Heat at Mavericks"
+"title": "Over 233.5, Heat at Mavericks",
+"last": [
+233.5,
+-101
+]
 },
 "1642530011|total|move|False": {
 "kind": "move",
@@ -615,7 +623,11 @@
 "line": 203.5,
 "price": -105,
 "sent": "2026-12-29T15:06:52+00:00",
-"title": "Under 203.5, Magic at Hornets"
+"title": "Under 203.5, Magic at Hornets",
+"last": [
+203.0,
+-113
+]
 },
 "1642531935|spread|move|False": {
 "kind": "move",
@@ -629,7 +641,11 @@
 "line": -8.5,
 "price": -104,
 "sent": "2026-12-29T15:06:52+00:00",
-"title": "Trail Blazers -8.5, Nets at Trail Blazers"
+"title": "Trail Blazers -8.5, Nets at Trail Blazers",
+"last": [
+-8.5,
+-104
+]
 },
 "1642528375|total|heavy|True": {
 "kind": "heavy",
@@ -643,7 +659,11 @@
 "line": 227.5,
 "price": -115,
 "sent": "2026-12-29T15:06:52+00:00",
-"title": "Over 227.5, 76ers at Kings"
+"title": "Over 227.5, 76ers at Kings",
+"last": [
+227.5,
+-117
+]
 },
 "1642700050|prop|False": {
 "kind": "prop",
@@ -657,7 +677,11 @@
 "line": 7.5,
 "price": -141,
 "sent": "2026-12-29T15:06:52+00:00",
-"title": "Josh Giddey under 7.5 rebounds"
+"title": "Josh Giddey under 7.5 rebounds",
+"last": [
+7.5,
+-141
+]
 },
 "1642700630|prop|False": {
 "kind": "prop",
@@ -671,6 +695,24 @@
 "line": 4.5,
 "price": -152,
 "sent": "2026-12-29T15:06:52+00:00",
-"title": "Kevin Durant under 4.5 rebounds"
+"title": "Kevin Durant under 4.5 rebounds",
+"last": [
+4.5,
+-152
+]
+},
+"1642700237|prop|True": {
+"kind": "prop",
+"l": "NBA",
+"a": "San Antonio Spurs",
+"h": "Memphis Grizzlies",
+"t": "2026-12-30T01:10:00Z",
+"what": "Rebounds",
+"p": "Cameron Boozer",
+"side": "over",
+"line": 6.5,
+"price": -138,
+"sent": "2026-12-29T15:15:11+00:00",
+"title": "Cameron Boozer over 6.5 rebounds"
 }
 }
