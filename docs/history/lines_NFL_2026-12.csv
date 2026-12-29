@@ -1668,3 +1668,8 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-29T20:54:11+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,10.0,-121,108,51.5,-113,-103
 2026-12-29T21:02:14+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,10.0,-108,-104,51.5,-114,-102
 2026-12-29T21:02:14+00:00,1642371469,Sun 01/03 12:00 PM,Seattle Seahawks,Carolina Panthers,-3.5,-101,-111,45.5,-107,-109
+2026-12-29T21:18:25+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,10.0,108,-121,51.5,-114,-102
+2026-12-29T21:18:25+00:00,1642401351,Sun 01/03 03:25 PM,Detroit Lions,Chicago Bears,4.5,104,-117,49.5,-110,-106
+2026-12-29T21:34:31+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,10.0,107,-120,51.5,-114,-102
+2026-12-29T21:34:31+00:00,1642345103,Sat 01/02 03:30 PM,Washington Commanders,Jacksonville Jaguars,7.0,-118,105,45.5,101,-117
+2026-12-29T21:34:31+00:00,1642371473,Sun 01/03 12:00 PM,New Orleans Saints,Atlanta Falcons,-2.5,-128,114,45.0,-107,-109
