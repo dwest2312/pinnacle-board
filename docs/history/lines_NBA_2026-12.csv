@@ -3986,3 +3986,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-29T11:53:41+00:00,1642530011,Tue 12/29 06:10 PM,Orlando Magic,Charlotte Hornets,1.0,-105,-107,205.0,-106,-108
 2026-12-29T12:25:53+00:00,1642528376,Tue 12/29 07:10 PM,Miami Heat,Dallas Mavericks,-1.5,-107,-106,232.0,-106,-108
 2026-12-29T12:25:53+00:00,1642528374,Tue 12/29 07:10 PM,San Antonio Spurs,Memphis Grizzlies,-5.0,101,-114,218.0,101,-116
+2026-12-29T12:41:59+00:00,1642528376,Tue 12/29 07:10 PM,Miami Heat,Dallas Mavericks,-1.5,-106,-106,233.5,-105,-109
+2026-12-29T12:58:04+00:00,1642530011,Tue 12/29 06:10 PM,Orlando Magic,Charlotte Hornets,1.0,-101,-111,205.0,-106,-108
+2026-12-29T12:58:04+00:00,1642528376,Tue 12/29 07:10 PM,Miami Heat,Dallas Mavericks,-1.5,-105,-107,233.5,-105,-110
