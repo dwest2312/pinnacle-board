@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 05:21 AM CT
+PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 05:29 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -75,7 +75,7 @@ Cooper Flagg Assists 9.5 | O +103 / U -137 | NV over 46.0% | open 9.5 | move 0
 Cooper Flagg Points 30.5 | O +105 / U -140 | NV over 45.5% | open 30.5 | move 0
 Cooper Flagg Rebounds 7.5 | O +107 / U -142 | NV over 45.2% | open 7.5 | move 0
 Cooper Flagg Threes Made 1.5 | O -120 / U -110 | NV over 51.0% | open 1.5 | move 0
-Daniel Gafford Points 12.5 | O -104 / U -127 | NV over 47.7% | open 12.5 | move 0
+Daniel Gafford Points 12.5 | O +103 / U -137 | NV over 46.0% | open 12.5 | move 0
 Daniel Gafford Rebounds 8.5 | O +120 / U -160 | NV over 42.5% | open 8.5 | move 0
 Davion Mitchell Assists 7.5 | O -120 / U -110 | NV over 51.0% | open 7.5 | move 0
 Davion Mitchell Points 12.5 | O -106 / U -125 | NV over 48.1% | open 12.5 | move 0
@@ -154,7 +154,7 @@ Ousmane Dieng Points 7.5 | O -101 / U -130 | NV over 47.1% | open 7.5 | move 0
 Ryan Rollins Assists 4.5 | O -114 / U -114 | NV over 50.0% | open 4.5 | move 0
 Ryan Rollins Points 13.5 | O -120 / U -110 | NV over 51.0% | open 13.5 | move 0
 Ryan Rollins Threes Made 2.5 | O +118 / U -158 | NV over 42.8% | open 2.5 | move 0
-Shai Gilgeous-Alexander Assists 5.5 | O -104 / U -127 | NV over 47.7% | open 5.5 | move 0
+Shai Gilgeous-Alexander Assists 5.5 | O -105 / U -126 | NV over 47.9% | open 5.5 | move 0
 Shai Gilgeous-Alexander Points 31.5 | O -110 / U -121 | NV over 48.9% | open 31.5 | move 0
 Shai Gilgeous-Alexander Threes Made 1.5 | O -192 / U +142 | NV over 61.4% | open 1.5 | move 0
 Tyler Herro Assists 4.5 | O +116 / U -154 | NV over 43.3% | open 4.5 | move 0
@@ -183,7 +183,7 @@ Mikel Brown Points 17.5 | O +114 / U -151 | NV over 43.7% | open 17.5 | move 0
 Mikel Brown Threes Made 2.5 | O -112 / U -118 | NV over 49.4% | open 2.5 | move 0
 Toumani Camara Points 13.5 | O -125 / U -106 | NV over 51.9% | open 13.5 | move 0
 Toumani Camara Rebounds 4.5 | O -162 / U +121 | NV over 57.7% | open 4.5 | move 0
-Toumani Camara Threes Made 2.5 | O -178 / U +132 | NV over 59.8% | open 2.5 | move 0
+Toumani Camara Threes Made 2.5 | O -170 / U +127 | NV over 58.8% | open 2.5 | move 0
 Trey Murphy III Points 15.5 | O -110 / U -120 | NV over 49.0% | open 15.5 | move 0
 Trey Murphy III Threes Made 2.5 | O +110 / U -146 | NV over 44.5% | open 2.5 | move 0
 
@@ -198,7 +198,7 @@ Domantas Sabonis Rebounds 12.5 | O +118 / U -157 | NV over 42.9% | open 12.5 | m
 Maxime Raynaud Points 6.5 | O -117 / U -113 | NV over 50.4% | open 6.5 | move 0
 Precious Achiuwa Points 11.5 | O -125 / U -106 | NV over 51.9% | open 11.5 | move 0
 Precious Achiuwa Rebounds 7.5 | O +124 / U -166 | NV over 41.7% | open 7.5 | move 0
-Zach LaVine Points 17.5 | O -111 / U -120 | NV over 49.1% | open 17.5 | move 0
+Zach LaVine Points 17.5 | O -115 / U -115 | NV over 50.0% | open 17.5 | move 0
 Zach LaVine Threes Made 2.5 | O +100 / U -132 | NV over 46.8% | open 2.5 | move 0
 
 == Tue 12/29 09:40 PM | Houston Rockets @ Los Angeles Lakers ==
@@ -213,9 +213,9 @@ Austin Reaves Points 25.5 | O -105 / U -125 | NV over 48.0% | open 25.5 | move 0
 Austin Reaves Rebounds 4.5 | O +134 / U -180 | NV over 39.9% | open 4.5 | move 0
 Austin Reaves Threes Made 2.5 | O +102 / U -136 | NV over 46.2% | open 2.5 | move 0
 Fred VanVleet Assists 5.5 | O +128 / U -172 | NV over 41.0% | open 5.5 | move 0
-Fred VanVleet Points 10.5 | O -136 / U +102 | NV over 53.8% | open 10.5 | move 0
+Fred VanVleet Points 10.5 | O -134 / U +101 | NV over 53.5% | open 10.5 | move 0
 Fred VanVleet Threes Made 2.5 | O +114 / U -148 | NV over 43.9% | open 2.5 | move 0
-Jabari Smith Jr. Points 12.5 | O -131 / U -101 | NV over 53.0% | open 12.5 | move 0
+Jabari Smith Jr. Points 12.5 | O -141 / U +107 | NV over 54.8% | open 12.5 | move 0
 Jabari Smith Jr. Rebounds 5.5 | O -112 / U -118 | NV over 49.4% | open 5.5 | move 0
 Jabari Smith Jr. Threes Made 1.5 | O -134 / U +101 | NV over 53.5% | open 1.5 | move 0
 Jake LaRavia Points 6.5 | O -130 / U -102 | NV over 52.8% | open 6.5 | move 0
