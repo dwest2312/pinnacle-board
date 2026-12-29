@@ -1,9 +1,9 @@
-PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 06:50 AM CT
+PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 06:58 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Tue 12/29 06:10 PM | Chicago Bulls @ Atlanta Hawks ==
-CJ McCollum Points 10.5 | O -142 / U +107 | NV over 54.8% | open 10.5 | move 0
+CJ McCollum Points 10.5 | O -143 / U +108 | NV over 55.0% | open 10.5 | move 0
 CJ McCollum Threes Made 1.5 | O +104 / U -138 | NV over 45.8% | open 1.5 | move 0
 Caleb Wilson Points 12.5 | O -135 / U +102 | NV over 53.7% | open 12.5 | move 0
 Caleb Wilson Rebounds 4.5 | O -132 / U +100 | NV over 53.2% | open 4.5 | move 0
@@ -13,7 +13,7 @@ Dyson Daniels Points 10.5 | O -130 / U -102 | NV over 52.8% | open 10.5 | move 0
 Dyson Daniels Rebounds 8.5 | O +108 / U -143 | NV over 45.0% | open 8.5 | move 0
 Josh Giddey Assists 8.5 | O +108 / U -144 | NV over 44.9% | open 8.5 | move 0
 Josh Giddey Points 11.5 | O -125 / U -106 | NV over 51.9% | open 11.5 | move 0
-Josh Giddey Rebounds 7.5 | O -102 / U -130 | NV over 47.2% | open 7.5 | move 0
+Josh Giddey Rebounds 7.5 | O +102 / U -136 | NV over 46.2% | open 7.5 | move 0
 Josh Giddey Threes Made 1.5 | O +118 / U -158 | NV over 42.8% | open 1.5 | move 0
 Kingston Flemings Assists 5.5 | O -160 / U +120 | NV over 57.5% | open 5.5 | move 0
 Kingston Flemings Points 11.5 | O -131 / U -101 | NV over 53.0% | open 11.5 | move 0
@@ -26,7 +26,7 @@ Nic Claxton Points 9.5 | O -126 / U -105 | NV over 52.1% | open 9.5 | move 0
 Nic Claxton Rebounds 7.5 | O +115 / U -152 | NV over 43.5% | open 7.5 | move 0
 Nickeil Alexander-Walker Points 22.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move 0
 Nickeil Alexander-Walker Threes Made 2.5 | O -166 / U +124 | NV over 58.3% | open 2.5 | move 0
-Norman Powell Points 20.5 | O -130 / U -102 | NV over 52.8% | open 20.5 | move 0
+Norman Powell Points 20.5 | O -106 / U -125 | NV over 48.1% | open 20.5 | move 0
 Norman Powell Threes Made 2.5 | O +118 / U -158 | NV over 42.8% | open 2.5 | move 0
 Onyeka Okongwu Points 16.5 | O -109 / U -121 | NV over 48.8% | open 16.5 | move 0
 Onyeka Okongwu Rebounds 7.5 | O -133 / U +100 | NV over 53.3% | open 7.5 | move 0
@@ -61,8 +61,8 @@ Nikola Vucevic Rebounds 6.5 | O -121 / U -109 | NV over 51.2% | open 6.5 | move 
 Nikola Vucevic Threes Made 1.5 | O +154 / U -210 | NV over 36.8% | open 1.5 | move 0
 Tristan Da Silva Points 13.5 | O +107 / U -143 | NV over 45.1% | open 13.5 | move 0
 Tristan Da Silva Threes Made 2.5 | O -140 / U +105 | NV over 54.5% | open 2.5 | move 0
-Wendell Carter Jr. Points 11.5 | O -101 / U -131 | NV over 47.0% | open 11.5 | move 0
-Wendell Carter Jr. Rebounds 7.5 | O -118 / U -112 | NV over 50.6% | open 7.5 | move 0
+Wendell Carter Jr. Points 11.5 | O +104 / U -138 | NV over 45.8% | open 11.5 | move 0
+Wendell Carter Jr. Rebounds 7.5 | O -109 / U -122 | NV over 48.7% | open 7.5 | move 0
 
 == Tue 12/29 07:10 PM | Miami Heat @ Dallas Mavericks ==
 Bam Adebayo Points 19.5 | O -102 / U -130 | NV over 47.2% | open 19.5 | move 0
@@ -72,8 +72,8 @@ Bobby Portis Threes Made 1.5 | O +120 / U -160 | NV over 42.5% | open 1.5 | move
 Caleb Martin Points 9.5 | O -114 / U -116 | NV over 49.8% | open 9.5 | move 0
 Caleb Martin Threes Made 1.5 | O -112 / U -118 | NV over 49.4% | open 1.5 | move 0
 Cooper Flagg Assists 9.5 | O +103 / U -137 | NV over 46.0% | open 9.5 | move 0
-Cooper Flagg Points 30.5 | O +105 / U -140 | NV over 45.5% | open 30.5 | move 0
-Cooper Flagg Rebounds 7.5 | O +107 / U -142 | NV over 45.2% | open 7.5 | move 0
+Cooper Flagg Points 30.5 | O +105 / U -139 | NV over 45.6% | open 30.5 | move 0
+Cooper Flagg Rebounds 7.5 | O +112 / U -148 | NV over 44.1% | open 7.5 | move 0
 Cooper Flagg Threes Made 1.5 | O -120 / U -110 | NV over 51.0% | open 1.5 | move 0
 Daniel Gafford Points 12.5 | O +103 / U -137 | NV over 46.0% | open 12.5 | move 0
 Daniel Gafford Rebounds 8.5 | O +120 / U -160 | NV over 42.5% | open 8.5 | move 0
@@ -123,7 +123,7 @@ Stephon Castle Points 16.5 | O -122 / U -108 | NV over 51.4% | open 16.5 | move 
 Stephon Castle Rebounds 5.5 | O +125 / U -167 | NV over 41.5% | open 5.5 | move 0
 Stephon Castle Threes Made 1.5 | O -186 / U +138 | NV over 60.8% | open 1.5 | move 0
 Victor Wembanyama Points 30.5 | O -101 / U -131 | NV over 47.0% | open 30.5 | move 0
-Victor Wembanyama Rebounds 11.5 | O -112 / U -118 | NV over 49.4% | open 11.5 | move 0
+Victor Wembanyama Rebounds 11.5 | O -101 / U -131 | NV over 47.0% | open 11.5 | move 0
 Victor Wembanyama Threes Made 1.5 | O -160 / U +120 | NV over 57.5% | open 1.5 | move 0
 Zach Edey Points 8.5 | O +102 / U -136 | NV over 46.2% | open 8.5 | move 0
 Zach Edey Rebounds 6.5 | O -146 / U +110 | NV over 55.5% | open 6.5 | move 0
@@ -137,7 +137,7 @@ Alex Caruso Points 8.5 | O -103 / U -129 | NV over 47.4% | open 8.5 | move 0
 Alex Caruso Threes Made 1.5 | O +122 / U -162 | NV over 42.1% | open 1.5 | move 0
 Bennett Stirtz Points 8.5 | O -137 / U +103 | NV over 54.0% | open 8.5 | move 0
 Bennett Stirtz Threes Made 1.5 | O -152 / U +114 | NV over 56.3% | open 1.5 | move 0
-Brayden Burries Points 12.5 | O -120 / U -110 | NV over 51.0% | open 12.5 | move 0
+Brayden Burries Points 12.5 | O -115 / U -115 | NV over 50.0% | open 12.5 | move 0
 Brayden Burries Rebounds 5.5 | O +110 / U -146 | NV over 44.5% | open 5.5 | move 0
 Brayden Burries Threes Made 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | move 0
 Isaiah Hartenstein Points 9.5 | O -102 / U -130 | NV over 47.2% | open 9.5 | move 0
@@ -169,7 +169,7 @@ Day'Ron Sharpe Points 8.5 | O -132 / U +100 | NV over 53.2% | open 8.5 | move 0
 Day'Ron Sharpe Rebounds 8.5 | O -102 / U -130 | NV over 47.2% | open 8.5 | move 0
 Deni Avdija Assists 5.5 | O -114 / U -114 | NV over 50.0% | open 5.5 | move 0
 Deni Avdija Points 23.5 | O +102 / U -135 | NV over 46.3% | open 23.5 | move 0
-Deni Avdija Rebounds 7.5 | O -128 / U -104 | NV over 52.4% | open 7.5 | move 0
+Deni Avdija Rebounds 7.5 | O +104 / U -138 | NV over 45.8% | open 7.5 | move 0
 Deni Avdija Threes Made 1.5 | O -118 / U -112 | NV over 50.6% | open 1.5 | move 0
 Egor Demin Points 9.5 | O -114 / U -114 | NV over 50.0% | open 9.5 | move 0
 Egor Demin Threes Made 1.5 | O -158 / U +118 | NV over 57.2% | open 1.5 | move 0
@@ -182,7 +182,7 @@ Julius Randle Threes Made 1.5 | O -114 / U -116 | NV over 49.8% | open 1.5 | mov
 Mikel Brown Points 17.5 | O +114 / U -151 | NV over 43.7% | open 17.5 | move 0
 Mikel Brown Threes Made 2.5 | O -112 / U -118 | NV over 49.4% | open 2.5 | move 0
 Toumani Camara Points 13.5 | O -125 / U -106 | NV over 51.9% | open 13.5 | move 0
-Toumani Camara Rebounds 4.5 | O -162 / U +121 | NV over 57.7% | open 4.5 | move 0
+Toumani Camara Rebounds 4.5 | O -118 / U -112 | NV over 50.6% | open 4.5 | move 0
 Toumani Camara Threes Made 2.5 | O -150 / U +113 | NV over 56.1% | open 2.5 | move 0
 Trey Murphy III Points 15.5 | O -110 / U -120 | NV over 49.0% | open 15.5 | move 0
 Trey Murphy III Threes Made 2.5 | O +110 / U -146 | NV over 44.5% | open 2.5 | move 0
@@ -221,7 +221,7 @@ Jabari Smith Jr. Threes Made 1.5 | O -134 / U +101 | NV over 53.5% | open 1.5 | 
 Jake LaRavia Points 6.5 | O -130 / U -102 | NV over 52.8% | open 6.5 | move 0
 Jake LaRavia Threes Made 0.5 | O -168 / U +126 | NV over 58.6% | open 0.5 | move 0
 Kevin Durant Points 21.5 | O +105 / U -139 | NV over 45.6% | open 21.5 | move 0
-Kevin Durant Rebounds 4.5 | O -102 / U -130 | NV over 47.2% | open 4.5 | move 0
+Kevin Durant Rebounds 4.5 | O +114 / U -152 | NV over 43.7% | open 4.5 | move 0
 Kevin Durant Threes Made 1.5 | O -125 / U -106 | NV over 51.9% | open 1.5 | move 0
 Luka Doncic Assists 6.5 | O -158 / U +118 | NV over 57.2% | open 6.5 | move 0
 Luka Doncic Points 33.5 | O -101 / U -132 | NV over 46.9% | open 33.5 | move 0
