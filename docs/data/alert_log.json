@@ -572,7 +572,7 @@
 "title": "Hawks -5, Bulls at Hawks",
 "last": [
 -5.5,
--105
+-108
 ]
 },
 "1642528373|total|move|True": {
@@ -607,8 +607,8 @@
 "sent": "2026-12-29T15:06:52+00:00",
 "title": "Over 233.5, Heat at Mavericks",
 "last": [
-231.0,
--103
+229.5,
+-112
 ]
 },
 "1642530011|total|move|False": {
@@ -626,7 +626,7 @@
 "title": "Under 203.5, Magic at Hornets",
 "last": [
 203.0,
--102
+-107
 ]
 },
 "1642531935|spread|move|False": {
@@ -661,8 +661,8 @@
 "sent": "2026-12-29T15:06:52+00:00",
 "title": "Over 227.5, 76ers at Kings",
 "last": [
-231.0,
--108
+232.0,
+-103
 ]
 },
 "1642700050|prop|False": {
