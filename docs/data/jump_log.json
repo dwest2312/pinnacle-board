@@ -3701,7 +3701,26 @@
 "at": "2026-12-29T18:12:51+00:00",
 "last": [
 21.5,
--116
+102
+]
+},
+"1642700151|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Milwaukee Bucks",
+"h": "Oklahoma City Thunder",
+"t": "2026-12-30T01:10:00Z",
+"what": "Points",
+"p": "Brayden Burries",
+"side": "over",
+"line": 15.5,
+"price": -122,
+"f": 0.5131,
+"open": 12.5,
+"at": "2026-12-29T18:29:00+00:00",
+"last": [
+15.5,
+-122
 ]
 }
 }

@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 12:20 PM CT
+PINNACLE BOARD - updated Tue Dec 29, 12:29 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -14,10 +14,10 @@ Tue 12/29 01:00 PM | Harvard @ Bryant
   TOTAL: 132.5 O -109 / U -111 | open 131.5 | move +1 | last line move 12:20 PM
   ALT TOTALS (O/U): 130.5 -139/+112, 131 -132/+107, 131.5 -125/+101, 132 -118/-105, 133 -104/-118, 133.5 +101/-125, 134 +107/-132, 134.5 +112/-138
 Tue 12/29 01:00 PM | Stonehill @ Dartmouth
-  SPREAD: Stonehill +7 (-105) / Dartmouth -7 (-111) | open Dartmouth -6.5 | move -0.5 | last line move 11:32 AM
-  ALT SPREADS (Dartmouth): -9 +128/-154, -8.5 +118/-142, -8 +109/-130, -7.5 -101/-118, -6.5 -124/+104, -6 -137/+115, -5.5 -149/+125, -5 -162/+135
-  TOTAL: 137.5 O -111 / U -109 | open 140.5 | move -3 | last line move 12:20 PM
-  ALT TOTALS (O/U): 135.5 -136/+110, 136 -130/+106, 136.5 -124/+101, 137 -118/-104, 138 -106/-117, 138.5 -100/-123, 139 +106/-131, 139.5 +112/-138
+  SPREAD: Stonehill +7 (-106) / Dartmouth -7 (-110) | open Dartmouth -6.5 | move -0.5 | last line move 11:32 AM
+  ALT SPREADS (Dartmouth): -9 +129/-154, -8.5 +119/-142, -8 +109/-130, -7.5 -100/-119, -6.5 -124/+104, -6 -136/+114, -5.5 -149/+124, -5 -161/+134
+  TOTAL: 137.5 O -104 / U -116 | open 140.5 | move -3 | last line move 12:20 PM
+  ALT TOTALS (O/U): 135.5 -128/+104, 136 -123/-100, 136.5 -117/-105, 137 -111/-111, 138 +101/-124, 138.5 +106/-131, 139 +113/-139, 139.5 +118/-147
 Tue 12/29 01:00 PM | Texas A&M Corpus @ Houston
   SPREAD: Texas A&M Corpus +33 (-109) / Houston -33 (-107) | open Houston -34.5 | move +1.5 | last line move 11:16 AM
   ALT SPREADS (Houston): -34 +111/-132, -33.5 +102/-121, -32.5 -119/-100, -32 -130/+109
@@ -65,9 +65,9 @@ Tue 12/29 05:00 PM | South Carolina State @ South Carolina
   ALT TOTALS (O/U): 140.5 -118/-105, 141 -111/-111, 142 +101/-125, 142.5 +106/-131
 Tue 12/29 05:30 PM | Columbia @ Albany NY
   SPREAD: Columbia -7.5 (-108) / Albany NY +7.5 (-108) | open Albany NY +7.5 | move 0
-  ALT SPREADS (Albany NY): +5.5 +131/-157, +6 +121/-145, +6.5 +111/-133, +7 +101/-121, +8 -121/+102, +8.5 -134/+112, +9 -146/+122, +9.5 -158/+132
-  TOTAL: 148.5 O -109 / U -111 | open 147.5 | move +1 | last line move 12:20 PM
-  ALT TOTALS (O/U): 146.5 -139/+112, 147 -132/+107, 147.5 -125/+101, 148 -117/-105, 149 -105/-118, 149.5 +101/-124, 150 +106/-131, 150.5 +111/-137
+  ALT SPREADS (Albany NY): +5.5 +131/-158, +6 +122/-146, +6.5 +112/-133, +7 +102/-121, +8 -121/+102, +8.5 -133/+112, +9 -145/+121, +9.5 -158/+131
+  TOTAL: 148.5 O -115 / U -105 | open 147.5 | move +1 | last line move 12:20 PM
+  ALT TOTALS (O/U): 146.5 -146/+117, 147 -139/+112, 147.5 -131/+106, 148 -124/+100, 149 -110/-112, 149.5 -104/-118, 150 +101/-125, 150.5 +106/-131
 Tue 12/29 05:30 PM | Radford @ Maryland
   SPREAD: Radford +21.5 (-108) / Maryland -21.5 (-108) | open Maryland -21.5 | move 0
   ALT SPREADS (Maryland): -22.5 +110/-131, -22 +101/-120, -21 -120/+101, -20.5 -131/+110
@@ -114,10 +114,10 @@ Tue 12/29 06:00 PM | Marist @ Mount St. Mary's
   TOTAL: 126.5 O -109 / U -111 | open 128 | move -1.5 | last line move 10:44 AM
   ALT TOTALS (O/U): 124.5 -142/+114, 125 -134/+108, 125.5 -125/+101, 126 -117/-105, 127 -104/-119, 127.5 +101/-125, 128 +108/-134, 128.5 +114/-141
 Tue 12/29 06:00 PM | Quinnipiac @ Rider
-  SPREAD: Quinnipiac -7 (-103) / Rider +7 (-113) | open Rider +5.5 | move +1.5 | last line move 09:15 AM
-  ALT SPREADS (Rider): +5 +125/-150, +5.5 +116/-139, +6 +107/-127, +6.5 -103/-116, +7.5 -127/+106, +8 -140/+117, +8.5 -153/+127, +9 -166/+137
-  TOTAL: 140 O -114 / U -107 | open 142 | move -2 | last line move 08:18 AM
-  ALT TOTALS (O/U): 138 -140/+113, 138.5 -134/+108, 139 -127/+103, 139.5 -121/-102, 140.5 -109/-114, 141 -104/-119, 141.5 +101/-124, 142 +106/-131
+  SPREAD: Quinnipiac -7 (-104) / Rider +7 (-112) | open Rider +5.5 | move +1.5 | last line move 09:15 AM
+  ALT SPREADS (Rider): +5 +126/-151, +5.5 +117/-139, +6 +107/-128, +6.5 -102/-116, +7.5 -126/+106, +8 -139/+116, +8.5 -152/+126, +9 -165/+137
+  TOTAL: 140 O -121 / U -100 | open 142 | move -2 | last line move 08:18 AM
+  ALT TOTALS (O/U): 138 -149/+120, 138.5 -141/+114, 139 -135/+109, 139.5 -128/+104, 140.5 -115/-107, 141 -111/-111, 141.5 -106/-116, 142 -101/-122
 Tue 12/29 06:00 PM | Norfolk State @ Tennessee
   SPREAD: Norfolk State +30 (-105) / Tennessee -30 (-111) | open Tennessee -31 | move +1 | last line move 08:58 AM
   ALT SPREADS (Tennessee): -31 +107/-127, -30.5 -102/-117, -29.5 -123/+104, -29 -135/+113
@@ -129,10 +129,10 @@ Tue 12/29 06:00 PM | Fairleigh Dickinson @ Villanova
   TOTAL: 146.5 O -111 / U -109 | open 144.5 | move +2 | last line move 11:00 AM
   ALT TOTALS (O/U): 145.5 -125/+101, 146 -118/-104, 147 -106/-116, 147.5 -101/-122
 Tue 12/29 06:30 PM | Northwestern State @ Stephen F. Austin
-  SPREAD: Northwestern State +8.5 (-105) / Stephen F. Austin -8.5 (-111) | open Stephen F. Austin -7 | move -1.5 | last line move 11:32 AM
-  ALT SPREADS (Stephen F. Austin): -10.5 +128/-154, -10 +119/-142, -9.5 +109/-130, -9 -101/-118, -8 -124/+104, -7.5 -137/+114, -7 -149/+124, -6.5 -162/+134
+  SPREAD: Northwestern State +8.5 (-107) / Stephen F. Austin -8.5 (-109) | open Stephen F. Austin -7 | move -1.5 | last line move 11:32 AM
+  ALT SPREADS (Stephen F. Austin): -10.5 +131/-157, -10 +121/-145, -9.5 +111/-132, -9 +101/-120, -8 -122/+102, -7.5 -134/+112, -7 -146/+122, -6.5 -159/+132
   TOTAL: 138.5 O -111 / U -109 | open 138.5 | move 0
-  ALT TOTALS (O/U): 136.5 -140/+113, 137 -134/+108, 137.5 -126/+102, 138 -119/-103, 139 -107/-116, 139.5 -101/-122, 140 +104/-128, 140.5 +108/-134
+  ALT TOTALS (O/U): 136.5 -140/+113, 137 -133/+108, 137.5 -126/+102, 138 -119/-103, 139 -106/-116, 139.5 -101/-122, 140 +104/-128, 140.5 +109/-134
 Tue 12/29 07:00 PM | UT Rio Grande Valley @ Arkansas
   SPREAD: UT Rio Grande Valley +23 (-106) / Arkansas -23 (-110) | open Arkansas -23 | move 0 | last line move 12:04 PM
   ALT SPREADS (Arkansas): -24 +108/-129, -23.5 -101/-118, -22.5 -122/+102, -22 -133/+112
@@ -254,10 +254,10 @@ Tue 12/29 09:00 PM | Pepperdine @ Loyola Marymount
   TOTAL: 147 O -110 / U -110 | open 145.5 | move +1.5 | last line move 08:18 AM
   ALT TOTALS (O/U): 145 -142/+114, 145.5 -133/+108, 146 -126/+102, 146.5 -117/-105, 147.5 -105/-117, 148 +100/-124, 148.5 +105/-130, 149 +110/-136
 Tue 12/29 09:00 PM | South Dakota State @ Nevada
-  SPREAD: South Dakota State +17.5 (-105) / Nevada -17.5 (-111) | open Nevada -18.5 | move +1 | last line move 12:20 PM
-  ALT SPREADS (Nevada): -19.5 +128/-154, -19 +118/-142, -18.5 +109/-130, -18 -101/-118, -17 -124/+104, -16.5 -137/+115, -16 -149/+125, -15.5 -162/+134
-  TOTAL: 149 O -102 / U -118 | open 149 | move 0
-  ALT TOTALS (O/U): 147 -130/+105, 147.5 -123/-100, 148 -117/-106, 148.5 -110/-112, 149.5 +103/-127, 150 +108/-134, 150.5 +114/-141, 151 +120/-149
+  SPREAD: South Dakota State +17.5 (-109) / Nevada -17.5 (-107) | open Nevada -18.5 | move +1 | last line move 12:20 PM
+  ALT SPREADS (Nevada): -19.5 +132/-159, -19 +122/-147, -18.5 +113/-134, -18 +103/-122, -17 -120/+101, -16.5 -132/+111, -16 -144/+121, -15.5 -156/+130
+  TOTAL: 149 O -102 / U -119 | open 149 | move 0
+  ALT TOTALS (O/U): 147 -129/+105, 147.5 -122/-101, 148 -116/-106, 148.5 -110/-112, 149.5 +103/-127, 150 +109/-135, 150.5 +114/-141, 151 +120/-150
 Tue 12/29 09:00 PM | Princeton @ Saint Marys CA
   SPREAD: Princeton +14.5 (-111) / Saint Marys CA -14.5 (-105) | open Saint Marys CA -15 | move +0.5 | last line move 08:18 AM
   ALT SPREADS (Saint Marys CA): -16.5 +135/-163, -16 +125/-150, -15.5 +115/-138, -15 +105/-125, -14 -117/-101, -13.5 -129/+108, -13 -141/+118, -12.5 -153/+127
