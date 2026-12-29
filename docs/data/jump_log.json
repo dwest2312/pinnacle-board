@@ -3665,5 +3665,43 @@
 13.5,
 -142
 ]
+},
+"1642708121|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Sacramento Kings",
+"t": "2026-12-30T03:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Tyrese Maxey",
+"side": "over",
+"line": 33.5,
+"price": -122,
+"f": 0.5142,
+"open": 32.5,
+"at": "2026-12-29T18:12:51+00:00",
+"last": [
+33.5,
+-122
+]
+},
+"1642708088|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Sacramento Kings",
+"t": "2026-12-30T03:10:00Z",
+"what": "Points",
+"p": "Joel Embiid",
+"side": "over",
+"line": 21.5,
+"price": -116,
+"f": 0.502,
+"open": 20.5,
+"at": "2026-12-29T18:12:51+00:00",
+"last": [
+21.5,
+-116
+]
 }
 }
