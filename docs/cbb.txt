@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 11:40 AM CT
+PINNACLE BOARD - updated Tue Dec 29, 11:48 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -9,20 +9,20 @@ Tue 12/29 11:00 AM | Virginia @ Clemson
   TOTAL: 140 O -101 / U -115 | open 139 | move +1 | last line move 11:00 AM
   ALT TOTALS (O/U): 138 -129/+108, 138.5 -122/+103, 139 -115/-103, 139.5 -108/-110, 140.5 +104/-123, 141 +109/-130, 141.5 +114/-136, 142 +119/-143
 Tue 12/29 01:00 PM | Harvard @ Bryant
-  SPREAD: Harvard -1 (-115) / Bryant +1 (-101) | open Bryant +1 | move 0
-  ALT SPREADS (Bryant): -2 +128/-154, -1.5 +118/-141, -1 +111/-133, +1.5 -109/-109, +2 -121/+101, +2.5 -132/+111, +3 -143/+120
-  TOTAL: 131.5 O -113 / U -107 | open 131.5 | move 0
-  ALT TOTALS (O/U): 129.5 -140/+113, 130 -134/+108, 130.5 -127/+103, 131 -121/-102, 132 -107/-115, 132.5 -101/-122, 133 +104/-129, 133.5 +110/-136
+  SPREAD: Harvard -1 (-114) / Bryant +1 (-102) | open Bryant +1 | move 0
+  ALT SPREADS (Bryant): -2 +127/-153, -1.5 +117/-140, -1 +110/-131, +1.5 -110/-108, +2 -122/+102, +2.5 -133/+112, +3 -145/+121
+  TOTAL: 131.5 O -111 / U -109 | open 131.5 | move 0
+  ALT TOTALS (O/U): 129.5 -138/+111, 130 -132/+107, 130.5 -125/+101, 131 -119/-104, 132 -106/-117, 132.5 +100/-124, 133 +106/-131, 133.5 +111/-138
 Tue 12/29 01:00 PM | Stonehill @ Dartmouth
   SPREAD: Stonehill +7 (-104) / Dartmouth -7 (-112) | open Dartmouth -6.5 | move -0.5 | last line move 11:32 AM
   ALT SPREADS (Dartmouth): -9 +127/-152, -8.5 +118/-140, -8 +108/-129, -7.5 -102/-117, -6.5 -125/+105, -6 -138/+115, -5.5 -151/+126, -5 -163/+136
   TOTAL: 139 O -114 / U -106 | open 140.5 | move -1.5 | last line move 11:16 AM
   ALT TOTALS (O/U): 137 -143/+115, 137.5 -136/+110, 138 -129/+104, 138.5 -122/-101, 139.5 -108/-114, 140 -102/-121, 140.5 +103/-128, 141 +109/-135
 Tue 12/29 01:00 PM | Texas A&M Corpus @ Houston
-  SPREAD: Texas A&M Corpus +33 (-102) / Houston -33 (-115) | open Houston -34.5 | move +1.5 | last line move 11:16 AM
-  ALT SPREADS (Houston): -34 +104/-123, -33.5 -105/-113, -32.5 -127/+107, -32 -139/+116
-  TOTAL: 139.5 O -108 / U -112 | open 139 | move +0.5 | last line move 11:16 AM
-  ALT TOTALS (O/U): 138.5 -123/-101, 139 -116/-107, 140 -102/-120, 140.5 +103/-127
+  SPREAD: Texas A&M Corpus +33 (-106) / Houston -33 (-110) | open Houston -34.5 | move +1.5 | last line move 11:16 AM
+  ALT SPREADS (Houston): -34 +108/-129, -33.5 -101/-118, -32.5 -122/+103, -32 -133/+112
+  TOTAL: 139.5 O -106 / U -114 | open 139 | move +0.5 | last line move 11:16 AM
+  ALT TOTALS (O/U): 138.5 -121/-102, 139 -114/-108, 140 -101/-122, 140.5 +104/-129
 Tue 12/29 01:00 PM | Houston Christian @ Oklahoma State
   SPREAD: Houston Christian +23.5 (-112) / Oklahoma State -23.5 (-104) | open Oklahoma State -23.5 | move 0
   ALT SPREADS (Oklahoma State): -24.5 +114/-136, -24 +105/-125, -23 -115/-103, -22.5 -126/+106
@@ -45,9 +45,9 @@ Tue 12/29 05:00 PM | Long Island @ Florida
   ALT TOTALS (O/U): 146 -130/+105, 146.5 -123/-101, 147.5 -110/-112, 148 -104/-119
 Tue 12/29 05:00 PM | Syracuse @ Florida State
   SPREAD: Syracuse -2 (-108) / Florida State +2 (-108) | open Florida State -1 | move +3 | last line move 10:38 PM
-  ALT SPREADS (Florida State): -1 +121/-145, +1 +108/-129, +1.5 +102/-121, +2.5 -121/+102, +3 -133/+111, +3.5 -145/+121, +4 -157/+131
-  TOTAL: 152.5 O -110 / U -110 | open 156 | move -3.5 | last line move 11:32 AM
-  ALT TOTALS (O/U): 150.5 -133/+108, 151 -128/+104, 151.5 -122/-101, 152 -117/-106, 153 -105/-117, 153.5 -100/-123, 154 +104/-129, 154.5 +108/-134
+  ALT SPREADS (Florida State): -1 +121/-145, +1 +108/-129, +1.5 +102/-121, +2.5 -121/+101, +3 -133/+111, +3.5 -145/+121, +4 -157/+131
+  TOTAL: 152.5 O -118 / U -103 | open 156 | move -3.5 | last line move 11:32 AM
+  ALT TOTALS (O/U): 150.5 -142/+114, 151 -137/+110, 151.5 -130/+106, 152 -125/+101, 153 -113/-109, 153.5 -107/-115, 154 -102/-121, 154.5 +102/-126
 Tue 12/29 05:00 PM | Coppin State @ MD Baltimore County
   SPREAD: Coppin State +5.5 (-105) / MD Baltimore County -5.5 (-111) | open MD Baltimore County -5.5 | move 0
   ALT SPREADS (MD Baltimore County): -7.5 +128/-153, -7 +118/-141, -6.5 +109/-130, -6 -101/-118, -5 -124/+105, -4.5 -137/+115, -4 -150/+125, -3.5 -162/+135
@@ -84,15 +84,15 @@ Tue 12/29 06:00 PM | Northern Iowa @ Belmont
   TOTAL: 145 O -103 / U -117 | open 145 | move 0
   ALT TOTALS (O/U): 143 -131/+106, 143.5 -124/+100, 144 -117/-105, 144.5 -111/-111, 145.5 +101/-125, 146 +107/-132, 146.5 +112/-139, 147 +118/-146
 Tue 12/29 06:00 PM | Siena @ Fairfield
-  SPREAD: Siena -3.5 (-109) / Fairfield +3.5 (-107) | open Fairfield +4 | move -0.5 | last line move 07:40 PM
-  ALT SPREADS (Fairfield): +1.5 +132/-159, +2 +122/-147, +2.5 +113/-134, +3 +103/-122, +4 -120/+101, +4.5 -132/+111, +5 -144/+120, +5.5 -156/+130
-  TOTAL: 167.5 O -103 / U -118 | open 166 | move +1.5 | last line move 10:54 PM
-  ALT TOTALS (O/U): 165.5 -129/+104, 166 -122/-101, 166.5 -115/-107, 167 -109/-113, 168 +101/-125, 168.5 +106/-131, 169 +111/-137, 169.5 +115/-143
+  SPREAD: Siena -3.5 (-108) / Fairfield +3.5 (-108) | open Fairfield +4 | move -0.5 | last line move 07:40 PM
+  ALT SPREADS (Fairfield): +1.5 +131/-157, +2 +121/-145, +2.5 +111/-133, +3 +101/-121, +4 -122/+102, +4.5 -134/+112, +5 -146/+122, +5.5 -158/+132
+  TOTAL: 167.5 O -104 / U -117 | open 166 | move +1.5 | last line move 10:54 PM
+  ALT TOTALS (O/U): 165.5 -130/+105, 166 -124/+100, 166.5 -117/-106, 167 -110/-112, 168 +100/-124, 168.5 +105/-129, 169 +110/-136, 169.5 +114/-141
 Tue 12/29 06:00 PM | North Florida @ Georgia
-  SPREAD: North Florida +25.5 (-100) / Georgia -25.5 (-117) | open Georgia -25.5 | move 0 | last line move 10:03 AM
-  ALT SPREADS (Georgia): -26.5 +102/-121, -26 -107/-111, -25 -130/+109, -24.5 -142/+118
-  TOTAL: 168 O -108 / U -112 | open 166.5 | move +1.5 | last line move 11:00 AM
-  ALT TOTALS (O/U): 167 -122/-101, 167.5 -115/-107, 168.5 -103/-120, 169 +102/-126
+  SPREAD: North Florida +26 (-107) / Georgia -26 (-109) | open Georgia -25.5 | move -0.5 | last line move 11:48 AM
+  ALT SPREADS (Georgia): -27 +109/-130, -26.5 +100/-119, -25.5 -121/+101, -25 -132/+111
+  TOTAL: 168 O -121 / U -100 | open 166.5 | move +1.5 | last line move 11:00 AM
+  ALT TOTALS (O/U): 167 -136/+110, 167.5 -128/+104, 168.5 -116/-107, 169 -110/-112
 Tue 12/29 06:00 PM | Seattle U @ Illinois
   SPREAD: Seattle U +28 (-104) / Illinois -28 (-112) | open Illinois -28 | move 0 | last line move 08:58 AM
   ALT SPREADS (Illinois): -29 +106/-126, -28.5 -103/-115, -27.5 -125/+105, -27 -136/+114
@@ -199,10 +199,10 @@ Tue 12/29 07:00 PM | East Texas A&M @ Texas
   TOTAL: 155.5 O -120 / U -101 | open 155.5 | move 0
   ALT TOTALS (O/U): 154.5 -135/+109, 155 -129/+104, 156 -115/-107, 156.5 -108/-114
 Tue 12/29 07:00 PM | Prairie View A&M @ Texas A&M
-  SPREAD: Prairie View A&M +36.5 (-112) / Texas A&M -36.5 (-105) | open Texas A&M -36.5 | move 0
-  ALT SPREADS (Texas A&M): -37.5 +114/-135, -37 +104/-124, -36 -116/-102, -35.5 -127/+106
-  TOTAL: 163 O -108 / U -112 | open 162 | move +1 | last line move 09:47 AM
-  ALT TOTALS (O/U): 162 -123/-101, 162.5 -116/-106, 163.5 -102/-120, 164 +104/-128
+  SPREAD: Prairie View A&M +36.5 (-109) / Texas A&M -36.5 (-107) | open Texas A&M -36.5 | move 0
+  ALT SPREADS (Texas A&M): -37.5 +110/-132, -37 +101/-121, -36 -119/+100, -35.5 -130/+109
+  TOTAL: 163 O -120 / U -101 | open 162 | move +1 | last line move 09:47 AM
+  ALT TOTALS (O/U): 162 -136/+110, 162.5 -129/+104, 163.5 -113/-109, 164 -106/-116
 Tue 12/29 07:00 PM | Alcorn State @ Vanderbilt
   SPREAD: Alcorn State +48.5 (-105) / Vanderbilt -48.5 (-111) | open Vanderbilt -49.5 | move +1 | last line move 10:03 AM
   ALT SPREADS (Vanderbilt): -49.5 +107/-127, -49 -102/-117, -48 -123/+104, -47.5 -135/+113
@@ -254,10 +254,10 @@ Tue 12/29 09:00 PM | Pepperdine @ Loyola Marymount
   TOTAL: 147 O -110 / U -110 | open 145.5 | move +1.5 | last line move 08:18 AM
   ALT TOTALS (O/U): 145 -142/+114, 145.5 -133/+108, 146 -126/+102, 146.5 -117/-105, 147.5 -105/-117, 148 +100/-124, 148.5 +105/-130, 149 +110/-136
 Tue 12/29 09:00 PM | South Dakota State @ Nevada
-  SPREAD: South Dakota State +18 (-108) / Nevada -18 (-108) | open Nevada -18.5 | move +0.5 | last line move 08:58 AM
-  ALT SPREADS (Nevada): -20 +131/-158, -19.5 +122/-146, -19 +112/-133, -18.5 +102/-121, -17.5 -121/+102, -17 -133/+111, -16.5 -145/+121, -16 -157/+131
-  TOTAL: 149 O -103 / U -117 | open 149 | move 0
-  ALT TOTALS (O/U): 147 -131/+106, 147.5 -124/+100, 148 -117/-105, 148.5 -111/-111, 149.5 +102/-126, 150 +108/-133, 150.5 +113/-140, 151 +119/-148
+  SPREAD: South Dakota State +18 (-111) / Nevada -18 (-105) | open Nevada -18.5 | move +0.5 | last line move 08:58 AM
+  ALT SPREADS (Nevada): -20 +134/-162, -19.5 +124/-149, -19 +114/-136, -18.5 +104/-124, -17.5 -118/-101, -17 -130/+109, -16.5 -142/+119, -16 -154/+128
+  TOTAL: 149 O -103 / U -118 | open 149 | move 0
+  ALT TOTALS (O/U): 147 -130/+106, 147.5 -124/+100, 148 -117/-105, 148.5 -111/-111, 149.5 +102/-126, 150 +108/-134, 150.5 +113/-140, 151 +119/-148
 Tue 12/29 09:00 PM | Princeton @ Saint Marys CA
   SPREAD: Princeton +14.5 (-111) / Saint Marys CA -14.5 (-105) | open Saint Marys CA -15 | move +0.5 | last line move 08:18 AM
   ALT SPREADS (Saint Marys CA): -16.5 +135/-163, -16 +125/-150, -15.5 +115/-138, -15 +105/-125, -14 -117/-101, -13.5 -129/+108, -13 -141/+118, -12.5 -153/+127
