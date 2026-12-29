@@ -2319,3 +2319,45 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-28T23:56:56+00:00,ARI,Phillip Dorsett II,WR,Off report,,,,
 2026-12-28T23:56:56+00:00,ATL,Antwane Wells Jr.,WR,Off report,,,,
 2026-12-28T23:56:56+00:00,GB,Tucker Kraft,TE,Off report,,,,
+2026-12-29T00:28:54+00:00,BAL,Bilhal Kone,CB,Active,,,,2026-12-29T00:17Z
+2026-12-29T00:28:54+00:00,BAL,Keondre Jackson,S,Questionable,Foot,Not Specified,2026-12-31,2026-12-29T00:16Z
+2026-12-29T00:28:54+00:00,BAL,Marlon Humphrey,CB,Questionable,Neck,Stinger,2026-12-31,2026-12-29T00:15Z
+2026-12-29T00:28:54+00:00,BAL,Chidobe Awuzie,CB,Questionable,Neck,Not Specified,2026-12-31,2026-12-29T00:15Z
+2026-12-29T00:28:54+00:00,BAL,Lamar Jackson,QB,Injured Reserve,Thumb,Surgery,2027-02-15,2026-12-28T23:47Z
+2026-12-29T00:28:54+00:00,BAL,Gage Larvadain,WR,Active,,,,2026-12-28T23:42Z
+2026-12-29T00:28:54+00:00,CAR,Ja'Tavion Sanders,TE,Active,,,,2026-12-13T17:32Z
+2026-12-29T00:28:54+00:00,CIN,Colbie Young,WR,Active,,,,2026-12-29T00:12Z
+2026-12-29T00:28:54+00:00,CIN,Chase Brown,RB,Active,,,,2026-12-28T18:14Z
+2026-12-29T00:28:54+00:00,CIN,Samaje Perine,RB,Active,Knee,Not Specified,2026-12-31,2026-12-27T06:42Z
+2026-12-29T00:28:54+00:00,CIN,Dohnte Meyers,WR,Active,,,,2026-12-22T02:33Z
+2026-12-29T00:28:54+00:00,DET,Devin Cochran,OT,Out,Knee - Meniscus,Surgery,2027-01-03,2026-12-29T00:12Z
+2026-12-29T00:28:54+00:00,DET,Christian Izien,S,Active,,,,2026-12-29T00:10Z
+2026-12-29T00:28:54+00:00,DET,Tyler Lacy,DT,Active,,,,2026-12-29T00:06Z
+2026-12-29T00:28:54+00:00,DET,Isaac TeSlaa,WR,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-28T23:59Z
+2026-12-29T00:28:54+00:00,DET,Isiah Pacheco,RB,Out,Ankle,Sprain,2027-01-03,2026-12-28T23:58Z
+2026-12-29T00:28:54+00:00,DET,Tyrus Wheat,LB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-28T23:52Z
+2026-12-29T00:28:54+00:00,DET,Ennis Rakestraw Jr.,CB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-28T23:52Z
+2026-12-29T00:28:54+00:00,DET,Blake Miller,OT,Out,Knee,Not Specified,2027-01-16,2026-12-28T23:52Z
+2026-12-29T00:28:54+00:00,DET,Trevor Nowaske,LB,Active,,,,2026-12-28T23:52Z
+2026-12-29T00:28:54+00:00,DET,Keith Abney II,CB,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-28T23:52Z
+2026-12-29T00:28:54+00:00,DET,Amon-Ra St. Brown,WR,Active,,,,2026-12-28T23:48Z
+2026-12-29T00:28:54+00:00,LAC,KeAndre Lambert-Smith,WR,Active,,,,2026-12-19T02:00Z
+2026-12-29T00:28:54+00:00,MIA,Christian Haynes,G,Active,,,,2026-12-21T17:33Z
+2026-12-29T00:28:54+00:00,NYG,Dominic Zvada,PK,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-29T00:03Z
+2026-12-29T00:28:54+00:00,NYG,Jon Runyan,G,Out,Knee,Not Specified,2027-01-03,2026-12-28T23:56Z
+2026-12-29T00:28:54+00:00,NYG,Darnell Mooney,WR,Out,Knee,Not Specified,2027-01-03,2026-12-28T23:56Z
+2026-12-29T00:28:54+00:00,NYG,J.C. Davis,OT,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-28T23:56Z
+2026-12-29T00:28:54+00:00,NYG,Thomas Fidone II,TE,Out,Coach's Decision,Not Specified,2027-01-03,2026-12-28T23:56Z
+2026-12-29T00:28:54+00:00,NYG,Paulson Adebo,CB,Out,Shoulder,Not Specified,2027-01-03,2026-12-28T23:56Z
+2026-12-29T00:28:54+00:00,NYG,Deonte Banks,CB,Out,Concussion,Concussion,2027-01-03,2026-12-28T23:56Z
+2026-12-29T00:28:54+00:00,NYJ,Jordan Meredith,C,Injured Reserve,Knee,Not Specified,2027-02-15,2026-12-29T00:20Z
+2026-12-29T00:28:54+00:00,NYJ,Anez Cooper,G,Questionable,Shoulder,Not Specified,2027-01-03,2026-12-29T00:16Z
+2026-12-29T00:28:54+00:00,NYJ,Geno Smith,QB,Questionable,Knee - MCL,Sprain,2027-01-03,2026-12-29T00:08Z
+2026-12-29T00:28:54+00:00,SF,De'Zhaun Stribling,WR,Injured Reserve,Ankle,Surgery,2027-01-03,2026-12-28T23:55Z
+2026-12-29T00:28:54+00:00,BAL,Roger Rosengarten,OT,Off report,,,,
+2026-12-29T00:28:54+00:00,CAR,David Moore,WR,Off report,,,,
+2026-12-29T00:28:54+00:00,CIN,Kendall Milton,RB,Off report,,,,
+2026-12-29T00:28:54+00:00,DET,Seth McLaughlin,C,Off report,,,,
+2026-12-29T00:28:54+00:00,LAC,Luke Grimm,WR,Off report,,,,
+2026-12-29T00:28:54+00:00,MIA,AJ Henning,WR,Off report,,,,
+2026-12-29T00:28:54+00:00,NYG,Jermaine Eluemunor,OT,Off report,,,,

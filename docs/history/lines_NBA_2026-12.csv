@@ -3896,3 +3896,7 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-28T23:40:15+00:00,1642509067,Mon 12/28 09:40 PM,Minnesota Timberwolves,Denver Nuggets,6.5,-103,-107,229.5,-106,-106
 2026-12-28T23:48:17+00:00,1642509066,Mon 12/28 06:40 PM,New Orleans Pelicans,Toronto Raptors,4.5,-102,-108,223.5,-102,-110
 2026-12-28T23:48:17+00:00,1642509067,Mon 12/28 09:40 PM,Minnesota Timberwolves,Denver Nuggets,6.5,-101,-109,229.5,-106,-106
+2026-12-29T00:04:23+00:00,1642509066,Mon 12/28 06:40 PM,New Orleans Pelicans,Toronto Raptors,4.5,-108,-102,223.5,-102,-110
+2026-12-29T00:04:23+00:00,1642505176,Mon 12/28 07:10 PM,Cleveland Cavaliers,Boston Celtics,10.0,-106,-104,222.5,-107,-105
+2026-12-29T00:20:28+00:00,1642509066,Mon 12/28 06:40 PM,New Orleans Pelicans,Toronto Raptors,4.5,-101,-109,223.5,-103,-109
+2026-12-29T00:20:28+00:00,1642509067,Mon 12/28 09:40 PM,Minnesota Timberwolves,Denver Nuggets,6.5,-101,-109,229.5,-107,-105
