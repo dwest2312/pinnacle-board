@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 12:47 AM CT
+PINNACLE BOARD - updated Tue Dec 29, 12:55 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -198,8 +198,8 @@ Mon 12/28 09:40 PM | Minnesota Timberwolves @ Denver Nuggets
   TOTAL: 229.5 O -108 / U -104 | open 230 | move -0.5 | last line move 02:50 PM
   ALT TOTALS (O/U): 227 -138/+120, 227.5 -131/+114, 228 -125/+109, 228.5 -119/+104, 229 -114/-100, 230 -104/-111, 230.5 +101/-116, 231 +106/-122, 231.5 +111/-127, 232 +116/-134
 Tue 12/29 06:10 PM | Chicago Bulls @ Atlanta Hawks
-  SPREAD: Chicago Bulls +5.5 (-109) / Atlanta Hawks -5.5 (-103) | open Atlanta Hawks -5 | move -0.5 | last line move 10:54 PM
-  ALT SPREADS (Atlanta Hawks): -8 +140/-162, -7.5 +131/-151, -7 +122/-141, -6.5 +114/-131, -6 +105/-120, -5 -113/-101, -4.5 -122/+107, -4 -132/+115, -3.5 -141/+123, -3 -152/+131
+  SPREAD: Chicago Bulls +5.5 (-106) / Atlanta Hawks -5.5 (-106) | open Atlanta Hawks -5 | move -0.5 | last line move 10:54 PM
+  ALT SPREADS (Atlanta Hawks): -8 +136/-157, -7.5 +127/-146, -7 +119/-136, -6.5 +110/-127, -6 +102/-117, -5 -116/+102, -4.5 -126/+110, -4 -136/+118, -3.5 -146/+126, -3 -157/+135
   TOTAL: 233 O -106 / U -109 | open 231.5 | move +1.5 | last line move 12:39 AM
   ALT TOTALS (O/U): 230.5 -135/+116, 231 -130/+111, 231.5 -123/+105, 232 -117/+101, 232.5 -112/-104, 233.5 -102/-115, 234 +103/-121, 234.5 +108/-126, 235 +114/-133, 235.5 +118/-139
 Tue 12/29 06:10 PM | Orlando Magic @ Charlotte Hornets
@@ -218,10 +218,10 @@ Tue 12/29 07:10 PM | Miami Heat @ Dallas Mavericks
   TOTAL: 232 O -108 / U -106 | open 232 | move 0
   ALT TOTALS (O/U): 229.5 -137/+117, 230 -131/+112, 230.5 -124/+107, 231 -119/+102, 231.5 -114/-103, 232.5 -104/-112, 233 +101/-118, 233.5 +105/-123, 234 +111/-129, 234.5 +115/-135
 Tue 12/29 07:10 PM | San Antonio Spurs @ Memphis Grizzlies
-  SPREAD: San Antonio Spurs -5 (+101) / Memphis Grizzlies +5 (-114) | open Memphis Grizzlies +5 | move 0
-  ALT SPREADS (Memphis Grizzlies): +2.5 +126/-145, +3 +118/-135, +3.5 +110/-126, +4 +102/-117, +4.5 -106/-108, +5.5 -126/+110, +6 -136/+118, +6.5 -147/+127, +7 -158/+136, +7.5 -170/+146
-  TOTAL: 217.5 O -107 / U -107 | open 217.5 | move 0
-  ALT TOTALS (O/U): 215 -138/+117, 215.5 -130/+112, 216 -125/+107, 216.5 -119/+102, 217 -113/-103, 218 -103/-113, 218.5 +102/-119, 219 +107/-125, 219.5 +111/-130, 220 +117/-138
+  SPREAD: San Antonio Spurs -4 (-110) / Memphis Grizzlies +4 (-102) | open Memphis Grizzlies +5 | move -1 | last line move 12:55 AM
+  ALT SPREADS (Memphis Grizzlies): +1.5 +140/-162, +2 +131/-152, +2.5 +123/-142, +3 +114/-131, +3.5 +106/-121, +4.5 -112/-102, +5 -122/+106, +5.5 -131/+114, +6 -140/+122, +6.5 -151/+131
+  TOTAL: 217.5 O -113 / U -101 | open 217.5 | move 0
+  ALT TOTALS (O/U): 215 -145/+124, 215.5 -138/+118, 216 -132/+113, 216.5 -125/+107, 217 -120/+103, 218 -109/-107, 218.5 -104/-112, 219 +101/-118, 219.5 +106/-123, 220 +111/-130
 Tue 12/29 07:10 PM | Milwaukee Bucks @ Oklahoma City Thunder
   SPREAD: Milwaukee Bucks +13 (-113) / Oklahoma City Thunder -13 (+100) | open Oklahoma City Thunder -12 | move -1 | last line move 09:25 PM
   ALT SPREADS (Oklahoma City Thunder): -15.5 +144/-167, -15 +134/-155, -14.5 +126/-145, -14 +117/-134, -13.5 +108/-124, -12.5 -110/-104, -12 -119/+104, -11.5 -128/+112, -11 -137/+119, -10.5 -147/+128
@@ -320,25 +320,25 @@ Tue 12/29 06:00 PM | Siena @ Fairfield
   TOTAL: 167.5 O -111 / U -109 | open 166 | move +1.5 | last line move 10:54 PM
   ALT TOTALS (O/U): 165.5 -139/+112, 166 -132/+107, 166.5 -125/+101, 167 -119/-104, 168 -107/-115, 168.5 -102/-121, 169 +103/-127, 169.5 +107/-132
 Tue 12/29 06:00 PM | Seattle U @ Illinois
-  SPREAD: Seattle U +28 (-103) / Illinois -28 (-113) | open Illinois -28 | move 0 | last line move 09:41 PM
-  ALT SPREADS (Illinois): -29 +105/-125, -28.5 -104/-115, -27.5 -125/+105, -27 -137/+115
-  TOTAL: 168 O -104 / U -117 | open 168 | move 0
-  ALT TOTALS (O/U): 167 -118/-105, 167.5 -111/-111, 168.5 +101/-124, 169 +107/-132
+  SPREAD: Seattle U +29 (-111) / Illinois -29 (-105) | open Illinois -28 | move -1 | last line move 12:55 AM
+  ALT SPREADS (Illinois): -30 +113/-135, -29.5 +104/-123, -28.5 -117/-102, -28 -127/+107
+  TOTAL: 168 O -106 / U -114 | open 168 | move 0
+  ALT TOTALS (O/U): 167 -121/-102, 167.5 -114/-108, 168.5 -102/-121, 169 +104/-128
 Tue 12/29 06:00 PM | Drake @ Indiana State
   SPREAD: Drake -4.5 (-102) / Indiana State +4.5 (-114) | open Indiana State +5 | move -0.5 | last line move 08:37 PM
-  ALT SPREADS (Indiana State): +2.5 +124/-149, +3 +115/-138, +3.5 +106/-126, +4 -104/-115, +5 -128/+107, +5.5 -141/+118, +6 -154/+128, +6.5 -167/+138
-  TOTAL: 140 O -101 / U -120 | open 140 | move 0
-  ALT TOTALS (O/U): 138 -128/+104, 138.5 -121/-102, 139 -115/-107, 139.5 -108/-114, 140.5 +104/-128, 141 +109/-135, 141.5 +114/-142, 142 +120/-150
+  ALT SPREADS (Indiana State): +2.5 +124/-149, +3 +115/-137, +3.5 +106/-126, +4 -104/-115, +5 -128/+107, +5.5 -141/+118, +6 -154/+128, +6.5 -167/+138
+  TOTAL: 140 O -102 / U -118 | open 140 | move 0
+  ALT TOTALS (O/U): 138 -130/+105, 138.5 -123/-100, 139 -116/-106, 139.5 -110/-112, 140.5 +102/-126, 141 +108/-134, 141.5 +113/-140, 142 +119/-148
 Tue 12/29 06:00 PM | Iona @ Merrimack
   SPREAD: Iona +4 (-112) / Merrimack -4 (-104) | open Merrimack -4 | move 0
   ALT SPREADS (Merrimack): -6 +136/-164, -5.5 +126/-151, -5 +116/-138, -4.5 +105/-125, -3.5 -117/-102, -3 -128/+108, -2.5 -140/+117, -2 -152/+127
   TOTAL: 128 O -111 / U -109 | open 128 | move 0
   ALT TOTALS (O/U): 126 -140/+113, 126.5 -132/+107, 127 -126/+102, 127.5 -119/-104, 128.5 -105/-117, 129 +100/-124, 129.5 +105/-130, 130 +111/-138
 Tue 12/29 06:00 PM | Marist @ Mount St. Mary's
-  SPREAD: Marist -1 (-114) / Mount St. Mary's +1 (-102) | open Mount St. Mary's +1 | move 0
-  ALT SPREADS (Mount St. Mary's): -2 +127/-153, -1.5 +117/-140, -1 +110/-132, +1.5 -110/-108, +2 -122/+102, +2.5 -133/+112, +3 -145/+121
+  SPREAD: Marist -2 (-109) / Mount St. Mary's +2 (-107) | open Mount St. Mary's +1 | move +1 | last line move 12:55 AM
+  ALT SPREADS (Mount St. Mary's): -1 +121/-145, +1 +109/-130, +1.5 +103/-122, +2.5 -120/+101, +3 -132/+111, +3.5 -144/+121, +4 -156/+130
   TOTAL: 126.5 O -107 / U -113 | open 128 | move -1.5 | last line move 07:24 PM
-  ALT TOTALS (O/U): 124.5 -136/+110, 125 -129/+105, 125.5 -122/-101, 126 -114/-108, 127 -102/-121, 127.5 +104/-128, 128 +110/-137, 128.5 +116/-144
+  ALT TOTALS (O/U): 124.5 -136/+110, 125 -129/+105, 125.5 -122/-101, 126 -115/-108, 127 -102/-121, 127.5 +104/-128, 128 +110/-137, 128.5 +116/-144
 Tue 12/29 06:00 PM | Quinnipiac @ Rider
   SPREAD: Quinnipiac -5.5 (-117) / Rider +5.5 (-100) | open Rider +5.5 | move 0
   ALT SPREADS (Rider): +3.5 +142/-171, +4 +131/-158, +4.5 +120/-144, +5 +110/-131, +6 -112/-106, +6.5 -123/+104, +7 -134/+113, +7.5 -146/+122
@@ -390,10 +390,10 @@ Tue 12/29 07:30 PM | South Dakota @ Iowa
   TOTAL: 136 O -105 / U -115 | open 135 | move +1 | last line move 09:25 PM
   ALT TOTALS (O/U): 135 -119/-104, 135.5 -112/-110, 136.5 -100/-123, 137 +105/-130
 Tue 12/29 08:00 PM | Southern Illinois @ Arizona State
-  SPREAD: Southern Illinois +16.5 (-102) / Arizona State -16.5 (-114) | open Arizona State -16.5 | move 0 | last line move 12:15 AM
-  ALT SPREADS (Arizona State): -18.5 +124/-148, -18 +115/-137, -17.5 +105/-125, -17 -104/-114, -16 -128/+108, -15.5 -141/+118, -15 -155/+129, -14.5 -168/+139
-  TOTAL: 147 O -117 / U -104 | open 147 | move 0
-  ALT TOTALS (O/U): 145 -147/+118, 145.5 -139/+112, 146 -132/+107, 146.5 -125/+101, 147.5 -111/-111, 148 -105/-117, 148.5 +100/-124, 149 +106/-131
+  SPREAD: Southern Illinois +17 (-107) / Arizona State -17 (-109) | open Arizona State -16.5 | move -0.5 | last line move 12:55 AM
+  ALT SPREADS (Arizona State): -19 +130/-156, -18.5 +120/-144, -18 +111/-132, -17.5 +101/-120, -16.5 -122/+103, -16 -135/+113, -15.5 -147/+123, -15 -160/+133
+  TOTAL: 147 O -118 / U -103 | open 147 | move 0
+  ALT TOTALS (O/U): 145 -148/+119, 145.5 -140/+113, 146 -133/+108, 146.5 -126/+102, 147.5 -112/-110, 148 -106/-117, 148.5 -100/-123, 149 +105/-130
 Tue 12/29 08:00 PM | Valparaiso @ Bradley
   SPREAD: Valparaiso -5 (-116) / Bradley +5 (-101) | open Bradley +5 | move 0
   ALT SPREADS (Bradley): +3 +140/-170, +3.5 +130/-156, +4 +119/-143, +4.5 +109/-130, +5.5 -113/-105, +6 -124/+104, +6.5 -136/+114, +7 -147/+123
