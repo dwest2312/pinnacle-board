@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 12:53 PM CT
+PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 01:01 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -45,7 +45,7 @@ Brandon Miller Points 21.5 | O -126 / U -105 | NV over 52.1% | open 21.5 | move 
 Brandon Miller Pts & Rebs & Asts 29.5 | O -115 / U -115 | NV over 50.0% | open 29.5 | move 0
 Brandon Miller Rebounds 4.5 | O -126 / U -105 | NV over 52.1% | open 4.5 | move 0
 Brandon Miller Threes Made 2.5 | O -174 / U +130 | NV over 59.4% | open 2.5 | move 0
-Dennis Schroder Assists 4.5 | O -134 / U +102 | NV over 53.6% | open 4.5 | move 0
+Dennis Schroder Assists 4.5 | O -134 / U +101 | NV over 53.5% | open 4.5 | move 0
 Dennis Schroder Points 10.5 | O -107 / U -124 | NV over 48.3% | open 10.5 | move 0
 Dennis Schroder Threes Made 1.5 | O +140 / U -188 | NV over 39.0% | open 1.5 | move 0
 Desmond Bane Assists 3.5 | O +100 / U -133 | NV over 46.7% | open 3.5 | move 0
@@ -164,7 +164,7 @@ Devin Vassell Rebounds 4.5 | O +153 / U -207 | NV over 37.0% | open 4.5 | move 0
 Devin Vassell Threes Made 1.5 | O -174 / U +130 | NV over 59.4% | open 1.5 | move 0
 Dylan Harper Assists 5.5 | O -108 / U -122 | NV over 48.6% | open 5.5 | move 0
 Dylan Harper Points 19.5 | O -120 / U -110 | NV over 51.0% | open 19.5 | move 0
-Dylan Harper Pts & Rebs & Asts 30.5 | O -125 / U -106 | NV over 51.9% | open 30.5 | move 0
+Dylan Harper Pts & Rebs & Asts 30.5 | O -120 / U -111 | NV over 50.9% | open 30.5 | move 0
 Dylan Harper Rebounds 5.5 | O +137 / U -185 | NV over 39.4% | open 5.5 | move 0
 Dylan Harper Threes Made 1.5 | O +134 / U -180 | NV over 39.9% | open 1.5 | move 0
 Isaiah Stewart Points 9.5 | O -118 / U -112 | NV over 50.6% | open 9.5 | move 0
@@ -198,12 +198,13 @@ Alex Caruso Points 8.5 | O -126 / U -105 | NV over 52.1% | open 8.5 | move 0
 Alex Caruso Threes Made 1.5 | O +108 / U -143 | NV over 45.0% | open 1.5 | move 0
 Bennett Stirtz Points 8.5 | O -137 / U +103 | NV over 54.0% | open 8.5 | move 0
 Bennett Stirtz Threes Made 1.5 | O -152 / U +114 | NV over 56.3% | open 1.5 | move 0
-Brayden Burries Points 15.5 | O -121 / U -110 | NV over 51.1% | open 12.5 | move +3 (last 12:29 PM)
+Brayden Burries Assists 3.5 | O -152 / U +114 | NV over 56.3% | open 3.5 | move 0
+Brayden Burries Points 15.5 | O -119 / U -111 | NV over 50.8% | open 12.5 | move +3 (last 12:29 PM)
 Brayden Burries Rebounds 6.5 | O +103 / U -136 | NV over 46.1% | open 5.5 | move +1 (last 12:29 PM)
 Brayden Burries Threes Made 1.5 | O +100 / U -132 | NV over 46.8% | open 1.5 | move 0
 Isaiah Hartenstein Assists 3.5 | O -104 / U -128 | NV over 47.6% | open 3.5 | move 0
 Isaiah Hartenstein Points 9.5 | O -102 / U -129 | NV over 47.3% | open 9.5 | move 0
-Isaiah Hartenstein Rebounds 11.5 | O +101 / U -133 | NV over 46.6% | open 11.5 | move 0
+Isaiah Hartenstein Rebounds 11.5 | O +101 / U -134 | NV over 46.5% | open 11.5 | move 0
 Jared McCain Points 18.5 | O -104 / U -128 | NV over 47.6% | open 17.5 | move +1 (last 09:39 AM)
 Jared McCain Threes Made 2.5 | O -159 / U +119 | NV over 57.3% | open 2.5 | move 0
 Kel'el Ware Points 15.5 | O -115 / U -115 | NV over 50.0% | open 13.5 | move +2 (last 12:29 PM)
@@ -212,7 +213,7 @@ Kel'el Ware Threes Made 1.5 | O +100 / U -132 | NV over 46.8% | open 1.5 | move 
 Kenrich Williams Points 9.5 | O -118 / U -112 | NV over 50.6% | open 9.5 | move 0
 Kenrich Williams Rebounds 4.5 | O -102 / U -129 | NV over 47.3% | open 4.5 | move 0
 Kenrich Williams Threes Made 1.5 | O +104 / U -138 | NV over 45.8% | open 1.5 | move 0
-Ousmane Dieng Points 7.5 | O +116 / U -154 | NV over 43.3% | open 7.5 | move 0
+Ousmane Dieng Points 7.5 | O +112 / U -149 | NV over 44.1% | open 7.5 | move 0
 Ryan Rollins Assists 4.5 | O -115 / U -115 | NV over 50.0% | open 4.5 | move 0
 Ryan Rollins Points 13.5 | O -120 / U -110 | NV over 51.0% | open 13.5 | move 0
 Ryan Rollins Rebounds 4.5 | O +136 / U -182 | NV over 39.6% | open 4.5 | move 0
@@ -242,7 +243,7 @@ Deni Avdija Pts & Rebs & Asts 36.5 | O -111 / U -120 | NV over 49.1% | open 36.5
 Deni Avdija Rebounds 7.5 | O +110 / U -146 | NV over 44.5% | open 7.5 | move 0
 Deni Avdija Threes Made 1.5 | O -124 / U -107 | NV over 51.7% | open 1.5 | move 0
 Donovan Clingan Points 10.5 | O -116 / U -114 | NV over 50.2% | open 10.5 | move 0
-Donovan Clingan Rebounds 10.5 | O +120 / U -160 | NV over 42.5% | open 10.5 | move 0
+Donovan Clingan Rebounds 10.5 | O +120 / U -159 | NV over 42.5% | open 10.5 | move 0
 Donovan Clingan Threes Made 0.5 | O -141 / U +107 | NV over 54.8% | open 0.5 | move 0
 Egor Demin Points 9.5 | O -114 / U -114 | NV over 50.0% | open 9.5 | move 0
 Egor Demin Threes Made 1.5 | O -158 / U +118 | NV over 57.2% | open 1.5 | move 0
@@ -258,7 +259,7 @@ Mikel Brown Assists 4.5 | O +130 / U -174 | NV over 40.6% | open 4.5 | move 0
 Mikel Brown Points 17.5 | O +105 / U -139 | NV over 45.6% | open 17.5 | move 0
 Mikel Brown Threes Made 2.5 | O -112 / U -118 | NV over 49.4% | open 2.5 | move 0
 Toumani Camara Points 13.5 | O -100 / U -132 | NV over 46.8% | open 13.5 | move 0
-Toumani Camara Rebounds 4.5 | O -139 / U +105 | NV over 54.4% | open 4.5 | move 0
+Toumani Camara Rebounds 4.5 | O -136 / U +103 | NV over 53.9% | open 4.5 | move 0
 Toumani Camara Threes Made 2.5 | O -147 / U +111 | NV over 55.7% | open 2.5 | move 0
 Trey Murphy III Assists 2.5 | O +116 / U -154 | NV over 43.3% | open 2.5 | move 0
 Trey Murphy III Points 15.5 | O -110 / U -120 | NV over 49.0% | open 15.5 | move 0
@@ -283,9 +284,9 @@ Jaylen Brown Assists 3.5 | O +132 / U -176 | NV over 40.3% | open 3.5 | move 0
 Jaylen Brown Points 20.5 | O -115 / U -115 | NV over 50.0% | open 20.5 | move 0
 Jaylen Brown Pts & Rebs & Asts 30.5 | O +118 / U -157 | NV over 42.9% | open 30.5 | move 0
 Jaylen Brown Rebounds 5.5 | O +120 / U -160 | NV over 42.5% | open 5.5 | move 0
-Jaylen Brown Threes Made 1.5 | O +106 / U -140 | NV over 45.4% | open 1.5 | move 0
+Jaylen Brown Threes Made 1.5 | O +108 / U -143 | NV over 45.0% | open 1.5 | move 0
 Joel Embiid Assists 3.5 | O -145 / U +109 | NV over 55.3% | open 3.5 | move 0
-Joel Embiid Points 21.5 | O +102 / U -135 | NV over 46.3% | open 20.5 | move +1 (last 12:12 PM)
+Joel Embiid Points 21.5 | O +100 / U -133 | NV over 46.7% | open 20.5 | move +1 (last 12:12 PM)
 Joel Embiid Pts & Rebs & Asts 34.5 | O +109 / U -145 | NV over 44.7% | open 32.5 | move +2 (last 12:12 PM)
 Joel Embiid Rebounds 8.5 | O +105 / U -139 | NV over 45.6% | open 7.5 | move +1 (last 12:12 PM)
 LeBron James Assists 6.5 | O +122 / U -163 | NV over 42.1% | open 6.5 | move 0
