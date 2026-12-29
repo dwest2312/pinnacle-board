@@ -607,8 +607,8 @@
 "sent": "2026-12-29T15:06:52+00:00",
 "title": "Over 233.5, Heat at Mavericks",
 "last": [
-229.5,
--116
+230.5,
+-106
 ]
 },
 "1642530011|total|move|False": {
@@ -625,8 +625,8 @@
 "sent": "2026-12-29T15:06:52+00:00",
 "title": "Under 203.5, Magic at Hornets",
 "last": [
-203.0,
-101
+204.0,
+-110
 ]
 },
 "1642531935|spread|move|False": {
@@ -644,7 +644,7 @@
 "title": "Trail Blazers -8.5, Nets at Trail Blazers",
 "last": [
 -9.0,
--112
+-108
 ]
 },
 "1642528375|total|heavy|True": {
@@ -661,8 +661,8 @@
 "sent": "2026-12-29T15:06:52+00:00",
 "title": "Over 227.5, 76ers at Kings",
 "last": [
-229.0,
--109
+226.5,
+-111
 ]
 },
 "1642700050|prop|False": {
