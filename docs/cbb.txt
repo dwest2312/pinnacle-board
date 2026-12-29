@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 03:26 PM CT
+PINNACLE BOARD - updated Tue Dec 29, 03:34 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -44,15 +44,15 @@ Tue 12/29 05:00 PM | Long Island @ Florida
   TOTAL: 147 O -116 / U -105 | open 147.5 | move -0.5 | last line move 11:32 AM
   ALT TOTALS (O/U): 146 -130/+105, 146.5 -123/-100, 147.5 -110/-112, 148 -104/-118
 Tue 12/29 05:00 PM | Syracuse @ Florida State
-  SPREAD: Syracuse -2 (-108) / Florida State +2 (-108) | open Florida State -1 | move +3 | last line move 10:38 PM
-  ALT SPREADS (Florida State): -1 +121/-145, +1 +108/-129, +1.5 +102/-121, +2.5 -121/+102, +3 -133/+111, +3.5 -145/+121, +4 -157/+131
+  SPREAD: Syracuse -2 (-106) / Florida State +2 (-110) | open Florida State -1 | move +3 | last line move 10:38 PM
+  ALT SPREADS (Florida State): -1 +119/-142, +1 +106/-127, +1.5 +100/-119, +2.5 -123/+103, +3 -135/+114, +3.5 -148/+124, +4 -161/+133
   TOTAL: 152.5 O -107 / U -113 | open 156 | move -3.5 | last line move 11:32 AM
-  ALT TOTALS (O/U): 150.5 -131/+106, 151 -125/+102, 151.5 -120/-103, 152 -114/-108, 153 -102/-121, 153.5 +104/-128, 154 +108/-134, 154.5 +112/-139
+  ALT TOTALS (O/U): 150.5 -130/+105, 151 -125/+101, 151.5 -119/-104, 152 -113/-109, 153 -102/-121, 153.5 +104/-129, 154 +109/-135, 154.5 +113/-140
 Tue 12/29 05:00 PM | Coppin State @ MD Baltimore County
-  SPREAD: Coppin State +5.5 (-106) / MD Baltimore County -5.5 (-110) | open MD Baltimore County -5.5 | move 0
-  ALT SPREADS (MD Baltimore County): -7.5 +129/-155, -7 +120/-143, -6.5 +110/-131, -6 +100/-119, -5 -123/+103, -4.5 -135/+113, -4 -148/+123, -3.5 -160/+133
-  TOTAL: 133 O -120 / U -101 | open 136 | move -3 | last line move 02:05 PM
-  ALT TOTALS (O/U): 131 -147/+118, 131.5 -140/+113, 132 -134/+108, 132.5 -127/+103, 133.5 -115/-107, 134 -108/-114, 134.5 -102/-121, 135 +103/-127
+  SPREAD: Coppin State +6 (-107) / MD Baltimore County -6 (-109) | open MD Baltimore County -5.5 | move -0.5 | last line move 03:34 PM
+  ALT SPREADS (MD Baltimore County): -8 +130/-157, -7.5 +121/-144, -7 +111/-132, -6.5 +101/-120, -5.5 -122/+102, -5 -134/+112, -4.5 -146/+122, -4 -159/+132
+  TOTAL: 133 O -121 / U -100 | open 136 | move -3 | last line move 02:05 PM
+  ALT TOTALS (O/U): 131 -148/+119, 131.5 -141/+114, 132 -135/+109, 132.5 -128/+104, 133.5 -116/-107, 134 -109/-113, 134.5 -103/-120, 135 +102/-126
 Tue 12/29 05:00 PM | Delaware State @ Rutgers
   SPREAD: Delaware State +28 (-106) / Rutgers -28 (-110) | open Rutgers -28 | move 0 | last line move 01:01 PM
   ALT SPREADS (Rutgers): -29 +108/-128, -28.5 -101/-117, -27.5 -123/+103, -27 -134/+112
@@ -94,9 +94,9 @@ Tue 12/29 06:00 PM | North Florida @ Georgia
   TOTAL: 168 O -120 / U -101 | open 166.5 | move +1.5 | last line move 11:00 AM
   ALT TOTALS (O/U): 167 -136/+110, 167.5 -127/+103, 168.5 -115/-107, 169 -109/-113
 Tue 12/29 06:00 PM | Seattle U @ Illinois
-  SPREAD: Seattle U +28 (-104) / Illinois -28 (-112) | open Illinois -28 | move 0 | last line move 08:58 AM
-  ALT SPREADS (Illinois): -29 +106/-126, -28.5 -103/-115, -27.5 -125/+105, -27 -136/+114
-  TOTAL: 169 O -105 / U -116 | open 168 | move +1 | last line move 09:31 AM
+  SPREAD: Seattle U +28 (-103) / Illinois -28 (-113) | open Illinois -28 | move 0 | last line move 08:58 AM
+  ALT SPREADS (Illinois): -29 +105/-125, -28.5 -104/-114, -27.5 -126/+106, -27 -138/+115
+  TOTAL: 169 O -104 / U -116 | open 168 | move +1 | last line move 09:31 AM
   ALT TOTALS (O/U): 168 -118/-104, 168.5 -111/-111, 169.5 -100/-123, 170 +105/-130
 Tue 12/29 06:00 PM | Drake @ Indiana State
   SPREAD: Drake -3.5 (-115) / Indiana State +3.5 (-101) | open Indiana State +5 | move -1.5 | last line move 07:46 AM
@@ -209,10 +209,10 @@ Tue 12/29 07:00 PM | Alcorn State @ Vanderbilt
   TOTAL: 167 O -115 / U -105 | open 167 | move 0
   ALT TOTALS (O/U): 166 -131/+106, 166.5 -123/-100, 167.5 -110/-112, 168 -104/-119
 Tue 12/29 07:30 PM | Morgan State @ Auburn
-  SPREAD: Morgan State +39.5 (-102) / Auburn -39.5 (-114) | open Auburn -39 | move -0.5 | last line move 11:32 AM
-  ALT SPREADS (Auburn): -40.5 +104/-124, -40 -105/-114, -39 -127/+106, -38.5 -139/+116
-  TOTAL: 155.5 O -112 / U -108 | open 155.5 | move 0
-  ALT TOTALS (O/U): 154.5 -127/+103, 155 -120/-102, 156 -107/-115, 156.5 -101/-122
+  SPREAD: Morgan State +40.5 (-108) / Auburn -40.5 (-108) | open Auburn -39 | move -1.5 | last line move 03:34 PM
+  ALT SPREADS (Auburn): -41.5 +110/-131, -41 +101/-120, -40 -119/+100, -39.5 -130/+109
+  TOTAL: 155.5 O -115 / U -105 | open 155.5 | move 0
+  ALT TOTALS (O/U): 154.5 -131/+106, 155 -124/+100, 156 -110/-112, 156.5 -104/-118
 Tue 12/29 07:30 PM | South Dakota @ Iowa
   SPREAD: South Dakota +22 (-115) / Iowa -22 (-101) | open Iowa -22.5 | move +0.5 | last line move 08:42 AM
   ALT SPREADS (Iowa): -23 +117/-140, -22.5 +107/-128, -21.5 -112/-106, -21 -123/+103
