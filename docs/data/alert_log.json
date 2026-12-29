@@ -713,6 +713,10 @@
 "line": 6.5,
 "price": -138,
 "sent": "2026-12-29T15:15:11+00:00",
-"title": "Cameron Boozer over 6.5 rebounds"
+"title": "Cameron Boozer over 6.5 rebounds",
+"last": [
+6.5,
+-138
+]
 }
 }
