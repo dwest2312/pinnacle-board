@@ -1641,3 +1641,8 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-29T14:34:41+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-117,104,41.0,-109,-107
 2026-12-29T15:15:10+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-118,105,41.0,-104,-113
 2026-12-29T15:47:26+00:00,1642345103,Sat 01/02 03:30 PM,Washington Commanders,Jacksonville Jaguars,7.0,-116,104,45.5,101,-117
+2026-12-29T16:03:33+00:00,1642345103,Sat 01/02 03:30 PM,Washington Commanders,Jacksonville Jaguars,7.0,-127,113,45.5,101,-118
+2026-12-29T16:03:33+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-117,104,41.0,-104,-113
+2026-12-29T16:11:35+00:00,1642371470,Sun 01/03 12:00 PM,New York Giants,Dallas Cowboys,3.0,-106,-106,53.5,-105,-111
+2026-12-29T16:11:35+00:00,1642401351,Sun 01/03 03:25 PM,Detroit Lions,Chicago Bears,4.5,-104,-108,50.5,-108,-108
+2026-12-29T16:19:38+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-118,105,41.0,-101,-115
