@@ -608,7 +608,7 @@
 "title": "Over 233.5, Heat at Mavericks",
 "last": [
 229.5,
--107
+-108
 ]
 },
 "1642530011|total|move|False": {
@@ -625,8 +625,8 @@
 "sent": "2026-12-29T15:06:52+00:00",
 "title": "Under 203.5, Magic at Hornets",
 "last": [
-202.0,
--102
+203.0,
+-108
 ]
 },
 "1642531935|spread|move|False": {
@@ -662,7 +662,7 @@
 "title": "Over 227.5, 76ers at Kings",
 "last": [
 229.0,
--112
+-108
 ]
 },
 "1642700050|prop|False": {
