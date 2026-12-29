@@ -3943,3 +3943,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-29T05:10:46+00:00,1642528374,Tue 12/29 07:10 PM,San Antonio Spurs,Memphis Grizzlies,-5.0,101,-114,217.5,-107,-107
 2026-12-29T05:10:46+00:00,1642531935,Tue 12/29 09:10 PM,Brooklyn Nets,Portland Trail Blazers,7.0,-113,100,221.5,-104,-110
 2026-12-29T05:10:46+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-2.0,-109,-103,226.5,-106,-108
+2026-12-29T05:26:54+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-2.0,-110,-102,226.5,-105,-109
+2026-12-29T05:42:58+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-2.5,-107,-105,226.5,-105,-109
