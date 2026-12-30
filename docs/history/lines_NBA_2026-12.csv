@@ -4165,3 +4165,9 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-29T23:59:53+00:00,1642528374,Tue 12/29 07:10 PM,San Antonio Spurs,Memphis Grizzlies,-4.0,-103,-109,217.5,-103,-111
 2026-12-29T23:59:53+00:00,1642528375,Tue 12/29 09:10 PM,Philadelphia 76ers,Sacramento Kings,-8.5,-111,-101,226.5,-110,-104
 2026-12-29T23:59:53+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-3.0,-106,-106,225.0,102,-117
+2026-12-30T00:15:59+00:00,1642528374,Tue 12/29 07:10 PM,San Antonio Spurs,Memphis Grizzlies,-6.5,-101,-110,218.0,-107,-105
+2026-12-30T00:15:59+00:00,1642528373,Tue 12/29 07:10 PM,Milwaukee Bucks,Oklahoma City Thunder,12.5,-106,-104,226.5,-106,-106
+2026-12-30T00:32:04+00:00,1642528376,Tue 12/29 07:10 PM,Miami Heat,Dallas Mavericks,-2.0,-112,102,230.5,-104,-108
+2026-12-30T00:32:04+00:00,1642528374,Tue 12/29 07:10 PM,San Antonio Spurs,Memphis Grizzlies,-5.5,-109,-101,218.0,-113,101
+2026-12-30T00:32:04+00:00,1642528373,Tue 12/29 07:10 PM,Milwaukee Bucks,Oklahoma City Thunder,12.5,-103,-107,226.5,-106,-106
+2026-12-30T00:32:04+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-3.0,-108,-104,225.0,101,-116
