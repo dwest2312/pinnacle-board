@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 30, 03:21 PM CT
+PINNACLE BOARD - updated Wed Dec 30, 03:29 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -20,9 +20,9 @@ Sat 01/02 07:00 PM | Kansas City Chiefs @ Los Angeles Chargers
   ALT TOTALS (O/U): 41.5 -142/+119, 42 -133/+111, 42.5 -124/+104, 43 -116/-103, 43.5 -108/-110, 44.5 +108/-129, 45 +116/-139, 45.5 +124/-148, 46 +133/-160, 46.5 +141/-171
 Sun 01/03 12:00 PM | New Orleans Saints @ Atlanta Falcons
   SPREAD: New Orleans Saints -3 (+109) / Atlanta Falcons +3 (-123) | open Atlanta Falcons +2.5 | move +0.5 | last line move 12:24 PM
-  ALT SPREADS (Atlanta Falcons): +1 +113/-131, +1.5 +108/-124, +2 +104/-119, +2.5 -101/-112, +3.5 -147/+128, +4 -157/+136, +4.5 -168/+143, +5 -176/+149, +5.5 -184/+156
-  TOTAL: 45 O -107 / U -109 | open 45 | move 0
-  ALT TOTALS (O/U): 42.5 -154/+128, 43 -144/+121, 43.5 -134/+113, 44 -126/+105, 44.5 -117/-102, 45.5 -100/-119, 46 +107/-128, 46.5 +114/-137, 47 +122/-147, 47.5 +130/-157
+  ALT SPREADS (Atlanta Falcons): +1 +113/-131, +1.5 +107/-124, +2 +104/-119, +2.5 -101/-112, +3.5 -147/+128, +4 -157/+136, +4.5 -168/+143, +5 -176/+149, +5.5 -184/+156
+  TOTAL: 45 O -115 / U -101 | open 45 | move 0
+  ALT TOTALS (O/U): 42.5 -166/+138, 43 -155/+129, 43.5 -145/+121, 44 -135/+113, 44.5 -126/+106, 45.5 -108/-110, 46 -100/-119, 46.5 +107/-127, 47 +114/-136, 47.5 +121/-145
 Sun 01/03 12:00 PM | Seattle Seahawks @ Carolina Panthers
   SPREAD: Seattle Seahawks -3.5 (-104) / Carolina Panthers +3.5 (-108) | open Carolina Panthers +3.5 | move 0
   ALT SPREADS (Carolina Panthers): +1 +155/-183, +1.5 +147/-173, +2 +141/-165, +2.5 +136/-157, +3 +114/-130, +4 -117/+103, +4.5 -126/+110, +5 -133/+115, +5.5 -140/+120, +6 -151/+129
@@ -285,10 +285,10 @@ Wed 12/30 05:00 PM | Northern Illinois @ Youngstown State
   TOTAL: 147.5 O -103 / U -117 | open 144 | move +3.5 | last line move 08:54 AM
   ALT TOTALS (O/U): 145.5 -129/+105, 146 -123/-101, 146.5 -116/-106, 147 -110/-112, 148 +101/-125, 148.5 +106/-131, 149 +111/-137, 149.5 +115/-143
 Wed 12/30 06:00 PM | Colgate @ Bucknell
-  SPREAD: Colgate -3.5 (-111) / Bucknell +3.5 (-105) | open Bucknell +3.5 | move 0 | last line move 03:13 PM
-  ALT SPREADS (Bucknell): +1.5 +135/-163, +2 +125/-150, +2.5 +115/-138, +3 +105/-125, +4 -117/-101, +4.5 -129/+108, +5 -141/+118, +5.5 -153/+127
-  TOTAL: 138 O -120 / U -101 | open 138.5 | move -0.5 | last line move 09:27 AM
-  ALT TOTALS (O/U): 136 -155/+125, 136.5 -145/+117, 137 -138/+111, 137.5 -130/+105, 138.5 -113/-109, 139 -107/-115, 139.5 -101/-122, 140 +104/-129
+  SPREAD: Colgate -3.5 (-112) / Bucknell +3.5 (-104) | open Bucknell +3.5 | move 0 | last line move 03:13 PM
+  ALT SPREADS (Bucknell): +1.5 +136/-164, +2 +126/-151, +2.5 +116/-138, +3 +105/-125, +4 -117/-102, +4.5 -129/+108, +5 -140/+117, +5.5 -152/+127
+  TOTAL: 139.5 O -110 / U -110 | open 138.5 | move +1 | last line move 03:29 PM
+  ALT TOTALS (O/U): 137.5 -141/+114, 138 -132/+107, 138.5 -123/-100, 139 -117/-106, 140 -105/-118, 140.5 +100/-124, 141 +106/-131, 141.5 +111/-137
 Wed 12/30 06:00 PM | Wright State @ Cleveland State
   SPREAD: Wright State -12 (-105) / Cleveland State +12 (-111) | open Cleveland State +11 | move +1 | last line move 02:57 PM
   ALT SPREADS (Cleveland State): +10 +128/-153, +10.5 +118/-141, +11 +109/-130, +11.5 -101/-118, +12.5 -124/+104, +13 -137/+115, +13.5 -149/+125, +14 -162/+135
@@ -340,10 +340,10 @@ Wed 12/30 06:00 PM | Wisc Green Bay @ Oakland
   TOTAL: 150 O -111 / U -109 | open 150 | move 0
   ALT TOTALS (O/U): 148 -140/+113, 148.5 -133/+108, 149 -126/+102, 149.5 -119/-103, 150.5 -106/-116, 151 -100/-123, 151.5 +105/-130, 152 +111/-137
 Wed 12/30 06:00 PM | Rhode Island @ St. Joseph's
-  SPREAD: Rhode Island +6.5 (-112) / St. Joseph's -6.5 (-105) | open St. Joseph's -7 | move +0.5 | last line move 11:28 AM
-  ALT SPREADS (St. Joseph's): -8.5 +135/-163, -8 +125/-150, -7.5 +115/-138, -7 +105/-125, -6 -117/-101, -5.5 -129/+108, -5 -141/+118, -4.5 -152/+127
-  TOTAL: 142 O -109 / U -111 | open 143 | move -1 | last line move 02:19 AM
-  ALT TOTALS (O/U): 140 -135/+109, 140.5 -129/+104, 141 -122/-101, 141.5 -116/-106, 142.5 -104/-119, 143 +102/-126, 143.5 +108/-133, 144 +114/-141
+  SPREAD: Rhode Island +6 (-113) / St. Joseph's -6 (-103) | open St. Joseph's -7 | move +1 | last line move 03:29 PM
+  ALT SPREADS (St. Joseph's): -8 +137/-165, -7.5 +127/-152, -7 +117/-139, -6.5 +106/-126, -5.5 -116/-103, -5 -127/+107, -4.5 -139/+116, -4 -151/+126
+  TOTAL: 142 O -108 / U -112 | open 143 | move -1 | last line move 02:19 AM
+  ALT TOTALS (O/U): 140 -135/+109, 140.5 -128/+103, 141 -122/-101, 141.5 -115/-107, 142.5 -103/-120, 143 +103/-127, 143.5 +109/-134, 144 +115/-142
 Wed 12/30 06:30 PM | Duke @ Georgia Tech
   SPREAD: Duke -20.5 (-108) / Georgia Tech +20.5 (-108) | open Georgia Tech +19.5 | move +1 | last line move 02:09 PM
   ALT SPREADS (Georgia Tech): +19.5 +110/-131, +20 +101/-120, +21 -119/+100, +21.5 -130/+109
@@ -365,8 +365,8 @@ Wed 12/30 07:00 PM | Xavier @ Georgetown
   TOTAL: 158.5 O -111 / U -109 | open 158.5 | move 0 | last line move 08:38 AM
   ALT TOTALS (O/U): 156.5 -139/+112, 157 -133/+108, 157.5 -126/+102, 158 -119/-104, 159 -105/-117, 159.5 +101/-125, 160 +107/-132, 160.5 +112/-138
 Wed 12/30 07:00 PM | George Washington @ Loyola Chicago
-  SPREAD: George Washington -4 (-102) / Loyola Chicago +4 (-114) | open Loyola Chicago +3.5 | move +0.5 | last line move 05:09 AM
-  ALT SPREADS (Loyola Chicago): +2 +124/-148, +2.5 +115/-137, +3 +106/-126, +3.5 -104/-114, +4.5 -128/+108, +5 -141/+118, +5.5 -154/+129, +6 -168/+139
+  SPREAD: George Washington -4 (-101) / Loyola Chicago +4 (-115) | open Loyola Chicago +3.5 | move +0.5 | last line move 05:09 AM
+  ALT SPREADS (Loyola Chicago): +2 +123/-147, +2.5 +114/-136, +3 +105/-125, +3.5 -105/-114, +4.5 -129/+108, +5 -142/+119, +5.5 -155/+129, +6 -169/+140
   TOTAL: 142 O -102 / U -119 | open 143 | move -1 | last line move 10:50 PM
   ALT TOTALS (O/U): 140 -128/+103, 140.5 -121/-102, 141 -115/-107, 141.5 -109/-113, 142.5 +103/-127, 143 +109/-135, 143.5 +114/-141, 144 +120/-150
 Wed 12/30 07:00 PM | VCU @ St. Bonaventure
