@@ -4197,5 +4197,62 @@
 18.5,
 -119
 ]
+},
+"1642701730|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Justice Hill",
+"side": "over",
+"line": 38.5,
+"price": -126,
+"f": 0.5212,
+"open": 36.5,
+"at": "2026-12-30T20:25:24+00:00",
+"last": [
+38.5,
+-126
+]
+},
+"1642746903|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Phoenix Suns",
+"t": "2026-12-31T02:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "VJ Edgecombe",
+"side": "over",
+"line": 26.5,
+"price": -118,
+"f": 0.5061,
+"open": 24.5,
+"at": "2026-12-30T20:25:24+00:00",
+"last": [
+26.5,
+-118
+]
+},
+"1642746885|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Phoenix Suns",
+"t": "2026-12-31T02:10:00Z",
+"what": "Points",
+"p": "Tyrese Maxey",
+"side": "over",
+"line": 27.5,
+"price": -119,
+"f": 0.5081,
+"open": 25.5,
+"at": "2026-12-30T20:25:24+00:00",
+"last": [
+27.5,
+-119
+]
 }
 }

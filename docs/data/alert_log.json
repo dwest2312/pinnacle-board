@@ -734,7 +734,7 @@
 "title": "Bengals -11, Ravens at Bengals",
 "last": [
 -11.0,
--104
+-105
 ]
 },
 "1642561461|total|move|False": {
@@ -769,8 +769,8 @@
 "sent": "2026-12-30T15:02:42+00:00",
 "title": "Over 221.5, Rockets at Warriors",
 "last": [
-222.5,
-102
+221.0,
+-111
 ]
 },
 "1642561458|total|heavy|True": {
@@ -841,8 +841,8 @@
 "sent": "2026-12-30T16:39:51+00:00",
 "title": "Over 222.5, 76ers at Suns",
 "last": [
-222.5,
--104
+221.5,
+-105
 ]
 },
 "1642701733|prop|True": {
