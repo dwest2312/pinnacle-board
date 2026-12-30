@@ -718,5 +718,61 @@
 6.5,
 -151
 ]
+},
+"1642277559|spread|move|False": {
+"kind": "move",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "spread",
+"p": null,
+"side": "home",
+"line": -11.0,
+"price": -108,
+"sent": "2026-12-30T15:02:42+00:00",
+"title": "Bengals -11, Ravens at Bengals"
+},
+"1642561461|total|move|False": {
+"kind": "move",
+"l": "NBA",
+"a": "Washington Wizards",
+"h": "Toronto Raptors",
+"t": "2026-12-31T00:40:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 219.5,
+"price": -107,
+"sent": "2026-12-30T15:02:42+00:00",
+"title": "Under 219.5, Wizards at Raptors"
+},
+"1642563210|total|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Houston Rockets",
+"h": "Golden State Warriors",
+"t": "2026-12-31T03:10:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 221.5,
+"price": -108,
+"sent": "2026-12-30T15:02:42+00:00",
+"title": "Over 221.5, Rockets at Warriors"
+},
+"1642561458|total|heavy|True": {
+"kind": "heavy",
+"l": "NBA",
+"a": "Boston Celtics",
+"h": "Chicago Bulls",
+"t": "2026-12-31T01:10:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 225.5,
+"price": -115,
+"sent": "2026-12-30T15:02:42+00:00",
+"title": "Over 225.5, Celtics at Bulls"
 }
 }
