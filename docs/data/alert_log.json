@@ -788,7 +788,7 @@
 "title": "Over 225.5, Celtics at Bulls",
 "last": [
 227.0,
--104
+-103
 ]
 },
 "1642561458|total|move|True": {
@@ -806,7 +806,7 @@
 "title": "Over 227, Celtics at Bulls",
 "last": [
 227.0,
--104
+-103
 ]
 },
 "1642563210|spread|heavy|True": {
@@ -824,7 +824,7 @@
 "title": "Rockets -7, Rockets at Warriors",
 "last": [
 -8.0,
--107
+-115
 ]
 },
 "1642563213|total|move|True": {
@@ -839,6 +839,10 @@
 "line": 222.5,
 "price": -104,
 "sent": "2026-12-30T16:39:51+00:00",
-"title": "Over 222.5, 76ers at Suns"
+"title": "Over 222.5, 76ers at Suns",
+"last": [
+222.5,
+-101
+]
 }
 }
