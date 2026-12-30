@@ -770,7 +770,7 @@
 "title": "Over 221.5, Rockets at Warriors",
 "last": [
 221.5,
--110
+-117
 ]
 },
 "1642561458|total|heavy|True": {
@@ -824,7 +824,7 @@
 "title": "Rockets -7, Rockets at Warriors",
 "last": [
 -8.0,
--115
+-114
 ]
 },
 "1642563213|total|move|True": {
@@ -857,6 +857,10 @@
 "line": 2.5,
 "price": -145,
 "sent": "2026-12-30T16:55:58+00:00",
-"title": "Justice Hill over 2.5 receptions"
+"title": "Justice Hill over 2.5 receptions",
+"last": [
+2.5,
+-145
+]
 }
 }
