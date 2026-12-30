@@ -1,5 +1,5 @@
 {
-"checked_utc": "2026-12-30T11:09Z",
+"checked_utc": "2026-12-30T11:41Z",
 "failed": [],
 "games": {
 "2026_17_BAL_CIN": {
@@ -9,7 +9,7 @@
 "kick_utc": "2027-01-01T01:15Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 33.1,
+"temp_f": 33.0,
 "wind_mph": 2.9
 },
 "2026_17_BUF_MIA": {
@@ -20,7 +20,7 @@
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 73.5,
-"wind_mph": 10.2
+"wind_mph": 10.6
 },
 "2026_17_DEN_NE": {
 "away": "DEN",
@@ -29,8 +29,8 @@
 "kick_utc": "2027-01-04T01:20Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 26.6,
-"wind_mph": 7.6
+"temp_f": 26.4,
+"wind_mph": 8.1
 },
 "2026_17_DET_CHI": {
 "away": "DET",
@@ -39,8 +39,8 @@
 "kick_utc": "2027-01-03T21:25Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 42.9,
-"wind_mph": 12.0
+"temp_f": 41.6,
+"wind_mph": 13.4
 },
 "2026_17_HOU_GB": {
 "away": "HOU",
@@ -49,8 +49,8 @@
 "kick_utc": "2027-01-05T01:15Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 45.9,
-"wind_mph": 16.3
+"temp_f": 36.9,
+"wind_mph": 17.7
 },
 "2026_17_IND_CLE": {
 "away": "IND",
@@ -59,8 +59,8 @@
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 41.4,
-"wind_mph": 5.1
+"temp_f": 40.4,
+"wind_mph": 8.1
 },
 "2026_17_KC_LAC": {
 "away": "KC",
@@ -75,8 +75,8 @@
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 69.6,
-"wind_mph": 4.8
+"temp_f": 70.0,
+"wind_mph": 5.5
 },
 "2026_17_LV_ARI": {
 "away": "LV",
@@ -91,8 +91,8 @@
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 40.1,
-"wind_mph": 10.3
+"temp_f": 41.1,
+"wind_mph": 8.3
 },
 "2026_17_NO_ATL": {
 "away": "NO",
@@ -111,9 +111,9 @@
 "gust_mph": 15.5,
 "home": "SF",
 "kick_utc": "2027-01-03T21:25Z",
-"rain_in": 0.1,
+"rain_in": 0.08,
 "status": "forecast",
-"temp_f": 57.8,
+"temp_f": 52.2,
 "wind_mph": 7.3
 },
 "2026_17_PIT_TEN": {
@@ -123,8 +123,8 @@
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 58.5,
-"wind_mph": 4.0
+"temp_f": 59.8,
+"wind_mph": 3.6
 },
 "2026_17_SEA_CAR": {
 "away": "SEA",
@@ -133,8 +133,8 @@
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 52.0,
-"wind_mph": 4.0
+"temp_f": 50.2,
+"wind_mph": 4.5
 },
 "2026_17_WAS_JAX": {
 "away": "WAS",
@@ -143,7 +143,7 @@
 "kick_utc": "2027-01-02T21:30Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 63.2,
+"temp_f": 63.5,
 "wind_mph": 5.1
 }
 }
