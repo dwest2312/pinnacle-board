@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 30, 07:17 AM CT
+PINNACLE BOARD - updated Wed Dec 30, 07:26 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -80,7 +80,7 @@ Wed 12/30 11:00 AM | Toledo @ Michigan
   ALT TOTALS (O/U): 166 -133/+107, 166.5 -125/+101, 167.5 -111/-111, 168 -105/-117
 Wed 12/30 12:00 PM | Chattanooga @ Western Carolina
   SPREAD: Chattanooga +3 (-117) / Western Carolina -3 (+100) | open Western Carolina -3 | move 0
-  ALT SPREADS (Western Carolina): -5 +142/-172, -4.5 +132/-158, -4 +121/-145, -3.5 +110/-132, -2.5 -111/-107, -2 -123/+103, -1.5 -134/+112, -1 -141/+118
+  ALT SPREADS (Western Carolina): -5 +142/-172, -4.5 +132/-158, -4 +121/-145, -3.5 +110/-131, -2.5 -112/-106, -2 -123/+103, -1.5 -134/+112, -1 -141/+118
   TOTAL: 148 O -105 / U -116 | open 148 | move 0
   ALT TOTALS (O/U): 146 -133/+107, 146.5 -125/+102, 147 -119/-104, 147.5 -112/-110, 148.5 +100/-123, 149 +106/-131, 149.5 +111/-137, 150 +117/-145
 Wed 12/30 01:00 PM | Stanford @ Notre Dame
@@ -174,10 +174,10 @@ Wed 12/30 06:00 PM | Robert Morris @ IPFW
   TOTAL: 137 O -107 / U -113 | open 135.5 | move +1.5 | last line move 04:36 AM
   ALT TOTALS (O/U): 135 -136/+110, 135.5 -128/+104, 136 -121/-102, 136.5 -114/-108, 137.5 -103/-120, 138 +102/-126, 138.5 +107/-132, 139 +112/-139
 Wed 12/30 06:00 PM | The Citadel @ NC Greensboro
-  SPREAD: The Citadel +7 (-117) / NC Greensboro -7 (-100) | open NC Greensboro -7 | move 0
-  ALT SPREADS (NC Greensboro): -9 +141/-171, -8.5 +131/-157, -8 +120/-144, -7.5 +110/-131, -6.5 -112/-106, -6 -123/+104, -5.5 -134/+113, -5 -146/+122
+  SPREAD: The Citadel +7 (-118) / NC Greensboro -7 (+101) | open NC Greensboro -7 | move 0
+  ALT SPREADS (NC Greensboro): -9 +143/-174, -8.5 +133/-160, -8 +122/-146, -7.5 +111/-133, -6.5 -111/-107, -6 -122/+102, -5.5 -133/+111, -5 -144/+120
   TOTAL: 141.5 O -110 / U -110 | open 141.5 | move 0
-  ALT TOTALS (O/U): 139.5 -138/+111, 140 -131/+106, 140.5 -124/+101, 141 -117/-105, 142 -104/-118, 142.5 +101/-125, 143 +107/-132, 143.5 +112/-138
+  ALT TOTALS (O/U): 139.5 -137/+111, 140 -131/+106, 140.5 -124/+100, 141 -117/-105, 142 -104/-118, 142.5 +101/-125, 143 +107/-132, 143.5 +112/-138
 Wed 12/30 06:00 PM | IU Indianapolis @ Northern Kentucky
   SPREAD: IU Indianapolis +2.5 (-103) / Northern Kentucky -2.5 (-113) | open Northern Kentucky -2.5 | move 0
   ALT SPREADS (Northern Kentucky): -4.5 +126/-151, -4 +116/-139, -3.5 +107/-127, -3 -103/-116, -2 -127/+106, -1.5 -139/+117, -1 -148/+123
@@ -194,10 +194,10 @@ Wed 12/30 06:00 PM | Rhode Island @ St. Joseph's
   TOTAL: 142 O -109 / U -111 | open 143 | move -1 | last line move 02:19 AM
   ALT TOTALS (O/U): 140 -136/+110, 140.5 -129/+104, 141 -123/-100, 141.5 -116/-106, 142.5 -104/-119, 143 +102/-126, 143.5 +108/-133, 144 +114/-141
 Wed 12/30 06:30 PM | Duke @ Georgia Tech
-  SPREAD: Duke -20 (-107) / Georgia Tech +20 (-109) | open Georgia Tech +19.5 | move +0.5 | last line move 10:09 PM
-  ALT SPREADS (Georgia Tech): +18 +130/-157, +18.5 +121/-144, +19 +111/-132, +19.5 +101/-120, +20.5 -122/+102, +21 -134/+112, +21.5 -146/+122, +22 -159/+132
-  TOTAL: 155 O -111 / U -109 | open 155 | move 0
-  ALT TOTALS (O/U): 153 -139/+112, 153.5 -132/+107, 154 -126/+102, 154.5 -119/-104, 155.5 -106/-116, 156 -101/-123, 156.5 +105/-129, 157 +110/-136
+  SPREAD: Duke -20 (-108) / Georgia Tech +20 (-108) | open Georgia Tech +19.5 | move +0.5 | last line move 10:09 PM
+  ALT SPREADS (Georgia Tech): +18 +131/-158, +18.5 +122/-146, +19 +112/-133, +19.5 +102/-121, +20.5 -121/+102, +21 -133/+112, +21.5 -145/+121, +22 -157/+131
+  TOTAL: 155 O -112 / U -108 | open 155 | move 0
+  ALT TOTALS (O/U): 153 -140/+113, 153.5 -132/+107, 154 -126/+102, 154.5 -119/-103, 155.5 -107/-116, 156 -101/-122, 156.5 +104/-129, 157 +110/-136
 Wed 12/30 06:30 PM | Tulane @ UAB
   SPREAD: Tulane +4.5 (-105) / UAB -4.5 (-111) | open UAB -5 | move +0.5 | last line move 11:22 PM
   ALT SPREADS (UAB): -6.5 +127/-153, -6 +118/-141, -5.5 +109/-129, -5 -101/-118, -4 -125/+105, -3.5 -137/+115, -3 -150/+125, -2.5 -163/+135

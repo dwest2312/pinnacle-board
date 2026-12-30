@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 30, 07:17 AM CT
+PINNACLE BOARD - updated Wed Dec 30, 07:26 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -9,10 +9,10 @@ Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
   TOTAL: 51.5 O -114 / U -102 | open 50.5 | move +1 | last line move 10:52 PM
   ALT TOTALS (O/U): 49 -165/+137, 49.5 -155/+129, 50 -144/+120, 50.5 -134/+113, 51 -125/+105, 52 -107/-111, 52.5 +100/-119, 53 +107/-128, 53.5 +115/-137, 54 +122/-146
 Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars
-  SPREAD: Washington Commanders +7 (-119) / Jacksonville Jaguars -7 (+106) | open Jacksonville Jaguars -7 | move 0
-  ALT SPREADS (Jacksonville Jaguars): -9.5 +139/-163, -9 +136/-159, -8.5 +131/-153, -8 +125/-144, -7.5 +118/-134, -6.5 -106/-107, -6 -115/+100, -5.5 -123/+107, -5 -130/+112, -4.5 -137/+118
-  TOTAL: 44 O -102 / U -114 | open 45.5 | move -1.5 | last line move 04:22 PM
-  ALT TOTALS (O/U): 41.5 -147/+123, 42 -138/+115, 42.5 -128/+108, 43 -120/+101, 43.5 -112/-106, 44.5 +104/-124, 45 +112/-134, 45.5 +120/-143, 46 +128/-154, 46.5 +137/-165
+  SPREAD: Washington Commanders +7 (-120) / Jacksonville Jaguars -7 (+106) | open Jacksonville Jaguars -7 | move 0
+  ALT SPREADS (Jacksonville Jaguars): -9.5 +140/-164, -9 +136/-159, -8.5 +131/-153, -8 +125/-144, -7.5 +118/-134, -6.5 -106/-107, -6 -115/+100, -5.5 -123/+106, -5 -130/+112, -4.5 -137/+118
+  TOTAL: 44 O +101 / U -118 | open 45.5 | move -1.5 | last line move 04:22 PM
+  ALT TOTALS (O/U): 41.5 -142/+119, 42 -133/+112, 42.5 -124/+104, 43 -116/-102, 43.5 -108/-110, 44.5 +108/-128, 45 +116/-138, 45.5 +124/-148, 46 +132/-159, 46.5 +141/-170
 Sat 01/02 07:00 PM | Kansas City Chiefs @ Los Angeles Chargers
   SPREAD: Kansas City Chiefs -7 (-123) / Los Angeles Chargers +7 (+109) | open Los Angeles Chargers +8.5 | move -1.5 | last line move 03:23 PM
   ALT SPREADS (Los Angeles Chargers): +4.5 +151/-178, +5 +146/-172, +5.5 +138/-162, +6 +131/-152, +6.5 +122/-139, +7.5 -104/-109, +8 -111/-103, +8.5 -119/+103, +9 -124/+107, +9.5 -129/+112
@@ -91,10 +91,10 @@ Tue 12/29 08:00 PM | Houston @ Oregon
   TOTAL: 60 O -110 / U -106 | open 56 | move +4 | last line move 04:06 PM
   ALT TOTALS (O/U): 58 -142/+116, 58.5 -131/+108, 59 -124/+102, 59.5 -116/-104, 60.5 -108/-113, 61 -101/-120, 61.5 +104/-126, 62 +111/-135
 Wed 12/30 10:30 AM | Louisville @ Auburn
-  SPREAD: Louisville +14.5 (-110) / Auburn -14.5 (-102) | open Auburn -7 | move -7.5 | last line move 06:53 AM
-  ALT SPREADS (Auburn): -16.5 +111/-130, -16 +107/-125, -15.5 +103/-120, -15 -100/-116, -14 -116/-100, -13.5 -129/+110, -13 -134/+115, -12.5 -139/+119
-  TOTAL: 50 O +100 / U -117 | open 50 | move 0
-  ALT TOTALS (O/U): 48 -128/+105, 48.5 -117/-103, 49 -112/-109, 49.5 -106/-114, 50.5 +102/-124, 51 +111/-135, 51.5 +119/-144, 52 +128/-157
+  SPREAD: Louisville +14.5 (-109) / Auburn -14.5 (-103) | open Auburn -7 | move -7.5 | last line move 06:53 AM
+  ALT SPREADS (Auburn): -16.5 +111/-130, -16 +107/-125, -15.5 +103/-120, -15 -101/-116, -14 -117/-100, -13.5 -129/+110, -13 -135/+115, -12.5 -140/+119
+  TOTAL: 50 O -102 / U -115 | open 50 | move 0
+  ALT TOTALS (O/U): 48 -130/+107, 48.5 -119/-102, 49 -113/-107, 49.5 -108/-112, 50.5 +100/-121, 51 +109/-132, 51.5 +117/-142, 52 +126/-154
 Wed 12/30 02:00 PM | Penn State @ Kentucky
   SPREAD: Penn State +1.5 (-104) / Kentucky -1.5 (-108) | open Kentucky -3 | move +1.5 | last line move 04:47 PM
   ALT SPREADS (Kentucky): -3.5 +132/-155, -3 +117/-137, -2.5 +101/-118, -2 -104/-112, -1 -118/+101, +1 -134/+114, +1.5 -141/+120
@@ -286,7 +286,7 @@ Wed 12/30 11:00 AM | Toledo @ Michigan
   ALT TOTALS (O/U): 166 -133/+107, 166.5 -125/+101, 167.5 -111/-111, 168 -105/-117
 Wed 12/30 12:00 PM | Chattanooga @ Western Carolina
   SPREAD: Chattanooga +3 (-117) / Western Carolina -3 (+100) | open Western Carolina -3 | move 0
-  ALT SPREADS (Western Carolina): -5 +142/-172, -4.5 +132/-158, -4 +121/-145, -3.5 +110/-132, -2.5 -111/-107, -2 -123/+103, -1.5 -134/+112, -1 -141/+118
+  ALT SPREADS (Western Carolina): -5 +142/-172, -4.5 +132/-158, -4 +121/-145, -3.5 +110/-131, -2.5 -112/-106, -2 -123/+103, -1.5 -134/+112, -1 -141/+118
   TOTAL: 148 O -105 / U -116 | open 148 | move 0
   ALT TOTALS (O/U): 146 -133/+107, 146.5 -125/+102, 147 -119/-104, 147.5 -112/-110, 148.5 +100/-123, 149 +106/-131, 149.5 +111/-137, 150 +117/-145
 Wed 12/30 01:00 PM | Stanford @ Notre Dame
@@ -380,10 +380,10 @@ Wed 12/30 06:00 PM | Robert Morris @ IPFW
   TOTAL: 137 O -107 / U -113 | open 135.5 | move +1.5 | last line move 04:36 AM
   ALT TOTALS (O/U): 135 -136/+110, 135.5 -128/+104, 136 -121/-102, 136.5 -114/-108, 137.5 -103/-120, 138 +102/-126, 138.5 +107/-132, 139 +112/-139
 Wed 12/30 06:00 PM | The Citadel @ NC Greensboro
-  SPREAD: The Citadel +7 (-117) / NC Greensboro -7 (-100) | open NC Greensboro -7 | move 0
-  ALT SPREADS (NC Greensboro): -9 +141/-171, -8.5 +131/-157, -8 +120/-144, -7.5 +110/-131, -6.5 -112/-106, -6 -123/+104, -5.5 -134/+113, -5 -146/+122
+  SPREAD: The Citadel +7 (-118) / NC Greensboro -7 (+101) | open NC Greensboro -7 | move 0
+  ALT SPREADS (NC Greensboro): -9 +143/-174, -8.5 +133/-160, -8 +122/-146, -7.5 +111/-133, -6.5 -111/-107, -6 -122/+102, -5.5 -133/+111, -5 -144/+120
   TOTAL: 141.5 O -110 / U -110 | open 141.5 | move 0
-  ALT TOTALS (O/U): 139.5 -138/+111, 140 -131/+106, 140.5 -124/+101, 141 -117/-105, 142 -104/-118, 142.5 +101/-125, 143 +107/-132, 143.5 +112/-138
+  ALT TOTALS (O/U): 139.5 -137/+111, 140 -131/+106, 140.5 -124/+100, 141 -117/-105, 142 -104/-118, 142.5 +101/-125, 143 +107/-132, 143.5 +112/-138
 Wed 12/30 06:00 PM | IU Indianapolis @ Northern Kentucky
   SPREAD: IU Indianapolis +2.5 (-103) / Northern Kentucky -2.5 (-113) | open Northern Kentucky -2.5 | move 0
   ALT SPREADS (Northern Kentucky): -4.5 +126/-151, -4 +116/-139, -3.5 +107/-127, -3 -103/-116, -2 -127/+106, -1.5 -139/+117, -1 -148/+123
@@ -400,10 +400,10 @@ Wed 12/30 06:00 PM | Rhode Island @ St. Joseph's
   TOTAL: 142 O -109 / U -111 | open 143 | move -1 | last line move 02:19 AM
   ALT TOTALS (O/U): 140 -136/+110, 140.5 -129/+104, 141 -123/-100, 141.5 -116/-106, 142.5 -104/-119, 143 +102/-126, 143.5 +108/-133, 144 +114/-141
 Wed 12/30 06:30 PM | Duke @ Georgia Tech
-  SPREAD: Duke -20 (-107) / Georgia Tech +20 (-109) | open Georgia Tech +19.5 | move +0.5 | last line move 10:09 PM
-  ALT SPREADS (Georgia Tech): +18 +130/-157, +18.5 +121/-144, +19 +111/-132, +19.5 +101/-120, +20.5 -122/+102, +21 -134/+112, +21.5 -146/+122, +22 -159/+132
-  TOTAL: 155 O -111 / U -109 | open 155 | move 0
-  ALT TOTALS (O/U): 153 -139/+112, 153.5 -132/+107, 154 -126/+102, 154.5 -119/-104, 155.5 -106/-116, 156 -101/-123, 156.5 +105/-129, 157 +110/-136
+  SPREAD: Duke -20 (-108) / Georgia Tech +20 (-108) | open Georgia Tech +19.5 | move +0.5 | last line move 10:09 PM
+  ALT SPREADS (Georgia Tech): +18 +131/-158, +18.5 +122/-146, +19 +112/-133, +19.5 +102/-121, +20.5 -121/+102, +21 -133/+112, +21.5 -145/+121, +22 -157/+131
+  TOTAL: 155 O -112 / U -108 | open 155 | move 0
+  ALT TOTALS (O/U): 153 -140/+113, 153.5 -132/+107, 154 -126/+102, 154.5 -119/-103, 155.5 -107/-116, 156 -101/-122, 156.5 +104/-129, 157 +110/-136
 Wed 12/30 06:30 PM | Tulane @ UAB
   SPREAD: Tulane +4.5 (-105) / UAB -4.5 (-111) | open UAB -5 | move +0.5 | last line move 11:22 PM
   ALT SPREADS (UAB): -6.5 +127/-153, -6 +118/-141, -5.5 +109/-129, -5 -101/-118, -4 -125/+105, -3.5 -137/+115, -3 -150/+125, -2.5 -163/+135
