@@ -751,8 +751,8 @@
 "sent": "2026-12-30T15:02:42+00:00",
 "title": "Under 219.5, Wizards at Raptors",
 "last": [
-217.5,
-100
+219.0,
+-108
 ]
 },
 "1642563210|total|move|True": {
@@ -769,8 +769,8 @@
 "sent": "2026-12-30T15:02:42+00:00",
 "title": "Over 221.5, Rockets at Warriors",
 "last": [
-221.5,
--117
+222.5,
+-106
 ]
 },
 "1642561458|total|heavy|True": {
@@ -788,7 +788,7 @@
 "title": "Over 225.5, Celtics at Bulls",
 "last": [
 227.0,
--103
+-104
 ]
 },
 "1642561458|total|move|True": {
@@ -806,7 +806,7 @@
 "title": "Over 227, Celtics at Bulls",
 "last": [
 227.0,
--103
+-104
 ]
 },
 "1642563210|spread|heavy|True": {
@@ -824,7 +824,7 @@
 "title": "Rockets -7, Rockets at Warriors",
 "last": [
 -8.0,
--114
+-112
 ]
 },
 "1642563213|total|move|True": {
