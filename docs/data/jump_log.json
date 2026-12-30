@@ -4007,5 +4007,24 @@
 13.5,
 -129
 ]
+},
+"1642732000|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Detroit Pistons",
+"t": "2026-12-31T00:10:00Z",
+"what": "Points",
+"p": "Daniss Jenkins",
+"side": "under",
+"line": 14.5,
+"price": -130,
+"f": 0.5282,
+"open": 15.5,
+"at": "2026-12-30T14:38:32+00:00",
+"last": [
+14.5,
+-130
+]
 }
 }
