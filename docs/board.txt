@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 30, 04:53 AM CT
+PINNACLE BOARD - updated Wed Dec 30, 05:01 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -223,37 +223,7 @@ Wed 12/30 08:10 PM | New York Knicks @ Utah Jazz
   TOTAL: 226 O -107 / U -107 | open 226 | move 0
   ALT TOTALS (O/U): 223.5 -136/+116, 224 -131/+112, 224.5 -124/+106, 225 -119/+102, 225.5 -113/-103, 226.5 -103/-113, 227 +101/-118, 227.5 +106/-123, 228 +111/-130, 228.5 +116/-135
 
-== College Basketball (85 games) ==
-Tue 12/29 05:00 PM | Maine @ Brown
-  SPREAD: Maine +9.5 (-114) / Brown -9.5 (-102) | open Brown -9.5 | move 0
-  ALT SPREADS (Brown): -11.5 +138/-167, -11 +128/-154, -10.5 +118/-141, -10 +107/-128, -9 -115/-104, -8.5 -126/+106, -8 -138/+115, -7.5 -149/+124
-  TOTAL: 134 O -101 / U -119 | open 135 | move -1 | last line move 04:14 PM
-  ALT TOTALS (O/U): 132 -127/+103, 132.5 -121/-102, 133 -115/-107, 133.5 -109/-113, 134.5 +103/-128, 135 +110/-136, 135.5 +115/-143, 136 +122/-151
-Tue 12/29 05:00 PM | Long Island @ Florida
-  SPREAD: Long Island +40.5 (-102) / Florida -40.5 (-114) | open Florida -42 | move +1.5 | last line move 04:14 PM
-  ALT SPREADS (Florida): -41.5 +104/-124, -41 -105/-114, -40 -127/+106, -39.5 -138/+116
-  TOTAL: 146 O -111 / U -109 | open 147.5 | move -1.5 | last line move 04:14 PM
-  ALT TOTALS (O/U): 145 -125/+102, 145.5 -119/-104, 146.5 -106/-116, 147 +100/-124
-Tue 12/29 05:00 PM | Syracuse @ Florida State
-  SPREAD: Syracuse -1.5 (-115) / Florida State +1.5 (-101) | open Florida State -1 | move +2.5 | last line move 04:31 PM
-  ALT SPREADS (Florida State): -1.5 +125/-149, -1 +118/-141, +1 +105/-124, +2 -114/-105, +2.5 -125/+105, +3 -136/+114, +3.5 -147/+123
-  TOTAL: 152.5 O -113 / U -107 | open 156 | move -3.5 | last line move 11:32 AM
-  ALT TOTALS (O/U): 150.5 -137/+111, 151 -132/+107, 151.5 -126/+102, 152 -120/-103, 153 -107/-116, 153.5 -100/-123, 154 +104/-129, 154.5 +109/-134
-Tue 12/29 05:00 PM | Coppin State @ MD Baltimore County
-  SPREAD: Coppin State +7.5 (-113) / MD Baltimore County -7.5 (-104) | open MD Baltimore County -5.5 | move -2 | last line move 04:47 PM
-  ALT SPREADS (MD Baltimore County): -9.5 +137/-165, -9 +127/-152, -8.5 +116/-139, -8 +106/-126, -7 -116/-102, -6.5 -128/+107, -6 -139/+117, -5.5 -151/+126
-  TOTAL: 134 O -107 / U -113 | open 136 | move -2 | last line move 03:50 PM
-  ALT TOTALS (O/U): 132 -135/+109, 132.5 -128/+103, 133 -121/-102, 133.5 -115/-107, 134.5 -102/-121, 135 +103/-127, 135.5 +107/-133, 136 +114/-141
-Tue 12/29 05:00 PM | Delaware State @ Rutgers
-  SPREAD: Delaware State +28.5 (-112) / Rutgers -28.5 (-104) | open Rutgers -28 | move -0.5 | last line move 04:14 PM
-  ALT SPREADS (Rutgers): -29.5 +114/-136, -29 +104/-124, -28 -116/-103, -27.5 -126/+106
-  TOTAL: 149 O -114 / U -106 | open 148.5 | move +0.5 | last line move 04:47 PM
-  ALT TOTALS (O/U): 148 -129/+105, 148.5 -122/-101, 149.5 -108/-114, 150 -102/-121
-Tue 12/29 05:00 PM | South Carolina State @ South Carolina
-  SPREAD: South Carolina State +25.5 (-102) / South Carolina -25.5 (-114) | open South Carolina -25 | move -0.5 | last line move 08:58 AM
-  ALT SPREADS (South Carolina): -26.5 +104/-124, -26 -105/-113, -25 -127/+107, -24.5 -139/+116
-  TOTAL: 141.5 O -119 / U -102 | open 140.5 | move +1 | last line move 10:27 AM
-  ALT TOTALS (O/U): 140.5 -135/+109, 141 -128/+103, 142 -114/-109, 142.5 -107/-115
+== College Basketball (79 games) ==
 Tue 12/29 05:30 PM | Columbia @ Albany NY
   SPREAD: Columbia -7.5 (-107) / Albany NY +7.5 (-109) | open Albany NY +7.5 | move 0
   ALT SPREADS (Albany NY): +5.5 +129/-156, +6 +120/-143, +6.5 +110/-131, +7 +100/-119, +8 -123/+103, +8.5 -135/+113, +9 -147/+123, +9.5 -160/+133
