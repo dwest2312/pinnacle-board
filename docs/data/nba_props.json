@@ -1,5 +1,5 @@
 {
- "updated_ct": "Wed Dec 30, 02:49 PM CT",
+ "updated_ct": "Wed Dec 30, 02:57 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -4137,6 +4137,27 @@
    "open_under_price": -114,
    "line_move": 0.0,
    "changes": 1,
+   "last_line_move_ct": null,
+   "max_risk": 250
+  },
+  {
+   "id": "1642752425",
+   "league": "NBA",
+   "player": "Charles Bassey",
+   "stat": "Rebounds",
+   "away": "Houston Rockets",
+   "home": "Golden State Warriors",
+   "start": "2026-12-31T03:10:00Z",
+   "start_ct": "Wed 12/30 09:10 PM",
+   "line": 8.5,
+   "over_price": -138,
+   "under_price": 104,
+   "nv_over_pct": 54.2,
+   "open_line": 8.5,
+   "open_over_price": -138,
+   "open_under_price": 104,
+   "line_move": 0.0,
+   "changes": 0,
    "last_line_move_ct": null,
    "max_risk": 250
   },
