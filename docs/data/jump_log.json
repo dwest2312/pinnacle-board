@@ -4064,5 +4064,24 @@
 7.5,
 -120
 ]
+},
+"1642701649|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Derrick Henry",
+"side": "under",
+"line": 46.5,
+"price": -128,
+"f": 0.5241,
+"open": 47.5,
+"at": "2026-12-30T15:43:11+00:00",
+"last": [
+46.5,
+-128
+]
 }
 }
