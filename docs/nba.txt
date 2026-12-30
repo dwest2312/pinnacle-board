@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Wed Dec 30, 05:57 AM CT
+PINNACLE BOARD - updated Wed Dec 30, 06:05 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (12 games) ==
+== NBA (15 games) ==
 Tue 12/29 06:10 PM | Chicago Bulls @ Atlanta Hawks
   SPREAD: Chicago Bulls +5.5 (-102) / Atlanta Hawks -5.5 (-108) | open Atlanta Hawks -5 | move -0.5 | last line move 10:54 PM
   ALT SPREADS (Atlanta Hawks): -8 +134/-151, -7.5 +125/-141, -7 +117/-131, -6.5 +108/-122, -6 +100/-113, -5 -119/+105, -4.5 -128/+114, -4 -138/+123, -3.5 -148/+131, -3 -159/+141
@@ -54,12 +54,27 @@ Wed 12/30 06:10 PM | New Orleans Pelicans @ Detroit Pistons
   TOTAL: 220.5 O +100 / U -115 | open 220.5 | move 0
   ALT TOTALS (O/U): 218 -128/+109, 218.5 -121/+104, 219 -116/-101, 219.5 -110/-106, 220 -105/-111, 221 +104/-122, 221.5 +109/-127, 222 +114/-134, 222.5 +119/-139, 223 +125/-147
 Wed 12/30 06:40 PM | Washington Wizards @ Toronto Raptors
-  SPREAD: Washington Wizards +7.5 (+102) / Toronto Raptors -7.5 (-114) | open Toronto Raptors -7.5 | move 0
-  ALT SPREADS (Toronto Raptors): -10 +126/-145, -9.5 +118/-135, -9 +110/-126, -8.5 +102/-117, -8 -106/-108, -7 -126/+110, -6.5 -136/+119, -6 -147/+127, -5.5 -158/+136, -5 -170/+146
-  TOTAL: 221.5 O -107 / U -107 | open 220 | move +1.5 | last line move 09:29 PM
-  ALT TOTALS (O/U): 219 -138/+117, 219.5 -131/+112, 220 -125/+107, 220.5 -119/+102, 221 -113/-103, 222 -103/-113, 222.5 +102/-119, 223 +107/-125, 223.5 +112/-130, 224 +117/-138
+  SPREAD: Washington Wizards +7.5 (+102) / Toronto Raptors -7.5 (-115) | open Toronto Raptors -7.5 | move 0
+  ALT SPREADS (Toronto Raptors): -10 +125/-144, -9.5 +117/-134, -9 +109/-125, -8.5 +102/-117, -8 -106/-108, -7 -127/+110, -6.5 -137/+119, -6 -148/+128, -5.5 -159/+137, -5 -171/+147
+  TOTAL: 221.5 O +102 / U -117 | open 220 | move +1.5 | last line move 09:29 PM
+  ALT TOTALS (O/U): 219 -126/+107, 219.5 -119/+102, 220 -114/-102, 220.5 -108/-108, 221 -103/-113, 222 +107/-125, 222.5 +111/-130, 223 +117/-137, 223.5 +122/-143, 224 +129/-151
+Wed 12/30 07:10 PM | Boston Celtics @ Chicago Bulls
+  SPREAD: Boston Celtics -12 (-105) / Chicago Bulls +12 (-107) | open Chicago Bulls +12 | move 0
+  ALT SPREADS (Chicago Bulls): +9.5 +134/-155, +10 +125/-145, +10.5 +117/-135, +11 +109/-125, +11.5 +101/-116, +12.5 -118/+103, +13 -127/+111, +13.5 -137/+119, +14 -147/+128, +14.5 -158/+137
+  TOTAL: 225.5 O -107 / U -107 | open 225.5 | move 0
+  ALT TOTALS (O/U): 223 -137/+117, 223.5 -130/+111, 224 -124/+107, 224.5 -118/+101, 225 -113/-103, 226 -103/-113, 226.5 +102/-119, 227 +107/-125, 227.5 +111/-130, 228 +117/-137
+Wed 12/30 08:10 PM | Philadelphia 76ers @ Phoenix Suns
+  SPREAD: Philadelphia 76ers +3.5 (+101) / Phoenix Suns -3.5 (-113) | open Phoenix Suns -3.5 | move 0
+  ALT SPREADS (Phoenix Suns): -6 +127/-146, -5.5 +119/-136, -5 +111/-127, -4.5 +103/-118, -4 -105/-109, -3 -125/+109, -2.5 -135/+118, -2 -146/+126, -1.5 -156/+135, -1 -163/+141
+  TOTAL: 219 O -107 / U -107 | open 219 | move 0
+  ALT TOTALS (O/U): 216.5 -137/+117, 217 -131/+112, 217.5 -124/+106, 218 -119/+102, 218.5 -113/-103, 219.5 -103/-113, 220 +102/-119, 220.5 +106/-124, 221 +112/-131, 221.5 +116/-136
 Wed 12/30 08:10 PM | New York Knicks @ Utah Jazz
   SPREAD: New York Knicks -5.5 (-110) / Utah Jazz +5.5 (-102) | open Utah Jazz +5 | move +0.5 | last line move 12:02 AM
   ALT SPREADS (Utah Jazz): +3 +141/-163, +3.5 +131/-152, +4 +123/-142, +4.5 +114/-131, +5 +106/-121, +6 -112/-102, +6.5 -122/+106, +7 -131/+114, +7.5 -140/+122, +8 -151/+131
   TOTAL: 226 O -107 / U -107 | open 226 | move 0
   ALT TOTALS (O/U): 223.5 -136/+117, 224 -131/+112, 224.5 -124/+106, 225 -119/+102, 225.5 -113/-103, 226.5 -104/-113, 227 +101/-118, 227.5 +106/-123, 228 +111/-130, 228.5 +116/-135
+Wed 12/30 09:10 PM | Houston Rockets @ Golden State Warriors
+  SPREAD: Houston Rockets -7 (-111) / Golden State Warriors +7 (-101) | open Golden State Warriors +7 | move 0
+  ALT SPREADS (Golden State Warriors): +4.5 +142/-164, +5 +132/-153, +5.5 +124/-142, +6 +115/-132, +6.5 +106/-122, +7.5 -112/-103, +8 -121/+105, +8.5 -130/+113, +9 -139/+121, +9.5 -150/+130
+  TOTAL: 220 O -107 / U -107 | open 220 | move 0
+  ALT TOTALS (O/U): 217.5 -136/+116, 218 -130/+111, 218.5 -124/+106, 219 -118/+102, 219.5 -113/-103, 220.5 -103/-113, 221 +102/-119, 221.5 +106/-124, 222 +112/-131, 222.5 +116/-136
