@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 11:14 PM CT
+PINNACLE BOARD - updated Tue Dec 29, 11:22 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -54,8 +54,8 @@ Sun 01/03 12:00 PM | Los Angeles Rams @ Tampa Bay Buccaneers
   TOTAL: 40.5 O -102 / U -114 | open 40.5 | move 0
   ALT TOTALS (O/U): 38 -147/+123, 38.5 -138/+115, 39 -128/+108, 39.5 -120/+101, 40 -112/-106, 41 +104/-124, 41.5 +112/-134, 42 +120/-143, 42.5 +128/-154, 43 +136/-165
 Sun 01/03 12:00 PM | Pittsburgh Steelers @ Tennessee Titans
-  SPREAD: Pittsburgh Steelers -1 (-120) / Tennessee Titans +1 (+107) | open Tennessee Titans +2 | move -1 | last line move 03:39 PM
-  ALT SPREADS (Tennessee Titans): -2 +134/-156, -1.5 +127/-147, -1 +122/-139, +1.5 -100/-113, +2 -106/-108, +2.5 -113/-102, +3 -137/+118, +3.5 -161/+138
+  SPREAD: Pittsburgh Steelers -1 (-122) / Tennessee Titans +1 (+108) | open Tennessee Titans +2 | move -1 | last line move 03:39 PM
+  ALT SPREADS (Tennessee Titans): -2 +135/-158, -1.5 +128/-148, -1 +123/-140, +1.5 +101/-114, +2 -105/-109, +2.5 -112/-103, +3 -135/+117, +3.5 -160/+137
   TOTAL: 38.5 O +100 / U -117 | open 38.5 | move 0
   ALT TOTALS (O/U): 36 -143/+120, 36.5 -134/+112, 37 -125/+105, 37.5 -117/-102, 38 -109/-109, 39 +107/-128, 39.5 +115/-137, 40 +123/-147, 40.5 +131/-158, 41 +140/-169
 Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals
@@ -550,20 +550,20 @@ Wed 12/30 05:00 PM | East Tenn State @ Mercer
   TOTAL: 154 O -111 / U -109 | open 154 | move 0
   ALT TOTALS (O/U): 152 -139/+112, 152.5 -132/+106, 153 -125/+101, 153.5 -118/-104, 154.5 -106/-117, 155 +100/-124, 155.5 +105/-130, 156 +111/-138
 Wed 12/30 05:00 PM | St. John's @ Providence
-  SPREAD: St. John's -3.5 (-113) / Providence +3.5 (-103) | open Providence +3.5 | move 0
-  ALT SPREADS (Providence): +1.5 +137/-165, +2 +127/-152, +2.5 +116/-139, +3 +106/-126, +4 -116/-103, +4.5 -127/+107, +5 -139/+116, +5.5 -151/+126
+  SPREAD: St. John's -3.5 (-108) / Providence +3.5 (-108) | open Providence +3.5 | move 0
+  ALT SPREADS (Providence): +1.5 +132/-158, +2 +122/-146, +2.5 +112/-134, +3 +102/-121, +4 -121/+101, +4.5 -133/+111, +5 -145/+121, +5.5 -157/+131
   TOTAL: 153 O -115 / U -105 | open 153 | move 0
-  ALT TOTALS (O/U): 151 -144/+116, 151.5 -137/+110, 152 -130/+105, 152.5 -123/-100, 153.5 -109/-113, 154 -103/-119, 154.5 +102/-126, 155 +108/-133
+  ALT TOTALS (O/U): 151 -144/+116, 151.5 -137/+110, 152 -130/+105, 152.5 -123/-101, 153.5 -109/-113, 154 -103/-120, 154.5 +102/-126, 155 +108/-133
 Wed 12/30 05:00 PM | USC @ Purdue
   SPREAD: USC +2.5 (-111) / Purdue -2.5 (-105) | open Purdue -2.5 | move 0
   ALT SPREADS (Purdue): -4.5 +134/-162, -4 +124/-149, -3.5 +114/-136, -3 +104/-124, -2 -118/-101, -1.5 -130/+109, -1 -138/+115
   TOTAL: 144.5 O -110 / U -110 | open 144.5 | move 0
   ALT TOTALS (O/U): 142.5 -138/+111, 143 -131/+106, 143.5 -124/+101, 144 -117/-105, 145 -105/-118, 145.5 +101/-125, 146 +107/-132, 146.5 +112/-138
 Wed 12/30 05:00 PM | Furman @ VMI
-  SPREAD: Furman -7 (-113) / VMI +7 (-103) | open VMI +7 | move 0
-  ALT SPREADS (VMI): +5 +137/-166, +5.5 +127/-153, +6 +117/-140, +6.5 +107/-127, +7.5 -116/-103, +8 -127/+107, +8.5 -139/+116, +9 -150/+125
-  TOTAL: 153 O -109 / U -111 | open 153 | move 0
-  ALT TOTALS (O/U): 151 -137/+111, 151.5 -130/+105, 152 -123/+100, 152.5 -117/-106, 153.5 -104/-119, 154 +102/-126, 154.5 +107/-132, 155 +113/-140
+  SPREAD: Furman -7 (-114) / VMI +7 (-103) | open VMI +7 | move 0
+  ALT SPREADS (VMI): +5 +138/-167, +5.5 +128/-153, +6 +118/-140, +6.5 +107/-128, +7.5 -115/-103, +8 -126/+106, +8.5 -138/+115, +9 -149/+125
+  TOTAL: 153 O -115 / U -105 | open 153 | move 0
+  ALT TOTALS (O/U): 151 -144/+116, 151.5 -137/+110, 152 -130/+105, 152.5 -123/-101, 153.5 -109/-113, 154 -103/-119, 154.5 +102/-126, 155 +108/-133
 Wed 12/30 05:00 PM | Tennessee Tech @ Wofford
   SPREAD: Tennessee Tech -10.5 (-104) / Wofford +10.5 (-112) | open Wofford +9.5 | move +1 | last line move 10:17 PM
   ALT SPREADS (Wofford): +8.5 +127/-152, +9 +117/-140, +9.5 +108/-128, +10 -102/-117, +11 -126/+105, +11.5 -138/+116, +12 -151/+126, +12.5 -164/+136
@@ -605,10 +605,10 @@ Wed 12/30 06:00 PM | Richmond @ George Mason
   TOTAL: 144.5 O -104 / U -116 | open 144.5 | move 0
   ALT TOTALS (O/U): 142.5 -131/+106, 143 -125/+101, 143.5 -118/-104, 144 -111/-111, 145 +101/-124, 145.5 +106/-131, 146 +112/-139, 146.5 +117/-145
 Wed 12/30 06:00 PM | Robert Morris @ IPFW
-  SPREAD: Robert Morris +1.5 (-102) / IPFW -1.5 (-114) | open IPFW -1.5 | move 0
-  ALT SPREADS (IPFW): -3.5 +124/-148, -3 +115/-137, -2.5 +106/-126, -2 -104/-114, -1 -124/+104, +1 -140/+117, +1.5 -148/+124
-  TOTAL: 135.5 O -110 / U -110 | open 135.5 | move 0
-  ALT TOTALS (O/U): 133.5 -138/+111, 134 -132/+106, 134.5 -124/+101, 135 -118/-105, 136 -105/-118, 136.5 +101/-124, 137 +106/-132, 137.5 +111/-138
+  SPREAD: Robert Morris +1.5 (-112) / IPFW -1.5 (-104) | open IPFW -1.5 | move 0
+  ALT SPREADS (IPFW): -3.5 +136/-164, -3 +126/-151, -2.5 +116/-138, -2 +105/-126, -1 -112/-106, +1 -127/+107, +1.5 -135/+113
+  TOTAL: 135.5 O -112 / U -109 | open 135.5 | move 0
+  ALT TOTALS (O/U): 133.5 -140/+113, 134 -133/+108, 134.5 -126/+102, 135 -119/-103, 136 -106/-116, 136.5 -101/-123, 137 +105/-130, 137.5 +110/-136
 Wed 12/30 06:00 PM | The Citadel @ NC Greensboro
   SPREAD: The Citadel +7 (-118) / NC Greensboro -7 (+101) | open NC Greensboro -7 | move 0
   ALT SPREADS (NC Greensboro): -9 +143/-173, -8.5 +132/-159, -8 +122/-145, -7.5 +111/-132, -6.5 -111/-107, -6 -122/+103, -5.5 -133/+112, -5 -144/+121
@@ -635,10 +635,10 @@ Wed 12/30 06:30 PM | Duke @ Georgia Tech
   TOTAL: 155 O -112 / U -108 | open 155 | move 0
   ALT TOTALS (O/U): 153 -140/+113, 153.5 -132/+107, 154 -126/+102, 154.5 -119/-103, 155.5 -107/-116, 156 -101/-122, 156.5 +104/-129, 157 +110/-136
 Wed 12/30 06:30 PM | Tulane @ UAB
-  SPREAD: Tulane +5 (-108) / UAB -5 (-108) | open UAB -5 | move 0
-  ALT SPREADS (UAB): -7 +131/-158, -6.5 +122/-145, -6 +112/-133, -5.5 +102/-121, -4.5 -121/+102, -4 -133/+112, -3.5 -145/+121, -3 -158/+131
-  TOTAL: 152.5 O -100 / U -121 | open 152.5 | move 0
-  ALT TOTALS (O/U): 150.5 -126/+102, 151 -120/-103, 151.5 -113/-109, 152 -107/-115, 153 +104/-129, 153.5 +110/-136, 154 +115/-143, 154.5 +120/-149
+  SPREAD: Tulane +4.5 (-109) / UAB -4.5 (-107) | open UAB -5 | move +0.5 | last line move 11:22 PM
+  ALT SPREADS (UAB): -6.5 +133/-160, -6 +123/-147, -5.5 +113/-135, -5 +103/-123, -4 -120/+101, -3.5 -132/+110, -3 -144/+120, -2.5 -156/+130
+  TOTAL: 151.5 O -112 / U -108 | open 152.5 | move -1 | last line move 11:22 PM
+  ALT TOTALS (O/U): 149.5 -139/+112, 150 -133/+107, 150.5 -126/+102, 151 -119/-103, 152 -107/-116, 152.5 -101/-122, 153 +105/-130, 153.5 +110/-136
 Wed 12/30 07:00 PM | Xavier @ Georgetown
   SPREAD: Xavier -2.5 (-100) / Georgetown +2.5 (-116) | open Georgetown +3 | move -0.5 | last line move 10:34 PM
   ALT SPREADS (Georgetown): +1 +110/-131, +1.5 +104/-123, +2 -106/-112, +3 -131/+110, +3.5 -144/+120, +4 -157/+131, +4.5 -171/+141
@@ -650,18 +650,18 @@ Wed 12/30 07:00 PM | George Washington @ Loyola Chicago
   TOTAL: 142 O -109 / U -111 | open 143 | move -1 | last line move 10:50 PM
   ALT TOTALS (O/U): 140 -136/+110, 140.5 -129/+104, 141 -123/-100, 141.5 -116/-106, 142.5 -103/-119, 143 +102/-126, 143.5 +107/-133, 144 +113/-140
 Wed 12/30 07:00 PM | VCU @ St. Bonaventure
-  SPREAD: VCU -6 (-108) / St. Bonaventure +6 (-108) | open St. Bonaventure +6 | move 0
-  ALT SPREADS (St. Bonaventure): +4 +131/-158, +4.5 +122/-146, +5 +112/-133, +5.5 +102/-121, +6.5 -121/+102, +7 -133/+111, +7.5 -145/+121, +8 -157/+131
-  TOTAL: 144.5 O -114 / U -106 | open 144.5 | move 0
-  ALT TOTALS (O/U): 142.5 -143/+115, 143 -136/+110, 143.5 -129/+104, 144 -122/-101, 145 -109/-113, 145.5 -103/-120, 146 +102/-127, 146.5 +107/-133
+  SPREAD: VCU -6 (-109) / St. Bonaventure +6 (-107) | open St. Bonaventure +6 | move 0
+  ALT SPREADS (St. Bonaventure): +4 +132/-159, +4.5 +122/-146, +5 +112/-134, +5.5 +102/-122, +6.5 -120/+101, +7 -132/+111, +7.5 -145/+121, +8 -157/+130
+  TOTAL: 144.5 O -119 / U -102 | open 144.5 | move 0
+  ALT TOTALS (O/U): 142.5 -149/+120, 143 -142/+115, 143.5 -134/+109, 144 -128/+103, 145 -114/-108, 145.5 -108/-114, 146 -102/-121, 146.5 +103/-127
 Wed 12/30 07:00 PM | South Florida @ Tulsa
   SPREAD: South Florida +4 (-117) / Tulsa -4 (+100) | open Tulsa -4 | move 0
   ALT SPREADS (Tulsa): -6 +142/-172, -5.5 +131/-158, -5 +121/-144, -4.5 +110/-131, -3.5 -112/-106, -3 -123/+103, -2.5 -134/+112, -2 -145/+121
   TOTAL: 156.5 O -113 / U -107 | open 156.5 | move 0
   ALT TOTALS (O/U): 154.5 -142/+114, 155 -135/+109, 155.5 -128/+104, 156 -121/-102, 157 -108/-114, 157.5 -102/-121, 158 +104/-128, 158.5 +109/-134
 Wed 12/30 07:00 PM | Louisville @ Virginia Tech
-  SPREAD: Louisville -1.5 (-107) / Virginia Tech +1.5 (-109) | open Virginia Tech +1.5 | move 0
-  ALT SPREADS (Virginia Tech): -1.5 +116/-138, -1 +110/-130, +1 -103/-115, +2 -122/+103, +2.5 -135/+113, +3 -147/+123, +3.5 -160/+133
+  SPREAD: Louisville -1.5 (-108) / Virginia Tech +1.5 (-108) | open Virginia Tech +1.5 | move 0
+  ALT SPREADS (Virginia Tech): -1.5 +117/-140, -1 +111/-133, +1 -102/-117, +2 -121/+101, +2.5 -133/+111, +3 -145/+121, +3.5 -157/+131
   TOTAL: 147.5 O -109 / U -111 | open 147.5 | move 0
   ALT TOTALS (O/U): 145.5 -137/+111, 146 -130/+106, 146.5 -123/-100, 147 -117/-106, 148 -104/-119, 148.5 +102/-125, 149 +107/-133, 149.5 +112/-139
 Wed 12/30 07:00 PM | Colorado State @ Wisconsin
@@ -675,10 +675,10 @@ Wed 12/30 08:00 PM | Lindenwood @ SIU Edwardsville
   TOTAL: 138 O -109 / U -111 | open 138 | move 0
   ALT TOTALS (O/U): 136 -135/+109, 136.5 -128/+104, 137 -122/-101, 137.5 -116/-107, 138.5 -104/-118, 139 +102/-126, 139.5 +107/-133, 140 +114/-141
 Wed 12/30 08:00 PM | Morehead State @ Tennessee Martin
-  SPREAD: Morehead State +10 (-109) / Tennessee Martin -10 (-107) | open Tennessee Martin -11 | move +1 | last line move 11:06 PM
-  ALT SPREADS (Tennessee Martin): -12 +133/-160, -11.5 +123/-147, -11 +113/-135, -10.5 +103/-123, -9.5 -119/+101, -9 -131/+110, -8.5 -143/+120, -8 -156/+130
+  SPREAD: Morehead State +10 (-106) / Tennessee Martin -10 (-110) | open Tennessee Martin -11 | move +1 | last line move 11:06 PM
+  ALT SPREADS (Tennessee Martin): -12 +129/-155, -11.5 +119/-142, -11 +110/-131, -10.5 -100/-119, -9.5 -123/+104, -9 -136/+114, -8.5 -148/+124, -8 -161/+134
   TOTAL: 142 O -102 / U -119 | open 142 | move 0
-  ALT TOTALS (O/U): 140 -128/+104, 140.5 -122/-101, 141 -115/-107, 141.5 -109/-113, 142.5 +103/-127, 143 +109/-134, 143.5 +113/-141, 144 +120/-149
+  ALT TOTALS (O/U): 140 -129/+104, 140.5 -122/-101, 141 -116/-107, 141.5 -109/-113, 142.5 +103/-127, 143 +108/-134, 143.5 +113/-140, 144 +119/-148
 Wed 12/30 08:30 PM | East Carolina @ Memphis
   SPREAD: East Carolina +19 (-113) / Memphis -19 (-103) | open Memphis -19 | move 0
   ALT SPREADS (Memphis): -21 +137/-165, -20.5 +127/-152, -20 +117/-139, -19.5 +106/-127, -18.5 -116/-103, -18 -127/+107, -17.5 -139/+116, -17 -151/+126
