@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Wed Dec 30, 01:45 PM CT
+PINNACLE NBA PLAYER PROPS - updated Wed Dec 30, 01:53 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -26,7 +26,7 @@ Jeremiah Fears Rebounds 4.5 | O +130 / U -174 | NV over 40.6% | open 3.5 | move 
 Jeremiah Fears Threes Made 1.5 | O +160 / U -217 | NV over 36.0% | open 1.5 | move 0
 Kevin Huerter Points 11.5 | O +104 / U -138 | NV over 45.8% | open 10.5 | move +1 (last 08:38 AM)
 Kevin Huerter Threes Made 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | move 0
-Michael Porter Jr. Points 16.5 | O -113 / U -117 | NV over 49.6% | open 17.5 | move -1 (last 08:38 AM)
+Michael Porter Jr. Points 16.5 | O -110 / U -120 | NV over 49.0% | open 17.5 | move -1 (last 08:38 AM)
 Michael Porter Jr. Rebounds 6.5 | O +120 / U -160 | NV over 42.5% | open 6.5 | move 0
 Michael Porter Jr. Threes Made 2.5 | O +107 / U -142 | NV over 45.2% | open 2.5 | move 0
 Paul Reed Points 12.5 | O +111 / U -148 | NV over 44.3% | open 12.5 | move 0
@@ -86,10 +86,10 @@ Jayson Tatum Points 27.5 | O -108 / U -122 | NV over 48.6% | open 27.5 | move 0
 Jayson Tatum Pts & Rebs & Asts 41.5 | O -118 / U -112 | NV over 50.6% | open 41.5 | move 0
 Jayson Tatum Rebounds 7.5 | O +101 / U -134 | NV over 46.5% | open 7.5 | move 0
 Jayson Tatum Threes Made 3.5 | O +146 / U -197 | NV over 38.0% | open 3.5 | move 0
-Josh Giddey Assists 7.5 | O -112 / U -118 | NV over 49.4% | open 7.5 | move 0
-Josh Giddey Points 10.5 | O -113 / U -117 | NV over 49.6% | open 10.5 | move 0
-Josh Giddey Pts & Rebs & Asts 25.5 | O -106 / U -125 | NV over 48.1% | open 25.5 | move 0
-Josh Giddey Rebounds 6.5 | O -102 / U -130 | NV over 47.2% | open 6.5 | move 0
+Josh Giddey Assists 7.5 | O -108 / U -122 | NV over 48.6% | open 7.5 | move 0
+Josh Giddey Points 10.5 | O -108 / U -122 | NV over 48.6% | open 10.5 | move 0
+Josh Giddey Pts & Rebs & Asts 25.5 | O -103 / U -128 | NV over 47.5% | open 25.5 | move 0
+Josh Giddey Rebounds 6.5 | O -108 / U -122 | NV over 48.6% | open 6.5 | move 0
 Josh Giddey Threes Made 1.5 | O +134 / U -182 | NV over 39.8% | open 1.5 | move 0
 Matas Buzelis Points 13.5 | O -118 / U -112 | NV over 50.6% | open 13.5 | move 0
 Matas Buzelis Rebounds 4.5 | O -158 / U +118 | NV over 57.2% | open 4.5 | move 0
@@ -129,14 +129,14 @@ Devin Booker Pts & Rebs & Asts 37.5 | O -122 / U -108 | NV over 51.4% | open 37.
 Devin Booker Rebounds 3.5 | O +106 / U -140 | NV over 45.4% | open 3.5 | move 0
 Devin Booker Threes Made 2.5 | O +108 / U -144 | NV over 44.9% | open 2.5 | move 0
 Jaylen Brown Assists 3.5 | O +105 / U -139 | NV over 45.6% | open 3.5 | move 0
-Jaylen Brown Points 20.5 | O -138 / U +104 | NV over 54.2% | open 20.5 | move 0
+Jaylen Brown Points 20.5 | O -140 / U +105 | NV over 54.5% | open 20.5 | move 0
 Jaylen Brown Pts & Rebs & Asts 30.5 | O -106 / U -125 | NV over 48.1% | open 28.5 | move +2 (last 11:04 AM)
 Jaylen Brown Rebounds 5.5 | O +107 / U -142 | NV over 45.2% | open 5.5 | move 0
 Jaylen Brown Threes Made 1.5 | O +145 / U -195 | NV over 38.2% | open 1.5 | move 0
 Joel Embiid Assists 3.5 | O -118 / U -112 | NV over 50.6% | open 3.5 | move 0
 Joel Embiid Points 21.5 | O +104 / U -138 | NV over 45.8% | open 21.5 | move 0
 Joel Embiid Pts & Rebs & Asts 33.5 | O -106 / U -125 | NV over 48.1% | open 33.5 | move 0
-Joel Embiid Rebounds 8.5 | O -101 / U -131 | NV over 47.0% | open 8.5 | move 0
+Joel Embiid Rebounds 8.5 | O +103 / U -136 | NV over 46.1% | open 8.5 | move 0
 Jordan Goodwin Points 8.5 | O -108 / U -122 | NV over 48.6% | open 8.5 | move 0
 Jordan Goodwin Rebounds 4.5 | O -115 / U -115 | NV over 50.0% | open 4.5 | move 0
 Khaman Maluach Points 8.5 | O -103 / U -128 | NV over 47.5% | open 8.5 | move 0
@@ -190,7 +190,7 @@ Keyonte George Rebounds 3.5 | O -118 / U -112 | NV over 50.6% | open 3.5 | move 
 Keyonte George Threes Made 2.5 | O +103 / U -136 | NV over 46.1% | open 2.5 | move 0
 Landry Shamet Assists 1.5 | O -116 / U -114 | NV over 50.2% | open 1.5 | move 0
 Landry Shamet Points 9.5 | O -111 / U -120 | NV over 49.1% | open 9.5 | move 0
-Landry Shamet Threes Made 1.5 | O -192 / U +143 | NV over 61.5% | open 1.5 | move 0
+Landry Shamet Threes Made 1.5 | O -196 / U +146 | NV over 62.0% | open 1.5 | move 0
 Lauri Markkanen Assists 1.5 | O -144 / U +108 | NV over 55.1% | open 1.5 | move 0
 Lauri Markkanen Points 19.5 | O -119 / U -111 | NV over 50.8% | open 19.5 | move 0
 Lauri Markkanen Pts & Rebs & Asts 28.5 | O -121 / U -109 | NV over 51.2% | open 28.5 | move 0
