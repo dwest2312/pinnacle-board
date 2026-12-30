@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 30, 05:22 PM CT
+PINNACLE BOARD - updated Wed Dec 30, 05:30 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -33,3 +33,5 @@ Wed 12/30 09:10 PM | Houston Rockets @ Golden State Warriors
   ALT SPREADS (Golden State Warriors): +2 +133/-157, +2.5 +125/-147, +3 +117/-138, +3.5 +109/-128, +4 +101/-118, +5 -118/+101, +5.5 -127/+109, +6 -137/+117, +6.5 -147/+125, +7 -158/+134
   TOTAL: 219.5 O -112 / U -102 | open 220 | move -0.5 | last line move 03:38 PM
   ALT TOTALS (O/U): 217 -146/+122, 217.5 -138/+116, 218 -133/+111, 218.5 -126/+106, 219 -120/+101, 220 -109/-109, 220.5 -104/-114, 221 +101/-121, 221.5 +106/-127, 222 +112/-134
+
+ERRORS: CBB: HTTP Error 403: Forbidden

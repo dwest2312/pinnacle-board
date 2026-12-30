@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 30, 05:22 PM CT
+PINNACLE BOARD - updated Wed Dec 30, 05:30 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -218,3 +218,5 @@ Wed 12/30 08:30 PM | East Carolina @ Memphis
   ALT SPREADS (Memphis): -19.5 +136/-164, -19 +126/-151, -18.5 +116/-139, -18 +106/-126, -17 -116/-102, -16.5 -128/+107, -16 -140/+117, -15.5 -151/+126
   TOTAL: 157 O -112 / U -108 | open 158.5 | move -1.5 | last line move 09:51 AM
   ALT TOTALS (O/U): 155 -137/+111, 155.5 -131/+106, 156 -125/+101, 156.5 -119/-104, 157.5 -107/-115, 158 -100/-123, 158.5 +106/-130, 159 +112/-139
+
+ERRORS: CBB: HTTP Error 403: Forbidden

@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 30, 05:22 PM CT
+PINNACLE BOARD - updated Wed Dec 30, 05:30 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -64,10 +64,10 @@ Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals
   TOTAL: 46.5 O -113 / U -103 | open 46.5 | move 0
   ALT TOTALS (O/U): 44 -164/+136, 44.5 -153/+127, 45 -142/+119, 45.5 -133/+112, 46 -124/+104, 47 -106/-112, 47.5 +101/-120, 48 +108/-129, 48.5 +116/-138, 49 +123/-148
 Sun 01/03 03:25 PM | Detroit Lions @ Chicago Bears
-  SPREAD: Detroit Lions +5.5 (-107) / Chicago Bears -5.5 (-105) | open Chicago Bears -4.5 | move -1 | last line move 07:09 AM
-  ALT SPREADS (Chicago Bears): -8 +144/-169, -7.5 +136/-159, -7 +124/-144, -6.5 +112/-128, -6 +103/-117, -5 -111/-102, -4.5 -118/+103, -4 -127/+110, -3.5 -137/+118, -3 -160/+137
-  TOTAL: 49.5 O -118 / U +101 | open 50.5 | move -1 | last line move 11:32 AM
-  ALT TOTALS (O/U): 47 -170/+141, 47.5 -159/+132, 48 -148/+124, 48.5 -138/+116, 49 -128/+108, 50 -110/-108, 50.5 -102/-116, 51 +104/-124, 51.5 +112/-133, 52 +119/-142
+  SPREAD: Detroit Lions +5.5 (-103) / Chicago Bears -5.5 (-109) | open Chicago Bears -4.5 | move -1 | last line move 07:09 AM
+  ALT SPREADS (Chicago Bears): -8 +140/-164, -7.5 +133/-155, -7 +120/-140, -6.5 +108/-124, -6 +100/-113, -5 -114/+101, -4.5 -121/+106, -4 -131/+113, -3.5 -141/+121, -3 -165/+141
+  TOTAL: 49.5 O -117 / U +101 | open 50.5 | move -1 | last line move 11:32 AM
+  ALT TOTALS (O/U): 47 -170/+140, 47.5 -159/+132, 48 -147/+123, 48.5 -138/+115, 49 -128/+107, 50 -110/-108, 50.5 -102/-116, 51 +105/-124, 51.5 +112/-134, 52 +119/-143
 Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers
   SPREAD: Philadelphia Eagles +17.5 (-123) / San Francisco 49ers -17.5 (+110) | open San Francisco 49ers -17.5 | move 0
   ALT SPREADS (San Francisco 49ers): -20 +143/-167, -19.5 +133/-155, -19 +129/-150, -18.5 +125/-144, -18 +118/-134, -17 +101/-114, -16.5 -108/-106, -16 -112/-103, -15.5 -116/+100, -15 -123/+106
@@ -404,3 +404,5 @@ Wed 12/30 08:30 PM | East Carolina @ Memphis
   ALT SPREADS (Memphis): -19.5 +136/-164, -19 +126/-151, -18.5 +116/-139, -18 +106/-126, -17 -116/-102, -16.5 -128/+107, -16 -140/+117, -15.5 -151/+126
   TOTAL: 157 O -112 / U -108 | open 158.5 | move -1.5 | last line move 09:51 AM
   ALT TOTALS (O/U): 155 -137/+111, 155.5 -131/+106, 156 -125/+101, 156.5 -119/-104, 157.5 -107/-115, 158 -100/-123, 158.5 +106/-130, 159 +112/-139
+
+ERRORS: CBB: HTTP Error 403: Forbidden
