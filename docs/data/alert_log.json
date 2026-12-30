@@ -752,7 +752,7 @@
 "title": "Under 219.5, Wizards at Raptors",
 "last": [
 219.0,
--108
+-117
 ]
 },
 "1642563210|total|move|True": {
@@ -770,7 +770,7 @@
 "title": "Over 221.5, Rockets at Warriors",
 "last": [
 222.5,
--106
+-107
 ]
 },
 "1642561458|total|heavy|True": {
@@ -788,7 +788,7 @@
 "title": "Over 225.5, Celtics at Bulls",
 "last": [
 227.0,
--104
+-103
 ]
 },
 "1642561458|total|move|True": {
@@ -806,7 +806,7 @@
 "title": "Over 227, Celtics at Bulls",
 "last": [
 227.0,
--104
+-103
 ]
 },
 "1642563210|spread|heavy|True": {
@@ -824,7 +824,7 @@
 "title": "Rockets -7, Rockets at Warriors",
 "last": [
 -8.0,
--112
+-111
 ]
 },
 "1642563213|total|move|True": {
@@ -842,7 +842,7 @@
 "title": "Over 222.5, 76ers at Suns",
 "last": [
 222.5,
--101
+-100
 ]
 },
 "1642701733|prop|True": {
