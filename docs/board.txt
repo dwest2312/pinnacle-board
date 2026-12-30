@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 11:30 PM CT
+PINNACLE BOARD - updated Tue Dec 29, 11:38 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -34,8 +34,8 @@ Sun 01/03 12:00 PM | Indianapolis Colts @ Cleveland Browns
   TOTAL: 41 O -110 / U -106 | open 40 | move +1 | last line move 11:32 AM
   ALT TOTALS (O/U): 38.5 -158/+132, 39 -148/+124, 39.5 -138/+115, 40 -129/+108, 40.5 -120/+101, 41.5 -103/-116, 42 +105/-124, 42.5 +112/-133, 43 +119/-143, 43.5 +127/-153
 Sun 01/03 12:00 PM | New York Giants @ Dallas Cowboys
-  SPREAD: New York Giants +3 (+110) / Dallas Cowboys -3 (-124) | open Dallas Cowboys -3 | move 0
-  ALT SPREADS (Dallas Cowboys): -5.5 +121/-140, -5 +116/-134, -4.5 +110/-128, -4 +104/-120, -3.5 -102/-111, -2.5 -148/+129, -2 -157/+136, -1.5 -164/+140, -1 -177/+150
+  SPREAD: New York Giants +3 (+109) / Dallas Cowboys -3 (-122) | open Dallas Cowboys -3 | move 0
+  ALT SPREADS (Dallas Cowboys): -5.5 +121/-141, -5 +117/-135, -4.5 +111/-129, -4 +105/-121, -3.5 -101/-112, -2.5 -147/+128, -2 -156/+135, -1.5 -163/+139, -1 -175/+149
   TOTAL: 53.5 O -108 / U -108 | open 53.5 | move 0
   ALT TOTALS (O/U): 51 -155/+129, 51.5 -145/+121, 52 -135/+113, 52.5 -126/+106, 53 -117/-101, 54 -101/-118, 54.5 +107/-127, 55 +114/-136, 55.5 +122/-146, 56 +130/-156
 Sun 01/03 12:00 PM | Buffalo Bills @ Miami Dolphins
@@ -575,10 +575,10 @@ Wed 12/30 05:00 PM | Northern Illinois @ Youngstown State
   TOTAL: 144 O -114 / U -106 | open 144 | move 0
   ALT TOTALS (O/U): 142 -143/+115, 142.5 -135/+109, 143 -129/+104, 143.5 -122/-101, 144.5 -108/-114, 145 -102/-121, 145.5 +103/-127, 146 +109/-134
 Wed 12/30 06:00 PM | Wright State @ Cleveland State
-  SPREAD: Wright State -11 (+101) / Cleveland State +11 (-117) | open Cleveland State +11 | move 0
-  ALT SPREADS (Cleveland State): +9 +121/-145, +9.5 +112/-133, +10 +103/-122, +10.5 -107/-111, +11.5 -132/+110, +12 -145/+121, +12.5 -159/+132, +13 -172/+142
-  TOTAL: 149.5 O -112 / U -108 | open 149.5 | move 0
-  ALT TOTALS (O/U): 147.5 -140/+113, 148 -134/+108, 148.5 -127/+103, 149 -120/-103, 150 -107/-115, 150.5 -102/-121, 151 +104/-128, 151.5 +109/-135
+  SPREAD: Wright State -11 (-105) / Cleveland State +11 (-111) | open Cleveland State +11 | move 0
+  ALT SPREADS (Cleveland State): +9 +127/-153, +9.5 +118/-141, +10 +108/-129, +10.5 -101/-117, +11.5 -125/+105, +12 -137/+115, +12.5 -150/+125, +13 -163/+135
+  TOTAL: 149.5 O -113 / U -107 | open 149.5 | move 0
+  ALT TOTALS (O/U): 147.5 -141/+114, 148 -135/+109, 148.5 -128/+103, 149 -121/-102, 150 -108/-114, 150.5 -102/-121, 151 +103/-127, 151.5 +108/-134
 Wed 12/30 06:00 PM | La Salle @ Dayton
   SPREAD: La Salle +11 (-112) / Dayton -11 (-104) | open Dayton -11 | move 0
   ALT SPREADS (Dayton): -13 +136/-163, -12.5 +126/-151, -12 +115/-138, -11.5 +105/-125, -10.5 -117/-102, -10 -129/+108, -9.5 -140/+118, -9 -152/+127
@@ -635,10 +635,10 @@ Wed 12/30 06:30 PM | Duke @ Georgia Tech
   TOTAL: 155 O -112 / U -108 | open 155 | move 0
   ALT TOTALS (O/U): 153 -140/+113, 153.5 -132/+107, 154 -126/+102, 154.5 -119/-103, 155.5 -107/-116, 156 -101/-122, 156.5 +104/-129, 157 +110/-136
 Wed 12/30 06:30 PM | Tulane @ UAB
-  SPREAD: Tulane +4.5 (-109) / UAB -4.5 (-107) | open UAB -5 | move +0.5 | last line move 11:22 PM
-  ALT SPREADS (UAB): -6.5 +133/-160, -6 +123/-147, -5.5 +113/-135, -5 +103/-123, -4 -120/+101, -3.5 -132/+110, -3 -144/+120, -2.5 -156/+130
+  SPREAD: Tulane +4.5 (-107) / UAB -4.5 (-109) | open UAB -5 | move +0.5 | last line move 11:22 PM
+  ALT SPREADS (UAB): -6.5 +130/-156, -6 +121/-144, -5.5 +111/-132, -5 +101/-120, -4 -122/+103, -3.5 -134/+113, -3 -147/+122, -2.5 -159/+132
   TOTAL: 151.5 O -112 / U -108 | open 152.5 | move -1 | last line move 11:22 PM
-  ALT TOTALS (O/U): 149.5 -139/+112, 150 -133/+107, 150.5 -126/+102, 151 -119/-103, 152 -107/-116, 152.5 -101/-122, 153 +105/-130, 153.5 +110/-136
+  ALT TOTALS (O/U): 149.5 -139/+112, 150 -133/+107, 150.5 -126/+102, 151 -119/-103, 152 -107/-116, 152.5 -101/-122, 153 +105/-129, 153.5 +110/-136
 Wed 12/30 07:00 PM | Xavier @ Georgetown
   SPREAD: Xavier -2.5 (-100) / Georgetown +2.5 (-116) | open Georgetown +3 | move -0.5 | last line move 10:34 PM
   ALT SPREADS (Georgetown): +1 +110/-131, +1.5 +104/-123, +2 -106/-112, +3 -131/+110, +3.5 -144/+120, +4 -157/+131, +4.5 -171/+141
