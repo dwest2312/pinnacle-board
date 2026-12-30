@@ -787,8 +787,22 @@
 "sent": "2026-12-30T15:02:42+00:00",
 "title": "Over 225.5, Celtics at Bulls",
 "last": [
-225.5,
--115
+227.0,
+-106
 ]
+},
+"1642561458|total|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Boston Celtics",
+"h": "Chicago Bulls",
+"t": "2026-12-31T01:10:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 227.0,
+"price": -106,
+"sent": "2026-12-30T15:18:56+00:00",
+"title": "Over 227, Celtics at Bulls"
 }
 }

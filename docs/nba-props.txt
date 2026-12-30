@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Wed Dec 30, 09:10 AM CT
+PINNACLE NBA PLAYER PROPS - updated Wed Dec 30, 09:18 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -28,7 +28,7 @@ Kevin Huerter Points 11.5 | O +104 / U -138 | NV over 45.8% | open 10.5 | move +
 Kevin Huerter Threes Made 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | move 0
 Michael Porter Jr. Points 16.5 | O -122 / U -108 | NV over 51.4% | open 17.5 | move -1 (last 08:38 AM)
 Michael Porter Jr. Rebounds 6.5 | O +108 / U -144 | NV over 44.9% | open 6.5 | move 0
-Michael Porter Jr. Threes Made 2.5 | O -109 / U -122 | NV over 48.7% | open 2.5 | move 0
+Michael Porter Jr. Threes Made 2.5 | O -108 / U -122 | NV over 48.6% | open 2.5 | move 0
 Paul Reed Points 12.5 | O -112 / U -118 | NV over 49.4% | open 12.5 | move 0
 Paul Reed Rebounds 8.5 | O +135 / U -181 | NV over 39.8% | open 8.5 | move 0
 Saddiq Bey Points 9.5 | O -132 / U +100 | NV over 53.2% | open 10.5 | move -1 (last 08:38 AM)
@@ -48,7 +48,7 @@ Alex Sarr Points 13.5 | O -111 / U -119 | NV over 49.2% | open 13.5 | move 0
 Alex Sarr Rebounds 7.5 | O +106 / U -140 | NV over 45.4% | open 7.5 | move 0
 Alex Sarr Threes Made 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
 Collin Murray-Boyles Points 15.5 | O -102 / U -130 | NV over 47.2% | open 15.5 | move 0
-Collin Murray-Boyles Rebounds 7.5 | O +108 / U -144 | NV over 44.9% | open 6.5 | move +1 (last 08:38 AM)
+Collin Murray-Boyles Rebounds 7.5 | O +108 / U -143 | NV over 45.0% | open 6.5 | move +1 (last 08:38 AM)
 Immanuel Quickley Assists 7.5 | O +110 / U -146 | NV over 44.5% | open 7.5 | move 0
 Immanuel Quickley Points 19.5 | O -118 / U -112 | NV over 50.6% | open 20.5 | move -1 (last 08:38 AM)
 Immanuel Quickley Pts & Rebs & Asts 30.5 | O -122 / U -108 | NV over 51.4% | open 30.5 | move 0
@@ -61,7 +61,7 @@ Jakob Poeltl Rebounds 7.5 | O -138 / U +104 | NV over 54.2% | open 7.5 | move 0
 Kyshawn George Assists 3.5 | O -112 / U -118 | NV over 49.4% | open 3.5 | move 0
 Kyshawn George Points 17.5 | O -102 / U -130 | NV over 47.2% | open 17.5 | move 0
 Kyshawn George Pts & Rebs & Asts 25.5 | O -114 / U -114 | NV over 50.0% | open 25.5 | move 0
-Kyshawn George Rebounds 4.5 | O -108 / U -122 | NV over 48.6% | open 4.5 | move 0
+Kyshawn George Rebounds 4.5 | O -109 / U -121 | NV over 48.8% | open 4.5 | move 0
 Kyshawn George Threes Made 1.5 | O -192 / U +142 | NV over 61.4% | open 1.5 | move 0
 RJ Barrett Assists 4.5 | O -132 / U -100 | NV over 53.2% | open 4.5 | move 0
 RJ Barrett Points 23.5 | O -105 / U -127 | NV over 47.8% | open 23.5 | move 0
@@ -119,7 +119,7 @@ Collin Gillespie Points 10.5 | O -120 / U -110 | NV over 51.0% | open 10.5 | mov
 Collin Gillespie Pts & Rebs & Asts 17.5 | O -121 / U -109 | NV over 51.2% | open 17.5 | move 0
 Collin Gillespie Rebounds 3.5 | O +116 / U -154 | NV over 43.3% | open 3.5 | move 0
 Collin Gillespie Threes Made 2.5 | O +106 / U -140 | NV over 45.4% | open 2.5 | move 0
-Dejounte Murray Assists 3.5 | O -174 / U +130 | NV over 59.4% | open 3.5 | move 0
+Dejounte Murray Assists 3.5 | O -176 / U +131 | NV over 59.6% | open 3.5 | move 0
 Dejounte Murray Points 13.5 | O -130 / U -102 | NV over 52.8% | open 13.5 | move 0
 Dejounte Murray Rebounds 4.5 | O +119 / U -159 | NV over 42.7% | open 4.5 | move 0
 Dejounte Murray Threes Made 1.5 | O +182 / U -250 | NV over 33.2% | open 1.5 | move 0
@@ -173,8 +173,8 @@ Jalen Brunson Threes Made 2.5 | O +114 / U -152 | NV over 43.7% | open 2.5 | mov
 Jaren Jackson Jr. Points 12.5 | O -119 / U -111 | NV over 50.8% | open 12.5 | move 0
 Jaren Jackson Jr. Rebounds 4.5 | O +104 / U -137 | NV over 45.9% | open 4.5 | move 0
 Jaxson Hayes Points 9.5 | O +100 / U -132 | NV over 46.8% | open 9.5 | move 0
-Jaxson Hayes Rebounds 5.5 | O -128 / U -104 | NV over 52.4% | open 5.5 | move 0
-Josh Hart Assists 4.5 | O -154 / U +116 | NV over 56.7% | open 4.5 | move 0
+Jaxson Hayes Rebounds 5.5 | O -124 / U -107 | NV over 51.7% | open 5.5 | move 0
+Josh Hart Assists 4.5 | O -172 / U +129 | NV over 59.2% | open 4.5 | move 0
 Josh Hart Points 8.5 | O -114 / U -116 | NV over 49.8% | open 8.5 | move 0
 Josh Hart Rebounds 7.5 | O +120 / U -160 | NV over 42.5% | open 7.5 | move 0
 Josh Hart Threes Made 1.5 | O +112 / U -148 | NV over 44.1% | open 1.5 | move 0
@@ -183,7 +183,7 @@ Karl-Anthony Towns Points 20.5 | O -132 / U +100 | NV over 53.2% | open 21.5 | m
 Karl-Anthony Towns Pts & Rebs & Asts 38.5 | O -108 / U -122 | NV over 48.6% | open 38.5 | move 0
 Karl-Anthony Towns Rebounds 13.5 | O +119 / U -158 | NV over 42.7% | open 13.5 | move 0
 Karl-Anthony Towns Threes Made 1.5 | O -113 / U -117 | NV over 49.6% | open 1.5 | move 0
-Keyonte George Assists 8.5 | O -106 / U -124 | NV over 48.2% | open 8.5 | move 0
+Keyonte George Assists 8.5 | O -111 / U -119 | NV over 49.2% | open 8.5 | move 0
 Keyonte George Points 17.5 | O -136 / U +102 | NV over 53.8% | open 17.5 | move 0
 Keyonte George Pts & Rebs & Asts 30.5 | O -120 / U -110 | NV over 51.0% | open 30.5 | move 0
 Keyonte George Rebounds 3.5 | O -108 / U -123 | NV over 48.5% | open 3.5 | move 0
@@ -206,7 +206,7 @@ OG Anunoby Threes Made 2.5 | O +120 / U -160 | NV over 42.5% | open 2.5 | move 0
 Alperen Sengun Assists 7.5 | O +106 / U -140 | NV over 45.4% | open 7.5 | move 0
 Alperen Sengun Points 21.5 | O -104 / U -128 | NV over 47.6% | open 21.5 | move 0
 Alperen Sengun Pts & Rebs & Asts 37.5 | O -122 / U -108 | NV over 51.4% | open 37.5 | move 0
-Alperen Sengun Rebounds 9.5 | O +101 / U -134 | NV over 46.5% | open 9.5 | move 0
+Alperen Sengun Rebounds 9.5 | O +101 / U -133 | NV over 46.6% | open 9.5 | move 0
 Amen Thompson Assists 4.5 | O +124 / U -166 | NV over 41.7% | open 4.5 | move 0
 Amen Thompson Points 15.5 | O -132 / U +100 | NV over 53.2% | open 15.5 | move 0
 Amen Thompson Pts & Rebs & Asts 27.5 | O -114 / U -114 | NV over 50.0% | open 27.5 | move 0
