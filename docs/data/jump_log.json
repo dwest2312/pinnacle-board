@@ -3966,8 +3966,8 @@
 "open": 41.5,
 "at": "2026-12-30T03:05:07+00:00",
 "last": [
-45.5,
--116
+46.5,
+-114
 ]
 },
 "1642708220|jump|over": {
@@ -4025,6 +4025,44 @@
 "last": [
 14.5,
 -130
+]
+},
+"1642731155|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "New York Knicks",
+"h": "Utah Jazz",
+"t": "2026-12-31T02:10:00Z",
+"what": "Points",
+"p": "Jalen Brunson",
+"side": "under",
+"line": 27.5,
+"price": -132,
+"f": 0.5323,
+"open": 28.5,
+"at": "2026-12-30T14:54:37+00:00",
+"last": [
+27.5,
+-132
+]
+},
+"1642701712|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Joe Burrow",
+"side": "over",
+"line": 7.5,
+"price": -120,
+"f": 0.5123,
+"open": 6.5,
+"at": "2026-12-30T14:54:37+00:00",
+"last": [
+7.5,
+-120
 ]
 }
 }
