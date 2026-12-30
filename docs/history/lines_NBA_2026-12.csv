@@ -4202,3 +4202,8 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-30T03:13:09+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-1.0,-110,-100,225.5,-105,-107
 2026-12-30T03:21:12+00:00,1642561461,Wed 12/30 06:40 PM,Washington Wizards,Toronto Raptors,7.5,102,-114,220.0,-110,-104
 2026-12-30T03:21:12+00:00,1642560691,Wed 12/30 08:10 PM,New York Knicks,Utah Jazz,-5.0,-108,-104,226.0,-107,-107
+2026-12-30T03:29:16+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-2.0,-103,-107,225.5,-103,-109
+2026-12-30T03:29:16+00:00,1642561461,Wed 12/30 06:40 PM,Washington Wizards,Toronto Raptors,7.5,101,-114,221.5,101,-116
+2026-12-30T03:37:19+00:00,1642561437,Wed 12/30 06:10 PM,New Orleans Pelicans,Detroit Pistons,9.5,-107,-105,220.5,-107,-107
+2026-12-30T03:45:21+00:00,1642530029,Tue 12/29 09:40 PM,Houston Rockets,Los Angeles Lakers,-2.0,102,-112,225.5,-101,-111
+2026-12-30T03:45:21+00:00,1642561437,Wed 12/30 06:10 PM,New Orleans Pelicans,Detroit Pistons,9.5,-106,-106,220.5,-103,-111
