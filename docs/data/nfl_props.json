@@ -1,5 +1,5 @@
 {
- "updated_ct": "Wed Dec 30, 12:40 PM CT",
+ "updated_ct": "Wed Dec 30, 12:48 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -169,27 +169,6 @@
    "line_move": -1.0,
    "changes": 5,
    "last_line_move_ct": "08:54 AM",
-   "max_risk": 250
-  },
-  {
-   "id": "1642701658",
-   "league": "NFL",
-   "player": "Devontez Walker",
-   "stat": "Receptions",
-   "away": "Baltimore Ravens",
-   "home": "Cincinnati Bengals",
-   "start": "2027-01-01T01:15:00Z",
-   "start_ct": "Thu 12/31 07:15 PM",
-   "line": 2.5,
-   "over_price": -102,
-   "under_price": -130,
-   "nv_over_pct": 47.2,
-   "open_line": 2.5,
-   "open_over_price": -102,
-   "open_under_price": -130,
-   "line_move": 0.0,
-   "changes": 0,
-   "last_line_move_ct": null,
    "max_risk": 250
   },
   {
