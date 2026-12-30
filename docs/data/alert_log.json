@@ -752,7 +752,7 @@
 "title": "Under 219.5, Wizards at Raptors",
 "last": [
 219.5,
--107
+-108
 ]
 },
 "1642563210|total|move|True": {
@@ -770,7 +770,7 @@
 "title": "Over 221.5, Rockets at Warriors",
 "last": [
 221.5,
--108
+-109
 ]
 },
 "1642561458|total|heavy|True": {
@@ -788,7 +788,7 @@
 "title": "Over 225.5, Celtics at Bulls",
 "last": [
 227.0,
--106
+-104
 ]
 },
 "1642561458|total|move|True": {
@@ -806,7 +806,21 @@
 "title": "Over 227, Celtics at Bulls",
 "last": [
 227.0,
--106
+-104
 ]
+},
+"1642563210|spread|heavy|True": {
+"kind": "heavy",
+"l": "NBA",
+"a": "Houston Rockets",
+"h": "Golden State Warriors",
+"t": "2026-12-31T03:10:00Z",
+"what": "spread",
+"p": null,
+"side": "away",
+"line": -7.0,
+"price": -114,
+"sent": "2026-12-30T15:35:05+00:00",
+"title": "Rockets -7, Rockets at Warriors"
 }
 }
