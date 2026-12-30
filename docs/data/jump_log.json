@@ -4140,5 +4140,24 @@
 16.5,
 -117
 ]
+},
+"1642746477|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Detroit Pistons",
+"t": "2026-12-31T00:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Zion Williamson",
+"side": "over",
+"line": 31.5,
+"price": -128,
+"f": 0.5253,
+"open": 30.5,
+"at": "2026-12-30T17:36:17+00:00",
+"last": [
+31.5,
+-128
+]
 }
 }
