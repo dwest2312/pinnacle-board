@@ -4248,3 +4248,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-30T13:17:59+00:00,1642561458,Wed 12/30 07:10 PM,Boston Celtics,Chicago Bulls,-12.0,-107,-105,225.5,-109,-105
 2026-12-30T13:17:59+00:00,1642560691,Wed 12/30 08:10 PM,New York Knicks,Utah Jazz,-5.5,-101,-112,226.0,-108,-106
 2026-12-30T13:17:59+00:00,1642563210,Wed 12/30 09:10 PM,Houston Rockets,Golden State Warriors,-7.0,-111,-101,222.5,102,-116
+2026-12-30T13:34:07+00:00,1642560691,Wed 12/30 08:10 PM,New York Knicks,Utah Jazz,-5.0,-104,-108,226.0,-108,-106
+2026-12-30T13:34:07+00:00,1642563210,Wed 12/30 09:10 PM,Houston Rockets,Golden State Warriors,-7.0,-111,-101,221.5,-106,-108
+2026-12-30T13:50:12+00:00,1642561461,Wed 12/30 06:40 PM,Washington Wizards,Toronto Raptors,7.5,101,-114,220.5,101,-116
