@@ -4353,3 +4353,11 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-30T23:06:40+00:00,1642563213,Wed 12/30 08:10 PM,Philadelphia 76ers,Phoenix Suns,4.0,-105,-105,221.5,-107,-105
 2026-12-30T23:06:40+00:00,1642560691,Wed 12/30 08:10 PM,New York Knicks,Utah Jazz,-5.0,-112,102,225.0,-101,-112
 2026-12-30T23:06:40+00:00,1642563210,Wed 12/30 09:10 PM,Houston Rockets,Golden State Warriors,-4.5,-105,-107,219.5,-112,-102
+2026-12-30T23:22:46+00:00,1642561437,Wed 12/30 06:10 PM,New Orleans Pelicans,Detroit Pistons,10.5,-113,102,216.5,-109,-103
+2026-12-30T23:22:46+00:00,1642561461,Wed 12/30 06:40 PM,Washington Wizards,Toronto Raptors,7.5,102,-113,218.0,-113,101
+2026-12-30T23:22:46+00:00,1642560691,Wed 12/30 08:10 PM,New York Knicks,Utah Jazz,-5.0,-112,101,225.0,-101,-112
+2026-12-30T23:22:46+00:00,1642563210,Wed 12/30 09:10 PM,Houston Rockets,Golden State Warriors,-4.5,-106,-106,219.5,-112,-102
+2026-12-30T23:38:50+00:00,1642561437,Wed 12/30 06:10 PM,New Orleans Pelicans,Detroit Pistons,10.0,-104,-107,217.5,-107,-105
+2026-12-30T23:38:50+00:00,1642561461,Wed 12/30 06:40 PM,Washington Wizards,Toronto Raptors,7.5,102,-113,219.5,-104,-108
+2026-12-30T23:38:50+00:00,1642563213,Wed 12/30 08:10 PM,Philadelphia 76ers,Phoenix Suns,4.0,-102,-108,221.5,-107,-105
+2026-12-30T23:38:50+00:00,1642560691,Wed 12/30 08:10 PM,New York Knicks,Utah Jazz,-5.5,-107,-103,225.0,-100,-112
