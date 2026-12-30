@@ -4043,7 +4043,7 @@
 "at": "2026-12-30T14:54:37+00:00",
 "last": [
 27.5,
--128
+-127
 ]
 },
 "1642701712|jump|over": {
@@ -4156,8 +4156,8 @@
 "open": 30.5,
 "at": "2026-12-30T17:36:17+00:00",
 "last": [
-31.5,
--115
+32.5,
+-107
 ]
 },
 "1642746614|jump|over": {
@@ -4309,7 +4309,7 @@
 "at": "2026-12-30T21:38:07+00:00",
 "last": [
 10.5,
--150
+-140
 ]
 },
 "1642746682|jump|over": {
@@ -4404,7 +4404,64 @@
 "at": "2026-12-30T22:10:20+00:00",
 "last": [
 11.5,
--118
+-125
+]
+},
+"1642732033|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Detroit Pistons",
+"t": "2026-12-31T00:10:00Z",
+"what": "Points",
+"p": "Jeremiah Fears",
+"side": "over",
+"line": 15.5,
+"price": -116,
+"f": 0.502,
+"open": 13.5,
+"at": "2026-12-30T22:26:26+00:00",
+"last": [
+15.5,
+-116
+]
+},
+"1642732027|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Detroit Pistons",
+"t": "2026-12-31T00:10:00Z",
+"what": "Points",
+"p": "Jalen Green",
+"side": "over",
+"line": 16.5,
+"price": -123,
+"f": 0.5151,
+"open": 15.5,
+"at": "2026-12-30T22:26:26+00:00",
+"last": [
+16.5,
+-123
+]
+},
+"1642748124|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Kansas City Chiefs",
+"h": "Los Angeles Chargers",
+"t": "2027-01-03T01:00:00Z",
+"what": "Passing Yards",
+"p": "Justin Herbert",
+"side": "under",
+"line": 216.5,
+"price": -117,
+"f": 0.504,
+"open": 223.5,
+"at": "2026-12-30T22:26:26+00:00",
+"last": [
+216.5,
+-117
 ]
 }
 }
