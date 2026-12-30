@@ -4121,5 +4121,24 @@
 18.5,
 -140
 ]
+},
+"1642732045|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "New Orleans Pelicans",
+"h": "Detroit Pistons",
+"t": "2026-12-31T00:10:00Z",
+"what": "Points",
+"p": "Michael Porter Jr.",
+"side": "under",
+"line": 16.5,
+"price": -117,
+"f": 0.504,
+"open": 17.5,
+"at": "2026-12-30T17:28:12+00:00",
+"last": [
+16.5,
+-117
+]
 }
 }
