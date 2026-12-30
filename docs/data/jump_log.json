@@ -4159,5 +4159,24 @@
 31.5,
 -128
 ]
+},
+"1642746614|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Washington Wizards",
+"h": "Toronto Raptors",
+"t": "2026-12-31T00:40:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "AJ Dybantsa",
+"side": "over",
+"line": 30.5,
+"price": -120,
+"f": 0.5101,
+"open": 29.5,
+"at": "2026-12-30T18:08:29+00:00",
+"last": [
+30.5,
+-120
+]
 }
 }
