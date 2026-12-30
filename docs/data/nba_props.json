@@ -1,5 +1,5 @@
 {
- "updated_ct": "Wed Dec 30, 04:42 PM CT",
+ "updated_ct": "Wed Dec 30, 04:50 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -43,7 +43,7 @@
    "line_move": -1.0,
    "changes": 5,
    "last_line_move_ct": "08:38 AM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746434",
@@ -64,7 +64,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642731991",
@@ -106,7 +106,7 @@
    "line_move": 1.0,
    "changes": 10,
    "last_line_move_ct": "08:38 AM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732000",
@@ -127,7 +127,7 @@
    "line_move": -1.0,
    "changes": 8,
    "last_line_move_ct": "08:38 AM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642731994",
@@ -148,7 +148,7 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732003",
@@ -211,7 +211,7 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732006",
@@ -232,7 +232,7 @@
    "line_move": 0.0,
    "changes": 4,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732015",
@@ -253,7 +253,7 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": "04:42 PM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732012",
@@ -274,7 +274,7 @@
    "line_move": 0.0,
    "changes": 3,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732018",
@@ -349,16 +349,16 @@
    "start": "2026-12-31T00:10:00Z",
    "start_ct": "Wed 12/30 06:10 PM",
    "line": 1.5,
-   "over_price": -137,
+   "over_price": -138,
    "under_price": 104,
-   "nv_over_pct": 54.1,
+   "nv_over_pct": 54.2,
    "open_line": 1.5,
    "open_over_price": 114,
    "open_under_price": -152,
    "line_move": 0.0,
-   "changes": 3,
+   "changes": 4,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732030",
@@ -379,7 +379,7 @@
    "line_move": 0.0,
    "changes": 8,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732033",
@@ -400,7 +400,7 @@
    "line_move": 2.0,
    "changes": 4,
    "last_line_move_ct": "11:36 AM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746455",
@@ -421,7 +421,7 @@
    "line_move": 1.0,
    "changes": 3,
    "last_line_move_ct": "11:44 AM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746452",
@@ -442,7 +442,7 @@
    "line_move": 0.0,
    "changes": 3,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732039",
@@ -463,7 +463,7 @@
    "line_move": 0.0,
    "changes": 3,
    "last_line_move_ct": "04:42 PM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732036",
@@ -484,7 +484,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732045",
@@ -610,7 +610,7 @@
    "line_move": 0.0,
    "changes": 5,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732063",
@@ -622,16 +622,16 @@
    "start": "2026-12-31T00:10:00Z",
    "start_ct": "Wed 12/30 06:10 PM",
    "line": 23.5,
-   "over_price": 108,
-   "under_price": -143,
-   "nv_over_pct": 45.0,
+   "over_price": 113,
+   "under_price": -150,
+   "nv_over_pct": 43.9,
    "open_line": 21.5,
    "open_over_price": -125,
    "open_under_price": -106,
    "line_move": 2.0,
-   "changes": 9,
+   "changes": 10,
    "last_line_move_ct": "11:28 AM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746477",
@@ -643,16 +643,16 @@
    "start": "2026-12-31T00:10:00Z",
    "start_ct": "Wed 12/30 06:10 PM",
    "line": 32.5,
-   "over_price": -107,
-   "under_price": -124,
-   "nv_over_pct": 48.3,
+   "over_price": 121,
+   "under_price": -162,
+   "nv_over_pct": 42.3,
    "open_line": 30.5,
    "open_over_price": -108,
    "open_under_price": -122,
    "line_move": 2.0,
-   "changes": 5,
+   "changes": 6,
    "last_line_move_ct": "04:26 PM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732066",
@@ -664,16 +664,16 @@
    "start": "2026-12-31T00:10:00Z",
    "start_ct": "Wed 12/30 06:10 PM",
    "line": 5.5,
-   "over_price": -130,
-   "under_price": -102,
-   "nv_over_pct": 52.8,
+   "over_price": -132,
+   "under_price": -100,
+   "nv_over_pct": 53.2,
    "open_line": 5.5,
    "open_over_price": 118,
    "open_under_price": -158,
    "line_move": 0.0,
-   "changes": 6,
+   "changes": 7,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642732069",
@@ -1324,7 +1324,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746499",
@@ -1387,7 +1387,7 @@
    "line_move": 0.0,
    "changes": 3,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746508",
@@ -1588,14 +1588,14 @@
    "start": "2026-12-31T01:10:00Z",
    "start_ct": "Wed 12/30 07:10 PM",
    "line": 1.5,
-   "over_price": 136,
-   "under_price": -182,
-   "nv_over_pct": 39.6,
+   "over_price": 140,
+   "under_price": -188,
+   "nv_over_pct": 39.0,
    "open_line": 1.5,
    "open_over_price": 134,
    "open_under_price": -182,
    "line_move": 0.0,
-   "changes": 1,
+   "changes": 2,
    "last_line_move_ct": null,
    "max_risk": 250
   },
@@ -1630,14 +1630,14 @@
    "start": "2026-12-31T01:10:00Z",
    "start_ct": "Wed 12/30 07:10 PM",
    "line": 4.5,
-   "over_price": -158,
-   "under_price": 118,
-   "nv_over_pct": 57.2,
+   "over_price": -159,
+   "under_price": 119,
+   "nv_over_pct": 57.3,
    "open_line": 4.5,
    "open_over_price": -158,
    "open_under_price": 118,
    "line_move": 0.0,
-   "changes": 0,
+   "changes": 1,
    "last_line_move_ct": null,
    "max_risk": 250
   },
@@ -1714,14 +1714,14 @@
    "start": "2026-12-31T01:10:00Z",
    "start_ct": "Wed 12/30 07:10 PM",
    "line": 12.5,
-   "over_price": 112,
-   "under_price": -148,
-   "nv_over_pct": 44.1,
+   "over_price": 114,
+   "under_price": -152,
+   "nv_over_pct": 43.7,
    "open_line": 12.5,
    "open_over_price": -114,
    "open_under_price": -114,
    "line_move": 0.0,
-   "changes": 10,
+   "changes": 11,
    "last_line_move_ct": null,
    "max_risk": 500
   },
@@ -1849,7 +1849,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746579",
@@ -1891,7 +1891,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746585",
@@ -1912,7 +1912,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746573",
@@ -1933,7 +1933,7 @@
    "line_move": 0.0,
    "changes": 3,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746591",
@@ -1954,7 +1954,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746594",
@@ -1975,7 +1975,7 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746597",
@@ -1996,7 +1996,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746600",
@@ -2038,7 +2038,7 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746779",
@@ -2164,7 +2164,7 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746798",
@@ -2206,7 +2206,7 @@
    "line_move": -1.0,
    "changes": 5,
    "last_line_move_ct": "03:05 PM",
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746792",
@@ -2260,14 +2260,14 @@
    "start": "2026-12-31T02:10:00Z",
    "start_ct": "Wed 12/30 08:10 PM",
    "line": 29.5,
-   "over_price": -108,
-   "under_price": -122,
-   "nv_over_pct": 48.6,
+   "over_price": -110,
+   "under_price": -120,
+   "nv_over_pct": 49.0,
    "open_line": 29.5,
    "open_over_price": -108,
    "open_under_price": -122,
    "line_move": 0.0,
-   "changes": 4,
+   "changes": 5,
    "last_line_move_ct": null,
    "max_risk": 500
   },
@@ -2344,16 +2344,16 @@
    "start": "2026-12-31T02:10:00Z",
    "start_ct": "Wed 12/30 08:10 PM",
    "line": 3.5,
-   "over_price": -144,
-   "under_price": 108,
-   "nv_over_pct": 55.1,
+   "over_price": -141,
+   "under_price": 106,
+   "nv_over_pct": 54.7,
    "open_line": 3.5,
    "open_over_price": 128,
    "open_under_price": -172,
    "line_move": 0.0,
-   "changes": 5,
+   "changes": 6,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746825",
@@ -2407,14 +2407,14 @@
    "start": "2026-12-31T02:10:00Z",
    "start_ct": "Wed 12/30 08:10 PM",
    "line": 5.5,
-   "over_price": -127,
-   "under_price": -104,
-   "nv_over_pct": 52.3,
+   "over_price": -116,
+   "under_price": -114,
+   "nv_over_pct": 50.2,
    "open_line": 5.5,
    "open_over_price": 116,
    "open_under_price": -154,
    "line_move": 0.0,
-   "changes": 6,
+   "changes": 7,
    "last_line_move_ct": null,
    "max_risk": 500
   },
@@ -2584,7 +2584,7 @@
    "line_move": 0.0,
    "changes": 4,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746852",
@@ -2605,7 +2605,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746858",
@@ -2848,14 +2848,14 @@
    "start": "2026-12-31T02:10:00Z",
    "start_ct": "Wed 12/30 08:10 PM",
    "line": 3.5,
-   "over_price": -115,
-   "under_price": -115,
-   "nv_over_pct": 50.0,
+   "over_price": -106,
+   "under_price": -125,
+   "nv_over_pct": 48.1,
    "open_line": 3.5,
    "open_over_price": -114,
    "open_under_price": -114,
    "line_move": 0.0,
-   "changes": 4,
+   "changes": 5,
    "last_line_move_ct": null,
    "max_risk": 250
   },
@@ -2890,14 +2890,14 @@
    "start": "2026-12-31T02:10:00Z",
    "start_ct": "Wed 12/30 08:10 PM",
    "line": 4.5,
-   "over_price": -120,
-   "under_price": -110,
-   "nv_over_pct": 51.0,
+   "over_price": -119,
+   "under_price": -112,
+   "nv_over_pct": 50.7,
    "open_line": 4.5,
    "open_over_price": 106,
    "open_under_price": -140,
    "line_move": 0.0,
-   "changes": 4,
+   "changes": 5,
    "last_line_move_ct": null,
    "max_risk": 500
   },
@@ -3130,7 +3130,7 @@
    "line_move": 0.0,
    "changes": 2,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746357",
@@ -3268,14 +3268,14 @@
    "start": "2026-12-31T02:10:00Z",
    "start_ct": "Wed 12/30 08:10 PM",
    "line": 5.5,
-   "over_price": -110,
-   "under_price": -120,
-   "nv_over_pct": 49.0,
+   "over_price": 117,
+   "under_price": -156,
+   "nv_over_pct": 43.1,
    "open_line": 4.5,
    "open_over_price": -154,
    "open_under_price": 116,
    "line_move": 1.0,
-   "changes": 3,
+   "changes": 4,
    "last_line_move_ct": "02:09 PM",
    "max_risk": 500
   },
@@ -3361,7 +3361,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642731173",
@@ -3403,7 +3403,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642731176",
@@ -3415,14 +3415,14 @@
    "start": "2026-12-31T02:10:00Z",
    "start_ct": "Wed 12/30 08:10 PM",
    "line": 13.5,
-   "over_price": 114,
-   "under_price": -152,
-   "nv_over_pct": 43.7,
+   "over_price": 112,
+   "under_price": -149,
+   "nv_over_pct": 44.1,
    "open_line": 13.5,
    "open_over_price": 110,
    "open_under_price": -146,
    "line_move": 0.0,
-   "changes": 2,
+   "changes": 3,
    "last_line_move_ct": null,
    "max_risk": 500
   },
@@ -3730,14 +3730,14 @@
    "start": "2026-12-31T02:10:00Z",
    "start_ct": "Wed 12/30 08:10 PM",
    "line": 14.5,
-   "over_price": -108,
-   "under_price": -123,
-   "nv_over_pct": 48.5,
+   "over_price": 113,
+   "under_price": -150,
+   "nv_over_pct": 43.9,
    "open_line": 14.5,
    "open_over_price": -112,
    "open_under_price": -118,
    "line_move": 0.0,
-   "changes": 6,
+   "changes": 7,
    "last_line_move_ct": null,
    "max_risk": 500
   },
@@ -3802,7 +3802,7 @@
    "line_move": 0.0,
    "changes": 0,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642731185",
@@ -3823,7 +3823,7 @@
    "line_move": 0.0,
    "changes": 1,
    "last_line_move_ct": null,
-   "max_risk": 250
+   "max_risk": 500
   },
   {
    "id": "1642746667",
@@ -4402,14 +4402,14 @@
    "start": "2026-12-31T03:10:00Z",
    "start_ct": "Wed 12/30 09:10 PM",
    "line": 10.5,
-   "over_price": -156,
-   "under_price": 117,
-   "nv_over_pct": 56.9,
+   "over_price": -172,
+   "under_price": 129,
+   "nv_over_pct": 59.2,
    "open_line": 9.5,
    "open_over_price": -122,
    "open_under_price": -108,
    "line_move": 1.0,
-   "changes": 5,
+   "changes": 6,
    "last_line_move_ct": "03:38 PM",
    "max_risk": 250
   },
@@ -4423,14 +4423,14 @@
    "start": "2026-12-31T03:10:00Z",
    "start_ct": "Wed 12/30 09:10 PM",
    "line": 1.5,
-   "over_price": -194,
-   "under_price": 144,
-   "nv_over_pct": 61.7,
+   "over_price": -202,
+   "under_price": 149,
+   "nv_over_pct": 62.5,
    "open_line": 1.5,
    "open_over_price": -172,
    "open_under_price": 126,
    "line_move": 0.0,
-   "changes": 2,
+   "changes": 3,
    "last_line_move_ct": null,
    "max_risk": 250
   },
@@ -4529,13 +4529,13 @@
    "start_ct": "Wed 12/30 09:10 PM",
    "line": 30.5,
    "over_price": -109,
-   "under_price": -122,
-   "nv_over_pct": 48.7,
+   "under_price": -121,
+   "nv_over_pct": 48.8,
    "open_line": 30.5,
    "open_over_price": -110,
    "open_under_price": -120,
    "line_move": 0.0,
-   "changes": 2,
+   "changes": 3,
    "last_line_move_ct": null,
    "max_risk": 250
   },
