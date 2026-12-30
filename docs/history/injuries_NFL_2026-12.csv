@@ -2899,3 +2899,63 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-30T21:38:28+00:00,LAR,Davante Adams,WR,Injured Reserve,Hamstring,Surgery,2027-01-10,2026-12-30T21:00Z
 2026-12-30T21:38:28+00:00,MIA,Ollie Gordon II,RB,Questionable,Ankle,Not Specified,2027-01-03,2026-12-30T21:26Z
 2026-12-30T21:38:28+00:00,NO,Tyler Shough,QB,Injured Reserve,Shoulder - AC Joint,Sprain,2027-02-15,2026-12-30T21:22Z
+2026-12-30T22:10:46+00:00,ARI,Jon Gaines II,G,Injured Reserve,Ankle,Not Specified,2027-02-15,2026-12-30T21:51Z
+2026-12-30T22:10:46+00:00,ATL,Jammie Robinson,S,Active,,,,2026-12-30T21:48Z
+2026-12-30T22:10:46+00:00,ATL,Zach Harrison,DE,Questionable,Knee,Not Specified,2027-01-03,2026-12-30T21:47Z
+2026-12-30T22:10:46+00:00,ATL,DeMarcco Hellams,S,Questionable,Foot,Not Specified,2027-01-03,2026-12-30T21:47Z
+2026-12-30T22:10:46+00:00,ATL,C.J. Henderson,CB,Active,,,,2026-12-30T21:47Z
+2026-12-30T22:10:46+00:00,ATL,Corey Levin,G,Questionable,Ankle,Not Specified,2027-01-03,2026-12-30T21:46Z
+2026-12-30T22:10:46+00:00,ATL,Gervon Dexter Sr.,DT,Questionable,Knee,Not Specified,2027-01-03,2026-12-30T21:46Z
+2026-12-30T22:10:46+00:00,BAL,Chidobe Awuzie,CB,Out,Neck,Not Specified,2027-01-10,2026-12-30T20:16Z
+2026-12-30T22:10:46+00:00,BUF,Dawson Knox,TE,Questionable,Ankle,Not Specified,2027-01-03,2026-12-30T21:40Z
+2026-12-30T22:10:46+00:00,BUF,Dalton Kincaid,TE,Questionable,Hip,Not Specified,2027-01-03,2026-12-30T21:35Z
+2026-12-30T22:10:46+00:00,BUF,Greg Rousseau,LB,Questionable,Knee,Not Specified,2027-01-03,2026-12-30T21:28Z
+2026-12-30T22:10:46+00:00,BUF,Javon Solomon,LB,Questionable,Groin,Not Specified,2027-01-03,2026-12-30T21:28Z
+2026-12-30T22:10:46+00:00,BUF,Terrel Bernard,LB,Questionable,Chest,Not Specified,2027-01-03,2026-12-30T21:27Z
+2026-12-30T22:10:46+00:00,CLE,Jared Verse,DE,Questionable,Knee,Not Specified,2027-01-03,2026-12-30T20:55Z
+2026-12-30T22:10:46+00:00,CLE,Grant Delpit,S,Questionable,Ribs,Not Specified,2027-01-03,2026-12-30T20:52Z
+2026-12-30T22:10:46+00:00,DAL,Quinnen Williams,DT,Questionable,Ribs,Not Specified,2027-01-03,2026-12-30T21:53Z
+2026-12-30T22:10:46+00:00,DAL,Tyler Guyton,OT,Questionable,Shoulder,Not Specified,2027-01-03,2026-12-30T21:53Z
+2026-12-30T22:10:46+00:00,DAL,Marist Liufau,LB,Questionable,Illness,Not Specified,2027-01-03,2026-12-30T21:52Z
+2026-12-30T22:10:46+00:00,DAL,Tyler Goodson,RB,Questionable,Knee,Not Specified,2027-01-03,2026-12-30T21:52Z
+2026-12-30T22:10:46+00:00,DAL,James Houston,LB,Questionable,Illness,Not Specified,2027-01-03,2026-12-30T21:51Z
+2026-12-30T22:10:46+00:00,DAL,George Pickens,WR,Active,,,,2026-12-30T21:49Z
+2026-12-30T22:10:46+00:00,DEN,Frank Crum,OT,Injured Reserve,Knee,Not Specified,2027-01-03,2026-12-30T22:03Z
+2026-12-30T22:10:46+00:00,DET,Jahmyr Gibbs,RB,Active,,,,2026-12-30T22:07Z
+2026-12-30T22:10:46+00:00,GB,Aaron Banks,G,Injured Reserve,Undisclosed,Not Specified,2027-01-31,2026-12-30T22:00Z
+2026-12-30T22:10:46+00:00,GB,Collin Oliver,DE,Active,,,,2026-12-30T21:59Z
+2026-12-30T22:10:46+00:00,IND,Alec Pierce,WR,Injured Reserve,Heel,Not Specified,2027-01-10,2026-12-22T16:45Z
+2026-12-30T22:10:46+00:00,JAX,Chris Rodriguez Jr.,RB,Active,,,,2026-12-30T21:41Z
+2026-12-30T22:10:46+00:00,JAX,Travis Hunter,WR,Questionable,Thumb,Not Specified,2027-01-02,2026-12-30T21:28Z
+2026-12-30T22:10:46+00:00,MIA,Jackson Woodard,LB,Questionable,Hip,Not Specified,2027-01-03,2026-12-30T21:39Z
+2026-12-30T22:10:46+00:00,MIA,Dante Trader Jr.,S,Questionable,Groin,,2027-01-03,2026-12-30T21:39Z
+2026-12-30T22:10:46+00:00,MIA,Michael Taaffe,S,Questionable,Elbow,Not Specified,2027-01-03,2026-12-30T21:38Z
+2026-12-30T22:10:46+00:00,MIN,Bo Richter,LB,Injured Reserve,Foot,Not Specified,2027-01-03,2026-12-30T21:29Z
+2026-12-30T22:10:46+00:00,NYJ,Anez Cooper,G,Active,,,,2026-12-30T21:59Z
+2026-12-30T22:10:46+00:00,PIT,Pat Freiermuth,TE,Questionable,Knee,Not Specified,2027-01-03,2026-12-30T21:50Z
+2026-12-30T22:10:46+00:00,PIT,Robert Tonyan,TE,Questionable,Hip,Not Specified,2027-01-03,2026-12-30T21:45Z
+2026-12-30T22:10:46+00:00,PIT,Chris Boswell,PK,Questionable,Illness,Not Specified,2027-01-03,2026-12-30T21:45Z
+2026-12-30T22:10:46+00:00,PIT,Nick Herbig,LB,Questionable,Ribs,Not Specified,2027-01-03,2026-12-30T21:45Z
+2026-12-30T22:10:46+00:00,SF,Romello Height,DE,Out,Knee - MCL,Sprain,2027-01-31,2026-12-29T00:50Z
+2026-12-30T22:10:46+00:00,SEA,Chris Stoll,LS,Injured Reserve,Neck,Stinger,2027-01-03,2026-12-30T21:56Z
+2026-12-30T22:10:46+00:00,TB,Al-Quadin Muhammad,LB,Questionable,Illness,Not Specified,2027-01-03,2026-12-30T21:57Z
+2026-12-30T22:10:46+00:00,TB,David Walker,LB,Active,,,,2026-12-30T21:57Z
+2026-12-30T22:10:46+00:00,TB,Bucky Irving,RB,Out,Personal,Not Specified,2027-02-15,2026-12-30T21:34Z
+2026-12-30T22:10:46+00:00,WSH,Amik Robertson,CB,Questionable,Ankle,Not Specified,2027-01-02,2026-12-30T21:56Z
+2026-12-30T22:10:46+00:00,WSH,K'Lavon Chaisson,LB,Active,,,,2026-12-30T21:41Z
+2026-12-30T22:10:46+00:00,ATL,Andy Dalton,QB,Off report,,,,
+2026-12-30T22:10:46+00:00,ATL,Chris Lindstrom,G,Off report,,,,
+2026-12-30T22:10:46+00:00,BUF,Dee Alford,CB,Off report,,,,
+2026-12-30T22:10:46+00:00,BUF,Tyrell Shavers,WR,Off report,,,,
+2026-12-30T22:10:46+00:00,DAL,Alijah Clark,S,Off report,,,,
+2026-12-30T22:10:46+00:00,DAL,Jaishawn Barham,LB,Off report,,,,
+2026-12-30T22:10:46+00:00,DAL,Jake Ferguson,TE,Off report,,,,
+2026-12-30T22:10:46+00:00,DAL,Sam Howell,QB,Off report,,,,
+2026-12-30T22:10:46+00:00,DEN,Eyioma Uwazurike,DE,Off report,,,,
+2026-12-30T22:10:46+00:00,MIA,Jarrett Kingston,OT,Off report,,,,
+2026-12-30T22:10:46+00:00,MIA,Jason Marshall Jr.,CB,Off report,,,,
+2026-12-30T22:10:46+00:00,MIA,Major Burns,S,Off report,,,,
+2026-12-30T22:10:46+00:00,MIN,Josh Oliver,TE,Off report,,,,
+2026-12-30T22:10:46+00:00,PIT,Esezi Otomewo,DT,Off report,,,,
+2026-12-30T22:10:46+00:00,SEA,Jarran Reed,DT,Off report,,,,
+2026-12-30T22:10:46+00:00,TB,Kameron Johnson,WR,Off report,,,,
