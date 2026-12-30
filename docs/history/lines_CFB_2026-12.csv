@@ -1694,3 +1694,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-30T18:08:29+00:00,1641855782,Wed 12/30 02:00 PM,Penn State,Kentucky,2.5,100,-113,44.5,-113,-104
 2026-12-30T18:24:36+00:00,1641855782,Wed 12/30 02:00 PM,Penn State,Kentucky,2.5,102,-115,44.5,-114,-103
 2026-12-30T18:24:36+00:00,1642466440,Wed 12/30 06:30 PM,Miami Florida,Utah,-1.0,100,-113,61.5,-108,-108
+2026-12-30T18:40:42+00:00,1641855782,Wed 12/30 02:00 PM,Penn State,Kentucky,2.5,103,-115,44.5,-117,100
+2026-12-30T18:56:47+00:00,1641855782,Wed 12/30 02:00 PM,Penn State,Kentucky,3.0,-111,-101,44.5,-116,-101
