@@ -4102,5 +4102,24 @@
 18.5,
 -115
 ]
+},
+"1642701766|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Mike Gesicki",
+"side": "under",
+"line": 18.5,
+"price": -140,
+"f": 0.5458,
+"open": 19.5,
+"at": "2026-12-30T17:12:07+00:00",
+"last": [
+18.5,
+-140
+]
 }
 }
