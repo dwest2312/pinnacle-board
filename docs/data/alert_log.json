@@ -643,7 +643,7 @@
 "sent": "2026-12-29T15:06:52+00:00",
 "title": "Trail Blazers -8.5, Nets at Trail Blazers",
 "last": [
--9.5,
+-10.0,
 -106
 ]
 },
@@ -661,8 +661,8 @@
 "sent": "2026-12-29T15:06:52+00:00",
 "title": "Over 227.5, 76ers at Kings",
 "last": [
-229.0,
--105
+227.5,
+-106
 ]
 },
 "1642700050|prop|False": {
@@ -698,7 +698,7 @@
 "title": "Kevin Durant under 4.5 rebounds",
 "last": [
 4.5,
--152
+-150
 ]
 },
 "1642700237|prop|True": {
