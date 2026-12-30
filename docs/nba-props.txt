@@ -1,4 +1,4 @@
-PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 06:24 PM CT
+PINNACLE NBA PLAYER PROPS - updated Tue Dec 29, 06:32 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -114,7 +114,7 @@ Bobby Portis Points 7.5 | O +112 / U -148 | NV over 44.1% | open 7.5 | move 0
 Bobby Portis Threes Made 1.5 | O +124 / U -165 | NV over 41.8% | open 1.5 | move 0
 Caleb Martin Points 9.5 | O -111 / U -119 | NV over 49.2% | open 9.5 | move 0
 Caleb Martin Threes Made 1.5 | O -108 / U -123 | NV over 48.5% | open 1.5 | move 0
-Cooper Flagg Assists 9.5 | O -106 / U -125 | NV over 48.1% | open 9.5 | move 0
+Cooper Flagg Assists 9.5 | O -105 / U -126 | NV over 47.9% | open 9.5 | move 0
 Cooper Flagg Points 30.5 | O +109 / U -145 | NV over 44.7% | open 30.5 | move 0
 Cooper Flagg Pts & Rebs & Asts 47.5 | O -110 / U -120 | NV over 49.0% | open 47.5 | move 0
 Cooper Flagg Rebounds 7.5 | O +113 / U -151 | NV over 43.8% | open 7.5 | move 0
@@ -138,7 +138,7 @@ Pelle Larsson Assists 2.5 | O -101 / U -131 | NV over 47.0% | open 2.5 | move 0
 Pelle Larsson Points 9.5 | O -110 / U -120 | NV over 49.0% | open 9.5 | move 0
 Santi Aldama Points 10.5 | O -109 / U -121 | NV over 48.8% | open 9.5 | move +1 (last 09:15 AM)
 Santi Aldama Threes Made 1.5 | O +122 / U -163 | NV over 42.1% | open 1.5 | move 0
-Zaccharie Risacher Points 12.5 | O +107 / U -141 | NV over 45.2% | open 12.5 | move 0
+Zaccharie Risacher Points 12.5 | O +130 / U -174 | NV over 40.6% | open 12.5 | move 0
 Zaccharie Risacher Rebounds 4.5 | O -100 / U -132 | NV over 46.8% | open 4.5 | move 0
 Zaccharie Risacher Threes Made 1.5 | O +112 / U -149 | NV over 44.1% | open 1.5 | move 0
 
@@ -148,9 +148,9 @@ Cam Spencer Points 14.5 | O -133 / U +100 | NV over 53.3% | open 14.5 | move 0
 Cam Spencer Threes Made 2.5 | O +134 / U -180 | NV over 39.9% | open 2.5 | move 0
 Cameron Boozer Assists 3.5 | O -138 / U +104 | NV over 54.2% | open 3.5 | move 0
 Cameron Boozer Points 13.5 | O -139 / U +104 | NV over 54.3% | open 12.5 | move +1 (last 09:31 AM)
-Cameron Boozer Rebounds 6.5 | O -130 / U -101 | NV over 52.9% | open 6.5 | move 0
+Cameron Boozer Rebounds 6.5 | O -151 / U +114 | NV over 56.3% | open 6.5 | move 0
 Cameron Boozer Threes Made 1.5 | O +136 / U -182 | NV over 39.6% | open 1.5 | move 0
-Cedric Coward Assists 3.5 | O +118 / U -158 | NV over 42.8% | open 3.5 | move 0
+Cedric Coward Assists 3.5 | O +112 / U -149 | NV over 44.1% | open 3.5 | move 0
 Cedric Coward Points 17.5 | O -106 / U -125 | NV over 48.1% | open 17.5 | move 0
 Cedric Coward Rebounds 7.5 | O +105 / U -140 | NV over 45.5% | open 7.5 | move 0
 Cedric Coward Threes Made 2.5 | O +118 / U -157 | NV over 42.9% | open 2.5 | move 0
@@ -162,7 +162,7 @@ Dylan Harper Points 19.5 | O -124 / U -106 | NV over 51.8% | open 19.5 | move 0
 Dylan Harper Pts & Rebs & Asts 30.5 | O -109 / U -122 | NV over 48.7% | open 30.5 | move 0
 Dylan Harper Rebounds 5.5 | O +137 / U -185 | NV over 39.4% | open 5.5 | move 0
 Dylan Harper Threes Made 1.5 | O +134 / U -180 | NV over 39.9% | open 1.5 | move 0
-Isaiah Stewart Points 9.5 | O -111 / U -120 | NV over 49.1% | open 9.5 | move 0
+Isaiah Stewart Points 9.5 | O +111 / U -147 | NV over 44.3% | open 9.5 | move 0
 Isaiah Stewart Rebounds 4.5 | O -103 / U -128 | NV over 47.5% | open 4.5 | move 0
 Jaylen Wells Points 7.5 | O -124 / U -107 | NV over 51.7% | open 7.5 | move 0
 Jaylen Wells Threes Made 1.5 | O +126 / U -168 | NV over 41.4% | open 1.5 | move 0
@@ -230,7 +230,7 @@ Day'Ron Sharpe Points 9.5 | O -102 / U -130 | NV over 47.2% | open 8.5 | move +1
 Day'Ron Sharpe Rebounds 8.5 | O -101 / U -132 | NV over 46.9% | open 8.5 | move 0
 Deni Avdija Assists 5.5 | O -112 / U -118 | NV over 49.4% | open 5.5 | move 0
 Deni Avdija Points 23.5 | O -102 / U -130 | NV over 47.2% | open 23.5 | move 0
-Deni Avdija Pts & Rebs & Asts 36.5 | O -108 / U -122 | NV over 48.6% | open 36.5 | move 0
+Deni Avdija Pts & Rebs & Asts 36.5 | O -107 / U -123 | NV over 48.4% | open 36.5 | move 0
 Deni Avdija Rebounds 7.5 | O +109 / U -145 | NV over 44.7% | open 7.5 | move 0
 Deni Avdija Threes Made 1.5 | O -123 / U -107 | NV over 51.6% | open 1.5 | move 0
 Donovan Clingan Points 10.5 | O -104 / U -127 | NV over 47.7% | open 10.5 | move 0
@@ -262,11 +262,11 @@ Darius Acuff Assists 6.5 | O -140 / U +106 | NV over 54.6% | open 6.5 | move 0
 Darius Acuff Points 23.5 | O -127 / U -104 | NV over 52.3% | open 23.5 | move 0
 Darius Acuff Pts & Rebs & Asts 33.5 | O -124 / U -107 | NV over 51.7% | open 33.5 | move 0
 Darius Acuff Rebounds 3.5 | O +118 / U -158 | NV over 42.8% | open 3.5 | move 0
-Darius Acuff Threes Made 2.5 | O -129 / U -103 | NV over 52.6% | open 2.5 | move 0
+Darius Acuff Threes Made 2.5 | O -129 / U -102 | NV over 52.7% | open 2.5 | move 0
 De'Andre Hunter Points 13.5 | O -110 / U -120 | NV over 49.0% | open 13.5 | move 0
 De'Andre Hunter Rebounds 4.5 | O -102 / U -130 | NV over 47.2% | open 4.5 | move 0
 De'Andre Hunter Threes Made 1.5 | O -130 / U -102 | NV over 52.8% | open 1.5 | move 0
-Domantas Sabonis Assists 3.5 | O -123 / U -107 | NV over 51.6% | open 3.5 | move 0
+Domantas Sabonis Assists 3.5 | O -134 / U +101 | NV over 53.5% | open 3.5 | move 0
 Domantas Sabonis Points 14.5 | O -108 / U -122 | NV over 48.6% | open 14.5 | move 0
 Domantas Sabonis Pts & Rebs & Asts 30.5 | O -102 / U -130 | NV over 47.2% | open 30.5 | move 0
 Domantas Sabonis Rebounds 12.5 | O +107 / U -142 | NV over 45.2% | open 12.5 | move 0
@@ -283,7 +283,7 @@ Maxime Raynaud Points 6.5 | O -125 / U -106 | NV over 51.9% | open 6.5 | move 0
 Precious Achiuwa Points 11.5 | O -113 / U -117 | NV over 49.6% | open 11.5 | move 0
 Precious Achiuwa Rebounds 7.5 | O +124 / U -166 | NV over 41.7% | open 7.5 | move 0
 Tyrese Maxey Assists 5.5 | O -111 / U -119 | NV over 49.2% | open 4.5 | move +1 (last 12:12 PM)
-Tyrese Maxey Points 26.5 | O -122 / U -109 | NV over 51.3% | open 24.5 | move +2 (last 12:12 PM)
+Tyrese Maxey Points 26.5 | O -123 / U -108 | NV over 51.5% | open 24.5 | move +2 (last 12:12 PM)
 Tyrese Maxey Pts & Rebs & Asts 36.5 | O -118 / U -112 | NV over 50.6% | open 32.5 | move +4 (last 03:18 PM)
 Tyrese Maxey Rebounds 3.5 | O +110 / U -146 | NV over 44.5% | open 3.5 | move 0
 Tyrese Maxey Threes Made 2.5 | O -121 / U -109 | NV over 51.2% | open 2.5 | move 0
@@ -307,7 +307,7 @@ Amen Thompson Pts & Rebs & Asts 24.5 | O -142 / U +107 | NV over 54.8% | open 24
 Amen Thompson Rebounds 6.5 | O -102 / U -130 | NV over 47.2% | open 6.5 | move 0
 Austin Reaves Assists 5.5 | O +105 / U -140 | NV over 45.5% | open 5.5 | move 0
 Austin Reaves Points 25.5 | O +111 / U -147 | NV over 44.3% | open 25.5 | move 0
-Austin Reaves Pts & Rebs & Asts 35.5 | O -103 / U -128 | NV over 47.5% | open 35.5 | move 0
+Austin Reaves Pts & Rebs & Asts 35.5 | O -102 / U -129 | NV over 47.3% | open 35.5 | move 0
 Austin Reaves Rebounds 4.5 | O +137 / U -184 | NV over 39.4% | open 4.5 | move 0
 Austin Reaves Threes Made 2.5 | O +102 / U -136 | NV over 46.2% | open 2.5 | move 0
 Fred VanVleet Assists 5.5 | O +122 / U -163 | NV over 42.1% | open 5.5 | move 0
@@ -324,8 +324,8 @@ Kevin Durant Pts & Rebs & Asts 28.5 | O -115 / U -115 | NV over 50.0% | open 28.
 Kevin Durant Rebounds 4.5 | O +114 / U -152 | NV over 43.7% | open 4.5 | move 0
 Kevin Durant Threes Made 1.5 | O -125 / U -106 | NV over 51.9% | open 1.5 | move 0
 Luka Doncic Assists 6.5 | O -123 / U -108 | NV over 51.5% | open 6.5 | move 0
-Luka Doncic Points 32.5 | O +101 / U -134 | NV over 46.5% | open 33.5 | move -1 (last 09:15 AM)
-Luka Doncic Pts & Rebs & Asts 46.5 | O -109 / U -122 | NV over 48.7% | open 46.5 | move 0
+Luka Doncic Points 32.5 | O +105 / U -139 | NV over 45.6% | open 33.5 | move -1 (last 09:15 AM)
+Luka Doncic Pts & Rebs & Asts 46.5 | O -107 / U -123 | NV over 48.4% | open 46.5 | move 0
 Luka Doncic Rebounds 5.5 | O -132 / U +100 | NV over 53.2% | open 6.5 | move -1 (last 09:15 AM)
 Luka Doncic Threes Made 4.5 | O +116 / U -154 | NV over 43.3% | open 4.5 | move 0
 Matisse Thybulle Points 5.5 | O -110 / U -120 | NV over 49.0% | open 5.5 | move 0
