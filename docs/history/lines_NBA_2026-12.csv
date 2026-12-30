@@ -4265,3 +4265,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-30T14:54:37+00:00,1642563213,Wed 12/30 08:10 PM,Philadelphia 76ers,Phoenix Suns,3.5,-108,-104,220.0,-101,-113
 2026-12-30T15:02:41+00:00,1642561458,Wed 12/30 07:10 PM,Boston Celtics,Chicago Bulls,-12.0,-105,-107,225.5,-115,101
 2026-12-30T15:02:41+00:00,1642563213,Wed 12/30 08:10 PM,Philadelphia 76ers,Phoenix Suns,3.5,-109,-103,220.0,-103,-111
+2026-12-30T15:18:55+00:00,1642561458,Wed 12/30 07:10 PM,Boston Celtics,Chicago Bulls,-12.0,-106,-106,227.0,-106,-108
+2026-12-30T15:18:55+00:00,1642563213,Wed 12/30 08:10 PM,Philadelphia 76ers,Phoenix Suns,3.5,-110,-102,220.0,-103,-111
+2026-12-30T15:18:55+00:00,1642560691,Wed 12/30 08:10 PM,New York Knicks,Utah Jazz,-5.0,-106,-106,226.0,-107,-107
