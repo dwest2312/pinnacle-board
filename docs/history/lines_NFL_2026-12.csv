@@ -1730,3 +1730,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-30T21:29:50+00:00,1642371473,Sun 01/03 12:00 PM,New Orleans Saints,Atlanta Falcons,-3.0,109,-123,45.0,-115,-101
 2026-12-30T21:46:11+00:00,1642371473,Sun 01/03 12:00 PM,New Orleans Saints,Atlanta Falcons,-3.0,111,-124,45.0,-115,-101
 2026-12-30T22:02:18+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,11.0,-103,-109,51.5,-114,-102
+2026-12-30T22:18:24+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,11.0,-101,-111,51.5,-114,-102
+2026-12-30T22:26:26+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.5,-123,110,41.0,-114,-102
