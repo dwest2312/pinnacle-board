@@ -4501,5 +4501,24 @@
 19.5,
 -121
 ]
+},
+"1642746645|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Washington Wizards",
+"h": "Toronto Raptors",
+"t": "2026-12-31T00:40:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "RJ Barrett",
+"side": "over",
+"line": 35.5,
+"price": -120,
+"f": 0.5101,
+"open": 34.5,
+"at": "2026-12-30T23:14:42+00:00",
+"last": [
+35.5,
+-120
+]
 }
 }
