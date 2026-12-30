@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Tue Dec 29, 11:46 PM CT
+PINNACLE BOARD - updated Tue Dec 29, 11:54 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -101,15 +101,15 @@ Tue 12/29 08:00 PM | Houston @ Oregon
   TOTAL: 60 O -110 / U -106 | open 56 | move +4 | last line move 04:06 PM
   ALT TOTALS (O/U): 58 -142/+116, 58.5 -131/+108, 59 -124/+102, 59.5 -116/-104, 60.5 -108/-113, 61 -101/-120, 61.5 +104/-126, 62 +111/-135
 Wed 12/30 10:30 AM | Louisville @ Auburn
-  SPREAD: Louisville +14 (-109) / Auburn -14 (-107) | open Auburn -7 | move -7 | last line move 10:34 PM
-  ALT SPREADS (Auburn): -16 +113/-137, -15.5 +108/-132, -15 +105/-127, -14.5 +101/-123, -13.5 -121/+100, -13 -127/+104, -12.5 -132/+108, -12 -136/+112
-  TOTAL: 50 O -109 / U -109 | open 50 | move 0
-  ALT TOTALS (O/U): 48 -138/+112, 48.5 -127/+103, 49 -121/-102, 49.5 -115/-107, 50.5 -106/-116, 51 +102/-126, 51.5 +110/-136, 52 +119/-147
+  SPREAD: Louisville +14 (-106) / Auburn -14 (-110) | open Auburn -7 | move -7 | last line move 10:34 PM
+  ALT SPREADS (Auburn): -16 +111/-134, -15.5 +106/-129, -15 +103/-125, -14.5 -101/-120, -13.5 -124/+102, -13 -130/+107, -12.5 -135/+111, -12 -139/+115
+  TOTAL: 50 O -108 / U -110 | open 50 | move 0
+  ALT TOTALS (O/U): 48 -137/+111, 48.5 -126/+102, 49 -120/-103, 49.5 -115/-108, 50.5 -106/-117, 51 +103/-127, 51.5 +111/-137, 52 +119/-148
 Wed 12/30 02:00 PM | Penn State @ Kentucky
-  SPREAD: Penn State +1.5 (-109) / Kentucky -1.5 (-107) | open Kentucky -3 | move +1.5 | last line move 04:47 PM
-  ALT SPREADS (Kentucky): -3.5 +132/-162, -3 +118/-144, -2.5 +102/-124, -2 -103/-117, -1 -116/-104, +1 -132/+109, +1.5 -140/+115
-  TOTAL: 43.5 O -104 / U -114 | open 46.5 | move -3 | last line move 04:31 PM
-  ALT TOTALS (O/U): 41.5 -129/+105, 42 -125/+101, 42.5 -119/-103, 43 -113/-109, 44 +103/-127, 44.5 +110/-137, 45 +119/-148, 45.5 +126/-158
+  SPREAD: Penn State +1.5 (-105) / Kentucky -1.5 (-111) | open Kentucky -3 | move +1.5 | last line move 04:47 PM
+  ALT SPREADS (Kentucky): -3.5 +128/-157, -3 +114/-138, -2.5 -102/-119, -2 -107/-113, -1 -121/-100, +1 -138/+113, +1.5 -145/+119
+  TOTAL: 43.5 O -105 / U -113 | open 46.5 | move -3 | last line move 04:31 PM
+  ALT TOTALS (O/U): 41.5 -130/+105, 42 -125/+101, 42.5 -120/-103, 43 -113/-109, 44 +102/-126, 44.5 +110/-136, 45 +119/-147, 45.5 +126/-157
 Wed 12/30 06:30 PM | Miami Florida @ Utah
   SPREAD: Miami Florida -1 (-102) / Utah +1 (-112) | open Utah +1.5 | move -0.5 | last line move 01:59 PM
   ALT SPREADS (Utah): -2 +110/-131, -1.5 +104/-124, -1 -101/-117, +1.5 -121/+102, +2 -128/+107, +2.5 -134/+112, +3 -159/+132
@@ -540,10 +540,10 @@ Wed 12/30 03:00 PM | California @ North Carolina
   TOTAL: 155 O -109 / U -111 | open 153 | move +2 | last line move 10:09 PM
   ALT TOTALS (O/U): 153 -138/+111, 153.5 -130/+105, 154 -123/+100, 154.5 -117/-106, 155.5 -105/-118, 156 +101/-124, 156.5 +105/-130, 157 +110/-137
 Wed 12/30 03:00 PM | Oregon @ Ohio State
-  SPREAD: Oregon +9.5 (-105) / Ohio State -9.5 (-111) | open Ohio State -9.5 | move 0
-  ALT SPREADS (Ohio State): -11.5 +127/-153, -11 +118/-141, -10.5 +108/-129, -10 -101/-117, -9 -125/+105, -8.5 -137/+115, -8 -150/+125, -7.5 -163/+135
-  TOTAL: 158 O -112 / U -108 | open 158 | move 0
-  ALT TOTALS (O/U): 156 -139/+113, 156.5 -132/+107, 157 -126/+102, 157.5 -119/-103, 158.5 -106/-116, 159 -100/-123, 159.5 +105/-130, 160 +111/-138
+  SPREAD: Oregon +9.5 (-104) / Ohio State -9.5 (-113) | open Ohio State -9.5 | move 0
+  ALT SPREADS (Ohio State): -11.5 +126/-151, -11 +117/-139, -10.5 +107/-128, -10 -102/-116, -9 -126/+106, -8.5 -139/+116, -8 -152/+127, -7.5 -165/+137
+  TOTAL: 159.5 O -107 / U -113 | open 158 | move +1.5 | last line move 11:54 PM
+  ALT TOTALS (O/U): 157.5 -137/+111, 158 -130/+105, 158.5 -122/-101, 159 -115/-108, 160 -102/-121, 160.5 +103/-128, 161 +109/-135, 161.5 +114/-141
 Wed 12/30 05:00 PM | East Tenn State @ Mercer
   SPREAD: East Tenn State +1 (-108) / Mercer -1 (-108) | open Mercer -1 | move 0
   ALT SPREADS (Mercer): -3 +128/-153, -2.5 +118/-141, -2 +108/-129, -1.5 -102/-117, +1 -124/+105, +1.5 -132/+111, +2 -144/+121
@@ -641,9 +641,9 @@ Wed 12/30 06:30 PM | Tulane @ UAB
   ALT TOTALS (O/U): 149.5 -139/+112, 150 -133/+107, 150.5 -126/+102, 151 -119/-103, 152 -107/-116, 152.5 -101/-122, 153 +105/-129, 153.5 +110/-136
 Wed 12/30 07:00 PM | Xavier @ Georgetown
   SPREAD: Xavier -2.5 (-100) / Georgetown +2.5 (-116) | open Georgetown +3 | move -0.5 | last line move 10:34 PM
-  ALT SPREADS (Georgetown): +1 +110/-131, +1.5 +104/-123, +2 -106/-112, +3 -131/+110, +3.5 -144/+120, +4 -157/+131, +4.5 -171/+141
-  TOTAL: 159.5 O -111 / U -109 | open 158.5 | move +1 | last line move 09:37 PM
-  ALT TOTALS (O/U): 157.5 -140/+113, 158 -134/+108, 158.5 -126/+102, 159 -119/-103, 160 -106/-116, 160.5 -101/-122, 161 +104/-129, 161.5 +109/-135
+  ALT SPREADS (Georgetown): +1 +109/-130, +1.5 +104/-123, +2 -106/-112, +3 -131/+110, +3.5 -144/+120, +4 -157/+131, +4.5 -171/+141
+  TOTAL: 158.5 O -112 / U -108 | open 158.5 | move 0 | last line move 11:54 PM
+  ALT TOTALS (O/U): 156.5 -140/+113, 157 -133/+108, 157.5 -126/+102, 158 -119/-103, 159 -106/-116, 159.5 -100/-123, 160 +105/-130, 160.5 +110/-137
 Wed 12/30 07:00 PM | George Washington @ Loyola Chicago
   SPREAD: George Washington -3.5 (-116) / Loyola Chicago +3.5 (-100) | open Loyola Chicago +3.5 | move 0
   ALT SPREADS (Loyola Chicago): +1.5 +141/-171, +2 +131/-157, +2.5 +120/-144, +3 +109/-130, +4 -112/-106, +4.5 -124/+104, +5 -135/+113, +5.5 -146/+122
