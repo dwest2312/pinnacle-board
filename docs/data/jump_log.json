@@ -3931,5 +3931,24 @@
 18.5,
 -124
 ]
+},
+"1642700732|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Brooklyn Nets",
+"h": "Portland Trail Blazers",
+"t": "2026-12-30T03:10:00Z",
+"what": "Points",
+"p": "Toumani Camara",
+"side": "under",
+"line": 12.5,
+"price": -129,
+"f": 0.5261,
+"open": 13.5,
+"at": "2026-12-30T02:48:58+00:00",
+"last": [
+12.5,
+-129
+]
 }
 }
