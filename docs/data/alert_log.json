@@ -914,7 +914,7 @@
 "title": "Under 206.5, Spurs at Hornets",
 "last": [
 206.5,
--105
+-108
 ]
 },
 "1642701778|prop|False": {
@@ -947,7 +947,11 @@
 "line": 236.5,
 "price": -138,
 "sent": "2026-12-31T16:50:34+00:00",
-"title": "Jacoby Brissett over 236.5 passing yards"
+"title": "Jacoby Brissett over 236.5 passing yards",
+"last": [
+236.5,
+-138
+]
 },
 "1642701790|prop|False": {
 "kind": "prop",
@@ -961,6 +965,10 @@
 "line": 70.5,
 "price": -133,
 "sent": "2026-12-31T16:50:34+00:00",
-"title": "Tee Higgins under 70.5 receiving yards"
+"title": "Tee Higgins under 70.5 receiving yards",
+"last": [
+70.5,
+-133
+]
 }
 }
