@@ -5033,5 +5033,24 @@
 16.5,
 -122
 ]
+},
+"1642769296|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "New York Knicks",
+"h": "Phoenix Suns",
+"t": "2027-01-01T02:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Jalen Brunson",
+"side": "under",
+"line": 34.5,
+"price": -121,
+"f": 0.5122,
+"open": 35.5,
+"at": "2026-12-31T22:04:44+00:00",
+"last": [
+34.5,
+-121
+]
 }
 }
