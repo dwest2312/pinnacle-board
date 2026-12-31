@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Thu Dec 31, 06:40 AM CT
+PINNACLE BOARD - updated Thu Dec 31, 06:48 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -96,9 +96,9 @@ Thu 12/31 11:00 AM | Florida @ Nebraska
   TOTAL: 47 O -109 / U -107 | open 47 | move 0
   ALT TOTALS (O/U): 45 -136/+112, 45.5 -126/+104, 46 -122/+101, 46.5 -118/-102, 47.5 -104/-116, 48 +103/-125, 48.5 +109/-133, 49 +116/-141
 Thu 12/31 01:00 PM | SMU @ UCLA
-  SPREAD: SMU +10 (-113) / UCLA -10 (-103) | open UCLA -5 | move -5 | last line move 10:28 PM
-  ALT SPREADS (UCLA): -12 +116/-142, -11.5 +113/-137, -11 +108/-131, -10.5 +103/-124, -9.5 -114/-106, -9 -117/-104, -8.5 -120/-101, -8 -127/+105
-  TOTAL: 49 O -106 / U -113 | open 49 | move 0 | last line move 11:16 AM
+  SPREAD: SMU +10 (-105) / UCLA -10 (-111) | open UCLA -5 | move -5 | last line move 10:28 PM
+  ALT SPREADS (UCLA): -12 +109/-133, -11.5 +106/-128, -11 +101/-122, -10.5 -104/-116, -9.5 -122/+101, -9 -126/+104, -8.5 -129/+106, -8 -137/+113
+  TOTAL: 49 O -106 / U -112 | open 49 | move 0 | last line move 11:16 AM
   ALT TOTALS (O/U): 47 -141/+114, 47.5 -131/+106, 48 -122/-101, 48.5 -113/-109, 49.5 -103/-120, 50 +102/-126, 50.5 +106/-131, 51 +116/-144
 Thu 12/31 02:45 PM | USC @ Mississippi
   SPREAD: USC +3.5 (-105) / Mississippi -3.5 (-109) | open Mississippi -1 | move -2.5 | last line move 09:05 PM
@@ -345,10 +345,10 @@ Thu 12/31 03:00 PM | Northern Arizona @ Weber State
   TOTAL: 153 O -111 / U -109 | open 155 | move -2 | last line move 09:16 PM
   ALT TOTALS (O/U): 151 -137/+111, 151.5 -131/+106, 152 -125/+101, 152.5 -118/-104, 153.5 -106/-116, 154 -100/-123, 154.5 +105/-130, 155 +112/-138
 Thu 12/31 03:30 PM | SE Missouri State @ Eastern Illinois
-  SPREAD: SE Missouri State -4.5 (-105) / Eastern Illinois +4.5 (-111) | open Eastern Illinois +4.5 | move 0
-  ALT SPREADS (Eastern Illinois): +2.5 +128/-153, +3 +118/-141, +3.5 +109/-129, +4 -101/-118, +5 -124/+105, +5.5 -137/+115, +6 -150/+125, +6.5 -162/+135
-  TOTAL: 141 O -119 / U -102 | open 141 | move 0
-  ALT TOTALS (O/U): 139 -149/+120, 139.5 -141/+114, 140 -135/+109, 140.5 -127/+103, 141.5 -113/-109, 142 -107/-115, 142.5 -101/-122, 143 +104/-129
+  SPREAD: SE Missouri State -4.5 (-106) / Eastern Illinois +4.5 (-110) | open Eastern Illinois +4.5 | move 0
+  ALT SPREADS (Eastern Illinois): +2.5 +129/-154, +3 +119/-142, +3.5 +110/-131, +4 -100/-119, +5 -123/+104, +5.5 -136/+114, +6 -148/+124, +6.5 -161/+134
+  TOTAL: 141 O -121 / U -100 | open 141 | move 0
+  ALT TOTALS (O/U): 139 -151/+122, 139.5 -143/+116, 140 -137/+110, 140.5 -129/+105, 141.5 -115/-107, 142 -108/-114, 142.5 -103/-120, 143 +103/-127
 Thu 12/31 04:00 PM | UC San Diego @ CS Fullerton
   SPREAD: UC San Diego +6 (-110) / CS Fullerton -6 (-106) | open CS Fullerton -6 | move 0
   ALT SPREADS (CS Fullerton): -8 +134/-161, -7.5 +124/-149, -7 +114/-136, -6.5 +104/-124, -5.5 -118/-100, -5 -130/+109, -4.5 -142/+119, -4 -154/+128
