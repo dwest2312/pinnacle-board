@@ -877,8 +877,8 @@
 "sent": "2026-12-31T15:05:47+00:00",
 "title": "Under 228.5, Heat at Thunder",
 "last": [
-228.5,
--112
+227.0,
+-102
 ]
 },
 "1642564671|spread|move|False": {
@@ -896,7 +896,7 @@
 "title": "Pelicans +10.5, Lakers at Pelicans",
 "last": [
 10.5,
--102
+-103
 ]
 }
 }
