@@ -1001,6 +1001,10 @@
 "line": -1.0,
 "price": -110,
 "sent": "2026-12-31T20:19:54+00:00",
-"title": "Suns -1, Knicks at Suns"
+"title": "Suns -1, Knicks at Suns",
+"last": [
+-1.0,
+-113
+]
 }
 }
