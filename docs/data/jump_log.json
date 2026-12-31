@@ -4824,5 +4824,24 @@
 56.5,
 -135
 ]
+},
+"1642767526|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "San Antonio Spurs",
+"h": "Charlotte Hornets",
+"t": "2026-12-31T18:10:00Z",
+"what": "Threes Made",
+"p": "Dylan Harper",
+"side": "under",
+"line": 1.5,
+"price": -170,
+"f": 0.5884,
+"open": 2.5,
+"at": "2026-12-31T17:30:51+00:00",
+"last": [
+1.5,
+-170
+]
 }
 }
