@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 31, 04:04 PM CT
+PINNACLE BOARD - updated Thu Dec 31, 04:12 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
   SPREAD: Baltimore Ravens +11.5 (-115) / Cincinnati Bengals -11.5 (+104) | open Cincinnati Bengals -7.5 | move -4 | last line move 06:43 PM
-  ALT SPREADS (Cincinnati Bengals): -14 +144/-165, -13.5 +128/-146, -13 +120/-137, -12.5 +112/-126, -12 +108/-120, -11 -103/-108, -10.5 -110/-102, -10 -122/+108, -9.5 -136/+119, -9 -141/+123
+  ALT SPREADS (Cincinnati Bengals): -14 +144/-165, -13.5 +128/-146, -13 +120/-137, -12.5 +112/-126, -12 +108/-120, -11 -103/-108, -10.5 -110/-102, -10 -122/+108, -9.5 -135/+119, -9 -141/+123
   TOTAL: 51.5 O -106 / U -106 | open 50.5 | move +1 | last line move 10:52 PM
-  ALT TOTALS (O/U): 49 -153/+132, 49.5 -143/+124, 50 -133/+116, 50.5 -124/+109, 51 -116/+101, 52 +101/-115, 52.5 +108/-124, 53 +115/-133, 53.5 +124/-142, 54 +132/-152
+  ALT TOTALS (O/U): 49 -153/+133, 49.5 -143/+124, 50 -133/+116, 50.5 -125/+109, 51 -116/+101, 52 +101/-115, 52.5 +108/-124, 53 +115/-132, 53.5 +123/-142, 54 +131/-152
 Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars
   SPREAD: Washington Commanders +7 (-121) / Jacksonville Jaguars -7 (+107) | open Jacksonville Jaguars -7 | move 0
   ALT SPREADS (Jacksonville Jaguars): -9.5 +141/-165, -9 +137/-161, -8.5 +132/-155, -8 +127/-146, -7.5 +119/-135, -6.5 -105/-108, -6 -114/-100, -5.5 -123/+106, -5 -129/+112, -4.5 -136/+118
@@ -55,14 +55,14 @@ Sun 01/03 12:00 PM | Los Angeles Rams @ Tampa Bay Buccaneers
   ALT TOTALS (O/U): 38 -147/+123, 38.5 -138/+115, 39 -128/+108, 39.5 -120/+101, 40 -112/-106, 41 +104/-124, 41.5 +112/-134, 42 +120/-143, 42.5 +128/-154, 43 +136/-165
 Sun 01/03 12:00 PM | Pittsburgh Steelers @ Tennessee Titans
   SPREAD: Pittsburgh Steelers -2.5 (-112) / Tennessee Titans +2.5 (-100) | open Tennessee Titans +2 | move +0.5 | last line move 11:22 AM
-  ALT SPREADS (Tennessee Titans): +1 +118/-137, +1.5 +110/-127, +2 +106/-120, +3 -121/+107, +3.5 -146/+127, +4 -154/+132, +4.5 -163/+139, +5 -180/+153
-  TOTAL: 38.5 O -103 / U -113 | open 38.5 | move 0
-  ALT TOTALS (O/U): 36 -148/+123, 36.5 -138/+116, 37 -129/+108, 37.5 -121/+101, 38 -112/-106, 39 +104/-124, 39.5 +111/-133, 40 +119/-142, 40.5 +127/-153, 41 +136/-164
+  ALT SPREADS (Tennessee Titans): +1 +118/-137, +1.5 +111/-127, +2 +106/-120, +3 -121/+107, +3.5 -146/+127, +4 -154/+132, +4.5 -163/+139, +5 -180/+152
+  TOTAL: 38.5 O -101 / U -115 | open 38.5 | move 0
+  ALT TOTALS (O/U): 36 -145/+121, 36.5 -136/+114, 37 -127/+106, 37.5 -119/-100, 38 -110/-108, 39 +106/-126, 39.5 +113/-135, 40 +121/-145, 40.5 +130/-156, 41 +138/-167
 Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals
-  SPREAD: Las Vegas Raiders -5.5 (-101) / Arizona Cardinals +5.5 (-111) | open Arizona Cardinals +5.5 | move 0
-  ALT SPREADS (Arizona Cardinals): +3 +138/-161, +3.5 +116/-135, +4 +107/-124, +4.5 +100/-115, +5 -105/-108, +6 -122/+107, +6.5 -132/+115, +7 -148/+128, +7.5 -165/+141, +8 -174/+148
+  SPREAD: Las Vegas Raiders -5.5 (+101) / Arizona Cardinals +5.5 (-114) | open Arizona Cardinals +5.5 | move 0
+  ALT SPREADS (Arizona Cardinals): +3 +135/-157, +3.5 +113/-131, +4 +104/-121, +4.5 -102/-112, +5 -108/-105, +6 -125/+110, +6.5 -136/+118, +7 -152/+131, +7.5 -169/+144, +8 -179/+152
   TOTAL: 46.5 O -113 / U -103 | open 46.5 | move 0
-  ALT TOTALS (O/U): 44 -163/+136, 44.5 -153/+127, 45 -142/+119, 45.5 -133/+111, 46 -123/+104, 47 -106/-112, 47.5 +101/-121, 48 +108/-129, 48.5 +116/-138, 49 +124/-148
+  ALT TOTALS (O/U): 44 -163/+136, 44.5 -153/+127, 45 -142/+119, 45.5 -133/+111, 46 -123/+104, 47 -106/-112, 47.5 +102/-121, 48 +108/-129, 48.5 +116/-139, 49 +124/-148
 Sun 01/03 03:25 PM | Detroit Lions @ Chicago Bears
   SPREAD: Detroit Lions +5.5 (-102) / Chicago Bears -5.5 (-111) | open Chicago Bears -4.5 | move -1 | last line move 07:09 AM
   ALT SPREADS (Chicago Bears): -8 +138/-162, -7.5 +131/-153, -7 +119/-138, -6.5 +107/-122, -6 -102/-112, -5 -116/+103, -4.5 -123/+108, -4 -133/+115, -3.5 -143/+123, -3 -168/+143
