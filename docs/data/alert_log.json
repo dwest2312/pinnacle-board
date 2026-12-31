@@ -862,5 +862,19 @@
 2.5,
 -143
 ]
+},
+"1642564790|total|move|False": {
+"kind": "move",
+"l": "NBA",
+"a": "Miami Heat",
+"h": "Oklahoma City Thunder",
+"t": "2027-01-01T01:10:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 228.5,
+"price": -112,
+"sent": "2026-12-31T15:05:47+00:00",
+"title": "Under 228.5, Heat at Thunder"
 }
 }
