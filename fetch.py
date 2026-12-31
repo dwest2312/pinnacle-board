@@ -34,8 +34,9 @@ errors = []
 
 import re
 props = state.setdefault("props", {})
+college_props = state.setdefault("college_props", {})  # kept apart so the email alerts and the jump record stay NFL and NBA only
 
-def do_props(lg, mus, mks):
+def do_props(lg, mus, mks, props):
     sp = {m["id"]: m for m in mus if m.get("type") == "special"
           and (m.get("special") or {}).get("category") == "Player Props" and m.get("parent")}
     for k in mks:
@@ -73,8 +74,7 @@ for lg, lid in LEAGUES:
     except Exception as e:
         errors.append(f"{lg}: {e}")
         continue
-    if lg in ("NFL", "NBA"):
-        do_props(lg, mus, mks)
+    do_props(lg, mus, mks, props if lg in ("NFL", "NBA") else college_props)
     mus = {m["id"]: m for m in mus if m.get("type") == "matchup" and not m.get("parentId")
            and len(m.get("participants", [])) == 2}
     def imp(p):
@@ -120,9 +120,10 @@ cut = now - timedelta(hours=12)
 for gid in [g for g, v in games.items() if datetime.fromisoformat(v["start"].replace("Z", "+00:00")) < cut]:
     del games[gid]
 
-for pid in [k for k, v in props.items() if datetime.fromisoformat(v["start"].replace("Z", "+00:00")) < cut
-            or v.get("seen", "") < (now - timedelta(hours=3)).isoformat()]:
-    del props[pid]
+for P in (props, college_props):
+    for pid in [k for k, v in P.items() if datetime.fromisoformat(v["start"].replace("Z", "+00:00")) < cut
+                or v.get("seen", "") < (now - timedelta(hours=3)).isoformat()]:
+        del P[pid]
 state["updated"] = now_iso
 state["errors"] = errors
 json.dump(state, open(STATE, "w"), indent=1)
@@ -254,7 +255,7 @@ print(f"{len(R)} games, errors={errors}")
 # ---------- player props ----------
 def imp(p): return 100 / (p + 100) if p > 0 else -p / (-p + 100)
 PR = []
-for pid, p in props.items():
+for pid, p in [*props.items(), *college_props.items()]:
     c, o = p["cur"], p["open"]
     io, iu = imp(c["a"]), imp(c["b"])
     PR.append({"id": pid, "league": p["league"], "player": p["player"], "stat": p["stat"], "away": p["away"], "home": p["home"],
@@ -266,7 +267,7 @@ for pid, p in props.items():
                "last_line_move_ct": ct(p["last_line_move"]).strftime("%I:%M %p") if p.get("last_line_move") else None,
                "max_risk": p.get("limit")})
 PR.sort(key=lambda r: (r["start"], r["home"] or "", r["player"], r["stat"]))
-PROP_LGS = ["NFL", "NBA"]
+PROP_LGS = ["NFL", "NBA", "CFB", "CBB"]
 for lg in PROP_LGS:
     lr = [r for r in PR if r["league"] == lg]
     json.dump({"updated_ct": upd_ct, "league": lg, "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
