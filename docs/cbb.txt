@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Wed Dec 30, 09:48 PM CT
+PINNACLE BOARD - updated Wed Dec 30, 09:56 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -224,15 +224,15 @@ Thu 12/31 12:00 PM | Troy @ Appalachian State
   TOTAL: 136.5 O -110 / U -110 | open 136.5 | move 0
   ALT TOTALS (O/U): 134.5 -137/+111, 135 -131/+106, 135.5 -124/+100, 136 -117/-105, 137 -104/-118, 137.5 +101/-125, 138 +107/-132, 138.5 +112/-139
 Thu 12/31 12:00 PM | Southern Miss @ Georgia State
-  SPREAD: Southern Miss +7.5 (-117) / Georgia State -7.5 (-100) | open Georgia State -7.5 | move 0
-  ALT SPREADS (Georgia State): -9.5 +141/-171, -9 +131/-157, -8.5 +120/-144, -8 +110/-131, -7 -112/-106, -6.5 -123/+104, -6 -134/+113, -5.5 -146/+122
+  SPREAD: Southern Miss +7 (-109) / Georgia State -7 (-107) | open Georgia State -7.5 | move +0.5 | last line move 09:56 PM
+  ALT SPREADS (Georgia State): -9 +133/-160, -8.5 +123/-147, -8 +113/-135, -7.5 +103/-122, -6.5 -120/+101, -6 -132/+110, -5.5 -144/+120, -5 -156/+130
   TOTAL: 150 O -108 / U -112 | open 150 | move 0
-  ALT TOTALS (O/U): 148 -137/+110, 148.5 -129/+105, 149 -123/-100, 149.5 -116/-106, 150.5 -103/-119, 151 +102/-126, 151.5 +108/-133, 152 +113/-140
+  ALT TOTALS (O/U): 148 -136/+110, 148.5 -129/+104, 149 -122/-101, 149.5 -116/-107, 150.5 -103/-120, 151 +103/-127, 151.5 +108/-133, 152 +114/-141
 Thu 12/31 12:00 PM | Monmouth @ Stony Brook
-  SPREAD: Monmouth +8 (-106) / Stony Brook -8 (-110) | open Stony Brook -8 | move 0
-  ALT SPREADS (Stony Brook): -10 +128/-154, -9.5 +119/-142, -9 +109/-130, -8.5 -100/-118, -7.5 -124/+104, -7 -136/+114, -6.5 -149/+124, -6 -161/+134
-  TOTAL: 136.5 O -114 / U -106 | open 136.5 | move 0
-  ALT TOTALS (O/U): 134.5 -142/+115, 135 -136/+110, 135.5 -128/+104, 136 -122/-101, 137 -108/-114, 137.5 -102/-120, 138 +103/-127, 138.5 +108/-134
+  SPREAD: Monmouth +8 (-111) / Stony Brook -8 (-105) | open Stony Brook -8 | move 0
+  ALT SPREADS (Stony Brook): -10 +135/-162, -9.5 +125/-149, -9 +115/-137, -8.5 +104/-124, -7.5 -118/-101, -7 -130/+109, -6.5 -142/+118, -6 -153/+128
+  TOTAL: 136.5 O -113 / U -107 | open 136.5 | move 0
+  ALT TOTALS (O/U): 134.5 -142/+114, 135 -135/+109, 135.5 -128/+104, 136 -121/-102, 137 -108/-114, 137.5 -102/-121, 138 +104/-128, 138.5 +109/-134
 Thu 12/31 01:00 PM | North Carolina A&T @ Elon
   SPREAD: North Carolina A&T +7.5 (-106) / Elon -7.5 (-110) | open Elon -7.5 | move 0
   ALT SPREADS (Elon): -9.5 +128/-154, -9 +119/-142, -8.5 +109/-130, -8 -100/-118, -7 -124/+104, -6.5 -136/+114, -6 -149/+124, -5.5 -161/+134
@@ -279,10 +279,10 @@ Thu 12/31 03:00 PM | South Alabama @ Marshall
   TOTAL: 145.5 O -107 / U -113 | open 145.5 | move 0
   ALT TOTALS (O/U): 143.5 -134/+108, 144 -128/+103, 144.5 -121/-102, 145 -114/-108, 146 -102/-121, 146.5 +103/-128, 147 +109/-135, 147.5 +114/-142
 Thu 12/31 03:00 PM | Portland State @ Montana State
-  SPREAD: Portland State +7 (-106) / Montana State -7 (-110) | open Montana State -7 | move 0
-  ALT SPREADS (Montana State): -9 +129/-155, -8.5 +120/-143, -8 +110/-131, -7.5 +100/-119, -6.5 -123/+103, -6 -135/+113, -5.5 -148/+123, -5 -160/+133
-  TOTAL: 150 O -103 / U -118 | open 150 | move 0
-  ALT TOTALS (O/U): 148 -130/+105, 148.5 -123/-100, 149 -116/-106, 149.5 -110/-112, 150.5 +102/-126, 151 +108/-133, 151.5 +113/-140, 152 +119/-148
+  SPREAD: Portland State +7 (-108) / Montana State -7 (-108) | open Montana State -7 | move 0
+  ALT SPREADS (Montana State): -9 +131/-157, -8.5 +121/-145, -8 +111/-133, -7.5 +101/-120, -6.5 -122/+102, -6 -134/+112, -5.5 -146/+122, -5 -158/+132
+  TOTAL: 149 O -109 / U -111 | open 150 | move -1 | last line move 09:56 PM
+  ALT TOTALS (O/U): 147 -136/+110, 147.5 -129/+104, 148 -123/-100, 148.5 -116/-106, 149.5 -104/-119, 150 +102/-126, 150.5 +108/-133, 151 +114/-141
 Thu 12/31 03:00 PM | Florida International @ New Mexico State
   SPREAD: Florida International +3.5 (-117) / New Mexico State -3.5 (-100) | open New Mexico State -3.5 | move 0
   ALT SPREADS (New Mexico State): -5.5 +142/-171, -5 +131/-158, -4.5 +120/-144, -4 +110/-131, -3 -112/-106, -2.5 -123/+104, -2 -134/+113, -1.5 -146/+122
@@ -329,10 +329,10 @@ Thu 12/31 05:00 PM | Charlotte U @ Florida Atlantic
   TOTAL: 151.5 O -109 / U -113 | open 151.5 | move 0
   ALT TOTALS (O/U): 149.5 -137/+109, 150 -130/+104, 150.5 -123/-102, 151 -116/-108, 152 -104/-121, 152.5 +102/-128, 153 +107/-135, 153.5 +112/-142
 Thu 12/31 05:00 PM | Western Kentucky @ Kennesaw St
-  SPREAD: Western Kentucky -1 (-114) / Kennesaw St +1 (-104) | open Kennesaw St +1 | move 0
-  ALT SPREADS (Kennesaw St): -2 +125/-153, -1.5 +115/-140, -1 +109/-132, +1.5 -112/-108, +2 -124/+102, +2.5 -135/+111, +3 -147/+121
-  TOTAL: 161 O -113 / U -109 | open 161 | move 0
-  ALT TOTALS (O/U): 159 -142/+112, 159.5 -134/+107, 160 -128/+102, 160.5 -121/-104, 161.5 -107/-117, 162 -102/-124, 162.5 +104/-130, 163 +109/-138
+  SPREAD: Western Kentucky -1 (-115) / Kennesaw St +1 (-104) | open Kennesaw St +1 | move 0
+  ALT SPREADS (Kennesaw St): -2 +125/-153, -1.5 +115/-140, -1 +109/-132, +1.5 -112/-108, +2 -124/+102, +2.5 -135/+111, +3 -147/+120
+  TOTAL: 161 O -106 / U -116 | open 161 | move 0
+  ALT TOTALS (O/U): 159 -134/+106, 159.5 -127/+101, 160 -120/-105, 160.5 -113/-111, 161.5 -101/-124, 162 +104/-131, 162.5 +109/-138, 163 +115/-146
 Thu 12/31 06:00 PM | Connecticut @ Butler
   SPREAD: Connecticut -8.5 (-109) / Butler +8.5 (-109) | open Butler +8.5 | move 0
   ALT SPREADS (Butler): +6.5 +130/-160, +7 +121/-147, +7.5 +111/-135, +8 +101/-123, +9 -122/+100, +9.5 -134/+110, +10 -146/+120, +10.5 -159/+129
