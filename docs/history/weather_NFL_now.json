@@ -1,16 +1,16 @@
 {
-"checked_utc": "2026-12-31T16:34Z",
+"checked_utc": "2026-12-31T17:07Z",
 "failed": [],
 "games": {
 "2026_17_BAL_CIN": {
 "away": "BAL",
-"gust_mph": 5.6,
+"gust_mph": 6.3,
 "home": "CIN",
 "kick_utc": "2027-01-01T01:15Z",
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 30.7,
-"wind_mph": 1.5
+"wind_mph": 1.4
 },
 "2026_17_BUF_MIA": {
 "away": "BUF",
