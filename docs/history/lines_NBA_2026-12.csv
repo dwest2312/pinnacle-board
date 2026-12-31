@@ -4479,3 +4479,13 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T12:16:18+00:00,1642563208,Thu 12/31 12:10 PM,San Antonio Spurs,Charlotte Hornets,-9.0,-104,-108,208.0,101,-115
 2026-12-31T12:16:18+00:00,1642561460,Thu 12/31 02:10 PM,Milwaukee Bucks,Atlanta Hawks,10.5,-104,-108,228.5,-113,-101
 2026-12-31T12:16:18+00:00,1642561459,Thu 12/31 02:10 PM,Orlando Magic,Indiana Pacers,3.0,-113,100,218.0,-107,-107
+2026-12-31T12:32:25+00:00,1642561459,Thu 12/31 02:10 PM,Orlando Magic,Indiana Pacers,3.0,-109,-103,218.0,-107,-107
+2026-12-31T12:32:25+00:00,1642564790,Thu 12/31 07:10 PM,Miami Heat,Oklahoma City Thunder,2.5,-110,-102,228.5,-109,-105
+2026-12-31T12:40:29+00:00,1642563208,Thu 12/31 12:10 PM,San Antonio Spurs,Charlotte Hornets,-9.0,-104,-108,208.0,100,-115
+2026-12-31T12:40:29+00:00,1642563209,Thu 12/31 02:10 PM,Los Angeles Clippers,Cleveland Cavaliers,11.5,-106,-106,229.5,-104,-110
+2026-12-31T12:40:29+00:00,1642561459,Thu 12/31 02:10 PM,Orlando Magic,Indiana Pacers,3.0,-109,-103,218.0,-110,-104
+2026-12-31T12:56:36+00:00,1642563209,Thu 12/31 02:10 PM,Los Angeles Clippers,Cleveland Cavaliers,11.5,-106,-106,229.5,-105,-109
+2026-12-31T12:56:36+00:00,1642561459,Thu 12/31 02:10 PM,Orlando Magic,Indiana Pacers,3.0,-109,-103,218.0,-108,-106
+2026-12-31T12:56:36+00:00,1642563211,Thu 12/31 03:10 PM,Denver Nuggets,Minnesota Timberwolves,-2.5,101,-114,230.0,-108,-106
+2026-12-31T12:56:36+00:00,1642564776,Thu 12/31 05:10 PM,Brooklyn Nets,Sacramento Kings,-5.0,-103,-109,225.0,-107,-107
+2026-12-31T12:56:36+00:00,1642566470,Thu 12/31 08:10 PM,New York Knicks,Phoenix Suns,-2.0,-111,-101,214.0,-106,-108
