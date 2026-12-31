@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 31, 02:44 PM CT
+PINNACLE BOARD - updated Thu Dec 31, 02:52 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
   SPREAD: Baltimore Ravens +11.5 (-115) / Cincinnati Bengals -11.5 (+104) | open Cincinnati Bengals -7.5 | move -4 | last line move 06:43 PM
-  ALT SPREADS (Cincinnati Bengals): -14 +144/-165, -13.5 +128/-147, -13 +120/-137, -12.5 +112/-126, -12 +108/-120, -11 -103/-108, -10.5 -110/-102, -10 -122/+108, -9.5 -135/+119, -9 -141/+123
+  ALT SPREADS (Cincinnati Bengals): -14 +144/-165, -13.5 +128/-147, -13 +120/-137, -12.5 +112/-126, -12 +108/-120, -11 -103/-108, -10.5 -110/-102, -10 -122/+108, -9.5 -135/+119, -9 -140/+123
   TOTAL: 51.5 O -106 / U -106 | open 50.5 | move +1 | last line move 10:52 PM
-  ALT TOTALS (O/U): 49 -152/+132, 49.5 -142/+123, 50 -132/+115, 50.5 -124/+108, 51 -115/+101, 52 +101/-116, 52.5 +109/-125, 53 +116/-133, 53.5 +124/-143, 54 +132/-153
+  ALT TOTALS (O/U): 49 -153/+132, 49.5 -143/+124, 50 -133/+116, 50.5 -124/+108, 51 -116/+101, 52 +101/-115, 52.5 +108/-124, 53 +115/-133, 53.5 +124/-142, 54 +132/-152
 Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars
   SPREAD: Washington Commanders +7 (-121) / Jacksonville Jaguars -7 (+107) | open Jacksonville Jaguars -7 | move 0
   ALT SPREADS (Jacksonville Jaguars): -9.5 +141/-165, -9 +137/-161, -8.5 +132/-155, -8 +127/-146, -7.5 +119/-135, -6.5 -105/-108, -6 -114/-100, -5.5 -123/+106, -5 -129/+112, -4.5 -136/+118
@@ -64,10 +64,10 @@ Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals
   TOTAL: 46.5 O -113 / U -103 | open 46.5 | move 0
   ALT TOTALS (O/U): 44 -163/+136, 44.5 -153/+127, 45 -142/+119, 45.5 -133/+111, 46 -123/+104, 47 -106/-112, 47.5 +101/-121, 48 +108/-129, 48.5 +116/-138, 49 +124/-148
 Sun 01/03 03:25 PM | Detroit Lions @ Chicago Bears
-  SPREAD: Detroit Lions +5.5 (-102) / Chicago Bears -5.5 (-110) | open Chicago Bears -4.5 | move -1 | last line move 07:09 AM
-  ALT SPREADS (Chicago Bears): -8 +138/-162, -7.5 +131/-153, -7 +119/-138, -6.5 +107/-122, -6 -102/-112, -5 -116/+102, -4.5 -123/+107, -4 -133/+115, -3.5 -143/+123, -3 -168/+143
-  TOTAL: 49.5 O -112 / U -104 | open 50.5 | move -1 | last line move 11:32 AM
-  ALT TOTALS (O/U): 47 -162/+135, 47.5 -152/+126, 48 -141/+118, 48.5 -132/+111, 49 -123/+103, 50 -105/-113, 50.5 +102/-121, 51 +109/-130, 51.5 +117/-139, 52 +124/-149
+  SPREAD: Detroit Lions +5.5 (-102) / Chicago Bears -5.5 (-111) | open Chicago Bears -4.5 | move -1 | last line move 07:09 AM
+  ALT SPREADS (Chicago Bears): -8 +138/-162, -7.5 +131/-153, -7 +119/-138, -6.5 +107/-122, -6 -102/-112, -5 -116/+103, -4.5 -123/+108, -4 -133/+115, -3.5 -143/+123, -3 -168/+143
+  TOTAL: 49.5 O -110 / U -106 | open 50.5 | move -1 | last line move 11:32 AM
+  ALT TOTALS (O/U): 47 -159/+132, 47.5 -149/+124, 48 -138/+116, 48.5 -129/+109, 49 -120/+101, 50 -103/-115, 50.5 +104/-124, 51 +111/-132, 51.5 +119/-142, 52 +127/-152
 Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers
   SPREAD: Philadelphia Eagles +17.5 (-123) / San Francisco 49ers -17.5 (+110) | open San Francisco 49ers -17.5 | move 0
   ALT SPREADS (San Francisco 49ers): -20 +143/-167, -19.5 +133/-155, -19 +129/-150, -18.5 +125/-144, -18 +118/-134, -17 +101/-114, -16.5 -109/-106, -16 -112/-103, -15.5 -116/+100, -15 -123/+107
@@ -80,6 +80,6 @@ Sun 01/03 07:20 PM | Denver Broncos @ New England Patriots
   ALT TOTALS (O/U): 36 -159/+132, 36.5 -149/+124, 37 -139/+116, 37.5 -130/+109, 38 -121/+101, 39 -103/-115, 39.5 +104/-124, 40 +111/-132, 40.5 +119/-142, 41 +126/-152
 Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers
   SPREAD: Houston Texans +3.5 (-108) / Green Bay Packers -3.5 (-104) | open Green Bay Packers -4.5 | move +1 | last line move 03:39 PM
-  ALT SPREADS (Green Bay Packers): -6 +132/-154, -5.5 +122/-142, -5 +117/-135, -4.5 +111/-127, -4 +104/-118, -3 -126/+111, -2.5 -151/+131, -2 -160/+137, -1.5 -168/+143, -1 -177/+150
-  TOTAL: 41.5 O -104 / U -113 | open 45 | move -3.5 | last line move 11:00 AM
-  ALT TOTALS (O/U): 39 -149/+124, 39.5 -139/+117, 40 -130/+109, 40.5 -121/+102, 41 -113/-105, 42 +103/-123, 42.5 +111/-132, 43 +118/-141, 43.5 +127/-152, 44 +135/-162
+  ALT SPREADS (Green Bay Packers): -6 +133/-155, -5.5 +123/-143, -5 +117/-136, -4.5 +112/-128, -4 +104/-118, -3 -125/+110, -2.5 -150/+130, -2 -159/+136, -1.5 -167/+143, -1 -176/+149
+  TOTAL: 41.5 O -103 / U -113 | open 45 | move -3.5 | last line move 11:00 AM
+  ALT TOTALS (O/U): 39 -149/+124, 39.5 -139/+116, 40 -130/+109, 40.5 -121/+102, 41 -113/-105, 42 +103/-123, 42.5 +111/-132, 43 +118/-141, 43.5 +127/-152, 44 +135/-163
