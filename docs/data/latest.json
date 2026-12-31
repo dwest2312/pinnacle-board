@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-31T08:46:35+00:00",
- "updated_ct": "Thu Dec 31, 02:46 AM CT",
+ "updated_utc": "2026-12-31T08:54:39+00:00",
+ "updated_ct": "Thu Dec 31, 02:54 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = the one Pinnacle shows as main; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
@@ -5688,64 +5688,64 @@
     }
    ],
    "total": 208.0,
-   "over_price": -107,
-   "under_price": -107,
+   "over_price": -105,
+   "under_price": -109,
    "open_total": 208.5,
    "open_over_price": -105,
    "open_under_price": -109,
    "total_move": -0.5,
-   "total_changes": 7,
+   "total_changes": 8,
    "total_last_line_move_ct": "02:14 AM",
    "alt_totals": [
     {
      "total": 205.5,
-     "over_price": -138,
-     "under_price": 118
+     "over_price": -136,
+     "under_price": 116
     },
     {
      "total": 206.0,
-     "over_price": -132,
-     "under_price": 113
+     "over_price": -130,
+     "under_price": 111
     },
     {
      "total": 206.5,
-     "over_price": -125,
-     "under_price": 107
+     "over_price": -123,
+     "under_price": 106
     },
     {
      "total": 207.0,
-     "over_price": -120,
-     "under_price": 102
+     "over_price": -118,
+     "under_price": 101
     },
     {
      "total": 207.5,
-     "over_price": -114,
-     "under_price": -103
+     "over_price": -112,
+     "under_price": -104
     },
     {
      "total": 208.5,
-     "over_price": -103,
-     "under_price": -113
+     "over_price": -101,
+     "under_price": -115
     },
     {
      "total": 209.0,
-     "over_price": 102,
-     "under_price": -119
+     "over_price": 104,
+     "under_price": -121
     },
     {
      "total": 209.5,
-     "over_price": 107,
-     "under_price": -125
+     "over_price": 109,
+     "under_price": -127
     },
     {
      "total": 210.0,
-     "over_price": 112,
-     "under_price": -132
+     "over_price": 114,
+     "under_price": -134
     },
     {
      "total": 210.5,
-     "over_price": 117,
-     "under_price": -137
+     "over_price": 119,
+     "under_price": -139
     }
    ]
   },
