@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="300">
+<title>Pinnacle CBB Props</title><style>body{font:14px/1.35 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#111;background:#fafafa}
+header{position:sticky;top:0;background:#fafafa;padding:12px 16px 0;z-index:3;border-bottom:1px solid #ddd}
+main{padding:0 16px 24px} h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:18px 0 6px} .meta{color:#555;font-size:13px}
+nav.tabs{display:flex;gap:4px;margin-top:10px;flex-wrap:wrap} nav.tabs a{padding:7px 14px;border:1px solid #ccc;border-bottom:none;border-radius:6px 6px 0 0;text-decoration:none;color:#222;background:#eee}
+nav.tabs a.on{background:#222;color:#fff;border-color:#222}
+table.main{border-collapse:collapse;width:100%;background:#fff} table.main>tbody>tr>td,table.main th{border:1px solid #ddd;padding:4px 6px;vertical-align:top;white-space:nowrap}
+table.main th{background:#222;color:#fff;text-align:left} tr.big>td{background:#fff6d6}
+.up{color:#0a7d2c;font-weight:600} .dn{color:#b3261e;font-weight:600} .z{color:#999} .live{color:#b3261e}
+small{color:#777} a{color:#0645ad} details{margin-top:4px} summary{cursor:pointer;color:#0645ad;font-size:12px}
+.alts{display:flex;gap:10px;margin-top:4px} table.alt{border-collapse:collapse;font-size:12px} table.alt td,table.alt th{border:1px solid #e3e3e3;padding:2px 6px;background:#fcfcfc;color:#222;font-weight:normal}
+table.alt th{background:#f0f0f0} .filt{margin:8px 0} .filt input,.filt select{padding:5px 8px;font-size:14px}</style></head><body>
+<header><h1>Pinnacle Board</h1><div class="meta">Updated Wed Dec 30, 06:35 PM CT · main = most evenly priced number · Open = first number this board recorded · highlighted: spread moved ≥1 or total ≥1.5 · alt lines within 3 points
+· <a href="cbb-props.txt">plain text</a> · <a href="data/latest.json">JSON</a></div>
+<nav class="tabs"><a class="" href="index.html">All</a><a class="" href="nfl.html">NFL</a><a class="" href="cfb.html">College Football</a><a class="" href="nba.html">NBA</a><a class="" href="cbb.html">College Basketball</a><a class="" href="nfl-props.html">NFL Props</a><a class="" href="nba-props.html">NBA Props</a><a class="" href="cfb-props.html">CFB Props</a><a class="on" href="cbb-props.html">CBB Props</a></nav></header><main><p class=meta>0 props · highlighted: line moved ≥1</p><div class=filt><input id=q placeholder="Search player or team" oninput="f()"> <select id=st onchange="f()"><option value="">All stats</option></select></div><script>function f(){const q=document.getElementById("q").value.toLowerCase(),s=document.getElementById("st").value;document.querySelectorAll("tr[data-stat]").forEach(r=>{r.style.display=((!s||r.dataset.stat===s)&&(!q||r.dataset.player.includes(q)))?"":"none"});document.querySelectorAll("main h2").forEach(h=>{const t=h.nextElementSibling;h.style.display=t.querySelectorAll("tr[data-stat]:not([style*=none])").length?"":"none";t.style.display=h.style.display})}</script><p>No props posted.</p></main></body></html>
