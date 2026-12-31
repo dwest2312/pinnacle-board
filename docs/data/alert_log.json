@@ -911,6 +911,10 @@
 "line": 206.5,
 "price": -105,
 "sent": "2026-12-31T16:02:11+00:00",
-"title": "Under 206.5, Spurs at Hornets"
+"title": "Under 206.5, Spurs at Hornets",
+"last": [
+206.5,
+-105
+]
 }
 }
