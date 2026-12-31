@@ -734,7 +734,7 @@
 "title": "Bengals -11, Ravens at Bengals",
 "last": [
 -11.5,
--102
+104
 ]
 },
 "1642561461|total|move|False": {
@@ -878,7 +878,7 @@
 "title": "Under 228.5, Heat at Thunder",
 "last": [
 227.0,
--103
+-112
 ]
 },
 "1642564671|spread|move|False": {
@@ -916,5 +916,19 @@
 206.5,
 -105
 ]
+},
+"1642701778|prop|False": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Samaje Perine",
+"side": "under",
+"line": 35.5,
+"price": -139,
+"sent": "2026-12-31T16:18:21+00:00",
+"title": "Samaje Perine under 35.5 rushing yards"
 }
 }
