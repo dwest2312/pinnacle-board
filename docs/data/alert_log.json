@@ -970,5 +970,19 @@
 70.5,
 -132
 ]
+},
+"1642563209|total|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Los Angeles Clippers",
+"h": "Cleveland Cavaliers",
+"t": "2026-12-31T20:10:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 231.0,
+"price": -108,
+"sent": "2026-12-31T19:47:41+00:00",
+"title": "Over 231, Clippers at Cavaliers"
 }
 }
