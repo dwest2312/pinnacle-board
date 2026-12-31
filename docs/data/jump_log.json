@@ -4195,7 +4195,7 @@
 "at": "2026-12-30T19:12:54+00:00",
 "last": [
 18.5,
--119
+-136
 ]
 },
 "1642701730|jump|over": {
@@ -4975,6 +4975,44 @@
 "last": [
 54.5,
 -120
+]
+},
+"1642768351|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Los Angeles Lakers",
+"h": "New Orleans Pelicans",
+"t": "2027-01-01T01:10:00Z",
+"what": "Points",
+"p": "Jeremiah Fears",
+"side": "over",
+"line": 17.5,
+"price": -120,
+"f": 0.5101,
+"open": 14.5,
+"at": "2026-12-31T19:23:31+00:00",
+"last": [
+17.5,
+-120
+]
+},
+"1642768333|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Los Angeles Lakers",
+"h": "New Orleans Pelicans",
+"t": "2027-01-01T01:10:00Z",
+"what": "Points",
+"p": "Jalen Green",
+"side": "over",
+"line": 16.5,
+"price": -130,
+"f": 0.5282,
+"open": 14.5,
+"at": "2026-12-31T19:23:31+00:00",
+"last": [
+16.5,
+-130
 ]
 }
 }
