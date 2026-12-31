@@ -893,6 +893,10 @@
 "line": 10.5,
 "price": -103,
 "sent": "2026-12-31T15:13:52+00:00",
-"title": "Pelicans +10.5, Lakers at Pelicans"
+"title": "Pelicans +10.5, Lakers at Pelicans",
+"last": [
+10.5,
+-103
+]
 }
 }
