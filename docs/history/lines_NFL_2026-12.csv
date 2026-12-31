@@ -1746,3 +1746,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T06:05:31+00:00,1642371473,Sun 01/03 12:00 PM,New Orleans Saints,Atlanta Falcons,-3.0,112,-126,45.0,-119,102
 2026-12-31T06:29:40+00:00,1642345103,Sat 01/02 03:30 PM,Washington Commanders,Jacksonville Jaguars,7.0,-117,104,44.0,102,-119
 2026-12-31T06:29:40+00:00,1642362392,Sun 01/03 12:00 PM,Indianapolis Colts,Cleveland Browns,6.0,-106,-106,41.0,-116,-101
+2026-12-31T08:22:27+00:00,1642327016,Sat 01/02 07:00 PM,Kansas City Chiefs,Los Angeles Chargers,-7.5,-107,-105,44.0,-102,-114
+2026-12-31T08:30:30+00:00,1642327016,Sat 01/02 07:00 PM,Kansas City Chiefs,Los Angeles Chargers,-7.5,-105,-107,44.0,-102,-114
+2026-12-31T08:30:30+00:00,1642371469,Sun 01/03 12:00 PM,Seattle Seahawks,Carolina Panthers,-3.5,-105,-107,45.5,-107,-109
