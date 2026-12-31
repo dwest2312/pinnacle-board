@@ -8636,3 +8636,7 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T22:20:49+00:00,1642566469,Thu 12/31 06:00 PM,Connecticut,Butler,-9.5,-108,-108,144.0,-119,-101
 2026-12-31T22:20:49+00:00,1642564682,Thu 12/31 07:30 PM,Tennessee State,Southern Indiana,-9.0,-105,-111,149.5,-110,-110
 2026-12-31T22:20:49+00:00,1642564796,Thu 12/31 08:00 PM,Cal Irvine,Long Beach State,-10.0,-105,-112,141.5,-118,-102
+2026-12-31T22:36:55+00:00,1642564783,Thu 12/31 05:00 PM,Western Kentucky,Kennesaw St,-1.0,-113,-104,156.5,-113,-107
+2026-12-31T22:36:55+00:00,1642566469,Thu 12/31 06:00 PM,Connecticut,Butler,-9.5,-115,-102,144.0,-105,-115
+2026-12-31T22:53:00+00:00,1642564783,Thu 12/31 05:00 PM,Western Kentucky,Kennesaw St,-1.0,-113,-104,156.5,-116,-104
+2026-12-31T22:53:00+00:00,1642564796,Thu 12/31 08:00 PM,Cal Irvine,Long Beach State,-10.0,-101,-116,141.5,-119,-102

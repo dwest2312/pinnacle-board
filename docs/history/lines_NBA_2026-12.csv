@@ -4608,3 +4608,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T22:20:49+00:00,1642564776,Thu 12/31 05:10 PM,Brooklyn Nets,Sacramento Kings,-5.0,-110,-103,224.5,-112,-102
 2026-12-31T22:20:49+00:00,1642564790,Thu 12/31 07:10 PM,Miami Heat,Oklahoma City Thunder,2.5,-107,-103,226.0,-110,-103
 2026-12-31T22:20:49+00:00,1642566470,Thu 12/31 08:10 PM,New York Knicks,Phoenix Suns,2.0,-107,-105,212.5,-101,-113
+2026-12-31T22:44:57+00:00,1642564776,Thu 12/31 05:10 PM,Brooklyn Nets,Sacramento Kings,-5.0,-111,-101,224.5,-112,-103
+2026-12-31T22:44:57+00:00,1642566470,Thu 12/31 08:10 PM,New York Knicks,Phoenix Suns,2.0,-107,-105,212.5,100,-115
