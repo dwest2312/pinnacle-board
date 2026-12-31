@@ -860,7 +860,7 @@
 "title": "Justice Hill over 2.5 receptions",
 "last": [
 2.5,
--139
+-141
 ]
 },
 "1642564790|total|move|False": {
@@ -934,5 +934,33 @@
 30.5,
 -113
 ]
+},
+"1642701700|prop|True": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Passing Yards",
+"p": "Jacoby Brissett",
+"side": "over",
+"line": 236.5,
+"price": -138,
+"sent": "2026-12-31T16:50:34+00:00",
+"title": "Jacoby Brissett over 236.5 passing yards"
+},
+"1642701790|prop|False": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Tee Higgins",
+"side": "under",
+"line": 70.5,
+"price": -133,
+"sent": "2026-12-31T16:50:34+00:00",
+"title": "Tee Higgins under 70.5 receiving yards"
 }
 }
