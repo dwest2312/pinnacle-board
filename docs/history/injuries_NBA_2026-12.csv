@@ -735,3 +735,6 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-31T23:25:31+00:00,HOU,Kevin Durant,F,Off report,,,,
 2026-12-31T23:25:31+00:00,PHI,Joel Embiid,C,Off report,,,,
 2026-12-31T23:25:31+00:00,PHI,LeBron James,F,Off report,,,,
+2026-12-31T23:57:45+00:00,MIA,Tim Hardaway Jr.,G,Out,Illness,,2027-01-02,2026-12-31T23:37Z
+2026-12-31T23:57:45+00:00,NY,Jalen Brunson,G,Day-To-Day,,,,2026-12-31T20:04Z
+2026-12-31T23:57:45+00:00,WSH,Draymond Green,PF,Out,Not Injury Related,,2027-01-05,2026-12-31T23:28Z

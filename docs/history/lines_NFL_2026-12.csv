@@ -1795,3 +1795,7 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T22:53:00+00:00,1642362392,Sun 01/03 12:00 PM,Indianapolis Colts,Cleveland Browns,6.5,101,-114,41.0,-121,103
 2026-12-31T22:53:00+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.0,-124,110,41.0,-106,-110
 2026-12-31T23:09:07+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,17.0,-125,111,41.0,-102,-115
+2026-12-31T23:41:18+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,11.5,-115,104,51.5,-102,-110
+2026-12-31T23:57:22+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,11.5,-115,104,51.5,-106,-106
+2026-12-31T23:57:22+00:00,1642371471,Sun 01/03 12:00 PM,Buffalo Bills,Miami Dolphins,-17.0,105,-119,44.0,-110,-106
+2026-12-31T23:57:22+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,16.0,-107,-105,39.5,-107,-109
