@@ -4727,7 +4727,64 @@
 "at": "2026-12-31T15:54:08+00:00",
 "last": [
 24.5,
+-119
+]
+},
+"1642701778|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Samaje Perine",
+"side": "under",
+"line": 30.5,
+"price": -113,
+"f": 0.5021,
+"open": 35.5,
+"at": "2026-12-31T16:34:26+00:00",
+"last": [
+30.5,
+-113
+]
+},
+"1642725319|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Rush Attempts",
+"p": "Samaje Perine",
+"side": "under",
+"line": 8.5,
+"price": -122,
+"f": 0.5199,
+"open": 9.5,
+"at": "2026-12-31T16:34:26+00:00",
+"last": [
+8.5,
 -122
+]
+},
+"1642701784|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Baltimore Ravens",
+"h": "Cincinnati Bengals",
+"t": "2027-01-01T01:15:00Z",
+"what": "Receiving Yards",
+"p": "Samaje Perine",
+"side": "under",
+"line": 7.5,
+"price": -114,
+"f": 0.5042,
+"open": 9.5,
+"at": "2026-12-31T16:34:26+00:00",
+"last": [
+7.5,
+-114
 ]
 }
 }
