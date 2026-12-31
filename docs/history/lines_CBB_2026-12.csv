@@ -8117,3 +8117,8 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T00:59:18+00:00,1642563220,Wed 12/30 07:00 PM,Louisville,Virginia Tech,-1.0,-110,-106,146.0,-101,-120
 2026-12-31T00:59:18+00:00,1642561466,Wed 12/30 08:00 PM,Lindenwood,SIU Edwardsville,6.0,-109,-107,138.5,-109,-111
 2026-12-31T01:15:25+00:00,1642561466,Wed 12/30 08:00 PM,Lindenwood,SIU Edwardsville,6.0,-111,-105,138.5,-109,-111
+2026-12-31T01:31:31+00:00,1642561466,Wed 12/30 08:00 PM,Lindenwood,SIU Edwardsville,6.0,-112,-104,138.5,-111,-109
+2026-12-31T01:31:31+00:00,1642560702,Wed 12/30 08:00 PM,Morehead State,Tennessee Martin,10.0,-104,-112,141.5,-114,-107
+2026-12-31T01:47:35+00:00,1642561468,Wed 12/30 08:30 PM,East Carolina,Memphis,17.5,-116,-101,157.0,-114,-106
+2026-12-31T01:55:38+00:00,1642561466,Wed 12/30 08:00 PM,Lindenwood,SIU Edwardsville,6.0,-110,-106,139.5,-117,-104
+2026-12-31T01:55:38+00:00,1642560702,Wed 12/30 08:00 PM,Morehead State,Tennessee Martin,10.0,-104,-112,141.5,-108,-113
