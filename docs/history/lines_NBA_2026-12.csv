@@ -4566,3 +4566,11 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T17:46:57+00:00,1642564671,Thu 12/31 07:10 PM,Los Angeles Lakers,New Orleans Pelicans,-10.5,-109,-103,226.5,-111,-103
 2026-12-31T18:03:02+00:00,1642563208,Thu 12/31 12:10 PM,San Antonio Spurs,Charlotte Hornets,-9.0,-102,-108,205.5,-107,-105
 2026-12-31T18:03:02+00:00,1642563211,Thu 12/31 03:10 PM,Denver Nuggets,Minnesota Timberwolves,-2.0,-104,-106,230.5,-106,-106
+2026-12-31T18:19:08+00:00,1642563209,Thu 12/31 02:10 PM,Los Angeles Clippers,Cleveland Cavaliers,11.5,-103,-109,229.5,-107,-107
+2026-12-31T18:19:08+00:00,1642564671,Thu 12/31 07:10 PM,Los Angeles Lakers,New Orleans Pelicans,-10.5,-102,-110,226.5,-111,-103
+2026-12-31T18:19:08+00:00,1642564790,Thu 12/31 07:10 PM,Miami Heat,Oklahoma City Thunder,2.5,-111,101,227.0,-101,-111
+2026-12-31T18:27:12+00:00,1642561460,Thu 12/31 02:10 PM,Milwaukee Bucks,Atlanta Hawks,10.5,-103,-107,228.5,-108,-104
+2026-12-31T18:27:12+00:00,1642563211,Thu 12/31 03:10 PM,Denver Nuggets,Minnesota Timberwolves,-2.0,-104,-106,230.5,-102,-110
+2026-12-31T18:43:16+00:00,1642561460,Thu 12/31 02:10 PM,Milwaukee Bucks,Atlanta Hawks,10.5,-103,-107,228.5,-105,-107
+2026-12-31T18:43:16+00:00,1642563211,Thu 12/31 03:10 PM,Denver Nuggets,Minnesota Timberwolves,-2.0,-104,-106,230.5,101,-114
+2026-12-31T18:43:16+00:00,1642566470,Thu 12/31 08:10 PM,New York Knicks,Phoenix Suns,-2.5,-107,-105,213.0,-118,103
