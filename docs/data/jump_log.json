@@ -5014,5 +5014,24 @@
 16.5,
 -130
 ]
+},
+"1642767717|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Los Angeles Clippers",
+"h": "Cleveland Cavaliers",
+"t": "2026-12-31T20:10:00Z",
+"what": "Points",
+"p": "Darius Garland",
+"side": "under",
+"line": 16.5,
+"price": -122,
+"f": 0.5142,
+"open": 17.5,
+"at": "2026-12-31T20:03:48+00:00",
+"last": [
+16.5,
+-122
+]
 }
 }
