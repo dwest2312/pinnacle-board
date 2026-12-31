@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Thu Dec 31, 04:39 AM CT
+PINNACLE BOARD - updated Thu Dec 31, 04:47 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (13 games) ==
+== NBA (15 games) ==
 Wed 12/30 06:10 PM | New Orleans Pelicans @ Detroit Pistons
   SPREAD: New Orleans Pelicans +10.5 (-105) / Detroit Pistons -10.5 (-105) | open Detroit Pistons -9.5 | move -1 | last line move 06:11 PM
   ALT SPREADS (Detroit Pistons): -13 +136/-155, -12.5 +127/-144, -12 +119/-134, -11.5 +111/-125, -11 +102/-115, -10 -116/+103, -9.5 -126/+112, -9 -135/+120, -8.5 -145/+128, -8 -156/+138
@@ -58,6 +58,11 @@ Thu 12/31 03:10 PM | Denver Nuggets @ Minnesota Timberwolves
   ALT SPREADS (Minnesota Timberwolves): +1 +112/-129, +1.5 +107/-123, +2 -101/-113, +3 -120/+105, +3.5 -130/+114, +4 -140/+122, +4.5 -151/+130, +5 -162/+140
   TOTAL: 231 O -102 / U -112 | open 229.5 | move +1.5 | last line move 10:53 PM
   ALT TOTALS (O/U): 228.5 -130/+111, 229 -125/+107, 229.5 -119/+102, 230 -114/-103, 230.5 -108/-108, 231.5 +101/-118, 232 +106/-124, 232.5 +111/-130, 233 +117/-137, 233.5 +121/-142
+Thu 12/31 05:10 PM | Brooklyn Nets @ Sacramento Kings
+  SPREAD: Brooklyn Nets -5 (-108) / Sacramento Kings +5 (-104) | open Sacramento Kings +5 | move 0
+  ALT SPREADS (Sacramento Kings): +2.5 +139/-161, +3 +129/-149, +3.5 +121/-139, +4 +113/-129, +4.5 +104/-119, +5.5 -114/-100, +6 -124/+108, +6.5 -133/+116, +7 -143/+124, +7.5 -153/+133
+  TOTAL: 225 O -107 / U -107 | open 225 | move 0
+  ALT TOTALS (O/U): 222.5 -136/+116, 223 -131/+112, 223.5 -124/+106, 224 -119/+102, 224.5 -113/-103, 225.5 -103/-113, 226 +102/-119, 226.5 +106/-124, 227 +112/-131, 227.5 +117/-137
 Thu 12/31 07:10 PM | Los Angeles Lakers @ New Orleans Pelicans
   SPREAD: Los Angeles Lakers -12 (-107) / New Orleans Pelicans +12 (-105) | open New Orleans Pelicans +12 | move 0
   ALT SPREADS (New Orleans Pelicans): +9.5 +137/-158, +10 +128/-147, +10.5 +119/-137, +11 +111/-128, +11.5 +103/-118, +12.5 -116/+101, +13 -125/+109, +13.5 -135/+117, +14 -145/+125, +14.5 -155/+134
@@ -68,3 +73,8 @@ Thu 12/31 07:10 PM | Miami Heat @ Oklahoma City Thunder
   ALT SPREADS (Oklahoma City Thunder): -5 +134/-155, -4.5 +125/-145, -4 +117/-135, -3.5 +109/-125, -3 +101/-116, -2 -118/+103, -1.5 -128/+111, -1 -134/+117
   TOTAL: 230 O -101 / U -113 | open 230 | move 0
   ALT TOTALS (O/U): 227.5 -129/+110, 228 -123/+105, 228.5 -117/+100, 229 -112/-104, 229.5 -107/-109, 230.5 +102/-120, 231 +107/-125, 231.5 +112/-131, 232 +118/-138, 232.5 +122/-143
+Thu 12/31 08:10 PM | New York Knicks @ Phoenix Suns
+  SPREAD: New York Knicks -2 (-110) / Phoenix Suns +2 (-102) | open Phoenix Suns +2 | move 0
+  ALT SPREADS (Phoenix Suns): -1 +123/-141, +1 +111/-128, +1.5 +106/-121, +2.5 -112/-102, +3 -122/+106, +3.5 -131/+114, +4 -140/+122, +4.5 -151/+131
+  TOTAL: 214 O -104 / U -110 | open 214 | move 0
+  ALT TOTALS (O/U): 211.5 -133/+113, 212 -127/+109, 212.5 -121/+103, 213 -115/-101, 213.5 -110/-106, 214.5 -100/-117, 215 +105/-122, 215.5 +109/-128, 216 +115/-135, 216.5 +120/-141
