@@ -4843,5 +4843,62 @@
 1.5,
 -170
 ]
+},
+"1642768207|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Denver Nuggets",
+"h": "Minnesota Timberwolves",
+"t": "2026-12-31T21:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Nikola Jokic",
+"side": "over",
+"line": 46.5,
+"price": -118,
+"f": 0.5061,
+"open": 45.5,
+"at": "2026-12-31T17:46:57+00:00",
+"last": [
+46.5,
+-118
+]
+},
+"1642767570|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "San Antonio Spurs",
+"h": "Charlotte Hornets",
+"t": "2026-12-31T18:10:00Z",
+"what": "Threes Made",
+"p": "Naz Reid",
+"side": "under",
+"line": 2.5,
+"price": -138,
+"f": 0.5419,
+"open": 3.5,
+"at": "2026-12-31T17:46:57+00:00",
+"last": [
+2.5,
+-138
+]
+},
+"1642767549|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "San Antonio Spurs",
+"h": "Charlotte Hornets",
+"t": "2026-12-31T18:10:00Z",
+"what": "Threes Made",
+"p": "Grayson Allen",
+"side": "under",
+"line": 2.5,
+"price": -120,
+"f": 0.5101,
+"open": 3.5,
+"at": "2026-12-31T17:46:57+00:00",
+"last": [
+2.5,
+-120
+]
 }
 }
