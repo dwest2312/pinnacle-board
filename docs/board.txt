@@ -1,13 +1,13 @@
-PINNACLE BOARD - updated Thu Dec 31, 05:49 PM CT
+PINNACLE BOARD - updated Thu Dec 31, 05:57 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NFL (16 games) ==
 Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
   SPREAD: Baltimore Ravens +11.5 (-115) / Cincinnati Bengals -11.5 (+104) | open Cincinnati Bengals -7.5 | move -4 | last line move 06:43 PM
-  ALT SPREADS (Cincinnati Bengals): -14 +144/-165, -13.5 +128/-147, -13 +120/-137, -12.5 +112/-126, -12 +108/-120, -11 -103/-108, -10.5 -110/-102, -10 -122/+108, -9.5 -136/+119, -9 -141/+123
-  TOTAL: 51.5 O -102 / U -110 | open 50.5 | move +1 | last line move 10:52 PM
-  ALT TOTALS (O/U): 49 -146/+127, 49.5 -137/+119, 50 -128/+111, 50.5 -119/+104, 51 -111/-103, 52 +105/-120, 52.5 +113/-129, 53 +120/-138, 53.5 +129/-149, 54 +137/-159
+  ALT SPREADS (Cincinnati Bengals): -14 +144/-165, -13.5 +128/-146, -13 +120/-137, -12.5 +112/-126, -12 +108/-120, -11 -103/-108, -10.5 -111/-102, -10 -123/+108, -9.5 -136/+119, -9 -141/+124
+  TOTAL: 51.5 O -106 / U -106 | open 50.5 | move +1 | last line move 10:52 PM
+  ALT TOTALS (O/U): 49 -152/+132, 49.5 -143/+124, 50 -133/+116, 50.5 -124/+108, 51 -116/+101, 52 +101/-116, 52.5 +108/-124, 53 +116/-133, 53.5 +124/-143, 54 +132/-153
 Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars
   SPREAD: Washington Commanders +7 (-121) / Jacksonville Jaguars -7 (+107) | open Jacksonville Jaguars -7 | move 0
   ALT SPREADS (Jacksonville Jaguars): -9.5 +141/-165, -9 +137/-161, -8.5 +132/-155, -8 +127/-146, -7.5 +119/-135, -6.5 -105/-108, -6 -114/-100, -5.5 -123/+106, -5 -129/+112, -4.5 -136/+118
@@ -39,10 +39,10 @@ Sun 01/03 12:00 PM | New York Giants @ Dallas Cowboys
   TOTAL: 53.5 O -111 / U -105 | open 53.5 | move 0
   ALT TOTALS (O/U): 51 -160/+133, 51.5 -150/+125, 52 -139/+117, 52.5 -130/+109, 53 -121/+102, 54 -104/-114, 54.5 +103/-123, 55 +110/-131, 55.5 +118/-141, 56 +126/-151
 Sun 01/03 12:00 PM | Buffalo Bills @ Miami Dolphins
-  SPREAD: Buffalo Bills -17 (+106) / Miami Dolphins +17 (-119) | open Miami Dolphins +15.5 | move +1.5 | last line move 04:11 PM
-  ALT SPREADS (Miami Dolphins): +14.5 +110/-127, +15 +105/-122, +15.5 +100/-116, +16 -104/-110, +16.5 -108/-105, +17.5 -130/+115, +18 -139/+121, +18.5 -148/+127, +19 -154/+132, +19.5 -159/+136
-  TOTAL: 44 O -103 / U -113 | open 46.5 | move -2.5 | last line move 04:11 PM
-  ALT TOTALS (O/U): 41.5 -149/+124, 42 -139/+116, 42.5 -130/+109, 43 -121/+102, 43.5 -113/-105, 44.5 +103/-123, 45 +111/-132, 45.5 +118/-141, 46 +127/-152, 46.5 +135/-163
+  SPREAD: Buffalo Bills -17 (+105) / Miami Dolphins +17 (-119) | open Miami Dolphins +15.5 | move +1.5 | last line move 04:11 PM
+  ALT SPREADS (Miami Dolphins): +14.5 +110/-127, +15 +106/-122, +15.5 +101/-116, +16 -103/-111, +16.5 -108/-105, +17.5 -130/+114, +18 -138/+120, +18.5 -147/+126, +19 -153/+131, +19.5 -158/+135
+  TOTAL: 44 O -110 / U -106 | open 46.5 | move -2.5 | last line move 04:11 PM
+  ALT TOTALS (O/U): 41.5 -158/+132, 42 -148/+124, 42.5 -138/+115, 43 -129/+108, 43.5 -120/+101, 44.5 -103/-116, 45 +104/-124, 45.5 +112/-133, 46 +119/-143, 46.5 +127/-153
 Sun 01/03 12:00 PM | Minnesota Vikings @ New York Jets
   SPREAD: Minnesota Vikings -4.5 (+103) / New York Jets +4.5 (-116) | open New York Jets +3.5 | move +1 | last line move 10:46 PM
   ALT SPREADS (New York Jets): +2 +148/-173, +2.5 +141/-165, +3 +121/-141, +3.5 +101/-116, +4 -107/-106, +5 -123/+108, +5.5 -129/+112, +6 -141/+121, +6.5 -152/+130, +7 -166/+142
@@ -69,10 +69,10 @@ Sun 01/03 03:25 PM | Detroit Lions @ Chicago Bears
   TOTAL: 49.5 O -108 / U -108 | open 50.5 | move -1 | last line move 11:32 AM
   ALT TOTALS (O/U): 47 -156/+130, 47.5 -146/+122, 48 -136/+114, 48.5 -127/+106, 49 -118/-101, 50 -101/-118, 50.5 +106/-126, 51 +113/-135, 51.5 +121/-145, 52 +129/-155
 Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers
-  SPREAD: Philadelphia Eagles +17 (-125) / San Francisco 49ers -17 (+111) | open San Francisco 49ers -17.5 | move +0.5 | last line move 04:53 PM
-  ALT SPREADS (San Francisco 49ers): -19.5 +144/-169, -19 +140/-164, -18.5 +135/-158, -18 +128/-148, -17.5 +119/-136, -16.5 +101/-115, -16 -103/-112, -15.5 -107/-108, -15 -113/-102, -14.5 -118/+102
-  TOTAL: 41 O -102 / U -115 | open 45.5 | move -4.5 | last line move 08:34 AM
-  ALT TOTALS (O/U): 38.5 -146/+122, 39 -137/+115, 39.5 -128/+107, 40 -119/+100, 40.5 -111/-107, 41.5 +105/-125, 42 +113/-134, 42.5 +120/-144, 43 +129/-155, 43.5 +137/-165
+  SPREAD: Philadelphia Eagles +16 (-107) / San Francisco 49ers -16 (-105) | open San Francisco 49ers -17.5 | move +1.5 | last line move 05:57 PM
+  ALT SPREADS (San Francisco 49ers): -18.5 +134/-157, -18 +127/-147, -17.5 +116/-135, -17 +107/-123, -16.5 -102/-111, -15.5 -109/-104, -15 -118/+103, -14.5 -123/+107, -14 -141/+121, -13.5 -156/+133
+  TOTAL: 39.5 O -107 / U -109 | open 45.5 | move -6 | last line move 05:57 PM
+  ALT TOTALS (O/U): 37 -154/+128, 37.5 -144/+120, 38 -134/+112, 38.5 -125/+105, 39 -116/-102, 40 +100/-119, 40.5 +108/-128, 41 +115/-137, 41.5 +123/-147, 42 +131/-157
 Sun 01/03 07:20 PM | Denver Broncos @ New England Patriots
   SPREAD: Denver Broncos -2.5 (-108) / New England Patriots +2.5 (-104) | open New England Patriots +3.5 | move -1 | last line move 08:14 AM
   ALT SPREADS (New England Patriots): +1 +112/-130, +1.5 +106/-122, +2 +100/-114, +3 -129/+114, +3.5 -155/+134, +4 -167/+143, +4.5 -179/+152, +5 -188/+159
