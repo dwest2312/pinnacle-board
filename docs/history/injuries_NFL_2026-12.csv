@@ -3296,3 +3296,25 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2026-12-31T21:17:04+00:00,WSH,Stefon Diggs,WR,Questionable,Illness,Not Specified,2027-01-02,2026-12-31T21:09Z
 2026-12-31T21:17:04+00:00,CLE,Andre Szmyt,PK,Off report,,,,
 2026-12-31T21:17:04+00:00,CLE,Jerry Jeudy,WR,Off report,,,,
+2026-12-31T21:48:53+00:00,ATL,Za'Darius Smith,DE,Questionable,Knee,Not Specified,2027-01-03,2026-12-31T21:31Z
+2026-12-31T21:48:53+00:00,ATL,Cameron Thomas,DE,Questionable,Groin,Not Specified,2027-01-03,2026-12-31T21:31Z
+2026-12-31T21:48:53+00:00,ATL,Kendal Daniels,LB,Questionable,Achilles,Not Specified,2027-01-03,2026-12-31T03:37Z
+2026-12-31T21:48:53+00:00,DAL,CeeDee Lamb,WR,Questionable,Concussion,Concussion,2027-01-03,2026-12-31T21:25Z
+2026-12-31T21:48:53+00:00,JAX,Brian Thomas Jr.,WR,Out,Hamstring,Not Specified,2027-01-10,2026-12-31T21:28Z
+2026-12-31T21:48:53+00:00,JAX,Josh Cameron,WR,Active,,,,2026-12-31T21:28Z
+2026-12-31T21:48:53+00:00,JAX,Nate Boerkircher,TE,Questionable,,,,2026-12-30T21:11Z
+2026-12-31T21:48:53+00:00,JAX,Wyatt Milum,G,Questionable,Ankle,Not Specified,2027-01-10,2026-12-30T00:29Z
+2026-12-31T21:48:53+00:00,JAX,Daniel Faalele,G,Questionable,,,,2026-12-29T12:07Z
+2026-12-31T21:48:53+00:00,MIN,Christian Darrisaw,OT,Questionable,Ankle,Not Specified,2027-01-03,2026-12-31T21:41Z
+2026-12-31T21:48:53+00:00,MIN,Caleb Banks,DT,Active,,,,2026-12-31T21:41Z
+2026-12-31T21:48:53+00:00,NYJ,Geno Smith,QB,Questionable,Knee - MCL,Sprain,2027-01-03,2026-12-31T21:25Z
+2026-12-31T21:48:53+00:00,NYJ,Josh Myers,C,Active,,,,2026-12-31T21:19Z
+2026-12-31T21:48:53+00:00,SF,Mike Evans,WR,Questionable,Achilles,Tendinitis,2027-01-03,2026-12-31T21:19Z
+2026-12-31T21:48:53+00:00,SF,Deebo Samuel Sr.,WR,Questionable,Shoulder,Not Specified,2027-01-03,2026-12-31T21:16Z
+2026-12-31T21:48:53+00:00,SF,Christian McCaffrey,RB,Active,,,,2026-12-31T21:15Z
+2026-12-31T21:48:53+00:00,WSH,Amik Robertson,CB,Questionable,,,,2026-12-30T21:56Z
+2026-12-31T21:48:53+00:00,WSH,Tim Settle,DT,Questionable,,,,2026-12-29T23:28Z
+2026-12-31T21:48:53+00:00,WSH,Austin Keys,LB,Questionable,,,,2026-12-29T23:27Z
+2026-12-31T21:48:53+00:00,WSH,Sam Cosmi,G,Questionable,,,,2026-12-29T23:27Z
+2026-12-31T21:48:53+00:00,ATL,Brian Robinson Jr.,RB,Off report,,,,
+2026-12-31T21:48:53+00:00,MIN,Jordan Mason,RB,Off report,,,,
