@@ -1,5 +1,5 @@
 {
- "updated_ct": "Thu Dec 31, 12:19 PM CT",
+ "updated_ct": "Thu Dec 31, 12:27 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -1199,27 +1199,6 @@
    "changes": 6,
    "last_line_move_ct": null,
    "max_risk": 1000
-  },
-  {
-   "id": "1642701793",
-   "league": "NFL",
-   "player": "Zay Flowers",
-   "stat": "Rushing Yards",
-   "away": "Baltimore Ravens",
-   "home": "Cincinnati Bengals",
-   "start": "2027-01-01T01:15:00Z",
-   "start_ct": "Thu 12/31 07:15 PM",
-   "line": 4.5,
-   "over_price": 158,
-   "under_price": -215,
-   "nv_over_pct": 36.2,
-   "open_line": 4.5,
-   "open_over_price": 100,
-   "open_under_price": -130,
-   "line_move": 0.0,
-   "changes": 2,
-   "last_line_move_ct": null,
-   "max_risk": 250
   },
   {
    "id": "1642771185",
