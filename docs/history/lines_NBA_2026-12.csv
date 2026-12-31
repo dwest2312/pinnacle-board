@@ -4537,3 +4537,10 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T15:29:59+00:00,1642564671,Thu 12/31 07:10 PM,Los Angeles Lakers,New Orleans Pelicans,-10.5,-111,-102,226.5,-109,-105
 2026-12-31T15:29:59+00:00,1642564790,Thu 12/31 07:10 PM,Miami Heat,Oklahoma City Thunder,2.5,-112,-100,228.5,-102,-112
 2026-12-31T15:29:59+00:00,1642566470,Thu 12/31 08:10 PM,New York Knicks,Phoenix Suns,-2.5,-105,-107,213.0,-109,-105
+2026-12-31T15:46:05+00:00,1642561459,Thu 12/31 02:10 PM,Orlando Magic,Indiana Pacers,2.0,-102,-109,216.5,-115,103
+2026-12-31T15:46:05+00:00,1642564671,Thu 12/31 07:10 PM,Los Angeles Lakers,New Orleans Pelicans,-10.5,-109,-103,226.5,-109,-105
+2026-12-31T15:46:05+00:00,1642564790,Thu 12/31 07:10 PM,Miami Heat,Oklahoma City Thunder,2.5,-112,100,227.0,-112,-102
+2026-12-31T15:46:05+00:00,1642566470,Thu 12/31 08:10 PM,New York Knicks,Phoenix Suns,-2.5,-106,-106,213.0,-110,-104
+2026-12-31T16:02:10+00:00,1642563208,Thu 12/31 12:10 PM,San Antonio Spurs,Charlotte Hornets,-9.0,-107,-103,206.5,-107,-105
+2026-12-31T16:02:10+00:00,1642563211,Thu 12/31 03:10 PM,Denver Nuggets,Minnesota Timberwolves,-2.0,-106,-104,230.5,-110,-102
+2026-12-31T16:02:10+00:00,1642564790,Thu 12/31 07:10 PM,Miami Heat,Oklahoma City Thunder,2.5,-113,101,227.0,-111,-103
