@@ -4062,7 +4062,7 @@
 "at": "2026-12-30T14:54:37+00:00",
 "last": [
 7.5,
--112
+-113
 ]
 },
 "1642701649|jump|under": {
@@ -4214,7 +4214,7 @@
 "at": "2026-12-30T20:25:24+00:00",
 "last": [
 38.5,
--110
+-109
 ]
 },
 "1642746903|jump|over": {
@@ -4746,7 +4746,7 @@
 "at": "2026-12-31T16:34:26+00:00",
 "last": [
 30.5,
--114
+-136
 ]
 },
 "1642725319|jump|under": {
@@ -4765,7 +4765,7 @@
 "at": "2026-12-31T16:34:26+00:00",
 "last": [
 8.5,
--115
+-114
 ]
 },
 "1642701784|jump|under": {
@@ -4918,6 +4918,63 @@
 "last": [
 45.5,
 -117
+]
+},
+"1642769902|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Tampa Bay Buccaneers",
+"t": "2027-01-03T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Sean Tucker",
+"side": "under",
+"line": 73.5,
+"price": -118,
+"f": 0.5061,
+"open": 75.5,
+"at": "2026-12-31T18:19:08+00:00",
+"last": [
+73.5,
+-118
+]
+},
+"1642770517|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Pittsburgh Steelers",
+"h": "Tennessee Titans",
+"t": "2027-01-03T18:00:00Z",
+"what": "Rush Attempts",
+"p": "Jaylen Warren",
+"side": "under",
+"line": 12.5,
+"price": -120,
+"f": 0.5101,
+"open": 13.5,
+"at": "2026-12-31T18:19:08+00:00",
+"last": [
+12.5,
+-120
+]
+},
+"1642770526|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Pittsburgh Steelers",
+"h": "Tennessee Titans",
+"t": "2027-01-03T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Jaylen Warren",
+"side": "under",
+"line": 54.5,
+"price": -120,
+"f": 0.5101,
+"open": 58.5,
+"at": "2026-12-31T18:19:08+00:00",
+"last": [
+54.5,
+-120
 ]
 }
 }
