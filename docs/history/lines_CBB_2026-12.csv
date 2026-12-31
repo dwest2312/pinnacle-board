@@ -8267,3 +8267,7 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2026-12-31T08:30:30+00:00,1642564661,Thu 12/31 04:00 PM,Southern Utah,Eastern Washington,6.0,-115,-101,151.5,-101,-120
 2026-12-31T09:43:15+00:00,1642564642,Thu 12/31 12:00 PM,Southern Miss,Georgia State,7.0,-105,-111,150.0,-105,-115
 2026-12-31T09:43:15+00:00,1642566436,Thu 12/31 12:00 PM,Monmouth,Stony Brook,7.5,-113,-104,136.5,-116,-104
+2026-12-31T09:59:22+00:00,1642566445,Thu 12/31 01:00 PM,UL - Monroe,Old Dominion,13.5,-104,-112,140.0,-112,-108
+2026-12-31T09:59:22+00:00,1642564661,Thu 12/31 04:00 PM,Southern Utah,Eastern Washington,6.0,-115,-101,151.5,-105,-116
+2026-12-31T09:59:22+00:00,1642564781,Thu 12/31 05:00 PM,Charlotte U,Florida Atlantic,-2.0,-107,-109,151.5,-108,-112
+2026-12-31T10:15:27+00:00,1642564783,Thu 12/31 05:00 PM,Western Kentucky,Kennesaw St,-1.0,-108,-108,158.5,-109,-111
