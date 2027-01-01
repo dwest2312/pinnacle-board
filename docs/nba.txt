@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 12:15 AM CT
+PINNACLE BOARD - updated Fri Jan 01, 12:23 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -53,5 +53,3 @@ Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
   ALT SPREADS (Utah Jazz): +5 +141/-163, +5.5 +131/-152, +6 +123/-142, +6.5 +114/-131, +7 +106/-121, +8 -112/-102, +8.5 -122/+106, +9 -131/+114, +9.5 -140/+122, +10 -151/+131
   TOTAL: 224 O -112 / U -102 | open 224 | move 0
   ALT TOTALS (O/U): 221.5 -142/+121, 222 -136/+116, 222.5 -129/+111, 223 -124/+106, 223.5 -118/+101, 224.5 -108/-108, 225 -103/-113, 225.5 +102/-119, 226 +107/-125, 226.5 +111/-130
-
-ERRORS: NBA: HTTP Error 403: Forbidden
