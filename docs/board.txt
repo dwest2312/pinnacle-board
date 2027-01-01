@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 08:02 AM CT
+PINNACLE BOARD - updated Fri Jan 01, 08:10 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -81,20 +81,20 @@ Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers
 
 == College Football (7 games) ==
 Fri 01/01 11:00 AM | Iowa @ Notre Dame
-  SPREAD: Iowa +10.5 (-109) / Notre Dame -10.5 (-102) | open Notre Dame -10 | move -0.5 | last line move 08:17 AM
-  ALT SPREADS (Notre Dame): -12.5 +113/-129, -12 +110/-126, -11.5 +107/-122, -11 +102/-117, -10 -113/-102, -9.5 -122/+107, -9 -126/+109, -8.5 -128/+112
+  SPREAD: Iowa +10.5 (-110) / Notre Dame -10.5 (-100) | open Notre Dame -10 | move -0.5 | last line move 08:17 AM
+  ALT SPREADS (Notre Dame): -12.5 +114/-131, -12 +111/-128, -11.5 +108/-124, -11 +103/-118, -10 -111/-103, -9.5 -121/+105, -9 -124/+108, -8.5 -127/+110
   TOTAL: 44 O -110 / U -104 | open 43 | move +1 | last line move 01:36 AM
-  ALT TOTALS (O/U): 42 -140/+117, 42.5 -134/+112, 43 -128/+108, 43.5 -122/+102, 44.5 -103/-115, 45 +105/-125, 45.5 +113/-134, 46 +117/-139
+  ALT TOTALS (O/U): 42 -140/+117, 42.5 -134/+112, 43 -128/+108, 43.5 -122/+102, 44.5 -103/-116, 45 +105/-125, 45.5 +113/-134, 46 +117/-139
 Fri 01/01 03:00 PM | BYU @ Georgia
-  SPREAD: BYU +17.5 (-102) / Georgia -17.5 (-110) | open Georgia -17.5 | move 0 | last line move 01:41 PM
-  ALT SPREADS (Georgia): -19.5 +107/-125, -19 +104/-122, -18.5 +101/-118, -18 -105/-111, -17 -120/+102, -16.5 -127/+109, -16 -131/+112, -15.5 -134/+115
+  SPREAD: BYU +17.5 (-101) / Georgia -17.5 (-111) | open Georgia -17.5 | move 0 | last line move 01:41 PM
+  ALT SPREADS (Georgia): -19.5 +106/-124, -19 +103/-120, -18.5 -100/-116, -18 -107/-109, -17 -121/+104, -16.5 -128/+110, -16 -132/+113, -15.5 -136/+116
   TOTAL: 49.5 O -110 / U -104 | open 48.5 | move +1 | last line move 01:41 PM
   ALT TOTALS (O/U): 47.5 -147/+123, 48 -136/+114, 48.5 -124/+104, 49 -118/-101, 50 -108/-110, 50.5 -103/-115, 51 +105/-125, 51.5 +113/-135
 Fri 01/01 07:00 PM | Texas @ Wake Forest
   SPREAD: Texas -3.5 (-105) / Wake Forest +3.5 (-107) | open Wake Forest +3.5 | move 0 | last line move 03:13 PM
-  ALT SPREADS (Wake Forest): +1.5 +133/-157, +2 +128/-151, +2.5 +121/-142, +3 +107/-124, +4 -116/-100, +4.5 -123/+106, +5 -129/+111, +5.5 -135/+115
-  TOTAL: 45 O -104 / U -110 | open 51.5 | move -6.5 | last line move 07:38 AM
-  ALT TOTALS (O/U): 43 -155/+129, 43.5 -143/+120, 44 -131/+110, 44.5 -117/-101, 45.5 +103/-123, 46 +107/-127, 46.5 +110/-132, 47 +119/-142
+  ALT SPREADS (Wake Forest): +1.5 +133/-157, +2 +128/-150, +2.5 +121/-142, +3 +106/-124, +4 -116/-100, +4.5 -124/+106, +5 -129/+111, +5.5 -135/+115
+  TOTAL: 45 O -109 / U -105 | open 51.5 | move -6.5 | last line move 07:38 AM
+  ALT TOTALS (O/U): 43 -160/+133, 43.5 -149/+124, 44 -136/+114, 44.5 -122/+103, 45.5 -101/-118, 46 +103/-122, 46.5 +106/-126, 47 +115/-137
 Sat 01/02 11:00 AM | Oklahoma @ Wisconsin
   SPREAD: Oklahoma -2.5 (+102) / Wisconsin +2.5 (-116) | open Wisconsin +3.5 | move -1 | last line move 09:31 AM
   ALT SPREADS (Wisconsin): +1 +101/-120, +1.5 -106/-112, +2 -112/-106, +3 -140/+117, +3.5 -160/+133, +4 -173/+143, +4.5 -181/+149
@@ -116,12 +116,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52.5 O -112 / U -106 | open 52 | move +0.5 | last line move 03:48 PM
   ALT TOTALS (O/U): 50.5 -152/+122, 51 -142/+114, 51.5 -129/+105, 52 -122/-101, 53 -110/-112, 53.5 -106/-116, 54 -101/-122, 54.5 +104/-129
 
-== NBA (7 games) ==
-Thu 12/31 08:10 PM | New York Knicks @ Phoenix Suns
-  SPREAD: New York Knicks -1.5 (-108) / Phoenix Suns +1.5 (-102) | open Phoenix Suns +2 | move -0.5 | last line move 06:05 PM
-  ALT SPREADS (Phoenix Suns): -1.5 +119/-137, -1 +113/-130, +1 +102/-117, +2 -113/-101, +2.5 -123/+107, +3 -132/+115, +3.5 -142/+123, +4 -152/+132
-  TOTAL: 215 O -106 / U -106 | open 214 | move +1 | last line move 07:50 PM
-  ALT TOTALS (O/U): 212.5 -141/+120, 213 -134/+115, 213.5 -127/+108, 214 -120/+103, 214.5 -113/-103, 215.5 -103/-113, 216 +102/-119, 216.5 +107/-125, 217 +113/-132, 217.5 +118/-138
+== NBA (6 games) ==
 Fri 01/01 04:10 PM | San Antonio Spurs @ Washington Wizards
   SPREAD: San Antonio Spurs -13 (-104) / Washington Wizards +13 (-108) | open Washington Wizards +13 | move 0
   ALT SPREADS (Washington Wizards): +10.5 +133/-154, +11 +124/-143, +11.5 +116/-133, +12 +108/-124, +12.5 -100/-114, +13.5 -119/+104, +14 -129/+112, +14.5 -139/+121, +15 -149/+129, +15.5 -160/+138
@@ -143,10 +138,10 @@ Fri 01/01 07:10 PM | Philadelphia 76ers @ Milwaukee Bucks
   TOTAL: 228 O -112 / U -102 | open 226.5 | move +1.5 | last line move 07:22 AM
   ALT TOTALS (O/U): 225.5 -142/+121, 226 -137/+117, 226.5 -130/+111, 227 -124/+107, 227.5 -118/+101, 228.5 -107/-109, 229 -102/-114, 229.5 +102/-119, 230 +108/-126, 230.5 +112/-131
 Fri 01/01 07:40 PM | Dallas Mavericks @ Houston Rockets
-  SPREAD: Dallas Mavericks +14.5 (-105) / Houston Rockets -14.5 (-105) | open Houston Rockets -16 | move +1.5 | last line move 07:22 AM
-  ALT SPREADS (Houston Rockets): -17 +137/-155, -16.5 +128/-144, -16 +120/-135, -15.5 +111/-125, -15 +103/-116, -14 -116/+103, -13.5 -125/+111, -13 -135/+120, -12.5 -144/+128, -12 -155/+137
-  TOTAL: 221 O -108 / U -104 | open 220 | move +1 | last line move 09:34 PM
-  ALT TOTALS (O/U): 218.5 -138/+120, 219 -132/+115, 219.5 -126/+110, 220 -120/+105, 220.5 -114/-100, 221.5 -104/-110, 222 +101/-116, 222.5 +106/-121, 223 +111/-128, 223.5 +116/-133
+  SPREAD: Dallas Mavericks +14.5 (-108) / Houston Rockets -14.5 (-102) | open Houston Rockets -16 | move +1.5 | last line move 07:22 AM
+  ALT SPREADS (Houston Rockets): -17 +141/-160, -16.5 +132/-149, -16 +123/-139, -15.5 +114/-129, -15 +106/-119, -14 -112/-100, -13.5 -122/+108, -13 -131/+116, -12.5 -140/+124, -12 -151/+133
+  TOTAL: 221 O -109 / U -103 | open 220 | move +1 | last line move 09:34 PM
+  ALT TOTALS (O/U): 218.5 -139/+121, 219 -133/+116, 219.5 -126/+110, 220 -121/+106, 220.5 -115/+101, 221.5 -105/-109, 222 +100/-115, 222.5 +105/-120, 223 +110/-127, 223.5 +115/-133
 Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
   SPREAD: Boston Celtics -8.5 (-108) / Utah Jazz +8.5 (-104) | open Utah Jazz +7.5 | move +1 | last line move 12:48 AM
   ALT SPREADS (Utah Jazz): +6 +138/-160, +6.5 +129/-149, +7 +121/-139, +7.5 +112/-129, +8 +104/-119, +9 -115/-100, +9.5 -124/+108, +10 -134/+116, +10.5 -143/+124, +11 -154/+133
@@ -175,10 +170,10 @@ Fri 01/01 01:00 PM | Niagara @ Sacred Heart
   TOTAL: 154 O -110 / U -110 | open 154.5 | move -0.5 | last line move 06:42 AM
   ALT TOTALS (O/U): 152 -140/+113, 152.5 -133/+107, 153 -126/+102, 153.5 -118/-104, 154.5 -105/-118, 155 +101/-125, 155.5 +106/-131, 156 +112/-139
 Fri 01/01 02:00 PM | Iona @ Siena
-  SPREAD: Iona +8 (+101) / Siena -8 (-118) | open Siena -8 | move 0
-  ALT SPREADS (Siena): -10 +120/-144, -9.5 +112/-133, -9 +103/-122, -8.5 -107/-111, -7.5 -132/+111, -7 -146/+122, -6.5 -159/+132, -6 -173/+143
-  TOTAL: 166 O -105 / U -115 | open 162.5 | move +3.5 | last line move 07:30 AM
-  ALT TOTALS (O/U): 164 -131/+106, 164.5 -124/+101, 165 -118/-105, 165.5 -112/-110, 166.5 -101/-122, 167 +103/-128, 167.5 +108/-133, 168 +113/-139
+  SPREAD: Iona +8 (-106) / Siena -8 (-110) | open Siena -8 | move 0
+  ALT SPREADS (Siena): -10 +128/-154, -9.5 +119/-142, -9 +109/-130, -8.5 -100/-118, -7.5 -124/+104, -7 -136/+114, -6.5 -149/+124, -6 -162/+134
+  TOTAL: 166 O -107 / U -114 | open 162.5 | move +3.5 | last line move 07:30 AM
+  ALT TOTALS (O/U): 164 -133/+107, 164.5 -126/+102, 165 -120/-103, 165.5 -113/-109, 166.5 -103/-120, 167 +102/-126, 167.5 +106/-132, 168 +111/-138
 Fri 01/01 03:00 PM | Drake @ Murray State
   SPREAD: Drake +16 (-109) / Murray State -16 (-107) | open Murray State -16.5 | move +0.5 | last line move 07:14 AM
   ALT SPREADS (Murray State): -18 +133/-160, -17.5 +123/-147, -17 +113/-135, -16.5 +103/-123, -15.5 -120/+101, -15 -132/+110, -14.5 -144/+120, -14 -156/+130

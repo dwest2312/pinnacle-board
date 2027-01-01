@@ -4973,8 +4973,8 @@
 "open": 58.5,
 "at": "2026-12-31T18:19:08+00:00",
 "last": [
-52.5,
--115
+51.5,
+-114
 ]
 },
 "1642768351|jump|over": {
@@ -5087,8 +5087,8 @@
 "open": 49.5,
 "at": "2026-12-31T22:20:49+00:00",
 "last": [
-51.5,
--123
+54.5,
+-114
 ]
 },
 "1642701694|jump|over": {
@@ -5146,6 +5146,101 @@
 "last": [
 48.5,
 -119
+]
+},
+"1642770085|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "New York Giants",
+"h": "Dallas Cowboys",
+"t": "2027-01-03T18:00:00Z",
+"what": "Pass Attempts",
+"p": "Jameis Winston",
+"side": "under",
+"line": 30.5,
+"price": -120,
+"f": 0.5101,
+"open": 31.5,
+"at": "2027-01-01T14:10:56+00:00",
+"last": [
+30.5,
+-120
+]
+},
+"1642770256|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "New Orleans Saints",
+"h": "Atlanta Falcons",
+"t": "2027-01-03T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Audric Estime",
+"side": "under",
+"line": 6.5,
+"price": -120,
+"f": 0.5123,
+"open": 7.5,
+"at": "2027-01-01T14:10:56+00:00",
+"last": [
+6.5,
+-120
+]
+},
+"1642770367|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "New Orleans Saints",
+"h": "Atlanta Falcons",
+"t": "2027-01-03T18:00:00Z",
+"what": "Pass Attempts",
+"p": "Daniel Jones",
+"side": "under",
+"line": 30.5,
+"price": -128,
+"f": 0.5241,
+"open": 31.5,
+"at": "2027-01-01T14:10:56+00:00",
+"last": [
+30.5,
+-128
+]
+},
+"1642770388|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Minnesota Vikings",
+"h": "New York Jets",
+"t": "2027-01-03T18:00:00Z",
+"what": "Pass Completions",
+"p": "Kirk Cousins",
+"side": "under",
+"line": 22.5,
+"price": -125,
+"f": 0.5192,
+"open": 23.5,
+"at": "2027-01-01T14:10:56+00:00",
+"last": [
+22.5,
+-125
+]
+},
+"1642771152|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Pittsburgh Steelers",
+"h": "Tennessee Titans",
+"t": "2027-01-03T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Drew Allar",
+"side": "over",
+"line": 15.5,
+"price": -120,
+"f": 0.5123,
+"open": 14.5,
+"at": "2027-01-01T14:10:56+00:00",
+"last": [
+15.5,
+-120
 ]
 }
 }
