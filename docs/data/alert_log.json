@@ -1006,5 +1006,61 @@
 1.5,
 -102
 ]
+},
+"1642575604|spread|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Dallas Mavericks",
+"h": "Houston Rockets",
+"t": "2027-01-02T01:40:00Z",
+"what": "spread",
+"p": null,
+"side": "away",
+"line": 13.5,
+"price": -102,
+"sent": "2027-01-01T15:07:16+00:00",
+"title": "Mavericks +13.5, Mavericks at Rockets"
+},
+"1642575041|total|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Milwaukee Bucks",
+"t": "2027-01-02T01:10:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 228.0,
+"price": -113,
+"sent": "2027-01-01T15:07:16+00:00",
+"title": "Over 228, 76ers at Bucks"
+},
+"1642575043|total|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Los Angeles Clippers",
+"h": "Toronto Raptors",
+"t": "2027-01-02T00:40:00Z",
+"what": "total",
+"p": null,
+"side": "over",
+"line": 219.5,
+"price": -109,
+"sent": "2027-01-01T15:07:16+00:00",
+"title": "Over 219.5, Clippers at Raptors"
+},
+"1642345103|spread|heavy|True": {
+"kind": "heavy",
+"l": "NFL",
+"a": "Washington Commanders",
+"h": "Jacksonville Jaguars",
+"t": "2027-01-02T21:30:00Z",
+"what": "spread",
+"p": null,
+"side": "away",
+"line": 7.0,
+"price": -117,
+"sent": "2027-01-01T15:07:16+00:00",
+"title": "Commanders +7, Commanders at Jaguars"
 }
 }
