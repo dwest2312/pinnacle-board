@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 07:54 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 08:02 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -98,7 +98,7 @@ Drake London Receptions 5.5 | O -102 / U -130 | NV over 47.2% | open 5.5 | move 
 Jordyn Tyson Receiving Yards 40.5 | O -114 / U -114 | NV over 50.0% | open 40.5 | move 0
 Jordyn Tyson Receptions 4.5 | O +120 / U -160 | NV over 42.5% | open 4.5 | move 0
 Juwan Johnson Receiving Yards 29.5 | O -114 / U -114 | NV over 50.0% | open 29.5 | move 0
-Juwan Johnson Receptions 2.5 | O -183 / U +137 | NV over 60.5% | open 2.5 | move 0
+Juwan Johnson Receptions 2.5 | O -148 / U +111 | NV over 55.7% | open 2.5 | move 0
 Kyle Pitts Receiving Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
 Kyle Pitts Receptions 3.5 | O -114 / U -114 | NV over 50.0% | open 3.5 | move 0
 Spencer Rattler Pass Attempts 32.5 | O -122 / U -108 | NV over 51.4% | open 32.5 | move 0
@@ -321,7 +321,7 @@ Cam Ward Passing Yards 210.5 | O -114 / U -114 | NV over 50.0% | open 210.5 | mo
 Cam Ward Rushing Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
 Cam Ward Touchdown Passes 1.5 | O +188 / U -260 | NV over 32.5% | open 1.5 | move 0
 DK Metcalf Receiving Yards 48.5 | O -114 / U -114 | NV over 50.0% | open 48.5 | move 0
-DK Metcalf Receptions 3.5 | O -172 / U +128 | NV over 59.0% | open 3.5 | move 0
+DK Metcalf Receptions 3.5 | O -138 / U +104 | NV over 54.2% | open 3.5 | move 0
 Drew Allar Pass Attempts 29.5 | O -114 / U -114 | NV over 50.0% | open 29.5 | move 0
 Drew Allar Pass Completions 18.5 | O -110 / U -121 | NV over 48.9% | open 18.5 | move 0
 Drew Allar Passing Yards 191.5 | O -114 / U -114 | NV over 50.0% | open 191.5 | move 0
@@ -347,9 +347,9 @@ Carson Beck Pass Attempts 32.5 | O -114 / U -114 | NV over 50.0% | open 32.5 | m
 Carson Beck Pass Completions 19.5 | O -132 / U +100 | NV over 53.2% | open 19.5 | move 0
 Carson Beck Passing Yards 208.5 | O -114 / U -114 | NV over 50.0% | open 208.5 | move 0
 Carson Beck Touchdown Passes 1.5 | O +152 / U -205 | NV over 37.1% | open 1.5 | move 0
-Fernando Mendoza Pass Attempts 30.5 | O -122 / U -110 | NV over 51.2% | open 30.5 | move 0
-Fernando Mendoza Pass Completions 20.5 | O -110 / U -120 | NV over 49.0% | open 20.5 | move 0
-Fernando Mendoza Passing Yards 239.5 | O -114 / U -114 | NV over 50.0% | open 239.5 | move 0
+Fernando Mendoza Pass Attempts 30.5 | O +102 / U -135 | NV over 46.3% | open 30.5 | move 0
+Fernando Mendoza Pass Completions 20.5 | O +111 / U -148 | NV over 44.3% | open 20.5 | move 0
+Fernando Mendoza Passing Yards 239.5 | O +106 / U -140 | NV over 45.4% | open 239.5 | move 0
 Fernando Mendoza Rushing Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.5 | move 0
 Fernando Mendoza Touchdown Passes 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
 Harrison Wallace Receiving Yards 52.5 | O -114 / U -116 | NV over 49.8% | open 52.5 | move 0
