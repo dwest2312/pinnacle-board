@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 01:33 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 01:41 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -70,7 +70,6 @@ David Njoku Receiving Yards 25.5 | O -114 / U -114 | NV over 50.0% | open 25.5 |
 David Njoku Receptions 2.5 | O -161 / U +121 | NV over 57.7% | open 2.5 | move 0
 Emmett Johnson Receiving Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
 Emmett Johnson Receptions 1.5 | O +102 / U -136 | NV over 46.2% | open 1.5 | move 0
-Emmett Johnson Rush Attempts 4.5 | O +117 / U -155 | NV over 43.1% | open 4.5 | move 0
 Emmett Johnson Rushing Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move -1 (last 08:10 AM)
 Josh Downs Receiving Yards 38.5 | O -114 / U -114 | NV over 50.0% | open 35.5 | move +3 (last 08:10 AM)
 Josh Downs Receptions 3.5 | O +112 / U -149 | NV over 44.1% | open 3.5 | move 0
@@ -552,7 +551,6 @@ Tommy DeVito Pass Attempts 27.5 | O -114 / U -114 | NV over 50.0% | open 27.5 | 
 Tommy DeVito Pass Completions 17.5 | O +102 / U -136 | NV over 46.2% | open 17.5 | move 0
 Tommy DeVito Passing Yards 175.5 | O -114 / U -114 | NV over 50.0% | open 175.5 | move 0
 Tommy DeVito Rushing Yards 10.5 | O -120 / U -108 | NV over 51.2% | open 10.5 | move 0
-Tommy DeVito Touchdown Passes 0.5 | O -232 / U +170 | NV over 65.4% | open 0.5 | move 0
 
 == Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers ==
 C.J. Stroud Pass Attempts 35.5 | O -112 / U -118 | NV over 49.4% | open 35.5 | move 0
