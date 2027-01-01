@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 11:56 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 12:04 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -38,7 +38,7 @@ Jakobi Meyers Touchdowns 0.5 | O +175 / U -240 | NV over 34.0% | open 0.5 | move
 Jayden Daniels Interceptions 0.5 | O +104 / U -133 | NV over 46.2% | open 0.5 | move 0
 Jayden Daniels Pass Attempts 30.5 | O -101 / U -131 | NV over 47.0% | open 30.5 | move 0
 Jayden Daniels Pass Completions 19.5 | O -107 / U -124 | NV over 48.3% | open 19.5 | move 0
-Jayden Daniels Passing Yards 204.5 | O -114 / U -114 | NV over 50.0% | open 206.5 | move -2 (last 08:10 AM)
+Jayden Daniels Passing Yards 204.5 | O -126 / U -105 | NV over 52.1% | open 206.5 | move -2 (last 08:10 AM)
 Jayden Daniels Rushing Yards 29.5 | O -116 / U -114 | NV over 50.2% | open 29.5 | move 0
 Jayden Daniels Touchdown Passes 1.5 | O +198 / U -275 | NV over 31.4% | open 0.5 | move +1 (last 09:38 AM)
 Jayden Daniels Touchdowns 0.5 | O +425 / U -728 | NV over 17.8% | open 0.5 | move 0
@@ -339,9 +339,9 @@ Kirk Cousins Passing Yards 229.5 | O -114 / U -114 | NV over 50.0% | open 232.5 
 Kirk Cousins Rushing Yards 0.5 | O +105 / U -140 | NV over 45.5% | open 0.5 | move 0
 Kirk Cousins Touchdown Passes 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5 | move 0
 Mason Taylor Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move +1 (last 08:10 AM)
-Mason Taylor Receptions 2.5 | O +134 / U -180 | NV over 39.9% | open 2.5 | move 0
+Mason Taylor Receptions 2.5 | O +113 / U -150 | NV over 43.9% | open 2.5 | move 0
 Omar Cooper Jr. Receiving Yards 25.5 | O -114 / U -114 | NV over 50.0% | open 25.5 | move 0
-Omar Cooper Jr. Receptions 2.5 | O +114 / U -152 | NV over 43.7% | open 2.5 | move 0
+Omar Cooper Jr. Receptions 2.5 | O +112 / U -148 | NV over 44.1% | open 2.5 | move 0
 T.J. Hockenson Receiving Yards 49.5 | O -111 / U -119 | NV over 49.2% | open 45.5 | move +4 (last 08:10 AM)
 T.J. Hockenson Receptions 4.5 | O -138 / U +104 | NV over 54.2% | open 4.5 | move 0
 
@@ -502,7 +502,7 @@ Dallas Goedert Receptions 3.5 | O -106 / U -125 | NV over 48.1% | open 3.5 | mov
 Jordan James Rush Attempts 6.5 | O -110 / U -120 | NV over 49.0% | open 7.5 | move -1 (last 11:48 AM)
 Jordan James Rushing Yards 26.5 | O -101 / U -131 | NV over 47.0% | open 28.5 | move -2 (last 10:11 AM)
 Kaelon Black Rush Attempts 17.5 | O -139 / U +105 | NV over 54.4% | open 17.5 | move 0
-Kaelon Black Rushing Yards 72.5 | O -156 / U +117 | NV over 56.9% | open 72.5 | move 0
+Kaelon Black Rushing Yards 72.5 | O -162 / U +122 | NV over 57.9% | open 72.5 | move 0
 Makai Lemon Receiving Yards 32.5 | O -114 / U -114 | NV over 50.0% | open 32.5 | move 0
 Makai Lemon Receptions 3.5 | O -142 / U +107 | NV over 54.8% | open 3.5 | move 0
 Tank Bigsby Rush Attempts 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
