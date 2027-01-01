@@ -5622,5 +5622,24 @@
 28.5,
 -132
 ]
+},
+"1642800033|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "San Antonio Spurs",
+"h": "Washington Wizards",
+"t": "2027-01-01T22:10:00Z",
+"what": "Pts & Rebs & Asts",
+"p": "Victor Wembanyama",
+"side": "over",
+"line": 45.5,
+"price": -117,
+"f": 0.504,
+"open": 44.5,
+"at": "2027-01-01T21:09:57+00:00",
+"last": [
+45.5,
+-117
+]
 }
 }

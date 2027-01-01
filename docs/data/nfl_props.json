@@ -1,5 +1,5 @@
 {
- "updated_ct": "Fri Jan 01, 03:01 PM CT",
+ "updated_ct": "Fri Jan 01, 03:09 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -819,27 +819,6 @@
    "open_under_price": -728,
    "line_move": 0.0,
    "changes": 0,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642801197",
-   "league": "NFL",
-   "player": "Josh Cameron",
-   "stat": "Touchdowns",
-   "away": "Washington Commanders",
-   "home": "Jacksonville Jaguars",
-   "start": "2027-01-02T21:30:00Z",
-   "start_ct": "Sat 01/02 03:30 PM",
-   "line": 0.5,
-   "over_price": 257,
-   "under_price": -376,
-   "nv_over_pct": 26.2,
-   "open_line": 0.5,
-   "open_over_price": 215,
-   "open_under_price": -304,
-   "line_move": 0.0,
-   "changes": 2,
    "last_line_move_ct": null,
    "max_risk": 250
   },
