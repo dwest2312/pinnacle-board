@@ -1,5 +1,5 @@
 {
- "updated_ct": "Fri Jan 01, 03:58 PM CT",
+ "updated_ct": "Fri Jan 01, 04:06 PM CT",
  "league": "NBA",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -149,27 +149,6 @@
    "changes": 4,
    "last_line_move_ct": null,
    "max_risk": 500
-  },
-  {
-   "id": "1642800006",
-   "league": "NBA",
-   "player": "Bub Carrington",
-   "stat": "Threes Made",
-   "away": "San Antonio Spurs",
-   "home": "Washington Wizards",
-   "start": "2027-01-01T22:10:00Z",
-   "start_ct": "Fri 01/01 04:10 PM",
-   "line": 1.5,
-   "over_price": 115,
-   "under_price": -153,
-   "nv_over_pct": 43.5,
-   "open_line": 1.5,
-   "open_over_price": 114,
-   "open_under_price": -152,
-   "line_move": 0.0,
-   "changes": 1,
-   "last_line_move_ct": null,
-   "max_risk": 250
   },
   {
    "id": "1642808758",

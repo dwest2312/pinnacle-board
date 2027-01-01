@@ -5677,7 +5677,45 @@
 "at": "2027-01-01T21:50:11+00:00",
 "last": [
 16.5,
--139
+-159
+]
+},
+"1642770151|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Denver Broncos",
+"h": "New England Patriots",
+"t": "2027-01-04T01:20:00Z",
+"what": "Rush Attempts",
+"p": "Rhamondre Stevenson",
+"side": "under",
+"line": 15.5,
+"price": -120,
+"f": 0.509,
+"open": 16.5,
+"at": "2027-01-01T22:06:18+00:00",
+"last": [
+15.5,
+-120
+]
+},
+"1642769803|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Indianapolis Colts",
+"h": "Cleveland Browns",
+"t": "2027-01-03T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Dylan Sampson",
+"side": "over",
+"line": 32.5,
+"price": -137,
+"f": 0.5399,
+"open": 31.5,
+"at": "2027-01-01T22:06:18+00:00",
+"last": [
+32.5,
+-137
 ]
 }
 }
