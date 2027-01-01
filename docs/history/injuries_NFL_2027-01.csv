@@ -179,3 +179,20 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T20:21:55+00:00,TB,Alex Anzalone,LB,Off report,,,,
 2027-01-01T20:21:55+00:00,TB,Justin Skule,OT,Off report,,,,
 2027-01-01T20:21:55+00:00,TB,Sean Tucker,RB,Off report,,,,
+2027-01-01T20:54:11+00:00,BUF,Dawson Knox,TE,Out,Ankle,Not Specified,2027-01-10,2027-01-01T20:28Z
+2027-01-01T20:54:11+00:00,CHI,Sam Roush,TE,Out,Abdomen,Not Specified,2027-01-10,2027-01-01T20:41Z
+2027-01-01T20:54:11+00:00,CHI,Dillon Thieneman,S,Active,,,,2027-01-01T20:23Z
+2027-01-01T20:54:11+00:00,CHI,Clark Phillips III,CB,Active,,,,2027-01-01T20:22Z
+2027-01-01T20:54:11+00:00,CHI,Jonah Jackson,G,Active,,,,2027-01-01T20:22Z
+2027-01-01T20:54:11+00:00,CHI,Cam Lewis,CB,Active,,,,2027-01-01T20:22Z
+2027-01-01T20:54:11+00:00,DET,Jahmyr Gibbs,RB,Questionable,Ankle,Not Specified,2027-01-03,2027-01-01T20:22Z
+2027-01-01T20:54:11+00:00,HOU,Woody Marks,RB,Questionable,Ankle,Not Specified,2027-01-04,2027-01-01T20:20Z
+2027-01-01T20:54:11+00:00,IND,Justin Walley,CB,Active,,,,2027-01-01T20:16Z
+2027-01-01T20:54:11+00:00,LV,Ian Thomas,TE,Out,Concussion,Concussion,2027-01-10,2027-01-01T20:44Z
+2027-01-01T20:54:11+00:00,LAR,Davante Adams,WR,Injured Reserve,Hamstring,Surgery,2027-01-10,2027-01-01T20:35Z
+2027-01-01T20:54:11+00:00,LAR,Omar Speights,LB,Out,Knee - MCL,Sprain,2027-01-10,2027-01-01T20:29Z
+2027-01-01T20:54:11+00:00,LAR,Emmanuel Forbes Jr.,CB,Active,,,,2027-01-01T20:29Z
+2027-01-01T20:54:11+00:00,LAR,Myles Garrett,DE,Out,Knee,Not Specified,2027-01-10,2027-01-01T00:55Z
+2027-01-01T20:54:11+00:00,LAR,Colby Parkinson,TE,Active,,,,2027-01-01T00:03Z
+2027-01-01T20:54:11+00:00,NO,Barion Brown,WR,Active,,,,2027-01-01T20:40Z
+2027-01-01T20:54:11+00:00,NO,David Edwards,G,Active,,,,2027-01-01T20:40Z
