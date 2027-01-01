@@ -252,3 +252,41 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T22:30:48+00:00,BAL,Lamar Jackson,QB,Off report,,,,
 2027-01-01T22:30:48+00:00,CIN,Jacob Bayer,C,Off report,,,,
 2027-01-01T22:30:48+00:00,NYG,Malik Nabers,WR,Off report,,,,
+2027-01-01T23:03:00+00:00,ARI,Karson Sharar,LB,Active,,,,2027-01-01T22:47Z
+2027-01-01T23:03:00+00:00,ARI,Wydett Williams Jr.,S,Active,,,,2027-01-01T22:47Z
+2027-01-01T23:03:00+00:00,ARI,Jedrick Wills Jr.,OT,Out,Foot,Not Specified,2027-01-10,2027-01-01T22:46Z
+2027-01-01T23:03:00+00:00,ARI,Denzel Burke,CB,Out,Concussion,Concussion,2027-01-10,2027-01-01T22:46Z
+2027-01-01T23:03:00+00:00,ARI,Cody Simon,LB,Active,,,,2027-01-01T22:46Z
+2027-01-01T23:03:00+00:00,ARI,Kedon Slovis,QB,Out,Chest,Not Specified,2027-01-10,2026-12-31T23:51Z
+2027-01-01T23:03:00+00:00,BUF,Keleki Latu,TE,Out,Thumb,Not Specified,2027-01-10,2027-01-01T22:38Z
+2027-01-01T23:03:00+00:00,CAR,Darren Waller,TE,Out,Knee,Soreness,2027-01-10,2027-01-01T22:45Z
+2027-01-01T23:03:00+00:00,CAR,Torricelli Simpkins III,G,Out,Ankle,Not Specified,2027-01-10,2027-01-01T22:39Z
+2027-01-01T23:03:00+00:00,CAR,Damien Lewis,G,Out,Knee - MCL,Sprain,2027-01-10,2027-01-01T22:39Z
+2027-01-01T23:03:00+00:00,CAR,Patrick Jones II,LB,Active,,,,2027-01-01T22:39Z
+2027-01-01T23:03:00+00:00,CIN,Tahj Brooks,RB,Active,,,,2027-01-01T22:30Z
+2027-01-01T23:03:00+00:00,CLE,Tyson Campbell,CB,Out,Knee,Not Specified,2027-01-10,2027-01-01T22:44Z
+2027-01-01T23:03:00+00:00,DAL,Tyler Goodson,RB,Active,,,,2027-01-01T00:52Z
+2027-01-01T23:03:00+00:00,DAL,Otito Ogbonnia,DT,Questionable,Ankle,Not Specified,2027-01-10,2026-12-29T12:07Z
+2027-01-01T23:03:00+00:00,DAL,Malik Hooker,S,Questionable,,,,2026-12-28T00:11Z
+2027-01-01T23:03:00+00:00,HOU,Tommy Togiai,DT,Injured Reserve,Hip,,2027-02-15,2027-01-01T22:27Z
+2027-01-01T23:03:00+00:00,HOU,Nikko Remigio,WR,Injured Reserve,Concussion,,2027-02-15,2027-01-01T03:31Z
+2027-01-01T23:03:00+00:00,KC,Harrison Butker,PK,Out,Personal,,2027-01-10,2027-01-01T22:34Z
+2027-01-01T23:03:00+00:00,NYG,Darnell Mooney,WR,Active,,,,2027-01-01T22:37Z
+2027-01-01T23:03:00+00:00,NYG,Jon Runyan,G,Active,,,,2027-01-01T22:32Z
+2027-01-01T23:03:00+00:00,NYG,Dawuane Smoot,LB,Doubtful,Hip,Not Specified,2027-01-03,2027-01-01T22:31Z
+2027-01-01T23:03:00+00:00,NYG,Francis Mauigoa,OT,Out,Knee,Not Specified,2027-01-10,2027-01-01T22:31Z
+2027-01-01T23:03:00+00:00,NYG,Paulson Adebo,CB,Active,,,,2027-01-01T22:31Z
+2027-01-01T23:03:00+00:00,NYG,Korie Black,CB,Out,Calf,Not Specified,2027-01-10,2027-01-01T22:30Z
+2027-01-01T23:03:00+00:00,NYG,Elijah Campbell,S,Doubtful,Calf,Not Specified,2027-01-03,2027-01-01T22:30Z
+2027-01-01T23:03:00+00:00,PHI,Will Shipley,RB,Out,Abdomen,Not Specified,2027-01-10,2027-01-01T22:40Z
+2027-01-01T23:03:00+00:00,PHI,Darius Cooper,WR,Questionable,Knee,Not Specified,2027-01-03,2027-01-01T22:38Z
+2027-01-01T23:03:00+00:00,PHI,Moro Ojomo,DT,Active,,,,2027-01-01T22:25Z
+2027-01-01T23:03:00+00:00,PHI,Landon Dickerson,G,Active,,,,2027-01-01T22:25Z
+2027-01-01T23:03:00+00:00,PHI,Jordan Mailata,OT,Out,Knee,Not Specified,2027-01-10,2027-01-01T22:24Z
+2027-01-01T23:03:00+00:00,PHI,Quinyon Mitchell,CB,Out,Shoulder,Not Specified,2027-01-10,2027-01-01T22:24Z
+2027-01-01T23:03:00+00:00,PHI,Kenny Moore II,CB,Out,Foot,Not Specified,2027-01-10,2027-01-01T22:24Z
+2027-01-01T23:03:00+00:00,PHI,Nolan Smith Jr.,LB,Active,,,,2027-01-01T22:23Z
+2027-01-01T23:03:00+00:00,PHI,Jalen Carter,DT,Doubtful,Neck,Not Specified,2027-01-03,2027-01-01T03:59Z
+2027-01-01T23:03:00+00:00,SEA,Abraham Lucas,OT,Questionable,,,,2026-12-31T00:02Z
+2027-01-01T23:03:00+00:00,SEA,DeMarcus Lawrence,LB,Questionable,Shoulder,Not Specified,2027-01-10,2026-12-31T00:01Z
+2027-01-01T23:03:00+00:00,NYG,Tyrone Tracy Jr.,RB,Off report,,,,
