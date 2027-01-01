@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 05:02 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 05:10 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -138,10 +138,10 @@ Fri 01/01 06:40 PM | Orlando Magic @ Detroit Pistons
   TOTAL: 212 O -109 / U -103 | open 210.5 | move +1.5 | last line move 12:36 PM
   ALT TOTALS (O/U): 209.5 -139/+121, 210 -133/+116, 210.5 -127/+110, 211 -121/+106, 211.5 -116/+101, 212.5 -105/-109, 213 -100/-114, 213.5 +104/-120, 214 +110/-126, 214.5 +115/-132
 Fri 01/01 06:40 PM | Los Angeles Clippers @ Toronto Raptors
-  SPREAD: Los Angeles Clippers +9.5 (-101) / Toronto Raptors -9.5 (-112) | open Toronto Raptors -9 | move -0.5 | last line move 12:20 PM
-  ALT SPREADS (Toronto Raptors): -12 +127/-150, -11.5 +119/-140, -11 +111/-130, -10.5 +104/-121, -10 -104/-112, -9 -124/+106, -8.5 -134/+115, -8 -145/+123, -7.5 -156/+132, -7 -167/+141
-  TOTAL: 218 O -114 / U -100 | open 217.5 | move +0.5 | last line move 12:20 PM
-  ALT TOTALS (O/U): 215.5 -147/+123, 216 -141/+118, 216.5 -134/+112, 217 -128/+108, 217.5 -122/+102, 218.5 -111/-107, 219 -105/-113, 219.5 -101/-118, 220 +104/-124, 220.5 +109/-130
+  SPREAD: Los Angeles Clippers +9.5 (-109) / Toronto Raptors -9.5 (-101) | open Toronto Raptors -9 | move -0.5 | last line move 12:20 PM
+  ALT SPREADS (Toronto Raptors): -12 +140/-163, -11.5 +131/-151, -11 +123/-141, -10.5 +114/-131, -10 +105/-121, -9 -113/-102, -8.5 -122/+106, -8 -131/+114, -7.5 -141/+122, -7 -151/+131
+  TOTAL: 218 O -116 / U +103 | open 217.5 | move +0.5 | last line move 12:20 PM
+  ALT TOTALS (O/U): 215.5 -149/+126, 216 -143/+122, 216.5 -135/+116, 217 -130/+111, 217.5 -123/+106, 218.5 -112/-104, 219 -107/-109, 219.5 -102/-114, 220 +103/-120, 220.5 +108/-126
 Fri 01/01 07:10 PM | Philadelphia 76ers @ Milwaukee Bucks
   SPREAD: Philadelphia 76ers -11.5 (-107) / Milwaukee Bucks +11.5 (-105) | open Milwaukee Bucks +11.5 | move 0 | last line move 03:58 PM
   ALT SPREADS (Milwaukee Bucks): +9 +135/-160, +9.5 +126/-149, +10 +118/-139, +10.5 +110/-129, +11 +102/-119, +12 -117/+100, +12.5 -127/+108, +13 -136/+116, +13.5 -146/+124, +14 -157/+133
@@ -149,9 +149,9 @@ Fri 01/01 07:10 PM | Philadelphia 76ers @ Milwaukee Bucks
   ALT TOTALS (O/U): 227.5 -134/+112, 228 -128/+108, 228.5 -122/+102, 229 -116/-102, 229.5 -110/-108, 230.5 -100/-119, 231 +105/-125, 231.5 +110/-131, 232 +116/-138, 232.5 +121/-144
 Fri 01/01 07:40 PM | Dallas Mavericks @ Houston Rockets
   SPREAD: Dallas Mavericks +13.5 (-105) / Houston Rockets -13.5 (-105) | open Houston Rockets -16 | move +2.5 | last line move 03:26 PM
-  ALT SPREADS (Houston Rockets): -16 +137/-155, -15.5 +128/-144, -15 +120/-135, -14.5 +111/-125, -14 +103/-116, -13 -116/+103, -12.5 -125/+111, -12 -135/+120, -11.5 -145/+128, -11 -155/+137
-  TOTAL: 219 O -110 / U -102 | open 220 | move -1 | last line move 10:19 AM
-  ALT TOTALS (O/U): 216.5 -141/+122, 217 -135/+117, 217.5 -128/+112, 218 -123/+107, 218.5 -117/+102, 219.5 -106/-108, 220 -101/-114, 220.5 +104/-119, 221 +109/-125, 221.5 +114/-131
+  ALT SPREADS (Houston Rockets): -16 +137/-155, -15.5 +128/-145, -15 +120/-135, -14.5 +111/-125, -14 +103/-116, -13 -116/+103, -12.5 -125/+111, -12 -135/+120, -11.5 -144/+128, -11 -155/+137
+  TOTAL: 219 O -111 / U -102 | open 220 | move -1 | last line move 10:19 AM
+  ALT TOTALS (O/U): 216.5 -141/+123, 217 -136/+118, 217.5 -129/+112, 218 -123/+107, 218.5 -117/+102, 219.5 -106/-108, 220 -101/-113, 220.5 +103/-118, 221 +109/-125, 221.5 +114/-130
 Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
   SPREAD: Boston Celtics -8.5 (-108) / Utah Jazz +8.5 (-102) | open Utah Jazz +7.5 | move +1 | last line move 04:22 PM
   ALT SPREADS (Utah Jazz): +6 +141/-161, +6.5 +132/-149, +7 +123/-139, +7.5 +115/-129, +8 +106/-119, +9 -112/-100, +9.5 -121/+108, +10 -131/+116, +10.5 -140/+124, +11 -150/+133
@@ -219,3 +219,5 @@ Fri 01/01 06:00 PM | Fairfield @ Rider
   ALT SPREADS (Rider): +7 +140/-170, +7.5 +130/-156, +8 +119/-143, +8.5 +109/-130, +9.5 -113/-105, +10 -124/+104, +10.5 -136/+114, +11 -147/+123
   TOTAL: 138.5 O -111 / U -109 | open 140.5 | move -2 | last line move 11:16 AM
   ALT TOTALS (O/U): 136.5 -136/+110, 137 -130/+105, 137.5 -124/+100, 138 -118/-105, 139 -105/-118, 139.5 +102/-126, 140 +108/-134, 140.5 +114/-141
+
+ERRORS: NFL: HTTP Error 403: Forbidden

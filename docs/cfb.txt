@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 05:02 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 05:10 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -48,3 +48,5 @@ Fri 01/15 03:00 PM | Notre Dame @ Utah
   ALT SPREADS (Utah): +4 +113/-135, +4.5 +106/-127, +5 +102/-121, +5.5 -103/-116, +6.5 -116/-103, +7 -130/+109, +7.5 -144/+120, +8 -153/+128
   TOTAL: 56.5 O -111 / U -107 | open 56.5 | move 0
   ALT TOTALS (O/U): 54.5 -141/+114, 55 -132/+107, 55.5 -121/-102, 56 -117/-105, 57 -107/-115, 57.5 -102/-120, 58 +105/-129, 58.5 +111/-138
+
+ERRORS: NFL: HTTP Error 403: Forbidden
