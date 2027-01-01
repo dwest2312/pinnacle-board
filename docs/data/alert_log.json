@@ -1022,7 +1022,7 @@
 "title": "Mavericks +13.5, Mavericks at Rockets",
 "last": [
 13.5,
--104
+-110
 ]
 },
 "1642575041|total|move|True": {
@@ -1040,7 +1040,7 @@
 "title": "Over 228, 76ers at Bucks",
 "last": [
 228.0,
--113
+-115
 ]
 },
 "1642575043|total|move|True": {
@@ -1058,7 +1058,7 @@
 "title": "Over 219.5, Clippers at Raptors",
 "last": [
 219.5,
--100
+-101
 ]
 },
 "1642345103|spread|heavy|True": {
@@ -1094,7 +1094,21 @@
 "title": "Keyonte George over 17.5 points",
 "last": [
 17.5,
--163
+-162
 ]
+},
+"1642575041|spread|move|True": {
+"kind": "move",
+"l": "NBA",
+"a": "Philadelphia 76ers",
+"h": "Milwaukee Bucks",
+"t": "2027-01-02T01:10:00Z",
+"what": "spread",
+"p": null,
+"side": "away",
+"line": -13.5,
+"price": -103,
+"sent": "2027-01-01T16:11:47+00:00",
+"title": "76ers -13.5, 76ers at Bucks"
 }
 }
