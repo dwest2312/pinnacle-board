@@ -31,3 +31,9 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T01:02:08+00:00,PHI,Will Shipley,RB,Questionable,Abdomen,Not Specified,2027-01-03,2027-01-01T00:32Z
 2027-01-01T01:02:08+00:00,PIT,Chris Boswell,PK,Questionable,Illness,Not Specified,2027-01-03,2027-01-01T00:48Z
 2027-01-01T01:34:18+00:00,DAL,Tyler Goodson,RB,Questionable,Knee,Not Specified,2027-01-03,2027-01-01T00:52Z
+2027-01-01T02:06:32+00:00,ATL,Kendal Daniels,LB,Questionable,Achilles,Not Specified,2027-01-03,2027-01-01T01:28Z
+2027-01-01T02:06:32+00:00,JAX,Antonio Johnson,S,Active,,,,2027-01-01T02:00Z
+2027-01-01T02:06:32+00:00,JAX,Jessie Bates III,S,Questionable,Concussion,Concussion,2027-01-02,2027-01-01T01:52Z
+2027-01-01T02:06:32+00:00,JAX,Ventrell Miller,LB,Questionable,Knee,Not Specified,2027-01-02,2027-01-01T01:49Z
+2027-01-01T02:06:32+00:00,JAX,LeQuint Allen Jr.,RB,Questionable,Shoulder,Not Specified,2027-01-02,2027-01-01T01:42Z
+2027-01-01T02:06:32+00:00,WSH,Amik Robertson,CB,Active,,,,2027-01-01T01:33Z
