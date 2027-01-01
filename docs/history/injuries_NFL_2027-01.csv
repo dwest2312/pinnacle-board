@@ -47,3 +47,9 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T03:35:19+00:00,BAL,Kaimon Rucker,LB,Questionable,Shoulder,,2027-01-10,2027-01-01T03:06Z
 2027-01-01T03:35:19+00:00,CIN,Bryan Cook,S,Out,Concussion,,2027-01-10,2027-01-01T02:09Z
 2027-01-01T03:35:19+00:00,MIA,Jacob Rodriguez,LB,Active,,,,2027-01-01T03:01Z
+2027-01-01T04:07:30+00:00,HOU,Marlin Klein,TE,Questionable,Concussion,Concussion,2027-01-04,2027-01-01T03:40Z
+2027-01-01T04:07:30+00:00,HOU,Nikko Remigio,WR,Questionable,Concussion,,2027-01-04,2027-01-01T03:31Z
+2027-01-01T04:07:30+00:00,NE,Kyle Williams,WR,Questionable,Knee,,2027-01-03,2027-01-01T03:21Z
+2027-01-01T04:07:30+00:00,PHI,Jalen Carter,DT,Questionable,Neck,Not Specified,2027-01-03,2027-01-01T03:59Z
+2027-01-01T04:07:30+00:00,PIT,Donte Kent,CB,Out,Knee - ACL,Surgery,2027-02-15,2027-01-01T03:55Z
+2027-01-01T04:07:30+00:00,PIT,Sean Murphy-Bunting,CB,Off report,,,,
