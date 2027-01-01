@@ -1,0 +1,8 @@
+seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over_price,under_price
+2027-01-01T00:05:26+00:00,1642566474,Thu 12/31 07:00 PM,Cornell,Gonzaga,33.0,-115,-101,165.5,-110,-110
+2027-01-01T00:05:26+00:00,1642564679,Thu 12/31 07:00 PM,North Texas,Wichita State,9.0,-103,-113,147.5,-112,-108
+2027-01-01T00:21:33+00:00,1642566474,Thu 12/31 07:00 PM,Cornell,Gonzaga,32.5,-106,-110,164.5,-112,-108
+2027-01-01T00:21:33+00:00,1642564679,Thu 12/31 07:00 PM,North Texas,Wichita State,9.0,-107,-109,147.5,-101,-119
+2027-01-01T00:21:33+00:00,1642564682,Thu 12/31 07:30 PM,Tennessee State,Southern Indiana,-9.0,-108,-108,150.5,-119,-101
+2027-01-01T00:21:33+00:00,1642564797,Thu 12/31 08:00 PM,UC Santa Barbara,California Baptist,-9.5,-113,-103,140.0,-114,-106
+2027-01-01T00:21:33+00:00,1642745419,Thu 12/31 08:00 PM,Utah Tech,Idaho,6.5,-116,-101,156.0,-109,-111

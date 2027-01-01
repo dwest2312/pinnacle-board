@@ -1,0 +1,12 @@
+seen_utc,team,player,position,status,injury,detail,return_date,report_utc
+2027-01-01T00:29:57+00:00,BOS,Mitchell Robinson,C,Day-To-Day,Rest,,2027-01-01,2027-01-01T00:18Z
+2027-01-01T00:29:57+00:00,BOS,Devin Carter,G,Day-To-Day,Wrist,Sprain,2027-01-01,2027-01-01T00:16Z
+2027-01-01T00:29:57+00:00,BOS,Jayson Tatum,F,Day-To-Day,Rest,,2027-01-01,2027-01-01T00:13Z
+2027-01-01T00:29:57+00:00,NO,Herbert Jones,F,Day-To-Day,Ankle,Soreness,2027-01-02,2026-12-31T19:18Z
+2027-01-01T00:29:57+00:00,NO,Michael Porter Jr.,F,Day-To-Day,Illness,,2027-01-02,2026-12-31T19:04Z
+2027-01-01T00:29:57+00:00,PHX,Dejounte Murray,G,Day-To-Day,Illness,,2026-12-31,2027-01-01T00:26Z
+2027-01-01T00:29:57+00:00,UTAH,Josh Green,G,Out,Ankle,Sprain,2027-01-04,2027-01-01T00:13Z
+2027-01-01T00:29:57+00:00,UTAH,Ace Bailey,G,Out,Hip,Soreness,2027-01-02,2027-01-01T00:09Z
+2027-01-01T00:29:57+00:00,UTAH,Jaxson Hayes,C,Out,Knee,Tendinitis,2027-01-02,2027-01-01T00:06Z
+2027-01-01T00:29:57+00:00,UTAH,Jusuf Nurkic,C,Out,Foot,,2027-01-02,2027-01-01T00:02Z
+2027-01-01T00:29:57+00:00,NY,Jalen Brunson,G,Off report,,,,
