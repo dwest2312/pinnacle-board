@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 09:39 AM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 09:47 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -221,7 +221,7 @@ Dylan Sampson Rushing Yards 32.5 | O -114 / U -114 | NV over 50.0% | open 31.5 |
 Harold Fannin Jr. Receiving Yards 52.5 | O -114 / U -114 | NV over 50.0% | open 50.5 | move +2 (last 08:10 AM)
 Harold Fannin Jr. Receptions 4.5 | O -112 / U -119 | NV over 49.3% | open 4.5 | move 0
 Jerry Jeudy Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
-Jerry Jeudy Receptions 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | move 0
+Jerry Jeudy Receptions 1.5 | O -103 / U -129 | NV over 47.4% | open 1.5 | move 0
 Jonathan Taylor Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 18.5 | move 0
 Jonathan Taylor Receptions 2.5 | O -138 / U +104 | NV over 54.2% | open 2.5 | move 0
 Jonathan Taylor Rush Attempts 13.5 | O -112 / U -118 | NV over 49.4% | open 13.5 | move 0
@@ -255,8 +255,8 @@ Dak Prescott Passing Yards 255.5 | O -115 / U -115 | NV over 50.0% | open 255.5 
 Dak Prescott Rush Attempts 2.5 | O -130 / U -102 | NV over 52.8% | open 2.5 | move 0
 Dak Prescott Rushing Yards 8.5 | O -117 / U -113 | NV over 50.4% | open 8.5 | move 0
 Dak Prescott Touchdown Passes 1.5 | O -210 / U +154 | NV over 63.2% | open 1.5 | move 0
-Darnell Mooney Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
-Darnell Mooney Receptions 1.5 | O +140 / U -188 | NV over 39.0% | open 1.5 | move 0
+Darnell Mooney Receiving Yards 14.5 | O +106 / U -140 | NV over 45.4% | open 14.5 | move 0
+Darnell Mooney Receptions 1.5 | O +169 / U -231 | NV over 34.8% | open 1.5 | move 0
 Isaiah Likely Receiving Yards 59.5 | O -114 / U -114 | NV over 50.0% | open 58.5 | move +1 (last 08:10 AM)
 Isaiah Likely Receptions 5.5 | O -110 / U -120 | NV over 49.0% | open 5.5 | move 0
 Jameis Winston Pass Attempts 30.5 | O -110 / U -120 | NV over 49.0% | open 31.5 | move -1 (last 08:10 AM)
@@ -337,7 +337,7 @@ Kenyon Sadiq Receptions 2.5 | O +108 / U -144 | NV over 44.9% | open 2.5 | move 
 Kirk Cousins Pass Attempts 32.5 | O -122 / U -108 | NV over 51.4% | open 34.5 | move -2 (last 08:10 AM)
 Kirk Cousins Pass Completions 22.5 | O -106 / U -125 | NV over 48.1% | open 23.5 | move -1 (last 08:10 AM)
 Kirk Cousins Passing Yards 229.5 | O -114 / U -114 | NV over 50.0% | open 232.5 | move -3 (last 08:10 AM)
-Kirk Cousins Rushing Yards 0.5 | O +104 / U -137 | NV over 45.9% | open 0.5 | move 0
+Kirk Cousins Rushing Yards 0.5 | O +106 / U -140 | NV over 45.4% | open 0.5 | move 0
 Kirk Cousins Touchdown Passes 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5 | move 0
 Mason Taylor Receiving Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move +1 (last 08:10 AM)
 Mason Taylor Receptions 2.5 | O +134 / U -180 | NV over 39.9% | open 2.5 | move 0
@@ -434,7 +434,7 @@ Fernando Mendoza Rushing Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.
 Fernando Mendoza Touchdown Passes 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
 Harrison Wallace Receiving Yards 52.5 | O -114 / U -116 | NV over 49.8% | open 52.5 | move 0
 Harrison Wallace Receptions 4.5 | O -125 / U -106 | NV over 51.9% | open 4.5 | move 0
-Jack Bech Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 19.5 | move 0
+Jack Bech Receiving Yards 19.5 | O +100 / U -132 | NV over 46.8% | open 19.5 | move 0
 Jack Bech Receptions 2.5 | O +165 / U -225 | NV over 35.3% | open 2.5 | move 0
 Jalen Nailor Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
 Jalen Nailor Receptions 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
@@ -506,7 +506,7 @@ Christian McCaffrey Rush Attempts 14.5 | O -105 / U -126 | NV over 47.9% | open 
 Christian McCaffrey Rushing Yards 64.5 | O -115 / U -115 | NV over 50.0% | open 64.5 | move 0
 Dallas Goedert Receiving Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
 Dallas Goedert Receptions 3.5 | O -106 / U -125 | NV over 48.1% | open 3.5 | move 0
-Jordan James Rush Attempts 7.5 | O -113 / U -117 | NV over 49.6% | open 7.5 | move 0
+Jordan James Rush Attempts 7.5 | O -110 / U -120 | NV over 49.0% | open 7.5 | move 0
 Jordan James Rushing Yards 28.5 | O -114 / U -114 | NV over 50.0% | open 28.5 | move 0
 Kaelon Black Rush Attempts 17.5 | O -139 / U +105 | NV over 54.4% | open 17.5 | move 0
 Kaelon Black Rushing Yards 72.5 | O -140 / U +106 | NV over 54.6% | open 72.5 | move 0
