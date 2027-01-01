@@ -96,3 +96,6 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T14:35:22+00:00,BAL,Nate Wiggins,CB,Questionable,Knee,Not Specified,2027-01-10,2027-01-01T05:18Z
 2027-01-01T14:35:22+00:00,BAL,Kaimon Rucker,LB,Questionable,Shoulder,Not Specified,2027-01-10,2027-01-01T03:06Z
 2027-01-01T14:35:22+00:00,CIN,Bryan Cook,S,Questionable,Concussion,Concussion,2027-01-10,2027-01-01T02:31Z
+2027-01-01T16:12:09+00:00,MIA,Jarrett Kingston,OT,Out,Knee,Not Specified,2027-01-10,2027-01-01T15:39Z
+2027-01-01T16:12:09+00:00,MIA,Michael Taaffe,S,Doubtful,Elbow,Not Specified,2027-01-03,2027-01-01T15:38Z
+2027-01-01T16:12:09+00:00,MIA,Chris Bell,WR,Off report,,,,

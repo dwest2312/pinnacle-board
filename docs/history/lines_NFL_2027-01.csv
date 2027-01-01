@@ -13,3 +13,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-01T08:16:47+00:00,1642327016,Sat 01/02 07:00 PM,Kansas City Chiefs,Los Angeles Chargers,-7.5,-101,-111,44.0,-107,-109
 2027-01-01T08:24:51+00:00,1642371470,Sun 01/03 12:00 PM,New York Giants,Dallas Cowboys,2.5,107,-120,53.5,-111,-105
 2027-01-01T15:31:33+00:00,1642371470,Sun 01/03 12:00 PM,New York Giants,Dallas Cowboys,2.5,107,-120,53.5,-109,-107
+2027-01-01T15:47:40+00:00,1642371469,Sun 01/03 12:00 PM,Seattle Seahawks,Carolina Panthers,-4.0,-105,-107,45.5,-107,-109
+2027-01-01T15:47:40+00:00,1642371472,Sun 01/03 12:00 PM,Minnesota Vikings,New York Jets,-4.5,105,-118,37.5,-116,-101
