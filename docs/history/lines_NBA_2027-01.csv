@@ -9,3 +9,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-01T00:45:41+00:00,1642564671,Thu 12/31 07:10 PM,Los Angeles Lakers,New Orleans Pelicans,-11.0,-114,103,226.0,-105,-107
 2027-01-01T00:45:41+00:00,1642564790,Thu 12/31 07:10 PM,Miami Heat,Oklahoma City Thunder,2.5,-105,-105,224.5,-110,-102
 2027-01-01T00:45:41+00:00,1642566470,Thu 12/31 08:10 PM,New York Knicks,Phoenix Suns,-1.5,-102,-108,214.0,-112,-100
+2027-01-01T01:01:46+00:00,1642564671,Thu 12/31 07:10 PM,Los Angeles Lakers,New Orleans Pelicans,-11.0,-112,102,226.0,-108,-104
+2027-01-01T01:01:46+00:00,1642564790,Thu 12/31 07:10 PM,Miami Heat,Oklahoma City Thunder,2.5,100,-110,224.5,-109,-103
