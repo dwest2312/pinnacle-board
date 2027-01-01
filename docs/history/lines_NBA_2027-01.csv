@@ -72,3 +72,9 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-01T14:51:10+00:00,1642575041,Fri 01/01 07:10 PM,Philadelphia 76ers,Milwaukee Bucks,-12.5,-115,102,228.0,-113,-101
 2027-01-01T14:51:10+00:00,1642575604,Fri 01/01 07:40 PM,Dallas Mavericks,Houston Rockets,13.5,-102,-108,221.0,-109,-103
 2027-01-01T15:07:15+00:00,1642575043,Fri 01/01 06:40 PM,Los Angeles Clippers,Toronto Raptors,9.5,-104,-108,219.5,-109,-105
+2027-01-01T15:23:29+00:00,1642575589,Fri 01/01 04:10 PM,San Antonio Spurs,Washington Wizards,-12.5,-106,-106,218.0,-108,-106
+2027-01-01T15:23:29+00:00,1642575042,Fri 01/01 06:40 PM,Orlando Magic,Detroit Pistons,7.5,-107,-105,210.5,-113,-102
+2027-01-01T15:23:29+00:00,1642575604,Fri 01/01 07:40 PM,Dallas Mavericks,Houston Rockets,13.5,-107,-103,221.0,-109,-103
+2027-01-01T15:39:35+00:00,1642575589,Fri 01/01 04:10 PM,San Antonio Spurs,Washington Wizards,-12.5,-106,-106,218.0,-102,-113
+2027-01-01T15:39:35+00:00,1642575043,Fri 01/01 06:40 PM,Los Angeles Clippers,Toronto Raptors,9.5,102,-114,219.5,-100,-114
+2027-01-01T15:39:35+00:00,1642575604,Fri 01/01 07:40 PM,Dallas Mavericks,Houston Rockets,13.5,-104,-106,221.0,-105,-107
