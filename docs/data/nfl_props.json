@@ -1,5 +1,5 @@
 {
- "updated_ct": "Fri Jan 01, 02:13 PM CT",
+ "updated_ct": "Fri Jan 01, 02:21 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -10836,27 +10836,6 @@
    "open_under_price": -220,
    "line_move": 0.0,
    "changes": 0,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642770711",
-   "league": "NFL",
-   "player": "Chris Brooks",
-   "stat": "Rushing Yards",
-   "away": "Houston Texans",
-   "home": "Green Bay Packers",
-   "start": "2027-01-05T01:15:00Z",
-   "start_ct": "Mon 01/04 07:15 PM",
-   "line": 6.5,
-   "over_price": -188,
-   "under_price": 140,
-   "nv_over_pct": 61.0,
-   "open_line": 6.5,
-   "open_over_price": -114,
-   "open_under_price": -114,
-   "line_move": 0.0,
-   "changes": 1,
    "last_line_move_ct": null,
    "max_risk": 250
   },
