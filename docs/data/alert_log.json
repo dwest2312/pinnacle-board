@@ -1022,7 +1022,7 @@
 "title": "Mavericks +13.5, Mavericks at Rockets",
 "last": [
 13.5,
--102
+-107
 ]
 },
 "1642575041|total|move|True": {
@@ -1078,5 +1078,19 @@
 7.0,
 -117
 ]
+},
+"1642781616|prop|True": {
+"kind": "prop",
+"l": "NBA",
+"a": "Boston Celtics",
+"h": "Utah Jazz",
+"t": "2027-01-02T02:40:00Z",
+"what": "Points",
+"p": "Keyonte George",
+"side": "over",
+"line": 17.5,
+"price": -165,
+"sent": "2027-01-01T15:23:30+00:00",
+"title": "Keyonte George over 17.5 points"
 }
 }
