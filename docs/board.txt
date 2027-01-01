@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 02:00 AM CT
+PINNACLE BOARD - updated Fri Jan 01, 02:08 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -111,8 +111,8 @@ Fri 01/01 07:00 PM | Texas @ Wake Forest
   TOTAL: 44 O -103 / U -113 | open 51.5 | move -7.5 | last line move 09:00 PM
   ALT TOTALS (O/U): 42 -140/+115, 42.5 -133/+109, 43 -125/+103, 43.5 -116/-104, 44.5 +105/-127, 45 +115/-140, 45.5 +124/-151, 46 +128/-157
 Sat 01/02 11:00 AM | Oklahoma @ Wisconsin
-  SPREAD: Oklahoma -2.5 (-102) / Wisconsin +2.5 (-112) | open Wisconsin +3.5 | move -1 | last line move 09:31 AM
-  ALT SPREADS (Wisconsin): +1 +105/-124, +1.5 -102/-116, +2 -108/-110, +3 -135/+113, +3.5 -155/+129, +4 -167/+138, +4.5 -176/+145
+  SPREAD: Oklahoma -2.5 (+102) / Wisconsin +2.5 (-117) | open Wisconsin +3.5 | move -1 | last line move 09:31 AM
+  ALT SPREADS (Wisconsin): +1 +101/-120, +1.5 -106/-112, +2 -112/-106, +3 -140/+117, +3.5 -160/+133, +4 -173/+143, +4.5 -181/+149
   TOTAL: 38.5 O -105 / U -111 | open 37.5 | move +1 | last line move 03:50 PM
   ALT TOTALS (O/U): 36.5 -153/+125, 37 -140/+115, 37.5 -125/+103, 38 -116/-104, 39 -103/-117, 39.5 -100/-121, 40 +107/-129, 40.5 +113/-137
 Sat 01/02 02:30 PM | Memphis @ Louisiana Tech
@@ -354,3 +354,5 @@ Fri 01/01 06:00 PM | Fairfield @ Rider
   ALT SPREADS (Rider): +7.5 +125/-149, +8 +116/-138, +8.5 +106/-126, +9 -103/-115, +10 -127/+107, +10.5 -140/+117, +11 -153/+128, +11.5 -167/+138
   TOTAL: 139.5 O -111 / U -109 | open 140.5 | move -1 | last line move 12:07 AM
   ALT TOTALS (O/U): 137.5 -138/+111, 138 -132/+107, 138.5 -125/+101, 139 -119/-104, 140 -106/-116, 140.5 -100/-123, 141 +106/-130, 141.5 +111/-137
+
+ERRORS: NFL: HTTP Error 403: Forbidden
