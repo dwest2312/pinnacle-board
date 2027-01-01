@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 12:36 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 12:44 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -17,7 +17,7 @@ Bhayshul Tuten Receptions 1.5 | O -130 / U -102 | NV over 52.8% | open 1.5 | mov
 Bhayshul Tuten Rush Attempts 13.5 | O -122 / U -108 | NV over 51.4% | open 14.5 | move -1 (last 09:38 AM)
 Bhayshul Tuten Rushing Yards 50.5 | O -114 / U -114 | NV over 50.0% | open 49.5 | move +1 (last 08:10 AM)
 Bhayshul Tuten Touchdowns 0.5 | O -125 / U -106 | NV over 51.9% | open 0.5 | move 0
-Brenton Strange Receiving Yards 34.5 | O -114 / U -114 | NV over 50.0% | open 34.5 | move 0
+Brenton Strange Receiving Yards 34.5 | O -133 / U +101 | NV over 53.4% | open 34.5 | move 0
 Brenton Strange Receptions 3.5 | O +124 / U -166 | NV over 41.7% | open 3.5 | move 0
 Brenton Strange Touchdowns 0.5 | O +215 / U -304 | NV over 29.7% | open 0.5 | move 0
 Cam Little Field Goals 1.5 | O -180 / U +140 | NV over 60.7% | open 1.5 | move 0
@@ -100,7 +100,7 @@ Omarion Hampton Rush Attempts 15.5 | O -120 / U -110 | NV over 51.0% | open 15.5
 Omarion Hampton Rushing Yards 54.5 | O -113 / U -117 | NV over 49.6% | open 60.5 | move -6 (last 04:12 PM)
 Omarion Hampton Touchdowns 0.5 | O +140 / U -188 | NV over 39.0% | open 0.5 | move 0
 Oronde Gadsden II Receiving Yards 8.5 | O -114 / U -114 | NV over 50.0% | open 8.5 | move 0
-Oronde Gadsden II Receptions 1.5 | O +170 / U -232 | NV over 34.6% | open 1.5 | move 0
+Oronde Gadsden II Receptions 1.5 | O +171 / U -234 | NV over 34.5% | open 1.5 | move 0
 Patrick Mahomes Interceptions 0.5 | O +101 / U -128 | NV over 47.0% | open 0.5 | move 0
 Patrick Mahomes Pass Attempts 32.5 | O -118 / U -112 | NV over 50.6% | open 32.5 | move 0
 Patrick Mahomes Pass Completions 20.5 | O -134 / U +101 | NV over 53.5% | open 21.5 | move -1 (last 09:38 AM)
@@ -134,7 +134,7 @@ Brian Robinson Jr. Rush Attempts 8.5 | O +110 / U -146 | NV over 44.5% | open 8.
 Brian Robinson Jr. Rushing Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
 Chris Olave Receiving Yards 70.5 | O -114 / U -116 | NV over 49.8% | open 70.5 | move 0
 Chris Olave Receptions 5.5 | O -102 / U -129 | NV over 47.3% | open 5.5 | move 0
-Daniel Jones Pass Attempts 30.5 | O -104 / U -128 | NV over 47.6% | open 31.5 | move -1 (last 08:10 AM)
+Daniel Jones Pass Attempts 30.5 | O -106 / U -124 | NV over 48.2% | open 31.5 | move -1 (last 08:10 AM)
 Daniel Jones Pass Completions 19.5 | O -104 / U -128 | NV over 47.6% | open 19.5 | move 0
 Daniel Jones Passing Yards 211.5 | O -114 / U -114 | NV over 50.0% | open 218.5 | move -7 (last 08:10 AM)
 Daniel Jones Rushing Yards 5.5 | O -131 / U -101 | NV over 53.0% | open 5.5 | move 0
@@ -429,8 +429,8 @@ Fernando Mendoza Rushing Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.
 Fernando Mendoza Touchdown Passes 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
 Harrison Wallace Receiving Yards 52.5 | O -114 / U -116 | NV over 49.8% | open 52.5 | move 0
 Harrison Wallace Receptions 4.5 | O -125 / U -106 | NV over 51.9% | open 4.5 | move 0
-Jack Bech Receiving Yards 19.5 | O +100 / U -132 | NV over 46.8% | open 19.5 | move 0
-Jack Bech Receptions 2.5 | O +165 / U -225 | NV over 35.3% | open 2.5 | move 0
+Jack Bech Receiving Yards 19.5 | O +126 / U -168 | NV over 41.4% | open 19.5 | move 0
+Jack Bech Receptions 2.5 | O +206 / U -289 | NV over 30.5% | open 2.5 | move 0
 Jalen Nailor Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
 Jalen Nailor Receptions 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
 Jeremiah Love Receiving Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move +2 (last 08:10 AM)
@@ -459,8 +459,8 @@ Caleb Williams Passing Yards 250.5 | O -114 / U -114 | NV over 50.0% | open 253.
 Caleb Williams Rush Attempts 4.5 | O +100 / U -132 | NV over 46.8% | open 4.5 | move 0
 Caleb Williams Rushing Yards 21.5 | O -116 / U -114 | NV over 50.2% | open 21.5 | move 0
 Caleb Williams Touchdown Passes 1.5 | O -162 / U +122 | NV over 57.9% | open 1.5 | move 0
-Colston Loveland Receiving Yards 51.5 | O -114 / U -114 | NV over 50.0% | open 47.5 | move +4 (last 08:10 AM)
-Colston Loveland Receptions 4.5 | O -103 / U -129 | NV over 47.4% | open 4.5 | move 0
+Colston Loveland Receiving Yards 51.5 | O -114 / U -116 | NV over 49.8% | open 47.5 | move +4 (last 08:10 AM)
+Colston Loveland Receptions 4.5 | O -126 / U -105 | NV over 52.1% | open 4.5 | move 0
 D'Andre Swift Receiving Yards 21.5 | O -114 / U -114 | NV over 50.0% | open 21.5 | move 0
 D'Andre Swift Receptions 3.5 | O +119 / U -159 | NV over 42.7% | open 3.5 | move 0
 D'Andre Swift Rush Attempts 17.5 | O -125 / U -106 | NV over 51.9% | open 17.5 | move 0
@@ -491,7 +491,7 @@ Sam Roush Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | m
 Sam Roush Receptions 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
 
 == Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers ==
-A.J. Dillon Rushing Yards 22.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move 0
+A.J. Dillon Rushing Yards 22.5 | O +106 / U -140 | NV over 45.4% | open 22.5 | move 0
 Brock Purdy Pass Attempts 31.5 | O -101 / U -131 | NV over 47.0% | open 31.5 | move 0
 Brock Purdy Pass Completions 20.5 | O -108 / U -122 | NV over 48.6% | open 20.5 | move 0
 Brock Purdy Passing Yards 249.5 | O -115 / U -115 | NV over 50.0% | open 249.5 | move 0
