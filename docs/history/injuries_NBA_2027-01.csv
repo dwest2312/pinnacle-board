@@ -17,3 +17,13 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T01:34:18+00:00,PHX,Dejounte Murray,G,Out,Illness,,2027-01-02,2027-01-01T01:13Z
 2027-01-01T01:34:18+00:00,SAC,Domantas Sabonis,F,Off report,,,,
 2027-01-01T04:07:30+00:00,NY,Jordan Clarkson,G,Out,Foot,,2027-01-02,2027-01-01T03:52Z
+2027-01-01T05:43:58+00:00,DEN,Derrick Jones Jr.,F,Day-To-Day,Groin,Strain,2027-01-02,2027-01-01T05:22Z
+2027-01-01T05:43:58+00:00,MIA,Tim Hardaway Jr.,G,Day-To-Day,Illness,,2027-01-02,2027-01-01T05:24Z
+2027-01-01T05:43:58+00:00,NO,Zion Williamson,F,Day-To-Day,Back,,2027-01-02,2027-01-01T05:24Z
+2027-01-01T05:43:58+00:00,NO,Michael Porter Jr.,F,Day-To-Day,Illness,,2027-01-02,2027-01-01T05:24Z
+2027-01-01T05:43:58+00:00,NO,Herbert Jones,F,Day-To-Day,Ankle,Soreness,2027-01-02,2027-01-01T05:24Z
+2027-01-01T05:43:58+00:00,NY,OG Anunoby,F,Day-To-Day,Toe,,2027-01-02,2027-01-01T05:25Z
+2027-01-01T05:43:58+00:00,NY,Landry Shamet,G,Day-To-Day,Calf,,2027-01-02,2027-01-01T05:24Z
+2027-01-01T05:43:58+00:00,NY,Jordan Clarkson,G,Day-To-Day,Foot,,2027-01-02,2027-01-01T05:24Z
+2027-01-01T05:43:58+00:00,PHX,Dejounte Murray,G,Day-To-Day,Illness,,2027-01-02,2027-01-01T05:25Z
+2027-01-01T05:43:58+00:00,SAC,De'Andre Hunter,F,Day-To-Day,Hip,Soreness,2027-01-02,2027-01-01T05:23Z
