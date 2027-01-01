@@ -1,23 +1,8 @@
-PINNACLE BOARD - updated Fri Jan 01, 02:08 AM CT
+PINNACLE BOARD - updated Fri Jan 01, 02:16 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (10 games) ==
-Thu 12/31 02:10 PM | Milwaukee Bucks @ Atlanta Hawks
-  SPREAD: Milwaukee Bucks +11.5 (-105) / Atlanta Hawks -11.5 (-105) | open Atlanta Hawks -9.5 | move -2 | last line move 02:03 PM
-  ALT SPREADS (Atlanta Hawks): -14 +137/-155, -13.5 +128/-144, -13 +120/-135, -12.5 +111/-125, -12 +103/-116, -11 -116/+103, -10.5 -125/+111, -10 -135/+120, -9.5 -144/+128, -9 -155/+137
-  TOTAL: 228.5 O -106 / U -106 | open 228.5 | move 0
-  ALT TOTALS (O/U): 226 -136/+118, 226.5 -129/+113, 227 -124/+108, 227.5 -118/+103, 228 -112/-102, 229 -102/-112, 229.5 +103/-117, 230 +108/-123, 230.5 +112/-129, 231 +118/-136
-Thu 12/31 02:10 PM | Los Angeles Clippers @ Cleveland Cavaliers
-  SPREAD: Los Angeles Clippers +10.5 (-107) / Cleveland Cavaliers -10.5 (-103) | open Cleveland Cavaliers -11.5 | move +1 | last line move 01:47 PM
-  ALT SPREADS (Cleveland Cavaliers): -13 +139/-158, -12.5 +130/-147, -12 +121/-137, -11.5 +113/-127, -11 +104/-117, -10 -114/+101, -9.5 -123/+109, -9 -133/+118, -8.5 -142/+126, -8 -153/+135
-  TOTAL: 231 O -101 / U -112 | open 229.5 | move +1.5 | last line move 01:47 PM
-  ALT TOTALS (O/U): 228.5 -129/+112, 229 -124/+108, 229.5 -118/+103, 230 -112/-102, 230.5 -107/-107, 231.5 +103/-118, 232 +109/-124, 232.5 +113/-130, 233 +119/-137, 233.5 +124/-143
-Thu 12/31 02:10 PM | Orlando Magic @ Indiana Pacers
-  SPREAD: Orlando Magic +2 (-115) / Indiana Pacers -2 (+104) | open Indiana Pacers -3 | move +1 | last line move 08:01 AM
-  ALT SPREADS (Indiana Pacers): -4.5 +150/-171, -4 +140/-159, -3.5 +131/-148, -3 +122/-137, -2.5 +113/-127, -1.5 -105/-107, -1 -111/-101, +1 -123/+109
-  TOTAL: 216.5 O -114 / U +102 | open 218 | move -1.5 | last line move 09:29 AM
-  ALT TOTALS (O/U): 214 -148/+128, 214.5 -140/+121, 215 -134/+117, 215.5 -127/+111, 216 -121/+106, 217 -110/-104, 217.5 -105/-109, 218 -100/-114, 218.5 +104/-120, 219 +109/-126
+== NBA (7 games) ==
 Thu 12/31 03:10 PM | Denver Nuggets @ Minnesota Timberwolves
   SPREAD: Denver Nuggets -2 (-115) / Minnesota Timberwolves +2 (+104) | open Minnesota Timberwolves +1.5 | move +0.5 | last line move 07:28 AM
   ALT SPREADS (Minnesota Timberwolves): -1 +131/-148, +1 +119/-134, +1.5 +113/-127, +2.5 -105/-107, +3 -114/+101, +3.5 -123/+109, +4 -131/+117, +4.5 -141/+125
@@ -53,5 +38,3 @@ Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
   ALT SPREADS (Utah Jazz): +6 +130/-150, +6.5 +122/-140, +7 +114/-131, +7.5 +106/-121, +8 -102/-112, +9 -121/+106, +9.5 -132/+115, +10 -142/+123, +10.5 -152/+132, +11 -164/+141
   TOTAL: 225.5 O -109 / U -105 | open 224 | move +1.5 | last line move 01:04 AM
   ALT TOTALS (O/U): 223 -139/+119, 223.5 -132/+113, 224 -127/+109, 224.5 -121/+103, 225 -115/-101, 226 -105/-111, 226.5 -100/-117, 227 +105/-123, 227.5 +110/-128, 228 +115/-135
-
-ERRORS: NFL: HTTP Error 403: Forbidden
