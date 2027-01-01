@@ -1057,8 +1057,8 @@
 "sent": "2027-01-01T15:07:16+00:00",
 "title": "Over 219.5, Clippers at Raptors",
 "last": [
-219.5,
--107
+218.0,
+-113
 ]
 },
 "1642345103|spread|heavy|True": {
@@ -1148,7 +1148,7 @@
 "title": "Under 218, Spurs at Wizards",
 "last": [
 217.0,
--109
+-107
 ]
 }
 }
