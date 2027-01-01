@@ -290,3 +290,39 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T23:03:00+00:00,SEA,Abraham Lucas,OT,Questionable,,,,2026-12-31T00:02Z
 2027-01-01T23:03:00+00:00,SEA,DeMarcus Lawrence,LB,Questionable,Shoulder,Not Specified,2027-01-10,2026-12-31T00:01Z
 2027-01-01T23:03:00+00:00,NYG,Tyrone Tracy Jr.,RB,Off report,,,,
+2027-01-01T23:35:16+00:00,ARI,Kedon Slovis,QB,Out,Chest,Not Specified,2027-01-10,2027-01-01T23:11Z
+2027-01-01T23:35:16+00:00,ARI,Trey McBride,TE,Active,,,,2027-01-01T17:58Z
+2027-01-01T23:35:16+00:00,ATL,Zach Harrison,DE,Out,Knee,Not Specified,2027-01-10,2027-01-01T23:13Z
+2027-01-01T23:35:16+00:00,ATL,DeMarcco Hellams,S,Active,,,,2027-01-01T23:10Z
+2027-01-01T23:35:16+00:00,ATL,Kendal Daniels,LB,Active,,,,2027-01-01T23:07Z
+2027-01-01T23:35:16+00:00,BUF,Greg Rousseau,LB,Active,,,,2027-01-01T23:01Z
+2027-01-01T23:35:16+00:00,CLE,Blake Whiteheart,TE,Questionable,Illness,,2027-01-03,2027-01-01T22:56Z
+2027-01-01T23:35:16+00:00,CLE,Grant Delpit,S,Questionable,Ribs,Not Specified,2027-01-03,2027-01-01T22:48Z
+2027-01-01T23:35:16+00:00,DAL,Tyler Goodson,RB,Active,,,,2027-01-01T23:10Z
+2027-01-01T23:35:16+00:00,DAL,Malik Hooker,S,Active,,,,2027-01-01T22:54Z
+2027-01-01T23:35:16+00:00,DAL,Otito Ogbonnia,DT,Out,Ankle,Not Specified,2027-01-10,2027-01-01T22:53Z
+2027-01-01T23:35:16+00:00,DAL,Quinnen Williams,DT,Active,,,,2027-01-01T02:14Z
+2027-01-01T23:35:16+00:00,GB,Sean Rhyan,G,Questionable,Ankle,Not Specified,2027-01-04,2027-01-01T22:58Z
+2027-01-01T23:35:16+00:00,LV,Dont'e Thornton Jr.,WR,Out,Concussion,,2027-01-10,2027-01-01T23:20Z
+2027-01-01T23:35:16+00:00,LV,Maxx Crosby,DE,Questionable,Shoulder,Not Specified,2027-01-03,2027-01-01T23:17Z
+2027-01-01T23:35:16+00:00,MIN,Josh Oliver,TE,Injured Reserve,Biceps,Surgery,2027-01-03,2027-01-01T23:28Z
+2027-01-01T23:35:16+00:00,PIT,Jamel Dean,CB,Questionable,Quadriceps,Not Specified,2027-01-03,2027-01-01T23:03Z
+2027-01-01T23:35:16+00:00,SF,Renardo Green,CB,Active,,,,2027-01-01T23:13Z
+2027-01-01T23:35:16+00:00,SF,Deommodore Lenoir,CB,Active,,,,2027-01-01T23:13Z
+2027-01-01T23:35:16+00:00,SF,Nate Hobbs,CB,Active,,,,2027-01-01T23:13Z
+2027-01-01T23:35:16+00:00,SF,Dre Greenlaw,LB,Questionable,Neck,Not Specified,2027-01-03,2027-01-01T23:12Z
+2027-01-01T23:35:16+00:00,SF,Siran Neal,S,Active,,,,2027-01-01T23:12Z
+2027-01-01T23:35:16+00:00,SF,Mykel Williams,DE,Out,Concussion,Concussion,2027-01-10,2027-01-01T23:11Z
+2027-01-01T23:35:16+00:00,SF,Dominick Puni,G,Out,Knee,Not Specified,2027-01-10,2027-01-01T23:11Z
+2027-01-01T23:35:16+00:00,SF,De'Zhaun Stribling,WR,Injured Reserve,Ankle,Surgery,2027-01-10,2027-01-01T22:15Z
+2027-01-01T23:35:16+00:00,SEA,George Holani,RB,Injured Reserve,Knee - MCL,Sprain,2027-01-10,2027-01-01T23:14Z
+2027-01-01T23:35:16+00:00,SEA,Quenton Nelson,G,Active,,,,2027-01-01T23:03Z
+2027-01-01T23:35:16+00:00,SEA,Jalen Milroe,QB,Questionable,Oblique,Not Specified,2027-01-03,2027-01-01T23:02Z
+2027-01-01T23:35:16+00:00,SEA,Abraham Lucas,OT,Active,,,,2027-01-01T23:02Z
+2027-01-01T23:35:16+00:00,SEA,DeMarcus Lawrence,LB,Out,Shoulder,Not Specified,2027-01-10,2027-01-01T23:01Z
+2027-01-01T23:35:16+00:00,SEA,Josh Jobe,CB,Out,Knee - MCL,Sprain,2027-01-10,2027-01-01T23:01Z
+2027-01-01T23:35:16+00:00,WSH,Jauan Jennings,WR,Active,,,,2027-01-01T23:18Z
+2027-01-01T23:35:16+00:00,GB,Tanner Arkin,TE,Off report,,,,
+2027-01-01T23:35:16+00:00,SEA,Sam Darnold,QB,Off report,,,,
+2027-01-01T23:35:16+00:00,SF,George Kittle,TE,Off report,,,,
+2027-01-01T23:35:16+00:00,WSH,Rachaad White,RB,Off report,,,,

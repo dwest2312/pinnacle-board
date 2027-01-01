@@ -60,3 +60,12 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T23:03:00+00:00,DEN,Rui Hachimura,F,Out,Illness,,2027-01-03,2027-01-01T22:52Z
 2027-01-01T23:03:00+00:00,NO,Michael Porter Jr.,F,Day-To-Day,Illness,,2027-01-02,2027-01-01T22:50Z
 2027-01-01T23:03:00+00:00,TOR,Immanuel Quickley,G,Day-To-Day,,,,2026-12-31T17:52Z
+2027-01-01T23:35:16+00:00,DEN,Derrick Jones Jr.,F,Out,Groin,Strain,2027-01-03,2027-01-01T22:57Z
+2027-01-01T23:35:16+00:00,LAL,Walker Kessler,C,Day-To-Day,Illness,,2027-01-02,2027-01-01T23:05Z
+2027-01-01T23:35:16+00:00,MIA,Pelle Larsson,G,Day-To-Day,Ankle,Soreness,2027-01-02,2027-01-01T23:07Z
+2027-01-01T23:35:16+00:00,MIL,Ryan Rollins,G,Out,Back,,2027-01-03,2027-01-01T23:06Z
+2027-01-01T23:35:16+00:00,NO,Herbert Jones,F,Day-To-Day,Ankle,Sprain,2027-01-02,2027-01-01T23:02Z
+2027-01-01T23:35:16+00:00,NO,Saddiq Bey,F,Day-To-Day,Illness,,2027-01-02,2027-01-01T22:59Z
+2027-01-01T23:35:16+00:00,NO,Zion Williamson,F,Day-To-Day,Back,,2027-01-02,2027-01-01T22:55Z
+2027-01-01T23:35:16+00:00,TOR,Jakob Poeltl,C,Out,Ribs,Bruise,2027-01-03,2027-01-01T22:54Z
+2027-01-01T23:35:16+00:00,TOR,Immanuel Quickley,G,Off report,,,,
