@@ -1,129 +1,10 @@
 {
- "updated_utc": "2027-01-01T09:29:12+00:00",
- "updated_ct": "Fri Jan 01, 03:29 AM CT",
+ "updated_utc": "2027-01-01T09:37:15+00:00",
+ "updated_ct": "Fri Jan 01, 03:37 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = the one Pinnacle shows as main; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
  "games": [
-  {
-   "id": "1642564657",
-   "league": "CBB",
-   "away": "SE Missouri State",
-   "home": "Eastern Illinois",
-   "start_ct": "Thu 12/31 03:30 PM",
-   "live": false,
-   "home_spread": 4.5,
-   "away_spread": -4.5,
-   "away_spread_price": -101,
-   "home_spread_price": -116,
-   "open_home_spread": 4.5,
-   "open_away_spread_price": -105,
-   "open_home_spread_price": -113,
-   "spread_move": 0.0,
-   "spread_changes": 9,
-   "spread_last_line_move_ct": null,
-   "alt_spreads": [
-    {
-     "home": 2.5,
-     "away": -2.5,
-     "away_price": -147,
-     "home_price": 122
-    },
-    {
-     "home": 3.0,
-     "away": -3.0,
-     "away_price": -135,
-     "home_price": 113
-    },
-    {
-     "home": 3.5,
-     "away": -3.5,
-     "away_price": -124,
-     "home_price": 104
-    },
-    {
-     "home": 4.0,
-     "away": -4.0,
-     "away_price": -113,
-     "home_price": -105
-    },
-    {
-     "home": 5.0,
-     "away": -5.0,
-     "away_price": 109,
-     "home_price": -130
-    },
-    {
-     "home": 5.5,
-     "away": -5.5,
-     "away_price": 120,
-     "home_price": -143
-    },
-    {
-     "home": 6.0,
-     "away": -6.0,
-     "away_price": 130,
-     "home_price": -156
-    },
-    {
-     "home": 6.5,
-     "away": -6.5,
-     "away_price": 141,
-     "home_price": -170
-    }
-   ],
-   "total": 139.0,
-   "over_price": -116,
-   "under_price": -104,
-   "open_total": 141.0,
-   "open_over_price": -113,
-   "open_under_price": -109,
-   "total_move": -2.0,
-   "total_changes": 13,
-   "total_last_line_move_ct": "10:50 AM",
-   "alt_totals": [
-    {
-     "total": 137.0,
-     "over_price": -145,
-     "under_price": 117
-    },
-    {
-     "total": 137.5,
-     "over_price": -138,
-     "under_price": 111
-    },
-    {
-     "total": 138.0,
-     "over_price": -132,
-     "under_price": 107
-    },
-    {
-     "total": 138.5,
-     "over_price": -125,
-     "under_price": 101
-    },
-    {
-     "total": 139.5,
-     "over_price": -110,
-     "under_price": -112
-    },
-    {
-     "total": 140.0,
-     "over_price": -103,
-     "under_price": -120
-    },
-    {
-     "total": 140.5,
-     "over_price": 103,
-     "under_price": -128
-    },
-    {
-     "total": 141.0,
-     "over_price": 110,
-     "under_price": -136
-    }
-   ]
-  },
   {
    "id": "1642564660",
    "league": "CBB",
@@ -3370,8 +3251,8 @@
     {
      "home": -10.0,
      "away": 10.0,
-     "away_price": -146,
-     "home_price": 122
+     "away_price": -147,
+     "home_price": 123
     },
     {
      "home": -9.5,
@@ -3407,64 +3288,64 @@
      "home": -6.5,
      "away": 6.5,
      "away_price": 130,
-     "home_price": -157
+     "home_price": -156
     },
     {
      "home": -6.0,
      "away": 6.0,
-     "away_price": 141,
+     "away_price": 140,
      "home_price": -170
     }
    ],
    "total": 162.5,
-   "over_price": -112,
-   "under_price": -108,
+   "over_price": -109,
+   "under_price": -111,
    "open_total": 162.5,
    "open_over_price": -113,
    "open_under_price": -109,
    "total_move": 0.0,
-   "total_changes": 1,
+   "total_changes": 2,
    "total_last_line_move_ct": null,
    "alt_totals": [
     {
      "total": 160.5,
-     "over_price": -138,
-     "under_price": 112
+     "over_price": -135,
+     "under_price": 109
     },
     {
      "total": 161.0,
-     "over_price": -132,
-     "under_price": 107
+     "over_price": -129,
+     "under_price": 104
     },
     {
      "total": 161.5,
-     "over_price": -126,
-     "under_price": 102
+     "over_price": -122,
+     "under_price": -101
     },
     {
      "total": 162.0,
-     "over_price": -119,
-     "under_price": -103
+     "over_price": -116,
+     "under_price": -106
     },
     {
      "total": 163.0,
-     "over_price": -106,
-     "under_price": -116
+     "over_price": -103,
+     "under_price": -119
     },
     {
      "total": 163.5,
-     "over_price": -101,
-     "under_price": -122
+     "over_price": 102,
+     "under_price": -126
     },
     {
      "total": 164.0,
-     "over_price": 105,
-     "under_price": -129
+     "over_price": 108,
+     "under_price": -133
     },
     {
      "total": 164.5,
-     "over_price": 110,
-     "under_price": -136
+     "over_price": 113,
+     "under_price": -140
     }
    ]
   },
