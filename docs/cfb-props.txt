@@ -1,4 +1,4 @@
-PINNACLE CFB PLAYER PROPS - updated Fri Jan 01, 10:19 AM CT
+PINNACLE CFB PLAYER PROPS - updated Fri Jan 01, 10:27 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -7,14 +7,14 @@ CJ Carr Passing Yards 235.5 | O -114 / U -110 | NV over 50.4% | open 231.5 | mov
 CJ Carr Touchdown Passes 1.5 | O -125 / U -101 | NV over 52.5% | open 1.5 | move 0
 DJ Vonnahme Receiving Yards 33.5 | O -112 / U -112 | NV over 50.0% | open 31.5 | move +2 (last 08:27 AM)
 Hank Brown Passing Yards 164.5 | O -110 / U -114 | NV over 49.6% | open 164.5 | move 0
-Hank Brown Rushing Yards 20.5 | O -112 / U -112 | NV over 50.0% | open 21.5 | move -1 (last 08:27 AM)
+Hank Brown Rushing Yards 20.5 | O -103 / U -122 | NV over 48.0% | open 21.5 | move -1 (last 08:27 AM)
 Hank Brown Touchdown Passes 0.5 | O -172 / U +136 | NV over 59.9% | open 0.5 | move 0
-Jaden Greathouse Receiving Yards 23.5 | O -115 / U -109 | NV over 50.6% | open 27.5 | move -4 (last 08:27 AM)
-Jonaz Walton Rushing Yards 48.5 | O +113 / U -142 | NV over 44.4% | open 48.5 | move 0
+Jaden Greathouse Receiving Yards 23.5 | O -117 / U -107 | NV over 51.1% | open 27.5 | move -4 (last 08:27 AM)
+Jonaz Walton Rushing Yards 48.5 | O +110 / U -139 | NV over 45.0% | open 48.5 | move 0
 Jordan Faison Receiving Yards 67.5 | O -113 / U -111 | NV over 50.2% | open 69.5 | move -2 (last 08:27 AM)
 L.J. Phillips Rushing Yards 70.5 | O -122 / U -103 | NV over 52.0% | open 71.5 | move -1 (last 08:27 AM)
 Micah Gilbert Receiving Yards 56.5 | O -112 / U -112 | NV over 50.0% | open 55.5 | move +1 (last 08:27 AM)
-Nolan James Receiving Yards 11.5 | O -122 / U -102 | NV over 52.1% | open 10.5 | move +1 (last 08:27 AM)
+Nolan James Receiving Yards 11.5 | O -139 / U +110 | NV over 55.0% | open 10.5 | move +1 (last 08:27 AM)
 Nolan James Rushing Yards 62.5 | O -112 / U -112 | NV over 50.0% | open 64.5 | move -2 (last 08:27 AM)
 Reece Vander Zee Receiving Yards 34.5 | O -112 / U -112 | NV over 50.0% | open 32.5 | move +2 (last 08:27 AM)
 Tony Diaz Receiving Yards 41.5 | O -114 / U -110 | NV over 50.4% | open 43.5 | move -2 (last 08:27 AM)
@@ -27,7 +27,7 @@ Craig Dandridge Receiving Yards 35.5 | O -112 / U -112 | NV over 50.0% | open 38
 Dwight Phillips Rushing Yards 43.5 | O -112 / U -112 | NV over 50.0% | open 43.5 | move 0
 Gunner Stockton Passing Yards 220.5 | O -112 / U -112 | NV over 50.0% | open 223.5 | move -3 (last 08:27 AM)
 Gunner Stockton Rushing Yards 23.5 | O -122 / U -103 | NV over 52.0% | open 23.5 | move 0
-Gunner Stockton Touchdown Passes 1.5 | O -142 / U +113 | NV over 55.6% | open 1.5 | move 0
+Gunner Stockton Touchdown Passes 1.5 | O -143 / U +113 | NV over 55.6% | open 1.5 | move 0
 Isiah Canion Receiving Yards 26.5 | O -115 / U -109 | NV over 50.6% | open 28.5 | move -2 (last 08:27 AM)
 Jojo Phillips Receiving Yards 12.5 | O -115 / U -109 | NV over 50.6% | open 11.5 | move +1 (last 09:39 AM)
 Kyler Kasper Receiving Yards 40.5 | O -112 / U -112 | NV over 50.0% | open 40.5 | move 0
@@ -40,13 +40,13 @@ Talyn Taylor Receiving Yards 52.5 | O -118 / U -106 | NV over 51.3% | open 52.5 
 Walker Lyons Receiving Yards 40.5 | O -112 / U -112 | NV over 50.0% | open 40.5 | move 0
 
 == Fri 01/01 07:00 PM | Texas @ Wake Forest ==
-Antonio Meeks Receiving Yards 22.5 | O -112 / U -112 | NV over 50.0% | open 23.5 | move -1 (last 08:27 AM)
+Antonio Meeks Receiving Yards 22.5 | O -109 / U -115 | NV over 49.4% | open 23.5 | move -1 (last 08:27 AM)
 Arch Manning Passing Yards 209.5 | O -112 / U -112 | NV over 50.0% | open 213.5 | move -4 (last 08:27 AM)
 Arch Manning Rushing Yards 19.5 | O -116 / U -108 | NV over 50.8% | open 20.5 | move -1 (last 08:27 AM)
 Arch Manning Touchdown Passes 1.5 | O +137 / U -174 | NV over 39.9% | open 1.5 | move 0
 Cam Coleman Receiving Yards 32.5 | O -112 / U -112 | NV over 50.0% | open 36.5 | move -4 (last 08:27 AM)
 Carlos Hernandez Receiving Yards 85.5 | O -112 / U -112 | NV over 50.0% | open 87.5 | move -2 (last 08:27 AM)
-Derrek Cooper Rushing Yards 54.5 | O -112 / U -112 | NV over 50.0% | open 54.5 | move 0
+Derrek Cooper Rushing Yards 54.5 | O -152 / U +121 | NV over 57.1% | open 54.5 | move 0
 Deuce Lawrence Rushing Yards 51.5 | O -113 / U -111 | NV over 50.2% | open 51.5 | move 0
 Emmett Mosley Receiving Yards 41.5 | O -112 / U -112 | NV over 50.0% | open 46.5 | move -5 (last 08:27 AM)
 Gio Lopez Passing Yards 197.5 | O -112 / U -112 | NV over 50.0% | open 201.5 | move -4 (last 08:27 AM)

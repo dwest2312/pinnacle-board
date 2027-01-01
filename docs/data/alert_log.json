@@ -1127,7 +1127,11 @@
 "line": 219.0,
 "price": -106,
 "sent": "2027-01-01T16:19:53+00:00",
-"title": "Under 219, Mavericks at Rockets"
+"title": "Under 219, Mavericks at Rockets",
+"last": [
+219.0,
+-106
+]
 },
 "1642575589|total|heavy|False": {
 "kind": "heavy",
@@ -1141,6 +1145,10 @@
 "line": 218.0,
 "price": -116,
 "sent": "2027-01-01T16:19:53+00:00",
-"title": "Under 218, Spurs at Wizards"
+"title": "Under 218, Spurs at Wizards",
+"last": [
+218.0,
+-116
+]
 }
 }
