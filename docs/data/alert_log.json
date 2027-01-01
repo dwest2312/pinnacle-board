@@ -1019,7 +1019,11 @@
 "line": 13.5,
 "price": -102,
 "sent": "2027-01-01T15:07:16+00:00",
-"title": "Mavericks +13.5, Mavericks at Rockets"
+"title": "Mavericks +13.5, Mavericks at Rockets",
+"last": [
+13.5,
+-102
+]
 },
 "1642575041|total|move|True": {
 "kind": "move",
@@ -1033,7 +1037,11 @@
 "line": 228.0,
 "price": -113,
 "sent": "2027-01-01T15:07:16+00:00",
-"title": "Over 228, 76ers at Bucks"
+"title": "Over 228, 76ers at Bucks",
+"last": [
+228.0,
+-113
+]
 },
 "1642575043|total|move|True": {
 "kind": "move",
@@ -1047,7 +1055,11 @@
 "line": 219.5,
 "price": -109,
 "sent": "2027-01-01T15:07:16+00:00",
-"title": "Over 219.5, Clippers at Raptors"
+"title": "Over 219.5, Clippers at Raptors",
+"last": [
+219.5,
+-109
+]
 },
 "1642345103|spread|heavy|True": {
 "kind": "heavy",
@@ -1061,6 +1073,10 @@
 "line": 7.0,
 "price": -117,
 "sent": "2027-01-01T15:07:16+00:00",
-"title": "Commanders +7, Commanders at Jaguars"
+"title": "Commanders +7, Commanders at Jaguars",
+"last": [
+7.0,
+-117
+]
 }
 }
