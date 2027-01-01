@@ -1039,7 +1039,7 @@
 "sent": "2027-01-01T15:07:16+00:00",
 "title": "Over 228, 76ers at Bucks",
 "last": [
-228.0,
+229.0,
 -115
 ]
 },
@@ -1109,6 +1109,38 @@
 "line": -13.5,
 "price": -103,
 "sent": "2027-01-01T16:11:47+00:00",
-"title": "76ers -13.5, 76ers at Bucks"
+"title": "76ers -13.5, 76ers at Bucks",
+"last": [
+-13.5,
+-102
+]
+},
+"1642575604|total|move|False": {
+"kind": "move",
+"l": "NBA",
+"a": "Dallas Mavericks",
+"h": "Houston Rockets",
+"t": "2027-01-02T01:40:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 219.0,
+"price": -106,
+"sent": "2027-01-01T16:19:53+00:00",
+"title": "Under 219, Mavericks at Rockets"
+},
+"1642575589|total|heavy|False": {
+"kind": "heavy",
+"l": "NBA",
+"a": "San Antonio Spurs",
+"h": "Washington Wizards",
+"t": "2027-01-01T22:10:00Z",
+"what": "total",
+"p": null,
+"side": "under",
+"line": 218.0,
+"price": -116,
+"sent": "2027-01-01T16:19:53+00:00",
+"title": "Under 218, Spurs at Wizards"
 }
 }
