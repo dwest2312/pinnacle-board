@@ -49,3 +49,7 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T19:49:45+00:00,MEM,Richie Saunders,G,Out,Knee,Surgery,2027-01-02,2026-11-07T17:24Z
 2027-01-01T21:26:23+00:00,WSH,Will Riley,G,Out,Head,,2027-01-03,2027-01-01T21:10Z
 2027-01-01T21:26:23+00:00,WSH,Alex Sarr,C,Off report,,,,
+2027-01-01T21:58:32+00:00,CHI,Josh Giddey,G,Day-To-Day,Back,,2027-01-02,2027-01-01T21:22Z
+2027-01-01T21:58:32+00:00,CLE,Jaylon Tyson,G,Out,Ankle,,2027-01-02,2027-01-01T21:53Z
+2027-01-01T21:58:32+00:00,CLE,Jarrett Allen,C,Day-To-Day,Knee,,2027-01-02,2027-01-01T21:49Z
+2027-01-01T21:58:32+00:00,MEM,Karim Lopez,F,Out,Hamstring,Strain,2027-07-01,2027-01-01T21:25Z

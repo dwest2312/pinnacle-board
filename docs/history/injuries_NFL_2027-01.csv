@@ -214,3 +214,19 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T21:26:23+00:00,TEN,John Franklin-Myers,DE,Active,,,,2027-01-01T21:07Z
 2027-01-01T21:26:23+00:00,TEN,Elic Ayomanor,WR,Active,,,,2027-01-01T20:56Z
 2027-01-01T21:26:23+00:00,TEN,Calvin Ridley,WR,Active,,,,2027-01-01T20:53Z
+2027-01-01T21:58:33+00:00,ARI,Trey McBride,TE,Active,,,,2027-01-01T21:29Z
+2027-01-01T21:58:33+00:00,DAL,CeeDee Lamb,WR,Doubtful,Concussion,Concussion,2027-01-03,2027-01-01T21:28Z
+2027-01-01T21:58:33+00:00,DET,Kerby Joseph,S,Out,Personal,Not Specified,2027-01-10,2027-01-01T21:45Z
+2027-01-01T21:58:33+00:00,DET,Brian Branch,S,Out,Concussion,Concussion,2027-01-10,2027-01-01T21:45Z
+2027-01-01T21:58:33+00:00,DET,Kelvin Beachum,OT,Out,Triceps,Not Specified,2027-01-10,2027-01-01T21:45Z
+2027-01-01T21:58:33+00:00,HOU,Tank Dell,WR,Questionable,Abdomen,Not Specified,2027-01-04,2027-01-01T21:37Z
+2027-01-01T21:58:33+00:00,LV,Taron Johnson,CB,Injured Reserve,Concussion,Concussion,2027-02-15,2027-01-01T21:44Z
+2027-01-01T21:58:33+00:00,LV,Jalen Nailor,WR,Questionable,Illness,,2027-01-03,2027-01-01T21:35Z
+2027-01-01T21:58:33+00:00,NE,Charles Woods,CB,Questionable,Ankle,,2027-01-03,2027-01-01T21:50Z
+2027-01-01T21:58:33+00:00,NE,Kyle Williams,WR,Active,,,,2027-01-01T21:49Z
+2027-01-01T21:58:33+00:00,NE,Morgan Moses,OT,Active,,,,2027-01-01T21:49Z
+2027-01-01T21:58:33+00:00,PHI,DeVonta Smith,WR,Out,Calf,Not Specified,2027-01-10,2027-01-01T21:19Z
+2027-01-01T21:58:33+00:00,SF,Christian McCaffrey,RB,Out,Abdomen,Not Specified,2027-01-10,2027-01-01T20:52Z
+2027-01-01T21:58:33+00:00,SEA,Zach Charbonnet,RB,Active,,,,2027-01-01T21:38Z
+2027-01-01T21:58:33+00:00,DET,Christian Izien,S,Off report,,,,
+2027-01-01T21:58:33+00:00,NE,Hunter Henry,TE,Off report,,,,

@@ -201,3 +201,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-01T21:18:00+00:00,1642575520,Fri 01/01 03:00 PM,Presbyterian,Radford,1.0,-105,-111,139.0,-107,-113
 2027-01-01T21:18:00+00:00,1642675776,Fri 01/01 04:00 PM,Illinois Chicago,Belmont,-2.0,100,-117,134.0,-111,-109
 2027-01-01T21:18:00+00:00,1642575526,Fri 01/01 04:00 PM,Charleston Southern,Longwood,4.5,-108,-108,162.5,-108,-112
+2027-01-01T21:42:09+00:00,1642575526,Fri 01/01 04:00 PM,Charleston Southern,Longwood,4.5,-106,-110,162.5,-108,-112
+2027-01-01T21:58:14+00:00,1642675776,Fri 01/01 04:00 PM,Illinois Chicago,Belmont,-2.0,-102,-115,134.0,-114,-106
+2027-01-01T21:58:14+00:00,1642575537,Fri 01/01 06:00 PM,Fairfield,Rider,-9.0,-116,-101,138.5,-111,-109
