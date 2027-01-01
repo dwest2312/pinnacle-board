@@ -5451,5 +5451,24 @@
 20.5,
 -117
 ]
+},
+"1642770885|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Detroit Lions",
+"h": "Chicago Bears",
+"t": "2027-01-03T21:25:00Z",
+"what": "Receiving Yards",
+"p": "Rome Odunze",
+"side": "under",
+"line": 53.5,
+"price": -116,
+"f": 0.502,
+"open": 55.5,
+"at": "2027-01-01T19:33:07+00:00",
+"last": [
+53.5,
+-116
+]
 }
 }
