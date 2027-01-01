@@ -5088,7 +5088,7 @@
 "at": "2026-12-31T22:20:49+00:00",
 "last": [
 54.5,
--114
+-130
 ]
 },
 "1642701694|jump|over": {
@@ -5468,6 +5468,101 @@
 "at": "2027-01-01T19:33:07+00:00",
 "last": [
 53.5,
+-116
+]
+},
+"1642769860|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Indianapolis Colts",
+"h": "Cleveland Browns",
+"t": "2027-01-03T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Harold Fannin Jr.",
+"side": "over",
+"line": 52.5,
+"price": -117,
+"f": 0.504,
+"open": 50.5,
+"at": "2027-01-01T20:05:32+00:00",
+"last": [
+52.5,
+-117
+]
+},
+"1642770196|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Minnesota Vikings",
+"h": "New York Jets",
+"t": "2027-01-03T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Braelon Allen",
+"side": "over",
+"line": 55.5,
+"price": -118,
+"f": 0.5061,
+"open": 54.5,
+"at": "2027-01-01T20:05:32+00:00",
+"last": [
+55.5,
+-118
+]
+},
+"1642769659|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Los Angeles Rams",
+"h": "Tampa Bay Buccaneers",
+"t": "2027-01-03T18:00:00Z",
+"what": "Rushing Yards",
+"p": "Blake Corum",
+"side": "over",
+"line": 85.5,
+"price": -116,
+"f": 0.502,
+"open": 84.5,
+"at": "2027-01-01T20:05:32+00:00",
+"last": [
+85.5,
+-116
+]
+},
+"1642769950|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Denver Broncos",
+"h": "New England Patriots",
+"t": "2027-01-04T01:20:00Z",
+"what": "Rushing Yards",
+"p": "Jonah Coleman",
+"side": "under",
+"line": 45.5,
+"price": -117,
+"f": 0.504,
+"open": 46.5,
+"at": "2027-01-01T20:05:32+00:00",
+"last": [
+45.5,
+-117
+]
+},
+"1642770910|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Green Bay Packers",
+"t": "2027-01-05T01:15:00Z",
+"what": "Rushing Yards",
+"p": "Josh Jacobs",
+"side": "under",
+"line": 58.5,
+"price": -116,
+"f": 0.502,
+"open": 63.5,
+"at": "2027-01-01T20:05:32+00:00",
+"last": [
+58.5,
 -116
 ]
 }
