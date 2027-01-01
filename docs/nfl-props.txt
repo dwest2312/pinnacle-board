@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 02:37 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 02:45 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -377,7 +377,7 @@ Cam Ward Rushing Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move
 Cam Ward Touchdown Passes 1.5 | O +188 / U -260 | NV over 32.5% | open 1.5 | move 0
 DK Metcalf Receiving Yards 48.5 | O -114 / U -114 | NV over 50.0% | open 48.5 | move 0
 DK Metcalf Receptions 3.5 | O -138 / U +104 | NV over 54.2% | open 3.5 | move 0
-Drew Allar Pass Attempts 29.5 | O -100 / U -132 | NV over 46.8% | open 29.5 | move 0
+Drew Allar Pass Attempts 29.5 | O -112 / U -118 | NV over 49.4% | open 29.5 | move 0
 Drew Allar Pass Completions 17.5 | O -130 / U -102 | NV over 52.8% | open 18.5 | move -1 (last 08:10 AM)
 Drew Allar Passing Yards 189.5 | O -114 / U -114 | NV over 50.0% | open 191.5 | move -2 (last 08:10 AM)
 Drew Allar Rushing Yards 15.5 | O +102 / U -135 | NV over 46.3% | open 14.5 | move +1 (last 08:10 AM)
@@ -501,16 +501,16 @@ Tanner McKee Passing Yards 155.5 | O +102 / U -135 | NV over 46.3% | open 155.5 
 Tanner McKee Touchdown Passes 0.5 | O +102 / U -136 | NV over 46.2% | open 0.5 | move 0
 
 == Sun 01/03 07:20 PM | Denver Broncos @ New England Patriots ==
-Bo Nix Pass Attempts 35.5 | O -104 / U -128 | NV over 47.6% | open 34.5 | move +1 (last 08:10 AM)
-Bo Nix Pass Completions 23.5 | O +100 / U -132 | NV over 46.8% | open 23.5 | move 0
-Bo Nix Passing Yards 231.5 | O -109 / U -122 | NV over 48.7% | open 231.5 | move 0
+Bo Nix Pass Attempts 33.5 | O -115 / U -115 | NV over 50.0% | open 34.5 | move -1 (last 02:45 PM)
+Bo Nix Pass Completions 21.5 | O -120 / U -110 | NV over 51.0% | open 23.5 | move -2 (last 02:45 PM)
+Bo Nix Passing Yards 220.5 | O -115 / U -115 | NV over 50.0% | open 231.5 | move -11 (last 02:45 PM)
 Bo Nix Rushing Yards 6.5 | O -125 / U -104 | NV over 52.1% | open 6.5 | move 0
 Bo Nix Touchdown Passes 1.5 | O +164 / U -225 | NV over 35.4% | open 1.5 | move 0
 Courtland Sutton Receiving Yards 10.5 | O -111 / U -119 | NV over 49.2% | open 10.5 | move 0
 Courtland Sutton Receptions 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5 | move 0
-DeMario Douglas Receiving Yards 20.5 | O +106 / U -140 | NV over 45.4% | open 20.5 | move 0
-DeMario Douglas Receptions 2.5 | O +190 / U -263 | NV over 32.2% | open 2.5 | move 0
-Eli Raridon Receiving Yards 20.5 | O -114 / U -114 | NV over 50.0% | open 20.5 | move 0
+DeMario Douglas Receiving Yards 17.5 | O -115 / U -115 | NV over 50.0% | open 20.5 | move -3 (last 02:45 PM)
+DeMario Douglas Receptions 2.5 | O +173 / U -237 | NV over 34.2% | open 2.5 | move 0
+Eli Raridon Receiving Yards 17.5 | O -115 / U -115 | NV over 50.0% | open 20.5 | move -3 (last 02:45 PM)
 Eli Raridon Receptions 1.5 | O -151 / U +114 | NV over 56.3% | open 1.5 | move 0
 Evan Engram Receiving Yards 15.5 | O -114 / U -114 | NV over 50.0% | open 15.5 | move 0
 Evan Engram Receptions 1.5 | O -158 / U +118 | NV over 57.2% | open 1.5 | move 0
@@ -524,12 +524,12 @@ Jonah Coleman Rush Attempts 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 |
 Jonah Coleman Rushing Yards 45.5 | O -113 / U -117 | NV over 49.6% | open 46.5 | move -1 (last 08:10 AM)
 Mack Hollins Receiving Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
 Mack Hollins Receptions 3.5 | O +117 / U -156 | NV over 43.1% | open 3.5 | move 0
-Pat Bryant Receiving Yards 63.5 | O -114 / U -116 | NV over 49.8% | open 63.5 | move 0
+Pat Bryant Receiving Yards 63.5 | O -126 / U -105 | NV over 52.1% | open 63.5 | move 0
 Pat Bryant Receptions 5.5 | O +118 / U -157 | NV over 42.9% | open 5.5 | move 0
-RJ Harvey Receiving Yards 34.5 | O -114 / U -116 | NV over 49.8% | open 34.5 | move 0
-RJ Harvey Receptions 4.5 | O +101 / U -134 | NV over 46.5% | open 4.5 | move 0
-RJ Harvey Rush Attempts 6.5 | O -116 / U -114 | NV over 50.2% | open 6.5 | move 0
-RJ Harvey Rushing Yards 26.5 | O -115 / U -115 | NV over 50.0% | open 22.5 | move +4 (last 08:10 AM)
+RJ Harvey Receiving Yards 34.5 | O -158 / U +118 | NV over 57.2% | open 34.5 | move 0
+RJ Harvey Receptions 4.5 | O -108 / U -122 | NV over 48.6% | open 4.5 | move 0
+RJ Harvey Rush Attempts 6.5 | O -117 / U -113 | NV over 50.4% | open 6.5 | move 0
+RJ Harvey Rushing Yards 26.5 | O -104 / U -127 | NV over 47.7% | open 22.5 | move +4 (last 08:10 AM)
 Rhamondre Stevenson Receiving Yards 21.5 | O -114 / U -114 | NV over 50.0% | open 21.5 | move 0
 Rhamondre Stevenson Receptions 3.5 | O -102 / U -130 | NV over 47.2% | open 3.5 | move 0
 Rhamondre Stevenson Rush Attempts 15.5 | O -118 / U -112 | NV over 50.6% | open 16.5 | move -1 (last 08:10 AM)
@@ -568,7 +568,7 @@ Josh Jacobs Rush Attempts 17.5 | O -110 / U -120 | NV over 49.0% | open 18.5 | m
 Josh Jacobs Rushing Yards 58.5 | O -114 / U -116 | NV over 49.8% | open 63.5 | move -5 (last 11:32 AM)
 Marvin Harrison Jr. Receiving Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 37.5 | move 0
 Marvin Harrison Jr. Receptions 3.5 | O +105 / U -140 | NV over 45.5% | open 3.5 | move 0
-Matthew Golden Receiving Yards 56.5 | O -123 / U -107 | NV over 51.6% | open 56.5 | move 0
+Matthew Golden Receiving Yards 56.5 | O -152 / U +114 | NV over 56.3% | open 56.5 | move 0
 Matthew Golden Receptions 3.5 | O -172 / U +128 | NV over 59.0% | open 3.5 | move 0
 Nico Collins Receiving Yards 53.5 | O -115 / U -115 | NV over 50.0% | open 53.5 | move 0
 Nico Collins Receptions 4.5 | O +101 / U -134 | NV over 46.5% | open 4.5 | move 0

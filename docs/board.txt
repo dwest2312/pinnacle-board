@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 02:37 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 02:45 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -86,10 +86,10 @@ Fri 01/01 11:00 AM | Iowa @ Notre Dame
   TOTAL: 45.5 O -106 / U -106 | open 43 | move +2.5 | last line move 10:44 AM
   ALT TOTALS (O/U): 43.5 -150/+128, 44 -140/+119, 44.5 -128/+109, 45 -118/+101, 46 -104/-112, 46.5 -101/-116, 47 +107/-125, 47.5 +114/-134
 Fri 01/01 03:00 PM | BYU @ Georgia
-  SPREAD: BYU +17.5 (+107) / Georgia -17.5 (-118) | open Georgia -17.5 | move 0 | last line move 02:29 PM
-  ALT SPREADS (Georgia): -19.5 +101/-116, -19 -102/-112, -18.5 -106/-108, -18 -113/-101, -17 -129/+112, -16.5 -137/+119, -16 -142/+123, -15.5 -145/+126
-  TOTAL: 48.5 O -105 / U -107 | open 48.5 | move 0 | last line move 02:13 PM
-  ALT TOTALS (O/U): 46.5 -147/+125, 47 -138/+118, 47.5 -128/+110, 48 -118/+101, 49 -102/-115, 49.5 +104/-121, 50 +108/-126, 50.5 +112/-131
+  SPREAD: BYU +17.5 (+108) / Georgia -17.5 (-119) | open Georgia -17.5 | move 0 | last line move 02:29 PM
+  ALT SPREADS (Georgia): -19.5 +100/-115, -19 -103/-111, -18.5 -107/-107, -18 -114/-100, -17 -130/+114, -16.5 -138/+120, -16 -143/+124, -15.5 -146/+127
+  TOTAL: 48.5 O -110 / U -102 | open 48.5 | move 0 | last line move 02:13 PM
+  ALT TOTALS (O/U): 46.5 -153/+130, 47 -144/+123, 47.5 -134/+114, 48 -123/+105, 49 -106/-110, 49.5 -101/-116, 50 +104/-121, 50.5 +108/-126
 Fri 01/01 07:00 PM | Texas @ Wake Forest
   SPREAD: Texas -3 (-111) / Wake Forest +3 (-101) | open Wake Forest +3.5 | move -0.5 | last line move 11:40 AM
   ALT SPREADS (Wake Forest): +1 +132/-155, +1.5 +124/-145, +2 +119/-139, +2.5 +113/-132, +3.5 -121/+103, +4 -129/+110, +4.5 -136/+116, +5 -142/+121
@@ -107,9 +107,9 @@ Sat 01/02 02:30 PM | Memphis @ Louisiana Tech
   ALT TOTALS (O/U): 53 -142/+115, 53.5 -136/+110, 54 -128/+103, 54.5 -118/-104, 55.5 +101/-125, 56 +106/-132, 56.5 +111/-137, 57 +116/-145
 Sat 01/02 03:00 PM | Texas @ Wake Forest
   SPREAD: Texas -3 (-109) / Wake Forest +3 (-105) | open Wake Forest +3 | move 0
-  ALT SPREADS (Wake Forest): +1 +129/-155, +1.5 +121/-144, +2 +115/-138, +2.5 +109/-130, +3.5 -125/+105, +4 -133/+111, +4.5 -140/+117, +5 -147/+123
-  TOTAL: 49.5 O -107 / U -109 | open 49.5 | move 0
-  ALT TOTALS (O/U): 47.5 -138/+113, 48 -130/+107, 48.5 -121/-100, 49 -115/-105, 50 -105/-115, 50.5 -101/-120, 51 +108/-131, 51.5 +117/-142
+  ALT SPREADS (Wake Forest): +1 +129/-155, +1.5 +121/-144, +2 +115/-138, +2.5 +109/-130, +3.5 -125/+105, +4 -133/+111, +4.5 -140/+117, +5 -147/+122
+  TOTAL: 49.5 O -101 / U -116 | open 49.5 | move 0
+  ALT TOTALS (O/U): 47.5 -130/+107, 48 -122/+101, 48.5 -114/-106, 49 -108/-112, 50 +101/-123, 50.5 +105/-128, 51 +115/-140, 51.5 +123/-151
 Sat 01/02 03:30 PM | Ohio @ North Dakota State
   SPREAD: Ohio +10.5 (-116) / North Dakota State -10.5 (-101) | open North Dakota State -11 | move +0.5 | last line move 03:32 PM
   ALT SPREADS (North Dakota State): -12.5 +113/-137, -12 +110/-134, -11.5 +107/-130, -11 +102/-124, -10 -111/-109, -9.5 -120/-101, -9 -123/+101, -8.5 -126/+104
@@ -191,19 +191,19 @@ Fri 01/01 02:00 PM | Iona @ Siena
   ALT TOTALS (O/U): 163.5 -135/+109, 164 -129/+104, 164.5 -122/-101, 165 -115/-107, 166 -102/-121, 166.5 +103/-127, 167 +108/-133, 167.5 +112/-138
 Fri 01/01 03:00 PM | Drake @ Murray State
   SPREAD: Drake +16 (-114) / Murray State -16 (-102) | open Murray State -16.5 | move +0.5 | last line move 11:40 AM
-  ALT SPREADS (Murray State): -18 +139/-168, -17.5 +129/-154, -17 +118/-141, -16.5 +108/-128, -15.5 -114/-104, -15 -126/+106, -14.5 -137/+115, -14 -149/+124
-  TOTAL: 156 O -107 / U -113 | open 154 | move +2 | last line move 08:59 AM
-  ALT TOTALS (O/U): 154 -133/+107, 154.5 -125/+101, 155 -119/-103, 155.5 -113/-109, 156.5 -102/-120, 157 +103/-127, 157.5 +107/-132, 158 +112/-139
+  ALT SPREADS (Murray State): -18 +138/-167, -17.5 +128/-154, -17 +118/-141, -16.5 +107/-128, -15.5 -115/-104, -15 -126/+106, -14.5 -137/+115, -14 -149/+124
+  TOTAL: 157 O -107 / U -114 | open 154 | move +3 | last line move 02:45 PM
+  ALT TOTALS (O/U): 155 -133/+108, 155.5 -126/+102, 156 -120/-103, 156.5 -113/-109, 157.5 -103/-120, 158 +102/-126, 158.5 +106/-132, 159 +111/-138
 Fri 01/01 03:00 PM | Presbyterian @ Radford
   SPREAD: Presbyterian +1 (-104) / Radford -1 (-112) | open Radford -1 | move 0 | last line move 11:56 AM
   ALT SPREADS (Radford): -3 +123/-147, -2.5 +114/-135, -2 +104/-124, -1.5 -106/-112, +1 -129/+109, +1.5 -137/+115, +2 -150/+125
   TOTAL: 139 O -109 / U -111 | open 139 | move 0 | last line move 02:13 PM
   ALT TOTALS (O/U): 137 -138/+111, 137.5 -130/+106, 138 -124/+100, 138.5 -117/-105, 139.5 -104/-118, 140 +101/-125, 140.5 +106/-131, 141 +112/-138
 Fri 01/01 04:00 PM | Illinois Chicago @ Belmont
-  SPREAD: Illinois Chicago -2 (-103) / Belmont +2 (-114) | open Belmont +1 | move +1 | last line move 08:43 AM
-  ALT SPREADS (Belmont): -1 +115/-137, +1 +103/-122, +1.5 -103/-115, +2.5 -127/+107, +3 -140/+117, +3.5 -153/+128, +4 -166/+138
+  SPREAD: Illinois Chicago -2 (-100) / Belmont +2 (-116) | open Belmont +1 | move +1 | last line move 08:43 AM
+  ALT SPREADS (Belmont): -1 +112/-134, +1 +101/-120, +1.5 -106/-112, +2.5 -130/+109, +3 -144/+120, +3.5 -157/+131, +4 -171/+141
   TOTAL: 136.5 O -110 / U -110 | open 136.5 | move 0 | last line move 12:12 PM
-  ALT TOTALS (O/U): 134.5 -140/+113, 135 -133/+108, 135.5 -125/+102, 136 -118/-104, 137 -105/-118, 137.5 +101/-125, 138 +107/-132, 138.5 +112/-138
+  ALT TOTALS (O/U): 134.5 -140/+113, 135 -133/+108, 135.5 -125/+102, 136 -118/-104, 137 -104/-118, 137.5 +101/-125, 138 +107/-132, 138.5 +112/-138
 Fri 01/01 04:00 PM | Charleston Southern @ Longwood
   SPREAD: Charleston Southern +4.5 (-110) / Longwood -4.5 (-106) | open Longwood -3 | move -1.5 | last line move 11:56 AM
   ALT SPREADS (Longwood): -6.5 +133/-160, -6 +123/-148, -5.5 +113/-135, -5 +103/-123, -4 -119/+100, -3.5 -131/+110, -3 -143/+120, -2.5 -155/+129
