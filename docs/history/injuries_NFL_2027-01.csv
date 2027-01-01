@@ -93,3 +93,6 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T07:20:38+00:00,BAL,Matt Hibner,TE,Active,,,,2027-01-01T06:39Z
 2027-01-01T12:02:22+00:00,IND,Tanor Bortolini,C,Active,,,,2027-01-01T11:45Z
 2027-01-01T12:02:22+00:00,LV,Adam Butler,DT,Questionable,Back,,2027-01-03,2027-01-01T11:47Z
+2027-01-01T14:35:22+00:00,BAL,Nate Wiggins,CB,Questionable,Knee,Not Specified,2027-01-10,2027-01-01T05:18Z
+2027-01-01T14:35:22+00:00,BAL,Kaimon Rucker,LB,Questionable,Shoulder,Not Specified,2027-01-10,2027-01-01T03:06Z
+2027-01-01T14:35:22+00:00,CIN,Bryan Cook,S,Questionable,Concussion,Concussion,2027-01-10,2027-01-01T02:31Z
