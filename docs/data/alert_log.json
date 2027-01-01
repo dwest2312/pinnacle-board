@@ -1021,8 +1021,8 @@
 "sent": "2027-01-01T15:07:16+00:00",
 "title": "Mavericks +13.5, Mavericks at Rockets",
 "last": [
-13.0,
-101
+13.5,
+-105
 ]
 },
 "1642575041|total|move|True": {
@@ -1148,7 +1148,7 @@
 "title": "Under 218, Spurs at Wizards",
 "last": [
 217.0,
--115
+-113
 ]
 }
 }
