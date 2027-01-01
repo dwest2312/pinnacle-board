@@ -5088,7 +5088,7 @@
 "at": "2026-12-31T22:20:49+00:00",
 "last": [
 51.5,
--122
+-123
 ]
 },
 "1642701694|jump|over": {
@@ -5127,6 +5127,25 @@
 "last": [
 12.5,
 -132
+]
+},
+"1642748247|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Kansas City Chiefs",
+"h": "Los Angeles Chargers",
+"t": "2027-01-03T01:00:00Z",
+"what": "Receiving Yards",
+"p": "Rashee Rice",
+"side": "over",
+"line": 48.5,
+"price": -119,
+"f": 0.5081,
+"open": 46.5,
+"at": "2027-01-01T13:14:27+00:00",
+"last": [
+48.5,
+-119
 ]
 }
 }
