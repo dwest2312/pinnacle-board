@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 08:10 AM CT
+PINNACLE BOARD - updated Fri Jan 01, 08:19 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -144,11 +144,11 @@ Fri 01/01 07:40 PM | Dallas Mavericks @ Houston Rockets
   ALT TOTALS (O/U): 218.5 -139/+121, 219 -133/+116, 219.5 -126/+110, 220 -121/+106, 220.5 -115/+101, 221.5 -105/-109, 222 +100/-115, 222.5 +105/-120, 223 +110/-127, 223.5 +115/-133
 Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
   SPREAD: Boston Celtics -8.5 (-108) / Utah Jazz +8.5 (-104) | open Utah Jazz +7.5 | move +1 | last line move 12:48 AM
-  ALT SPREADS (Utah Jazz): +6 +138/-160, +6.5 +129/-149, +7 +121/-139, +7.5 +112/-129, +8 +104/-119, +9 -115/-100, +9.5 -124/+108, +10 -134/+116, +10.5 -143/+124, +11 -154/+133
-  TOTAL: 226.5 O -108 / U -106 | open 224 | move +2.5 | last line move 07:22 AM
-  ALT TOTALS (O/U): 224 -139/+118, 224.5 -132/+113, 225 -126/+108, 225.5 -120/+103, 226 -115/-102, 227 -104/-112, 227.5 +100/-117, 228 +106/-123, 228.5 +110/-129, 229 +116/-136
+  ALT SPREADS (Utah Jazz): +6 +138/-160, +6.5 +129/-149, +7 +121/-139, +7.5 +112/-129, +8 +104/-119, +9 -114/-100, +9.5 -124/+108, +10 -133/+116, +10.5 -143/+124, +11 -154/+133
+  TOTAL: 226.5 O +102 / U -117 | open 224 | move +2.5 | last line move 07:22 AM
+  ALT TOTALS (O/U): 224 -126/+108, 224.5 -120/+103, 225 -114/-102, 225.5 -109/-107, 226 -104/-112, 227 +106/-124, 227.5 +110/-129, 228 +116/-136, 228.5 +121/-142, 229 +127/-150
 
-== College Basketball (8 games) ==
+== College Basketball (11 games) ==
 Fri 01/01 01:00 PM | Merrimack @ Manhattan
   SPREAD: Merrimack -4 (-108) / Manhattan +4 (-108) | open Manhattan +3.5 | move +0.5 | last line move 11:19 PM
   ALT SPREADS (Manhattan): +2 +131/-157, +2.5 +121/-145, +3 +111/-133, +3.5 +101/-121, +4.5 -121/+102, +5 -134/+112, +5.5 -146/+122, +6 -158/+132
@@ -169,6 +169,16 @@ Fri 01/01 01:00 PM | Niagara @ Sacred Heart
   ALT SPREADS (Sacred Heart): -7.5 +131/-157, -7 +121/-145, -6.5 +111/-133, -6 +102/-121, -5 -121/+102, -4.5 -133/+112, -4 -146/+122, -3.5 -158/+131
   TOTAL: 154 O -110 / U -110 | open 154.5 | move -0.5 | last line move 06:42 AM
   ALT TOTALS (O/U): 152 -140/+113, 152.5 -133/+107, 153 -126/+102, 153.5 -118/-104, 154.5 -105/-118, 155 +101/-125, 155.5 +106/-131, 156 +112/-139
+Fri 01/01 01:00 PM | NC Asheville @ USC Upstate
+  SPREAD: NC Asheville +1 (-113) / USC Upstate -1 (-105) | open USC Upstate -1 | move 0
+  ALT SPREADS (USC Upstate): -3 +131/-160, -2.5 +121/-147, -2 +111/-134, -1.5 +101/-122, +1 -121/+100, +1.5 -129/+106, +2 -141/+116
+  TOTAL: 143.5 O -120 / U -103 | open 143.5 | move 0
+  ALT TOTALS (O/U): 141.5 -150/+118, 142 -143/+113, 142.5 -135/+107, 143 -128/+102, 144 -114/-110, 144.5 -108/-117, 145 -102/-123, 145.5 +103/-130
+Fri 01/01 01:00 PM | Gardner Webb @ Winthrop
+  SPREAD: Gardner Webb +6 (-108) / Winthrop -6 (-110) | open Winthrop -6 | move 0
+  ALT SPREADS (Winthrop): -8 +129/-158, -7.5 +119/-146, -7 +110/-133, -6.5 +100/-121, -5.5 -123/+102, -5 -135/+111, -4.5 -148/+121, -4 -161/+131
+  TOTAL: 157.5 O -108 / U -114 | open 157.5 | move 0
+  ALT TOTALS (O/U): 155.5 -137/+108, 156 -130/+103, 156.5 -123/-102, 157 -116/-108, 158 -103/-121, 158.5 +102/-128, 159 +108/-135, 159.5 +112/-142
 Fri 01/01 02:00 PM | Iona @ Siena
   SPREAD: Iona +8 (-106) / Siena -8 (-110) | open Siena -8 | move 0
   ALT SPREADS (Siena): -10 +128/-154, -9.5 +119/-142, -9 +109/-130, -8.5 -100/-118, -7.5 -124/+104, -7 -136/+114, -6.5 -149/+124, -6 -162/+134
@@ -179,6 +189,11 @@ Fri 01/01 03:00 PM | Drake @ Murray State
   ALT SPREADS (Murray State): -18 +133/-160, -17.5 +123/-147, -17 +113/-135, -16.5 +103/-123, -15.5 -120/+101, -15 -132/+110, -14.5 -144/+120, -14 -156/+130
   TOTAL: 154 O -102 / U -119 | open 154 | move 0
   ALT TOTALS (O/U): 152 -130/+105, 152.5 -123/-100, 153 -116/-106, 153.5 -109/-113, 154.5 +103/-127, 155 +108/-134, 155.5 +113/-140, 156 +119/-148
+Fri 01/01 03:00 PM | Presbyterian @ Radford
+  SPREAD: Presbyterian +1 (-104) / Radford -1 (-115) | open Radford -1 | move 0
+  ALT SPREADS (Radford): -3 +120/-147, -2.5 +111/-135, -2 +102/-124, -1.5 -108/-112, +1 -132/+109, +1.5 -140/+115, +2 -153/+125
+  TOTAL: 139 O -120 / U -102 | open 139 | move 0
+  ALT TOTALS (O/U): 137 -150/+119, 137.5 -142/+113, 138 -136/+108, 138.5 -128/+102, 139.5 -115/-110, 140 -109/-116, 140.5 -103/-122, 141 +102/-129
 Fri 01/01 04:00 PM | Illinois Chicago @ Belmont
   SPREAD: Illinois Chicago -1 (-106) / Belmont +1 (-110) | open Belmont +1 | move 0
   ALT SPREADS (Belmont): -2 +119/-142, -1.5 +109/-130, -1 +103/-122, +1.5 -118/-100, +2 -131/+110, +2.5 -143/+120, +3 -156/+130
