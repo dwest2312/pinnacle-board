@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 05:10 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 05:18 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -64,10 +64,10 @@ Sun 01/03 03:25 PM | Detroit Lions @ Chicago Bears
   TOTAL: 49.5 O -106 / U -110 | open 50.5 | move -1 | last line move 11:32 AM
   ALT TOTALS (O/U): 47 -153/+128, 47.5 -143/+120, 48 -133/+112, 48.5 -125/+105, 49 -116/-102, 50 +101/-120, 50.5 +108/-128, 51 +115/-137, 51.5 +123/-148, 52 +131/-158
 Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers
-  SPREAD: Philadelphia Eagles +16 (-110) / San Francisco 49ers -16 (-102) | open San Francisco 49ers -17.5 | move +1.5 | last line move 05:57 PM
-  ALT SPREADS (San Francisco 49ers): -18.5 +139/-163, -18 +131/-153, -17.5 +120/-139, -17 +111/-127, -16.5 +100/-114, -15.5 -106/-107, -15 -114/-100, -14.5 -120/+104, -14 -136/+117, -13.5 -151/+130
+  SPREAD: Philadelphia Eagles +16 (-111) / San Francisco 49ers -16 (-102) | open San Francisco 49ers -17.5 | move +1.5 | last line move 05:57 PM
+  ALT SPREADS (San Francisco 49ers): -18.5 +140/-164, -18 +132/-154, -17.5 +121/-140, -17 +111/-128, -16.5 +101/-115, -15.5 -106/-107, -15 -113/-101, -14.5 -119/+103, -14 -135/+117, -13.5 -150/+129
   TOTAL: 38 O -113 / U -103 | open 45.5 | move -7.5 | last line move 01:33 PM
-  ALT TOTALS (O/U): 35.5 -163/+135, 36 -153/+127, 36.5 -142/+119, 37 -133/+111, 37.5 -123/+104, 38.5 -106/-112, 39 +102/-121, 39.5 +108/-129, 40 +116/-139, 40.5 +124/-148
+  ALT TOTALS (O/U): 35.5 -163/+135, 36 -152/+127, 36.5 -142/+119, 37 -133/+111, 37.5 -123/+104, 38.5 -106/-113, 39 +102/-121, 39.5 +109/-129, 40 +116/-139, 40.5 +124/-148
 Sun 01/03 07:20 PM | Denver Broncos @ New England Patriots
   SPREAD: Denver Broncos -2.5 (-108) / New England Patriots +2.5 (-104) | open New England Patriots +3.5 | move -1 | last line move 08:14 AM
   ALT SPREADS (New England Patriots): +1 +112/-130, +1.5 +106/-122, +2 +100/-114, +3 -129/+114, +3.5 -155/+134, +4 -167/+143, +4.5 -179/+152, +5 -188/+159
@@ -97,9 +97,9 @@ Fri 01/01 07:00 PM | Texas @ Wake Forest
   ALT TOTALS (O/U): 43 -159/+132, 43.5 -147/+123, 44 -135/+113, 44.5 -121/+102, 45.5 +100/-119, 46 +104/-124, 46.5 +107/-128, 47 +116/-138
 Sat 01/02 11:00 AM | Oklahoma @ Wisconsin
   SPREAD: Oklahoma -1 (-110) / Wisconsin +1 (-104) | open Wisconsin +3.5 | move -2.5 | last line move 04:46 PM
-  ALT SPREADS (Wisconsin): -2 +116/-138, -1.5 +110/-131, -1 +105/-125, +1.5 -112/-106, +2 -118/-101, +2.5 -124/+104, +3 -145/+121
-  TOTAL: 38 O -107 / U -109 | open 37.5 | move +0.5 | last line move 07:38 AM
-  ALT TOTALS (O/U): 36 -151/+124, 36.5 -144/+118, 37 -131/+108, 37.5 -117/-103, 38.5 -101/-120, 39 +102/-124, 39.5 +105/-128, 40 +112/-137
+  ALT SPREADS (Wisconsin): -2 +116/-138, -1.5 +110/-131, -1 +105/-125, +1.5 -112/-106, +2 -118/-101, +2.5 -124/+104, +3 -145/+122
+  TOTAL: 38 O -110 / U -106 | open 37.5 | move +0.5 | last line move 07:38 AM
+  ALT TOTALS (O/U): 36 -155/+127, 36.5 -147/+121, 37 -134/+111, 37.5 -120/-101, 38.5 -104/-117, 39 -100/-121, 39.5 +103/-125, 40 +110/-133
 Sat 01/02 02:30 PM | Memphis @ Louisiana Tech
   SPREAD: Memphis -10.5 (-117) / Louisiana Tech +10.5 (-100) | open Louisiana Tech -1 | move +11.5 | last line move 09:21 AM
   ALT SPREADS (Louisiana Tech): +8.5 +117/-142, +9 +114/-139, +9.5 +112/-136, +10 +105/-127, +11 -106/-114, +11.5 -110/-110, +12 -113/-107, +12.5 -116/-104
@@ -219,5 +219,3 @@ Fri 01/01 06:00 PM | Fairfield @ Rider
   ALT SPREADS (Rider): +7 +140/-170, +7.5 +130/-156, +8 +119/-143, +8.5 +109/-130, +9.5 -113/-105, +10 -124/+104, +10.5 -136/+114, +11 -147/+123
   TOTAL: 138.5 O -111 / U -109 | open 140.5 | move -2 | last line move 11:16 AM
   ALT TOTALS (O/U): 136.5 -136/+110, 137 -130/+105, 137.5 -124/+100, 138 -118/-105, 139 -105/-118, 139.5 +102/-126, 140 +108/-134, 140.5 +114/-141
-
-ERRORS: NFL: HTTP Error 403: Forbidden

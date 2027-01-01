@@ -5717,5 +5717,24 @@
 32.5,
 -137
 ]
+},
+"1642770508|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Pittsburgh Steelers",
+"h": "Tennessee Titans",
+"t": "2027-01-03T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Germie Bernard",
+"side": "under",
+"line": 35.5,
+"price": -140,
+"f": 0.5458,
+"open": 36.5,
+"at": "2027-01-01T23:18:47+00:00",
+"last": [
+35.5,
+-140
+]
 }
 }
