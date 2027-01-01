@@ -147,3 +147,35 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T19:49:46+00:00,DET,Jahmyr Gibbs,RB,Questionable,Ankle,Not Specified,2027-01-03,2027-01-01T19:18Z
 2027-01-01T19:49:46+00:00,KC,Omarr Norman-Lott,DT,Injured Reserve,Knee,Not Specified,2027-02-15,2027-01-01T04:42Z
 2027-01-01T19:49:46+00:00,NO,Audric Estime,RB,Questionable,Illness,Not Specified,2027-01-03,2027-01-01T19:23Z
+2027-01-01T20:21:55+00:00,ATL,Kendal Daniels,LB,Active,,,,2027-01-01T01:28Z
+2027-01-01T20:21:55+00:00,CHI,Kyler Gordon,CB,Out,Hamstring,Strain,2027-01-10,2027-01-01T20:21Z
+2027-01-01T20:21:55+00:00,CHI,Buddy Johnson,LB,Out,Hamstring,Not Specified,2027-01-10,2027-01-01T20:21Z
+2027-01-01T20:21:55+00:00,CHI,Garrett Bradbury,C,Active,,,,2027-01-01T20:21Z
+2027-01-01T20:21:55+00:00,CLE,Emmanuel McNeil-Warren,S,Active,,,,2027-01-01T20:15Z
+2027-01-01T20:21:55+00:00,CLE,Jared Verse,DE,Active,,,,2027-01-01T20:15Z
+2027-01-01T20:21:55+00:00,CLE,Elgton Jenkins,C,Active,,,,2027-01-01T20:15Z
+2027-01-01T20:21:55+00:00,CLE,Mike Hall Jr.,DT,Active,,,,2027-01-01T20:15Z
+2027-01-01T20:21:55+00:00,CLE,Tytus Howard,OT,Active,,,,2027-01-01T20:15Z
+2027-01-01T20:21:55+00:00,CLE,Myles Harden,CB,Active,,,,2027-01-01T20:15Z
+2027-01-01T20:21:55+00:00,CLE,Mekhi Blackmon,CB,Active,,,,2027-01-01T20:14Z
+2027-01-01T20:21:55+00:00,CLE,Ronnie Hickman,S,Active,,,,2027-01-01T20:14Z
+2027-01-01T20:21:55+00:00,CLE,Mason Graham,DT,Active,,,,2027-01-01T20:14Z
+2027-01-01T20:21:55+00:00,LV,Dont'e Thornton Jr.,WR,Out,Concussion,,2027-01-10,2027-01-01T20:04Z
+2027-01-01T20:21:55+00:00,LV,Jalen Nailor,WR,Questionable,Undisclosed,,2027-01-03,2027-01-01T20:03Z
+2027-01-01T20:21:55+00:00,LV,Taron Johnson,CB,Out,Concussion,Concussion,2027-01-10,2027-01-01T20:03Z
+2027-01-01T20:21:55+00:00,LV,Ian Thomas,TE,Out,Concussion,Concussion,2027-01-10,2026-12-31T22:40Z
+2027-01-01T20:21:55+00:00,LV,Mike Washington Jr.,RB,Out,Concussion,Concussion,2027-01-10,2026-12-31T22:33Z
+2027-01-01T20:21:55+00:00,MIN,Jalen Redmond,DT,Active,,,,2027-01-01T20:05Z
+2027-01-01T20:21:55+00:00,MIN,James Pierre,CB,Active,,,,2027-01-01T20:05Z
+2027-01-01T20:21:55+00:00,MIN,Kyle Van Noy,LB,Out,Hamstring,Not Specified,2027-01-10,2027-01-01T20:04Z
+2027-01-01T20:21:55+00:00,MIN,DeeJay Dallas,RB,Active,,,,2027-01-01T20:04Z
+2027-01-01T20:21:55+00:00,MIN,Tyrion Ingram-Dawkins,DE,Active,,,,2027-01-01T20:04Z
+2027-01-01T20:21:55+00:00,MIN,Joe Huber,G,Questionable,Knee,Not Specified,2027-01-03,2027-01-01T20:03Z
+2027-01-01T20:21:55+00:00,TB,Elijah Simmons,DT,Questionable,Toe,Not Specified,2027-01-03,2027-01-01T20:15Z
+2027-01-01T20:21:55+00:00,TB,A'Shawn Robinson,DT,Questionable,Knee,Not Specified,2027-01-03,2027-01-01T20:13Z
+2027-01-01T20:21:55+00:00,TB,Jacob Parrish,CB,Out,Concussion,Concussion,2027-01-10,2027-01-01T20:12Z
+2027-01-01T20:21:55+00:00,TB,Graham Barton,C,Out,Concussion,Concussion,2027-01-10,2027-01-01T20:12Z
+2027-01-01T20:21:55+00:00,MIN,Jordan Mason,RB,Off report,,,,
+2027-01-01T20:21:55+00:00,TB,Alex Anzalone,LB,Off report,,,,
+2027-01-01T20:21:55+00:00,TB,Justin Skule,OT,Off report,,,,
+2027-01-01T20:21:55+00:00,TB,Sean Tucker,RB,Off report,,,,

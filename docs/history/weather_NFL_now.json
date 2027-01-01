@@ -1,16 +1,16 @@
 {
-"checked_utc": "2027-01-01T19:49Z",
+"checked_utc": "2027-01-01T20:21Z",
 "failed": [],
 "games": {
 "2026_17_BUF_MIA": {
 "away": "BUF",
-"gust_mph": 10.0,
+"gust_mph": 9.7,
 "home": "MIA",
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 73.5,
-"wind_mph": 9.8
+"temp_f": 73.4,
+"wind_mph": 9.6
 },
 "2026_17_DEN_NE": {
 "away": "DEN",
@@ -44,13 +44,13 @@
 },
 "2026_17_IND_CLE": {
 "away": "IND",
-"gust_mph": 10.2,
+"gust_mph": 9.9,
 "home": "CLE",
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 42.2,
-"wind_mph": 6.3
+"wind_mph": 6.1
 },
 "2026_17_KC_LAC": {
 "away": "KC",
@@ -60,13 +60,13 @@
 },
 "2026_17_LA_TB": {
 "away": "LA",
-"gust_mph": 9.6,
+"gust_mph": 9.8,
 "home": "TB",
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 69.3,
-"wind_mph": 8.2
+"temp_f": 69.2,
+"wind_mph": 8.3
 },
 "2026_17_LV_ARI": {
 "away": "LV",
@@ -76,13 +76,13 @@
 },
 "2026_17_MIN_NYJ": {
 "away": "MIN",
-"gust_mph": 18.4,
+"gust_mph": 18.7,
 "home": "NYJ",
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 40.5,
-"wind_mph": 11.6
+"temp_f": 40.2,
+"wind_mph": 11.7
 },
 "2026_17_NO_ATL": {
 "away": "NO",
@@ -108,33 +108,33 @@
 },
 "2026_17_PIT_TEN": {
 "away": "PIT",
-"gust_mph": 13.1,
+"gust_mph": 13.6,
 "home": "TEN",
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 57.1,
-"wind_mph": 7.0
+"temp_f": 56.9,
+"wind_mph": 7.2
 },
 "2026_17_SEA_CAR": {
 "away": "SEA",
-"gust_mph": 7.2,
+"gust_mph": 7.7,
 "home": "CAR",
 "kick_utc": "2027-01-03T18:00Z",
 "rain_in": 0.0,
 "status": "forecast",
 "temp_f": 47.9,
-"wind_mph": 5.0
+"wind_mph": 5.1
 },
 "2026_17_WAS_JAX": {
 "away": "WAS",
-"gust_mph": 9.3,
+"gust_mph": 8.1,
 "home": "JAX",
 "kick_utc": "2027-01-02T21:30Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 57.6,
-"wind_mph": 5.5
+"temp_f": 57.0,
+"wind_mph": 5.2
 },
 "2026_18_ATL_CAR": {
 "away": "ATL",
