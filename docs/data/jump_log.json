@@ -5242,5 +5242,24 @@
 15.5,
 -120
 ]
+},
+"1642770418|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "New Orleans Saints",
+"h": "Atlanta Falcons",
+"t": "2027-01-03T18:00:00Z",
+"what": "Receiving Yards",
+"p": "Juwan Johnson",
+"side": "under",
+"line": 28.5,
+"price": -140,
+"f": 0.5458,
+"open": 29.5,
+"at": "2027-01-01T16:03:44+00:00",
+"last": [
+28.5,
+-140
+]
 }
 }
