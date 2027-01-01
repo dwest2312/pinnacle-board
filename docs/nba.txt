@@ -1,18 +1,18 @@
-PINNACLE BOARD - updated Fri Jan 01, 11:32 AM CT
+PINNACLE BOARD - updated Fri Jan 01, 11:40 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
 == NBA (6 games) ==
 Fri 01/01 04:10 PM | San Antonio Spurs @ Washington Wizards
-  SPREAD: San Antonio Spurs -11 (-114) / Washington Wizards +11 (+102) | open Washington Wizards +13 | move -2 | last line move 11:24 AM
-  ALT SPREADS (Washington Wizards): +8.5 +145/-171, +9 +135/-159, +9.5 +126/-148, +10 +117/-138, +10.5 +109/-127, +11.5 -109/-107, +12 -118/+101, +12.5 -127/+109, +13 -137/+117, +13.5 -147/+125
+  SPREAD: San Antonio Spurs -11.5 (-110) / Washington Wizards +11.5 (-102) | open Washington Wizards +13 | move -1.5 | last line move 11:40 AM
+  ALT SPREADS (Washington Wizards): +9 +139/-165, +9.5 +130/-153, +10 +122/-143, +10.5 +113/-133, +11 +105/-122, +12 -113/-103, +12.5 -123/+105, +13 -132/+113, +13.5 -142/+121, +14 -152/+129
   TOTAL: 217 O -104 / U -110 | open 218 | move -1 | last line move 11:08 AM
-  ALT TOTALS (O/U): 214.5 -135/+113, 215 -129/+109, 215.5 -123/+103, 216 -117/-102, 216.5 -111/-107, 217.5 -101/-118, 218 +104/-124, 218.5 +108/-129, 219 +114/-136, 219.5 +119/-142
+  ALT TOTALS (O/U): 214.5 -136/+114, 215 -130/+109, 215.5 -123/+104, 216 -118/-101, 216.5 -112/-106, 217.5 -101/-117, 218 +103/-123, 218.5 +108/-129, 219 +114/-136, 219.5 +118/-141
 Fri 01/01 06:40 PM | Orlando Magic @ Detroit Pistons
-  SPREAD: Orlando Magic +6.5 (-102) / Detroit Pistons -6.5 (-111) | open Detroit Pistons -7 | move +0.5 | last line move 10:19 AM
-  ALT SPREADS (Detroit Pistons): -9 +130/-150, -8.5 +121/-140, -8 +113/-130, -7.5 +106/-121, -7 -102/-112, -6 -122/+106, -5.5 -132/+115, -5 -142/+124, -4.5 -153/+132, -4 -164/+142
-  TOTAL: 210.5 O -111 / U -103 | open 210.5 | move 0
-  ALT TOTALS (O/U): 208 -143/+121, 208.5 -135/+115, 209 -129/+111, 209.5 -123/+105, 210 -118/+101, 211 -107/-109, 211.5 -102/-114, 212 +103/-120, 212.5 +107/-125, 213 +113/-132
+  SPREAD: Orlando Magic +6.5 (-101) / Detroit Pistons -6.5 (-111) | open Detroit Pistons -7 | move +0.5 | last line move 10:19 AM
+  ALT SPREADS (Detroit Pistons): -9 +129/-149, -8.5 +121/-139, -8 +113/-130, -7.5 +105/-120, -7 -103/-111, -6 -122/+107, -5.5 -133/+116, -5 -143/+124, -4.5 -153/+133, -4 -165/+142
+  TOTAL: 210.5 O -112 / U -102 | open 210.5 | move 0
+  ALT TOTALS (O/U): 208 -144/+122, 208.5 -136/+116, 209 -130/+112, 209.5 -124/+106, 210 -119/+102, 211 -108/-108, 211.5 -103/-113, 212 +102/-119, 212.5 +106/-124, 213 +112/-131
 Fri 01/01 06:40 PM | Los Angeles Clippers @ Toronto Raptors
   SPREAD: Los Angeles Clippers +9.5 (-101) / Toronto Raptors -9.5 (-112) | open Toronto Raptors -9 | move -0.5 | last line move 09:07 AM
   ALT SPREADS (Toronto Raptors): -12 +127/-150, -11.5 +119/-140, -11 +111/-130, -10.5 +104/-121, -10 -104/-112, -9 -124/+106, -8.5 -135/+115, -8 -145/+124, -7.5 -156/+132, -7 -168/+141
@@ -29,7 +29,7 @@ Fri 01/01 07:40 PM | Dallas Mavericks @ Houston Rockets
   TOTAL: 219 O -110 / U -102 | open 220 | move -1 | last line move 10:19 AM
   ALT TOTALS (O/U): 216.5 -141/+123, 217 -135/+118, 217.5 -128/+112, 218 -123/+107, 218.5 -117/+102, 219.5 -106/-108, 220 -101/-113, 220.5 +103/-119, 221 +109/-125, 221.5 +114/-131
 Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
-  SPREAD: Boston Celtics -8.5 (-107) / Utah Jazz +8.5 (-105) | open Utah Jazz +7.5 | move +1 | last line move 12:48 AM
-  ALT SPREADS (Utah Jazz): +6 +136/-160, +6.5 +127/-149, +7 +119/-139, +7.5 +110/-129, +8 +102/-119, +9 -116/-100, +9.5 -126/+108, +10 -136/+116, +10.5 -146/+124, +11 -156/+133
-  TOTAL: 226.5 O -107 / U -107 | open 224 | move +2.5 | last line move 07:22 AM
-  ALT TOTALS (O/U): 224 -138/+116, 224.5 -131/+110, 225 -126/+106, 225.5 -120/+101, 226 -114/-104, 227 -104/-115, 227.5 +101/-120, 228 +106/-126, 228.5 +110/-132, 229 +116/-139
+  SPREAD: Boston Celtics -8.5 (-108) / Utah Jazz +8.5 (-104) | open Utah Jazz +7.5 | move +1 | last line move 12:48 AM
+  ALT SPREADS (Utah Jazz): +6 +137/-161, +6.5 +128/-150, +7 +119/-140, +7.5 +111/-130, +8 +103/-120, +9 -116/-101, +9.5 -125/+107, +10 -135/+115, +10.5 -145/+123, +11 -155/+132
+  TOTAL: 226.5 O -105 / U -109 | open 224 | move +2.5 | last line move 07:22 AM
+  ALT TOTALS (O/U): 224 -136/+114, 224.5 -130/+109, 225 -124/+104, 225.5 -118/-101, 226 -112/-106, 227 -102/-116, 227.5 +102/-122, 228 +108/-128, 228.5 +112/-134, 229 +118/-141
