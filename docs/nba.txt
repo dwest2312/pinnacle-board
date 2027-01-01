@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Thu Dec 31, 07:42 PM CT
+PINNACLE BOARD - updated Thu Dec 31, 07:50 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (9 games) ==
+== NBA (11 games) ==
 Thu 12/31 12:10 PM | San Antonio Spurs @ Charlotte Hornets
   SPREAD: San Antonio Spurs -9 (-102) / Charlotte Hornets +9 (-108) | open Charlotte Hornets +9 | move 0
   ALT SPREADS (Charlotte Hornets): +6.5 +133/-151, +7 +124/-140, +7.5 +116/-131, +8 +108/-122, +8.5 -100/-112, +9.5 -119/+106, +10 -129/+114, +10.5 -139/+123, +11 -149/+132, +11.5 -160/+141
@@ -45,6 +45,16 @@ Thu 12/31 07:10 PM | Miami Heat @ Oklahoma City Thunder
   ALT TOTALS (O/U): 222 -143/+124, 222.5 -135/+117, 223 -129/+112, 223.5 -122/+107, 224 -116/+102, 225 -105/-109, 225.5 +100/-115, 226 +106/-122, 226.5 +111/-128, 227 +117/-135
 Thu 12/31 08:10 PM | New York Knicks @ Phoenix Suns
   SPREAD: New York Knicks -1.5 (-104) / Phoenix Suns +1.5 (-106) | open Phoenix Suns +2 | move -0.5 | last line move 06:05 PM
-  ALT SPREADS (Phoenix Suns): -1.5 +114/-131, -1 +109/-125, +1 -102/-112, +2 -118/+103, +2.5 -128/+111, +3 -138/+120, +3.5 -148/+128, +4 -159/+137
-  TOTAL: 214 O -114 / U +101 | open 214 | move 0 | last line move 06:05 PM
-  ALT TOTALS (O/U): 211.5 -150/+127, 212 -144/+123, 212.5 -136/+116, 213 -130/+111, 213.5 -122/+105, 214.5 -109/-107, 215 -104/-112, 215.5 +101/-117, 216 +106/-124, 216.5 +111/-130
+  ALT SPREADS (Phoenix Suns): -1.5 +114/-131, -1 +109/-125, +1 -102/-112, +2 -118/+103, +2.5 -128/+112, +3 -138/+120, +3.5 -148/+128, +4 -159/+137
+  TOTAL: 215 O -106 / U -106 | open 214 | move +1 | last line move 07:50 PM
+  ALT TOTALS (O/U): 212.5 -141/+120, 213 -134/+115, 213.5 -127/+108, 214 -120/+103, 214.5 -113/-103, 215.5 -103/-113, 216 +102/-120, 216.5 +107/-125, 217 +113/-132, 217.5 +118/-138
+Fri 01/01 07:40 PM | Dallas Mavericks @ Houston Rockets
+  SPREAD: Dallas Mavericks +16 (-108) / Houston Rockets -16 (-104) | open Houston Rockets -16 | move 0
+  ALT SPREADS (Houston Rockets): -18.5 +138/-160, -18 +129/-149, -17.5 +121/-139, -17 +112/-129, -16.5 +104/-119, -15.5 -114/-100, -15 -124/+108, -14.5 -133/+116, -14 -143/+124, -13.5 -154/+133
+  TOTAL: 220 O -110 / U -104 | open 220 | move 0
+  ALT TOTALS (O/U): 217.5 -140/+119, 218 -134/+115, 218.5 -127/+109, 219 -122/+104, 219.5 -116/-101, 220.5 -106/-110, 221 -101/-116, 221.5 +104/-121, 222 +109/-127, 222.5 +114/-133
+Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
+  SPREAD: Boston Celtics -7.5 (-109) / Utah Jazz +7.5 (-104) | open Utah Jazz +7.5 | move 0
+  ALT SPREADS (Utah Jazz): +5 +139/-161, +5.5 +130/-150, +6 +121/-139, +6.5 +113/-129, +7 +104/-119, +8 -114/-101, +8.5 -123/+108, +9 -133/+116, +9.5 -142/+124, +10 -153/+132
+  TOTAL: 224 O -108 / U -106 | open 224 | move 0
+  ALT TOTALS (O/U): 221.5 -137/+117, 222 -131/+112, 222.5 -125/+107, 223 -119/+102, 223.5 -114/-103, 224.5 -104/-112, 225 +101/-118, 225.5 +105/-123, 226 +111/-130, 226.5 +115/-135

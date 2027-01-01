@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Thu Dec 31, 07:42 PM CT
+PINNACLE BOARD - updated Thu Dec 31, 07:50 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -141,7 +141,7 @@ Sat 01/02 06:30 PM | Iowa State @ LSU
   TOTAL: 52.5 O -112 / U -106 | open 52 | move +0.5 | last line move 03:48 PM
   ALT TOTALS (O/U): 50.5 -152/+122, 51 -142/+114, 51.5 -129/+105, 52 -122/-101, 53 -110/-112, 53.5 -106/-116, 54 -101/-122, 54.5 +104/-129
 
-== NBA (9 games) ==
+== NBA (11 games) ==
 Thu 12/31 12:10 PM | San Antonio Spurs @ Charlotte Hornets
   SPREAD: San Antonio Spurs -9 (-102) / Charlotte Hornets +9 (-108) | open Charlotte Hornets +9 | move 0
   ALT SPREADS (Charlotte Hornets): +6.5 +133/-151, +7 +124/-140, +7.5 +116/-131, +8 +108/-122, +8.5 -100/-112, +9.5 -119/+106, +10 -129/+114, +10.5 -139/+123, +11 -149/+132, +11.5 -160/+141
@@ -184,9 +184,19 @@ Thu 12/31 07:10 PM | Miami Heat @ Oklahoma City Thunder
   ALT TOTALS (O/U): 222 -143/+124, 222.5 -135/+117, 223 -129/+112, 223.5 -122/+107, 224 -116/+102, 225 -105/-109, 225.5 +100/-115, 226 +106/-122, 226.5 +111/-128, 227 +117/-135
 Thu 12/31 08:10 PM | New York Knicks @ Phoenix Suns
   SPREAD: New York Knicks -1.5 (-104) / Phoenix Suns +1.5 (-106) | open Phoenix Suns +2 | move -0.5 | last line move 06:05 PM
-  ALT SPREADS (Phoenix Suns): -1.5 +114/-131, -1 +109/-125, +1 -102/-112, +2 -118/+103, +2.5 -128/+111, +3 -138/+120, +3.5 -148/+128, +4 -159/+137
-  TOTAL: 214 O -114 / U +101 | open 214 | move 0 | last line move 06:05 PM
-  ALT TOTALS (O/U): 211.5 -150/+127, 212 -144/+123, 212.5 -136/+116, 213 -130/+111, 213.5 -122/+105, 214.5 -109/-107, 215 -104/-112, 215.5 +101/-117, 216 +106/-124, 216.5 +111/-130
+  ALT SPREADS (Phoenix Suns): -1.5 +114/-131, -1 +109/-125, +1 -102/-112, +2 -118/+103, +2.5 -128/+112, +3 -138/+120, +3.5 -148/+128, +4 -159/+137
+  TOTAL: 215 O -106 / U -106 | open 214 | move +1 | last line move 07:50 PM
+  ALT TOTALS (O/U): 212.5 -141/+120, 213 -134/+115, 213.5 -127/+108, 214 -120/+103, 214.5 -113/-103, 215.5 -103/-113, 216 +102/-120, 216.5 +107/-125, 217 +113/-132, 217.5 +118/-138
+Fri 01/01 07:40 PM | Dallas Mavericks @ Houston Rockets
+  SPREAD: Dallas Mavericks +16 (-108) / Houston Rockets -16 (-104) | open Houston Rockets -16 | move 0
+  ALT SPREADS (Houston Rockets): -18.5 +138/-160, -18 +129/-149, -17.5 +121/-139, -17 +112/-129, -16.5 +104/-119, -15.5 -114/-100, -15 -124/+108, -14.5 -133/+116, -14 -143/+124, -13.5 -154/+133
+  TOTAL: 220 O -110 / U -104 | open 220 | move 0
+  ALT TOTALS (O/U): 217.5 -140/+119, 218 -134/+115, 218.5 -127/+109, 219 -122/+104, 219.5 -116/-101, 220.5 -106/-110, 221 -101/-116, 221.5 +104/-121, 222 +109/-127, 222.5 +114/-133
+Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
+  SPREAD: Boston Celtics -7.5 (-109) / Utah Jazz +7.5 (-104) | open Utah Jazz +7.5 | move 0
+  ALT SPREADS (Utah Jazz): +5 +139/-161, +5.5 +130/-150, +6 +121/-139, +6.5 +113/-129, +7 +104/-119, +8 -114/-101, +8.5 -123/+108, +9 -133/+116, +9.5 -142/+124, +10 -153/+132
+  TOTAL: 224 O -108 / U -106 | open 224 | move 0
+  ALT TOTALS (O/U): 221.5 -137/+117, 222 -131/+112, 222.5 -125/+107, 223 -119/+102, 223.5 -114/-103, 224.5 -104/-112, 225 +101/-118, 225.5 +105/-123, 226 +111/-130, 226.5 +115/-135
 
 == College Basketball (41 games) ==
 Thu 12/31 12:00 PM | Troy @ Appalachian State
@@ -385,10 +395,10 @@ Thu 12/31 08:00 PM | UC Santa Barbara @ California Baptist
   TOTAL: 141 O -109 / U -111 | open 140 | move +1 | last line move 07:09 PM
   ALT TOTALS (O/U): 139 -139/+112, 139.5 -131/+106, 140 -124/+100, 140.5 -116/-106, 141.5 -104/-118, 142 +101/-125, 142.5 +106/-131, 143 +111/-138
 Thu 12/31 08:00 PM | Utah Tech @ Idaho
-  SPREAD: Utah Tech +5.5 (-104) / Idaho -5.5 (-112) | open Idaho -6 | move +0.5 | last line move 07:25 PM
-  ALT SPREADS (Idaho): -7.5 +126/-152, -7 +117/-140, -6.5 +108/-128, -6 -102/-117, -5 -126/+106, -4.5 -138/+116, -4 -151/+126, -3.5 -164/+136
-  TOTAL: 156 O -101 / U -120 | open 155 | move +1 | last line move 06:21 PM
-  ALT TOTALS (O/U): 154 -127/+103, 154.5 -120/-103, 155 -114/-108, 155.5 -108/-115, 156.5 +103/-127, 157 +109/-135, 157.5 +114/-141, 158 +119/-148
+  SPREAD: Utah Tech +5.5 (-114) / Idaho -5.5 (-102) | open Idaho -6 | move +0.5 | last line move 07:25 PM
+  ALT SPREADS (Idaho): -7.5 +138/-167, -7 +128/-154, -6.5 +118/-141, -6 +107/-128, -5 -115/-104, -4.5 -126/+106, -4 -137/+115, -3.5 -149/+124
+  TOTAL: 156 O -101 / U -119 | open 155 | move +1 | last line move 06:21 PM
+  ALT TOTALS (O/U): 154 -127/+103, 154.5 -121/-102, 155 -114/-108, 155.5 -108/-114, 156.5 +103/-127, 157 +108/-134, 157.5 +113/-140, 158 +119/-148
 Thu 12/31 08:00 PM | Cal Irvine @ Long Beach State
   SPREAD: Cal Irvine -10 (-101) / Long Beach State +10 (-116) | open Long Beach State +10 | move 0 | last line move 03:08 PM
   ALT SPREADS (Long Beach State): +8 +123/-147, +8.5 +114/-135, +9 +104/-124, +9.5 -105/-113, +10.5 -130/+109, +11 -143/+120, +11.5 -156/+130, +12 -170/+140

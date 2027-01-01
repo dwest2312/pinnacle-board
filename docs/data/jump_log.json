@@ -5109,5 +5109,24 @@
 9.5,
 -113
 ]
+},
+"1642769212|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "New York Knicks",
+"h": "Phoenix Suns",
+"t": "2027-01-01T02:10:00Z",
+"what": "Points",
+"p": "Collin Gillespie",
+"side": "over",
+"line": 12.5,
+"price": -116,
+"f": 0.502,
+"open": 10.5,
+"at": "2027-01-01T01:50:04+00:00",
+"last": [
+12.5,
+-116
+]
 }
 }
