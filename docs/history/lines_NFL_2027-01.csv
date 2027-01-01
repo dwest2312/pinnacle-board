@@ -3,3 +3,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-01T00:37:39+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,11.5,-110,-100,51.5,-104,-108
 2027-01-01T00:37:39+00:00,1642371471,Sun 01/03 12:00 PM,Buffalo Bills,Miami Dolphins,-17.0,105,-118,44.0,-114,-102
 2027-01-01T00:53:43+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,11.5,-110,-100,51.5,-116,103
+2027-01-01T01:09:49+00:00,1642277559,Thu 12/31 07:15 PM,Baltimore Ravens,Cincinnati Bengals,11.5,-113,103,51.5,-118,105
+2027-01-01T01:09:49+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,16.0,-108,-104,39.5,102,-119
+2027-01-01T01:25:55+00:00,1642362392,Sun 01/03 12:00 PM,Indianapolis Colts,Cleveland Browns,6.5,101,-113,41.0,-121,103
