@@ -1,13 +1,8 @@
-PINNACLE BOARD - updated Fri Jan 01, 07:14 AM CT
+PINNACLE BOARD - updated Fri Jan 01, 07:22 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NFL (16 games) ==
-Thu 12/31 07:15 PM | Baltimore Ravens @ Cincinnati Bengals
-  SPREAD: Baltimore Ravens +11.5 (-113) / Cincinnati Bengals -11.5 (+103) | open Cincinnati Bengals -7.5 | move -4 | last line move 06:43 PM
-  ALT SPREADS (Cincinnati Bengals): -14 +142/-163, -13.5 +127/-144, -13 +119/-135, -12.5 +111/-124, -12 +106/-118, -11 -104/-107, -10.5 -111/-101, -10 -123/+108, -9.5 -136/+119, -9 -141/+124
-  TOTAL: 51.5 O -118 / U +105 | open 50.5 | move +1 | last line move 10:52 PM
-  ALT TOTALS (O/U): 49 -171/+147, 49.5 -160/+138, 50 -149/+129, 50.5 -139/+121, 51 -129/+112, 52 -110/-104, 52.5 -103/-111, 53 +104/-119, 53.5 +111/-128, 54 +119/-136
+== NFL (15 games) ==
 Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars
   SPREAD: Washington Commanders +7 (-117) / Jacksonville Jaguars -7 (+104) | open Jacksonville Jaguars -7 | move 0
   ALT SPREADS (Jacksonville Jaguars): -9.5 +138/-161, -9 +134/-157, -8.5 +129/-151, -8 +124/-142, -7.5 +116/-132, -6.5 -108/-105, -6 -118/+103, -5.5 -126/+109, -5 -133/+115, -4.5 -140/+121
@@ -83,3 +78,5 @@ Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers
   ALT SPREADS (Green Bay Packers): -6 +133/-155, -5.5 +123/-143, -5 +117/-136, -4.5 +112/-128, -4 +104/-118, -3 -125/+110, -2.5 -150/+130, -2 -159/+136, -1.5 -167/+143, -1 -176/+149
   TOTAL: 41.5 O -103 / U -113 | open 45 | move -3.5 | last line move 11:00 AM
   ALT TOTALS (O/U): 39 -149/+124, 39.5 -139/+116, 40 -130/+109, 40.5 -121/+102, 41 -113/-105, 42 +103/-123, 42.5 +111/-132, 43 +118/-141, 43.5 +127/-152, 44 +135/-163
+
+ERRORS: CBB: HTTP Error 403: Forbidden
