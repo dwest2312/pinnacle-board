@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 01:08 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 01:17 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -267,7 +267,7 @@ Javonte Williams Receiving Yards 9.5 | O -114 / U -114 | NV over 50.0% | open 9.
 Javonte Williams Receptions 2.5 | O +141 / U -189 | NV over 38.8% | open 2.5 | move 0
 Javonte Williams Rush Attempts 15.5 | O -102 / U -130 | NV over 47.2% | open 15.5 | move 0
 Javonte Williams Rushing Yards 58.5 | O -114 / U -114 | NV over 50.0% | open 58.5 | move 0
-Malachi Fields Receiving Yards 24.5 | O -120 / U -110 | NV over 51.0% | open 24.5 | move 0
+Malachi Fields Receiving Yards 24.5 | O -134 / U +101 | NV over 53.5% | open 24.5 | move 0
 Malachi Fields Receptions 2.5 | O +140 / U -188 | NV over 39.0% | open 2.5 | move 0
 Malik Nabers Receiving Yards 75.5 | O -135 / U +102 | NV over 53.7% | open 75.5 | move 0
 Malik Nabers Receptions 5.5 | O -172 / U +128 | NV over 59.0% | open 5.5 | move 0
@@ -415,7 +415,7 @@ Tony Pollard Rushing Yards 72.5 | O -115 / U -115 | NV over 50.0% | open 74.5 | 
 
 == Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals ==
 Ashton Jeanty Receiving Yards 41.5 | O -114 / U -114 | NV over 50.0% | open 38.5 | move +3 (last 08:10 AM)
-Ashton Jeanty Receptions 4.5 | O +119 / U -159 | NV over 42.7% | open 4.5 | move 0
+Ashton Jeanty Receptions 4.5 | O +113 / U -151 | NV over 43.8% | open 4.5 | move 0
 Brock Bowers Receiving Yards 83.5 | O -114 / U -114 | NV over 50.0% | open 87.5 | move -4 (last 08:10 AM)
 Brock Bowers Receptions 7.5 | O +113 / U -151 | NV over 43.8% | open 7.5 | move 0
 Carson Beck Pass Attempts 32.5 | O -114 / U -114 | NV over 50.0% | open 32.5 | move 0
@@ -429,7 +429,7 @@ Fernando Mendoza Rushing Yards 17.5 | O -114 / U -114 | NV over 50.0% | open 17.
 Fernando Mendoza Touchdown Passes 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
 Harrison Wallace Receiving Yards 52.5 | O -114 / U -116 | NV over 49.8% | open 52.5 | move 0
 Harrison Wallace Receptions 4.5 | O -125 / U -106 | NV over 51.9% | open 4.5 | move 0
-Jack Bech Receiving Yards 19.5 | O +126 / U -168 | NV over 41.4% | open 19.5 | move 0
+Jack Bech Receiving Yards 19.5 | O +115 / U -154 | NV over 43.4% | open 19.5 | move 0
 Jack Bech Receptions 2.5 | O +206 / U -289 | NV over 30.5% | open 2.5 | move 0
 Jalen Nailor Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
 Jalen Nailor Receptions 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
@@ -492,9 +492,9 @@ Sam Roush Receptions 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
 
 == Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers ==
 A.J. Dillon Rushing Yards 22.5 | O +106 / U -140 | NV over 45.4% | open 22.5 | move 0
-Brock Purdy Pass Attempts 31.5 | O +100 / U -133 | NV over 46.7% | open 31.5 | move 0
+Brock Purdy Pass Attempts 31.5 | O +101 / U -134 | NV over 46.5% | open 31.5 | move 0
 Brock Purdy Pass Completions 20.5 | O -108 / U -122 | NV over 48.6% | open 20.5 | move 0
-Brock Purdy Passing Yards 249.5 | O -115 / U -115 | NV over 50.0% | open 249.5 | move 0
+Brock Purdy Passing Yards 249.5 | O -110 / U -120 | NV over 49.0% | open 249.5 | move 0
 Brock Purdy Rushing Yards 14.5 | O -117 / U -113 | NV over 50.4% | open 14.5 | move 0
 Brock Purdy Touchdown Passes 1.5 | O -143 / U +107 | NV over 54.9% | open 1.5 | move 0
 Dallas Goedert Receiving Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
@@ -588,7 +588,7 @@ Nico Collins Receiving Yards 53.5 | O -115 / U -115 | NV over 50.0% | open 53.5 
 Nico Collins Receptions 4.5 | O +102 / U -136 | NV over 46.2% | open 4.5 | move 0
 Savion Williams Receiving Yards 40.5 | O -114 / U -114 | NV over 50.0% | open 40.5 | move 0
 Savion Williams Receptions 3.5 | O -108 / U -122 | NV over 48.6% | open 3.5 | move 0
-Savion Williams Rushing Yards 3.5 | O -102 / U -128 | NV over 47.4% | open 3.5 | move 0
+Savion Williams Rushing Yards 3.5 | O -103 / U -129 | NV over 47.4% | open 3.5 | move 0
 Tank Dell Receiving Yards 24.5 | O -114 / U -114 | NV over 50.0% | open 24.5 | move 0
 Tank Dell Receptions 2.5 | O +112 / U -148 | NV over 44.1% | open 2.5 | move 0
 Woody Marks Receiving Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
