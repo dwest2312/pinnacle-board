@@ -196,3 +196,21 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T20:54:11+00:00,LAR,Colby Parkinson,TE,Active,,,,2027-01-01T00:03Z
 2027-01-01T20:54:11+00:00,NO,Barion Brown,WR,Active,,,,2027-01-01T20:40Z
 2027-01-01T20:54:11+00:00,NO,David Edwards,G,Active,,,,2027-01-01T20:40Z
+2027-01-01T21:26:23+00:00,ARI,Trey McBride,TE,Active,,,,2027-01-01T17:58Z
+2027-01-01T21:26:23+00:00,BUF,Keon Coleman,WR,Active,,,,2027-01-01T21:16Z
+2027-01-01T21:26:23+00:00,BUF,Khalil Shakir,WR,Active,,,,2027-01-01T21:10Z
+2027-01-01T21:26:23+00:00,DET,Jahmyr Gibbs,RB,Questionable,Ankle,Not Specified,2027-01-03,2027-01-01T21:01Z
+2027-01-01T21:26:23+00:00,KC,Xavier Worthy,WR,Out,Shoulder,Not Specified,2027-01-10,2027-01-01T20:59Z
+2027-01-01T21:26:23+00:00,LV,Folorunso Fatukasi,DT,Active,,,,2027-01-01T21:11Z
+2027-01-01T21:26:23+00:00,LV,Mike Washington Jr.,RB,Out,Concussion,Concussion,2027-01-10,2027-01-01T20:47Z
+2027-01-01T21:26:23+00:00,LV,Jalen Nailor,WR,Questionable,Illness,,2027-01-03,2027-01-01T20:03Z
+2027-01-01T21:26:23+00:00,LAR,Myles Garrett,DE,Out,Knee,Not Specified,2027-01-10,2027-01-01T20:48Z
+2027-01-01T21:26:23+00:00,LAR,Colby Parkinson,TE,Active,,,,2027-01-01T20:47Z
+2027-01-01T21:26:23+00:00,PHI,DeVonta Smith,WR,Out,Calf,Not Specified,2027-01-10,2027-01-01T17:23Z
+2027-01-01T21:26:23+00:00,SF,Mike Evans,WR,Questionable,Achilles,Tendinitis,2027-01-03,2027-01-01T21:02Z
+2027-01-01T21:26:23+00:00,SF,Deebo Samuel Sr.,WR,Questionable,Shoulder,Not Specified,2027-01-03,2027-01-01T20:57Z
+2027-01-01T21:26:23+00:00,SF,Christian McCaffrey,RB,Doubtful,Abdomen,Not Specified,2027-01-03,2027-01-01T20:52Z
+2027-01-01T21:26:23+00:00,TEN,Cor'Dale Flott,CB,Out,Concussion,Concussion,2027-01-10,2027-01-01T21:07Z
+2027-01-01T21:26:23+00:00,TEN,John Franklin-Myers,DE,Active,,,,2027-01-01T21:07Z
+2027-01-01T21:26:23+00:00,TEN,Elic Ayomanor,WR,Active,,,,2027-01-01T20:56Z
+2027-01-01T21:26:23+00:00,TEN,Calvin Ridley,WR,Active,,,,2027-01-01T20:53Z

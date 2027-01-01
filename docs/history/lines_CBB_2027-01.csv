@@ -197,3 +197,7 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-01T20:29:41+00:00,1642575526,Fri 01/01 04:00 PM,Charleston Southern,Longwood,4.5,-110,-106,162.5,-110,-110
 2027-01-01T20:45:46+00:00,1642575588,Fri 01/01 03:00 PM,Drake,Murray State,16.0,-114,-102,157.0,-107,-114
 2027-01-01T20:45:46+00:00,1642675776,Fri 01/01 04:00 PM,Illinois Chicago,Belmont,-2.0,-100,-116,136.5,-110,-110
+2027-01-01T21:01:53+00:00,1642575588,Fri 01/01 03:00 PM,Drake,Murray State,15.5,-110,-106,155.5,-113,-107
+2027-01-01T21:18:00+00:00,1642575520,Fri 01/01 03:00 PM,Presbyterian,Radford,1.0,-105,-111,139.0,-107,-113
+2027-01-01T21:18:00+00:00,1642675776,Fri 01/01 04:00 PM,Illinois Chicago,Belmont,-2.0,100,-117,134.0,-111,-109
+2027-01-01T21:18:00+00:00,1642575526,Fri 01/01 04:00 PM,Charleston Southern,Longwood,4.5,-108,-108,162.5,-108,-112
