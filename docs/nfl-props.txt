@@ -1,9 +1,9 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 02:53 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 03:01 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars ==
-Antonio Williams Receiving Yards 54.5 | O -130 / U -102 | NV over 52.8% | open 49.5 | move +5 (last 08:10 AM)
+Antonio Williams Receiving Yards 54.5 | O -106 / U -125 | NV over 48.1% | open 49.5 | move +5 (last 08:10 AM)
 Antonio Williams Receptions 4.5 | O -100 / U -132 | NV over 46.8% | open 4.5 | move 0
 Antonio Williams Touchdowns 0.5 | O +240 / U -346 | NV over 27.5% | open 0.5 | move 0
 Austin Ekeler Receiving Yards 11.5 | O -114 / U -114 | NV over 50.0% | open 11.5 | move 0
@@ -29,7 +29,7 @@ J.K. Dobbins Rushing Yards 36.5 | O -124 / U -107 | NV over 51.7% | open 36.5 | 
 J.K. Dobbins Touchdowns 0.5 | O +270 / U -399 | NV over 25.3% | open 0.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 2.5 | O -114 / U -114 | NV over 50.0% | open 2.5 | move 0
 Jacory Croskey-Merritt Receptions 0.5 | O -170 / U +127 | NV over 58.8% | open 0.5 | move 0
-Jacory Croskey-Merritt Rush Attempts 14.5 | O +115 / U -153 | NV over 43.5% | open 14.5 | move 0
+Jacory Croskey-Merritt Rush Attempts 14.5 | O +113 / U -151 | NV over 43.8% | open 14.5 | move 0
 Jacory Croskey-Merritt Rushing Yards 45.5 | O +101 / U -134 | NV over 46.5% | open 48.5 | move -3 (last 09:38 AM)
 Jacory Croskey-Merritt Touchdowns 0.5 | O +124 / U -165 | NV over 41.8% | open 0.5 | move 0
 Jakobi Meyers Receiving Yards 47.5 | O -114 / U -114 | NV over 50.0% | open 44.5 | move +3 (last 08:10 AM)
@@ -49,7 +49,7 @@ Parker Washington Touchdowns 0.5 | O +161 / U -218 | NV over 35.9% | open 0.5 | 
 Rachaad White Receiving Yards 4.5 | O -108 / U -120 | NV over 48.8% | open 4.5 | move 0
 Rachaad White Receptions 0.5 | O -205 / U +152 | NV over 62.9% | open 0.5 | move 0
 Riley Patterson Field Goals 1.5 | O -111 / U -115 | NV over 49.6% | open 1.5 | move 0
-Stefon Diggs Receiving Yards 45.5 | O -114 / U -114 | NV over 50.0% | open 44.5 | move +1 (last 08:10 AM)
+Stefon Diggs Receiving Yards 45.5 | O +106 / U -140 | NV over 45.4% | open 44.5 | move +1 (last 08:10 AM)
 Stefon Diggs Receptions 4.5 | O +112 / U -148 | NV over 44.1% | open 4.5 | move 0
 Stefon Diggs Touchdowns 0.5 | O +295 / U -445 | NV over 23.7% | open 0.5 | move 0
 Trevor Lawrence Interceptions 0.5 | O -128 / U +100 | NV over 52.9% | open 0.5 | move 0
@@ -174,7 +174,7 @@ Bryce Young Touchdown Passes 1.5 | O -102 / U -130 | NV over 47.2% | open 1.5 | 
 Chuba Hubbard Receiving Yards 19.5 | O +108 / U -140 | NV over 45.2% | open 19.5 | move 0
 Chuba Hubbard Receptions 3.5 | O +130 / U -174 | NV over 40.6% | open 3.5 | move 0
 Chuba Hubbard Rush Attempts 18.5 | O -114 / U -114 | NV over 50.0% | open 18.5 | move 0
-Chuba Hubbard Rushing Yards 70.5 | O +112 / U -149 | NV over 44.1% | open 70.5 | move 0
+Chuba Hubbard Rushing Yards 70.5 | O +109 / U -145 | NV over 44.7% | open 70.5 | move 0
 Cooper Kupp Receiving Yards 17.5 | O -133 / U +101 | NV over 53.4% | open 17.5 | move 0
 Cooper Kupp Receptions 1.5 | O -197 / U +146 | NV over 62.0% | open 1.5 | move 0
 Emanuel Wilson Receiving Yards 4.5 | O -128 / U -102 | NV over 52.6% | open 4.5 | move 0
@@ -526,7 +526,7 @@ Mack Hollins Receiving Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 
 Mack Hollins Receptions 3.5 | O +117 / U -156 | NV over 43.1% | open 3.5 | move 0
 Pat Bryant Receiving Yards 63.5 | O -126 / U -105 | NV over 52.1% | open 63.5 | move 0
 Pat Bryant Receptions 5.5 | O +118 / U -157 | NV over 42.9% | open 5.5 | move 0
-RJ Harvey Receiving Yards 34.5 | O -158 / U +118 | NV over 57.2% | open 34.5 | move 0
+RJ Harvey Receiving Yards 34.5 | O -157 / U +118 | NV over 57.1% | open 34.5 | move 0
 RJ Harvey Receptions 4.5 | O -108 / U -122 | NV over 48.6% | open 4.5 | move 0
 RJ Harvey Rush Attempts 6.5 | O -117 / U -113 | NV over 50.4% | open 6.5 | move 0
 RJ Harvey Rushing Yards 26.5 | O -104 / U -127 | NV over 47.7% | open 22.5 | move +4 (last 08:10 AM)
@@ -542,7 +542,7 @@ Tommy DeVito Passing Yards 175.5 | O -114 / U -114 | NV over 50.0% | open 175.5 
 Tommy DeVito Rushing Yards 10.5 | O -120 / U -108 | NV over 51.2% | open 10.5 | move 0
 
 == Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers ==
-C.J. Stroud Pass Attempts 35.5 | O -113 / U -117 | NV over 49.6% | open 35.5 | move 0
+C.J. Stroud Pass Attempts 35.5 | O -116 / U -114 | NV over 50.2% | open 35.5 | move 0
 C.J. Stroud Pass Completions 21.5 | O -132 / U +100 | NV over 53.2% | open 21.5 | move 0
 C.J. Stroud Passing Yards 232.5 | O -115 / U -115 | NV over 50.0% | open 232.5 | move 0
 C.J. Stroud Rushing Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
