@@ -188,3 +188,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-01T19:17:01+00:00,1642566531,Fri 01/01 01:00 PM,Gardner Webb,Winthrop,6.0,-116,-100,156.5,-112,-108
 2027-01-01T19:17:01+00:00,1642566534,Fri 01/01 02:00 PM,Iona,Siena,8.0,-113,-103,164.5,-114,-106
 2027-01-01T19:25:03+00:00,1642575526,Fri 01/01 04:00 PM,Charleston Southern,Longwood,4.5,-109,-107,163.5,-108,-112
+2027-01-01T19:41:11+00:00,1642566534,Fri 01/01 02:00 PM,Iona,Siena,8.0,-113,-104,164.5,-117,-104
+2027-01-01T19:41:11+00:00,1642575526,Fri 01/01 04:00 PM,Charleston Southern,Longwood,4.5,-109,-107,163.5,-106,-114

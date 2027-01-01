@@ -43,3 +43,7 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T19:25:25+00:00,BOS,Jayson Tatum,F,Day-To-Day,Rest,,2027-01-02,2027-01-01T00:13Z
 2027-01-01T19:25:25+00:00,MIL,Ryan Rollins,G,Day-To-Day,Back,,2027-01-01,2027-01-01T19:08Z
 2027-01-01T19:25:25+00:00,MIL,Kyle Kuzma,F,Out,Abdomen,Soreness,2027-01-03,2027-01-01T19:05Z
+2027-01-01T19:49:45+00:00,BOS,Devin Carter,G,Out,Wrist,Sprain,2027-01-02,2027-01-01T19:15Z
+2027-01-01T19:49:45+00:00,BOS,Mitchell Robinson,C,Out,Rest,,2027-01-02,2027-01-01T19:13Z
+2027-01-01T19:49:45+00:00,BOS,Jayson Tatum,F,Out,Rest,,2027-01-02,2027-01-01T19:11Z
+2027-01-01T19:49:45+00:00,MEM,Richie Saunders,G,Out,Knee,Surgery,2027-01-02,2026-11-07T17:24Z
