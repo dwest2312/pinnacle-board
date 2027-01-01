@@ -1058,7 +1058,7 @@
 "title": "Over 219.5, Clippers at Raptors",
 "last": [
 218.0,
--114
+-113
 ]
 },
 "1642345103|spread|heavy|True": {
@@ -1130,7 +1130,7 @@
 "title": "Under 219, Mavericks at Rockets",
 "last": [
 219.0,
--101
+-104
 ]
 },
 "1642575589|total|heavy|False": {
@@ -1148,7 +1148,7 @@
 "title": "Under 218, Spurs at Wizards",
 "last": [
 217.0,
--107
+-112
 ]
 }
 }
