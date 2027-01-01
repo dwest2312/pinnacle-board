@@ -1039,8 +1039,8 @@
 "sent": "2027-01-01T15:07:16+00:00",
 "title": "Over 228, 76ers at Bucks",
 "last": [
-229.0,
--114
+230.0,
+-104
 ]
 },
 "1642575043|total|move|True": {
@@ -1148,7 +1148,7 @@
 "title": "Under 218, Spurs at Wizards",
 "last": [
 217.0,
--107
+-105
 ]
 }
 }
