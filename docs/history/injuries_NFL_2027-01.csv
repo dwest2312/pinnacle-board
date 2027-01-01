@@ -230,3 +230,25 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T21:58:33+00:00,SEA,Zach Charbonnet,RB,Active,,,,2027-01-01T21:38Z
 2027-01-01T21:58:33+00:00,DET,Christian Izien,S,Off report,,,,
 2027-01-01T21:58:33+00:00,NE,Hunter Henry,TE,Off report,,,,
+2027-01-01T22:30:48+00:00,BAL,Ja'Kobi Lane,WR,Active,,,,2027-01-01T22:20Z
+2027-01-01T22:30:48+00:00,BAL,Elijah Sarratt,WR,Active,,,,2027-01-01T22:14Z
+2027-01-01T22:30:48+00:00,BAL,Tyler Loop,PK,Active,,,,2027-01-01T22:09Z
+2027-01-01T22:30:48+00:00,CIN,Andrei Iosivas,WR,Active,,,,2027-01-01T22:25Z
+2027-01-01T22:30:48+00:00,CIN,Evan McPherson,PK,Active,,,,2027-01-01T22:06Z
+2027-01-01T22:30:48+00:00,DET,Sione Vaki,RB,Questionable,Ribs,Not Specified,2027-01-03,2027-01-01T22:08Z
+2027-01-01T22:30:48+00:00,NE,Tommy DeVito,QB,Questionable,Chest,Not Specified,2027-01-03,2027-01-01T22:12Z
+2027-01-01T22:30:48+00:00,NE,Rhamondre Stevenson,RB,Questionable,Knee,Not Specified,2027-01-03,2027-01-01T22:04Z
+2027-01-01T22:30:48+00:00,NE,Kyle Williams,WR,Active,,,,2027-01-01T03:21Z
+2027-01-01T22:30:48+00:00,NYG,J.J. McCarthy,QB,Injured Reserve,Thumb,Fracture,2027-01-31,2027-01-01T21:52Z
+2027-01-01T22:30:48+00:00,NYG,Carson Wentz,QB,Active,,,,2027-01-01T21:26Z
+2027-01-01T22:30:48+00:00,PHI,Nolan Smith Jr.,LB,Questionable,,,,2027-01-01T04:03Z
+2027-01-01T22:30:48+00:00,PHI,Will Shipley,RB,Questionable,Abdomen,Not Specified,2027-01-10,2027-01-01T00:32Z
+2027-01-01T22:30:48+00:00,SF,De'Zhaun Stribling,WR,Injured Reserve,Ankle,Surgery,2027-01-03,2027-01-01T22:15Z
+2027-01-01T22:30:48+00:00,SF,Christian McCaffrey,RB,Out,Abdomen,Not Specified,2027-01-10,2027-01-01T22:06Z
+2027-01-01T22:30:48+00:00,SF,Deebo Samuel Sr.,WR,Out,Shoulder,Not Specified,2027-01-10,2027-01-01T21:59Z
+2027-01-01T22:30:48+00:00,SF,Mike Evans,WR,Out,Achilles,Tendinitis,2027-01-10,2027-01-01T21:57Z
+2027-01-01T22:30:48+00:00,BAL,Bilhal Kone,CB,Off report,,,,
+2027-01-01T22:30:48+00:00,BAL,John Jenkins,DT,Off report,,,,
+2027-01-01T22:30:48+00:00,BAL,Lamar Jackson,QB,Off report,,,,
+2027-01-01T22:30:48+00:00,CIN,Jacob Bayer,C,Off report,,,,
+2027-01-01T22:30:48+00:00,NYG,Malik Nabers,WR,Off report,,,,
