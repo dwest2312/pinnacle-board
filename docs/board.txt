@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 11:24 AM CT
+PINNACLE BOARD - updated Fri Jan 01, 11:32 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -30,9 +30,9 @@ Sun 01/03 12:00 PM | Indianapolis Colts @ Cleveland Browns
   ALT TOTALS (O/U): 38.5 -175/+144, 39 -163/+135, 39.5 -152/+126, 40 -142/+118, 40.5 -132/+110, 41.5 -113/-105, 42 -105/-113, 42.5 +102/-121, 43 +109/-130, 43.5 +116/-139
 Sun 01/03 12:00 PM | New York Giants @ Dallas Cowboys
   SPREAD: New York Giants +2.5 (+107) / Dallas Cowboys -2.5 (-120) | open Dallas Cowboys -3 | move +0.5 | last line move 07:04 AM
-  ALT SPREADS (Dallas Cowboys): -5 +149/-176, -4.5 +142/-167, -4 +132/-154, -3.5 +124/-143, -3 +103/-116, -2 -128/+112, -1.5 -135/+117, -1 -143/+123
-  TOTAL: 53.5 O -109 / U -107 | open 53.5 | move 0
-  ALT TOTALS (O/U): 51 -158/+131, 51.5 -147/+123, 52 -137/+115, 52.5 -128/+108, 53 -119/+100, 54 -102/-116, 54.5 +105/-125, 55 +112/-133, 55.5 +120/-143, 56 +128/-153
+  ALT SPREADS (Dallas Cowboys): -5 +149/-176, -4.5 +142/-167, -4 +132/-154, -3.5 +124/-143, -3 +103/-116, -2 -128/+113, -1.5 -135/+117, -1 -143/+123
+  TOTAL: 53.5 O -105 / U -111 | open 53.5 | move 0
+  ALT TOTALS (O/U): 51 -151/+126, 51.5 -141/+118, 52 -132/+110, 52.5 -123/+103, 53 -114/-104, 54 +102/-121, 54.5 +109/-130, 55 +117/-139, 55.5 +125/-150, 56 +133/-160
 Sun 01/03 12:00 PM | Buffalo Bills @ Miami Dolphins
   SPREAD: Buffalo Bills -17 (+105) / Miami Dolphins +17 (-118) | open Miami Dolphins +15.5 | move +1.5 | last line move 04:11 PM
   ALT SPREADS (Miami Dolphins): +14.5 +111/-128, +15 +106/-123, +15.5 +101/-117, +16 -103/-111, +16.5 -107/-106, +17.5 -129/+113, +18 -138/+120, +18.5 -146/+126, +19 -152/+131, +19.5 -157/+135
@@ -86,15 +86,15 @@ Fri 01/01 11:00 AM | Iowa @ Notre Dame
   TOTAL: 45.5 O -106 / U -106 | open 43 | move +2.5 | last line move 10:44 AM
   ALT TOTALS (O/U): 43.5 -150/+128, 44 -140/+119, 44.5 -128/+109, 45 -118/+101, 46 -104/-112, 46.5 -101/-116, 47 +107/-125, 47.5 +114/-134
 Fri 01/01 03:00 PM | BYU @ Georgia
-  SPREAD: BYU +17.5 (-102) / Georgia -17.5 (-110) | open Georgia -17.5 | move 0 | last line move 01:41 PM
-  ALT SPREADS (Georgia): -19.5 +108/-126, -19 +104/-122, -18.5 +101/-118, -18 -105/-111, -17 -119/+102, -16.5 -127/+108, -16 -131/+112, -15.5 -134/+115
-  TOTAL: 49.5 O -106 / U -108 | open 48.5 | move +1 | last line move 01:41 PM
-  ALT TOTALS (O/U): 47.5 -141/+118, 48 -131/+110, 48.5 -119/+100, 49 -113/-105, 50 -103/-115, 50.5 +101/-120, 51 +110/-131, 51.5 +118/-141
+  SPREAD: BYU +17.5 (-103) / Georgia -17.5 (-110) | open Georgia -17.5 | move 0 | last line move 01:41 PM
+  ALT SPREADS (Georgia): -19.5 +108/-126, -19 +105/-122, -18.5 +101/-118, -18 -105/-111, -17 -119/+102, -16.5 -126/+108, -16 -130/+111, -15.5 -134/+114
+  TOTAL: 49.5 O -104 / U -110 | open 48.5 | move +1 | last line move 01:41 PM
+  ALT TOTALS (O/U): 47.5 -139/+116, 48 -128/+108, 48.5 -117/-102, 49 -111/-107, 50 -101/-118, 50.5 +103/-123, 51 +112/-134, 51.5 +120/-143
 Fri 01/01 07:00 PM | Texas @ Wake Forest
-  SPREAD: Texas -3.5 (-100) / Wake Forest +3.5 (-112) | open Wake Forest +3.5 | move 0 | last line move 03:13 PM
-  ALT SPREADS (Wake Forest): +1.5 +126/-148, +2 +121/-143, +2.5 +115/-135, +3 +101/-118, +4 -122/+104, +4.5 -129/+110, +5 -135/+115, +5.5 -140/+120
+  SPREAD: Texas -3.5 (+101) / Wake Forest +3.5 (-113) | open Wake Forest +3.5 | move 0 | last line move 03:13 PM
+  ALT SPREADS (Wake Forest): +1.5 +125/-147, +2 +121/-141, +2.5 +115/-134, +3 +100/-117, +4 -123/+105, +4.5 -130/+111, +5 -136/+116, +5.5 -142/+121
   TOTAL: 45 O -108 / U -106 | open 51.5 | move -6.5 | last line move 07:38 AM
-  ALT TOTALS (O/U): 43 -158/+132, 43.5 -147/+123, 44 -135/+113, 44.5 -121/+102, 45.5 -100/-119, 46 +104/-123, 46.5 +107/-127, 47 +115/-138
+  ALT TOTALS (O/U): 43 -158/+131, 43.5 -147/+123, 44 -134/+113, 44.5 -121/+101, 45.5 +100/-119, 46 +104/-124, 46.5 +107/-128, 47 +116/-138
 Sat 01/02 11:00 AM | Oklahoma @ Wisconsin
   SPREAD: Oklahoma -2.5 (+102) / Wisconsin +2.5 (-116) | open Wisconsin +3.5 | move -1 | last line move 09:31 AM
   ALT SPREADS (Wisconsin): +1 +101/-120, +1.5 -106/-112, +2 -112/-106, +3 -140/+117, +3.5 -160/+133, +4 -173/+143, +4.5 -181/+149

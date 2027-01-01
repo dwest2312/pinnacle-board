@@ -5261,5 +5261,24 @@
 28.5,
 -140
 ]
+},
+"1642770901|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Houston Texans",
+"h": "Green Bay Packers",
+"t": "2027-01-05T01:15:00Z",
+"what": "Rush Attempts",
+"p": "Josh Jacobs",
+"side": "under",
+"line": 17.5,
+"price": -120,
+"f": 0.5101,
+"open": 18.5,
+"at": "2027-01-01T17:32:24+00:00",
+"last": [
+17.5,
+-120
+]
 }
 }
