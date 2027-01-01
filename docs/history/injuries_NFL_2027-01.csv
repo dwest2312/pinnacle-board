@@ -37,3 +37,6 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T02:06:32+00:00,JAX,Ventrell Miller,LB,Questionable,Knee,Not Specified,2027-01-02,2027-01-01T01:49Z
 2027-01-01T02:06:32+00:00,JAX,LeQuint Allen Jr.,RB,Questionable,Shoulder,Not Specified,2027-01-02,2027-01-01T01:42Z
 2027-01-01T02:06:32+00:00,WSH,Amik Robertson,CB,Active,,,,2027-01-01T01:33Z
+2027-01-01T02:30:56+00:00,CIN,Bryan Cook,S,Questionable,Head,,2026-12-31,2027-01-01T02:09Z
+2027-01-01T02:30:56+00:00,DAL,Quinnen Williams,DT,Questionable,Ribs,Not Specified,2027-01-03,2027-01-01T02:14Z
+2027-01-01T02:30:56+00:00,NYG,Deonte Banks,CB,Questionable,Concussion,Concussion,2027-01-03,2027-01-01T02:18Z
