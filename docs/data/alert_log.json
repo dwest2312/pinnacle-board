@@ -1091,6 +1091,10 @@
 "line": 17.5,
 "price": -165,
 "sent": "2027-01-01T15:23:30+00:00",
-"title": "Keyonte George over 17.5 points"
+"title": "Keyonte George over 17.5 points",
+"last": [
+17.5,
+-165
+]
 }
 }
