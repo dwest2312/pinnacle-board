@@ -1,27 +1,10 @@
-PINNACLE CFB PLAYER PROPS - updated Fri Jan 01, 02:21 PM CT
+PINNACLE CFB PLAYER PROPS - updated Fri Jan 01, 02:29 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
-== Fri 01/01 11:00 AM | Iowa @ Notre Dame ==
-CJ Carr Passing Yards 235.5 | O -140 / U +111 | NV over 55.2% | open 231.5 | move +4 (last 08:27 AM)
-CJ Carr Touchdown Passes 1.5 | O -126 / U +100 | NV over 52.7% | open 1.5 | move 0
-DJ Vonnahme Receiving Yards 33.5 | O -113 / U -111 | NV over 50.2% | open 31.5 | move +2 (last 08:27 AM)
-Hank Brown Passing Yards 164.5 | O -111 / U -113 | NV over 49.8% | open 164.5 | move 0
-Hank Brown Rushing Yards 20.5 | O -103 / U -122 | NV over 48.0% | open 21.5 | move -1 (last 08:27 AM)
-Hank Brown Touchdown Passes 0.5 | O -172 / U +136 | NV over 59.9% | open 0.5 | move 0
-Jaden Greathouse Receiving Yards 23.5 | O -117 / U -107 | NV over 51.1% | open 27.5 | move -4 (last 08:27 AM)
-Jonaz Walton Rushing Yards 48.5 | O +110 / U -139 | NV over 45.0% | open 48.5 | move 0
-Jordan Faison Receiving Yards 67.5 | O -155 / U +123 | NV over 57.5% | open 69.5 | move -2 (last 08:27 AM)
-L.J. Phillips Rushing Yards 70.5 | O -113 / U -111 | NV over 50.2% | open 71.5 | move -1 (last 08:27 AM)
-Micah Gilbert Receiving Yards 56.5 | O -113 / U -111 | NV over 50.2% | open 55.5 | move +1 (last 08:27 AM)
-Nolan James Receiving Yards 11.5 | O -139 / U +110 | NV over 55.0% | open 10.5 | move +1 (last 08:27 AM)
-Nolan James Rushing Yards 62.5 | O -112 / U -112 | NV over 50.0% | open 64.5 | move -2 (last 08:27 AM)
-Reece Vander Zee Receiving Yards 34.5 | O -112 / U -112 | NV over 50.0% | open 32.5 | move +2 (last 08:27 AM)
-Tony Diaz Receiving Yards 41.5 | O -114 / U -110 | NV over 50.4% | open 43.5 | move -2 (last 08:27 AM)
-
 == Fri 01/01 03:00 PM | BYU @ Georgia ==
 Bear Bachmeier Passing Yards 178.5 | O -131 / U +104 | NV over 53.6% | open 177.5 | move +1 (last 08:27 AM)
-Bear Bachmeier Rushing Yards 42.5 | O -115 / U -109 | NV over 50.6% | open 38.5 | move +4 (last 11:40 AM)
+Bear Bachmeier Rushing Yards 42.5 | O -128 / U +102 | NV over 53.1% | open 38.5 | move +4 (last 11:40 AM)
 Bear Bachmeier Touchdown Passes 0.5 | O -193 / U +151 | NV over 62.3% | open 0.5 | move 0
 Craig Dandridge Receiving Yards 35.5 | O -112 / U -112 | NV over 50.0% | open 38.5 | move -3 (last 08:27 AM)
 Dwight Phillips Rushing Yards 43.5 | O -141 / U +112 | NV over 55.4% | open 43.5 | move 0
@@ -62,11 +45,11 @@ Arch Manning Rushing Yards 19.5 | O -118 / U -112 | NV over 50.6% | open 19.5 | 
 Arch Manning Touchdown Passes 1.5 | O -108 / U -122 | NV over 48.6% | open 1.5 | move 0
 Cam Coleman Receiving Yards 36.5 | O -114 / U -114 | NV over 50.0% | open 36.5 | move 0
 Carlos Hernandez Receiving Yards 92.5 | O -114 / U -114 | NV over 50.0% | open 92.5 | move 0
-Derrek Cooper Rushing Yards 58.5 | O -118 / U -112 | NV over 50.6% | open 58.5 | move 0
+Derrek Cooper Rushing Yards 58.5 | O -142 / U +107 | NV over 54.8% | open 58.5 | move 0
 Deuce Lawrence Receiving Yards 14.5 | O -118 / U -112 | NV over 50.6% | open 14.5 | move 0
 Deuce Lawrence Rushing Yards 48.5 | O -114 / U -114 | NV over 50.0% | open 48.5 | move 0
 Emmett Mosley Receiving Yards 44.5 | O -114 / U -114 | NV over 50.0% | open 44.5 | move 0
-Gio Lopez Passing Yards 197.5 | O -114 / U -114 | NV over 50.0% | open 197.5 | move 0
+Gio Lopez Passing Yards 197.5 | O -116 / U -114 | NV over 50.2% | open 197.5 | move 0
 Gio Lopez Rushing Yards 29.5 | O -114 / U -114 | NV over 50.0% | open 29.5 | move 0
 Gio Lopez Touchdown Passes 1.5 | O +126 / U -166 | NV over 41.5% | open 1.5 | move 0
 Jack Foley Receiving Yards 32.5 | O -114 / U -114 | NV over 50.0% | open 32.5 | move 0
