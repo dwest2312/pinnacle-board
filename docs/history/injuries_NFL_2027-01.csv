@@ -326,3 +326,9 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T23:35:16+00:00,SEA,Sam Darnold,QB,Off report,,,,
 2027-01-01T23:35:16+00:00,SF,George Kittle,TE,Off report,,,,
 2027-01-01T23:35:16+00:00,WSH,Rachaad White,RB,Off report,,,,
+2027-01-01T23:49:35+00:00,MIA,Michael Taaffe,S,Doubtful,Elbow,Not Specified,2027-01-03,2027-01-01T23:23Z
+2027-01-01T23:49:35+00:00,MIN,Tyrion Ingram-Dawkins,DE,Active,,,,2027-01-01T23:41Z
+2027-01-01T23:49:35+00:00,MIN,Kyle Van Noy,LB,Out,Hamstring,Not Specified,2027-01-10,2027-01-01T23:36Z
+2027-01-01T23:49:35+00:00,MIN,James Pierre,CB,Active,,,,2027-01-01T23:33Z
+2027-01-01T23:49:35+00:00,SF,Keenan Allen,WR,Active,,,,2027-01-01T23:29Z
+2027-01-01T23:49:35+00:00,SF,Demarcus Robinson,WR,Off report,,,,
