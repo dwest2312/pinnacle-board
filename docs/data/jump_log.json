@@ -5299,5 +5299,43 @@
 11.5,
 -139
 ]
+},
+"1642800913|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Philadelphia Eagles",
+"h": "San Francisco 49ers",
+"t": "2027-01-03T21:25:00Z",
+"what": "Rush Attempts",
+"p": "Jordan James",
+"side": "under",
+"line": 6.5,
+"price": -120,
+"f": 0.5101,
+"open": 7.5,
+"at": "2027-01-01T17:48:28+00:00",
+"last": [
+6.5,
+-120
+]
+},
+"1642800919|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Philadelphia Eagles",
+"h": "San Francisco 49ers",
+"t": "2027-01-03T21:25:00Z",
+"what": "Rushing Yards",
+"p": "Jordan James",
+"side": "under",
+"line": 26.5,
+"price": -131,
+"f": 0.5302,
+"open": 28.5,
+"at": "2027-01-01T17:48:28+00:00",
+"last": [
+26.5,
+-131
+]
 }
 }
