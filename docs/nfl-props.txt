@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 03:42 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 03:50 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -29,7 +29,7 @@ J.K. Dobbins Rushing Yards 36.5 | O -124 / U -107 | NV over 51.7% | open 36.5 | 
 J.K. Dobbins Touchdowns 0.5 | O +270 / U -399 | NV over 25.3% | open 0.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 2.5 | O -114 / U -114 | NV over 50.0% | open 2.5 | move 0
 Jacory Croskey-Merritt Receptions 0.5 | O -170 / U +127 | NV over 58.8% | open 0.5 | move 0
-Jacory Croskey-Merritt Rush Attempts 14.5 | O +113 / U -151 | NV over 43.8% | open 14.5 | move 0
+Jacory Croskey-Merritt Rush Attempts 14.5 | O -102 / U -130 | NV over 47.2% | open 14.5 | move 0
 Jacory Croskey-Merritt Rushing Yards 45.5 | O +101 / U -134 | NV over 46.5% | open 48.5 | move -3 (last 09:38 AM)
 Jacory Croskey-Merritt Touchdowns 0.5 | O +124 / U -165 | NV over 41.8% | open 0.5 | move 0
 Jakobi Meyers Receiving Yards 47.5 | O -114 / U -114 | NV over 50.0% | open 44.5 | move +3 (last 08:10 AM)
@@ -196,8 +196,8 @@ Tetairoa McMillan Receiving Yards 69.5 | O -114 / U -114 | NV over 50.0% | open 
 Tetairoa McMillan Receptions 5.5 | O -104 / U -128 | NV over 47.6% | open 5.5 | move 0
 Zach Charbonnet Receiving Yards 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move 0
 Zach Charbonnet Receptions 2.5 | O +120 / U -160 | NV over 42.5% | open 2.5 | move 0
-Zach Charbonnet Rush Attempts 15.5 | O -138 / U +104 | NV over 54.2% | open 15.5 | move 0
-Zach Charbonnet Rushing Yards 67.5 | O -115 / U -115 | NV over 50.0% | open 67.5 | move 0
+Zach Charbonnet Rush Attempts 16.5 | O -139 / U +105 | NV over 54.4% | open 15.5 | move +1 (last 03:50 PM)
+Zach Charbonnet Rushing Yards 68.5 | O -115 / U -115 | NV over 50.0% | open 67.5 | move +1 (last 03:50 PM)
 
 == Sun 01/03 12:00 PM | Indianapolis Colts @ Cleveland Browns ==
 Anthony Gould Receiving Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
@@ -222,7 +222,7 @@ Jerry Jeudy Receptions 1.5 | O -103 / U -129 | NV over 47.4% | open 1.5 | move 0
 Jonathan Taylor Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 18.5 | move 0
 Jonathan Taylor Receptions 2.5 | O -138 / U +104 | NV over 54.2% | open 2.5 | move 0
 Jonathan Taylor Rush Attempts 13.5 | O -112 / U -118 | NV over 49.4% | open 13.5 | move 0
-Jonathan Taylor Rushing Yards 53.5 | O -123 / U -107 | NV over 51.6% | open 53.5 | move 0
+Jonathan Taylor Rushing Yards 53.5 | O -124 / U -107 | NV over 51.7% | open 53.5 | move 0
 KC Concepcion Receiving Yards 42.5 | O -114 / U -114 | NV over 50.0% | open 39.5 | move +3 (last 08:10 AM)
 KC Concepcion Receptions 3.5 | O -115 / U -115 | NV over 50.0% | open 3.5 | move 0
 Laquon Treadwell Receiving Yards 19.5 | O -114 / U -114 | NV over 50.0% | open 21.5 | move -2 (last 08:10 AM)
@@ -531,7 +531,7 @@ RJ Harvey Rush Attempts 6.5 | O -117 / U -113 | NV over 50.4% | open 6.5 | move 
 RJ Harvey Rushing Yards 26.5 | O -104 / U -127 | NV over 47.7% | open 22.5 | move +4 (last 08:10 AM)
 Rhamondre Stevenson Receiving Yards 21.5 | O -114 / U -114 | NV over 50.0% | open 21.5 | move 0
 Rhamondre Stevenson Receptions 3.5 | O -102 / U -130 | NV over 47.2% | open 3.5 | move 0
-Rhamondre Stevenson Rush Attempts 15.5 | O -118 / U -112 | NV over 50.6% | open 16.5 | move -1 (last 08:10 AM)
+Rhamondre Stevenson Rush Attempts 15.5 | O -119 / U -111 | NV over 50.8% | open 16.5 | move -1 (last 08:10 AM)
 Rhamondre Stevenson Rushing Yards 58.5 | O -107 / U -123 | NV over 48.4% | open 60.5 | move -2 (last 08:10 AM)
 Romeo Doubs Receiving Yards 26.5 | O -114 / U -114 | NV over 50.0% | open 26.5 | move 0
 Romeo Doubs Receptions 2.5 | O +122 / U -162 | NV over 42.1% | open 2.5 | move 0
@@ -564,7 +564,7 @@ Jordan Love Touchdown Passes 1.5 | O -114 / U -114 | NV over 50.0% | open 1.5 | 
 Josh Jacobs Receiving Yards 12.5 | O -115 / U -115 | NV over 50.0% | open 12.5 | move 0
 Josh Jacobs Receptions 2.5 | O +106 / U -140 | NV over 45.4% | open 2.5 | move 0
 Josh Jacobs Rush Attempts 17.5 | O +106 / U -140 | NV over 45.4% | open 18.5 | move -1 (last 11:32 AM)
-Josh Jacobs Rushing Yards 58.5 | O -114 / U -116 | NV over 49.8% | open 63.5 | move -5 (last 11:32 AM)
+Josh Jacobs Rushing Yards 58.5 | O +102 / U -136 | NV over 46.2% | open 63.5 | move -5 (last 11:32 AM)
 Marvin Harrison Jr. Receiving Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 37.5 | move 0
 Marvin Harrison Jr. Receptions 3.5 | O +105 / U -140 | NV over 45.5% | open 3.5 | move 0
 Matthew Golden Receiving Yards 56.5 | O -152 / U +114 | NV over 56.3% | open 56.5 | move 0
