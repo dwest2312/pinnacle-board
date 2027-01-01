@@ -1,5 +1,5 @@
 {
-"checked_utc": "2027-01-01T07:52Z",
+"checked_utc": "2027-01-01T08:17Z",
 "failed": [],
 "games": {
 "2026_17_BUF_MIA": {
@@ -128,13 +128,13 @@
 },
 "2026_17_WAS_JAX": {
 "away": "WAS",
-"gust_mph": 6.7,
+"gust_mph": 7.2,
 "home": "JAX",
 "kick_utc": "2027-01-02T21:30Z",
 "rain_in": 0.0,
 "status": "forecast",
-"temp_f": 59.3,
-"wind_mph": 4.5
+"temp_f": 56.3,
+"wind_mph": 4.9
 },
 "2026_18_ATL_CAR": {
 "away": "ATL",
