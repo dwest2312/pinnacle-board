@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Thu Dec 31, 09:02 PM CT
+PINNACLE NFL PLAYER PROPS - updated Thu Dec 31, 09:10 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -168,7 +168,7 @@ Spencer Rattler Rushing Yards 14.5 | O -128 / U -102 | NV over 52.6% | open 14.5
 Spencer Rattler Touchdown Passes 1.5 | O -112 / U -118 | NV over 49.4% | open 1.5 | move 0
 Travis Etienne Jr. Receiving Yards 10.5 | O -114 / U -114 | NV over 50.0% | open 10.5 | move 0
 Travis Etienne Jr. Receptions 1.5 | O -173 / U +130 | NV over 59.3% | open 1.5 | move 0
-Travis Etienne Jr. Rush Attempts 11.5 | O -108 / U -123 | NV over 48.5% | open 11.5 | move 0
+Travis Etienne Jr. Rush Attempts 11.5 | O -117 / U -113 | NV over 50.4% | open 11.5 | move 0
 Travis Etienne Jr. Rushing Yards 41.5 | O -122 / U -108 | NV over 51.4% | open 41.5 | move 0
 
 == Sun 01/03 12:00 PM | Seattle Seahawks @ Carolina Panthers ==
@@ -285,7 +285,7 @@ Greg Dulcich Receptions 3.5 | O +116 / U -154 | NV over 43.3% | open 3.5 | move 
 James Cook Rush Attempts 17.5 | O -146 / U +110 | NV over 55.5% | open 18.5 | move -1 (last 04:20 PM)
 James Cook Rushing Yards 88.5 | O -114 / U -114 | NV over 50.0% | open 88.5 | move 0
 Josh Allen Passing Yards 234.5 | O -114 / U -114 | NV over 50.0% | open 234.5 | move 0
-Josh Allen Rush Attempts 5.5 | O -106 / U -125 | NV over 48.1% | open 5.5 | move 0
+Josh Allen Rush Attempts 5.5 | O -116 / U -114 | NV over 50.2% | open 5.5 | move 0
 Josh Allen Rushing Yards 22.5 | O -103 / U -128 | NV over 47.5% | open 22.5 | move 0
 Josh Allen Touchdown Passes 1.5 | O -144 / U +108 | NV over 55.1% | open 1.5 | move 0
 Kevin Coleman Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
@@ -365,7 +365,7 @@ Matthew Stafford Passing Yards 218.5 | O -114 / U -114 | NV over 50.0% | open 21
 Matthew Stafford Touchdown Passes 1.5 | O +128 / U -172 | NV over 41.0% | open 1.5 | move 0
 Sean Tucker Receiving Yards 7.5 | O -140 / U +106 | NV over 54.6% | open 7.5 | move 0
 Sean Tucker Receptions 1.5 | O +105 / U -139 | NV over 45.6% | open 1.5 | move 0
-Sean Tucker Rush Attempts 19.5 | O +113 / U -150 | NV over 43.9% | open 19.5 | move 0
+Sean Tucker Rush Attempts 19.5 | O -101 / U -131 | NV over 47.0% | open 19.5 | move 0
 Sean Tucker Rushing Yards 73.5 | O -112 / U -118 | NV over 49.4% | open 75.5 | move -2 (last 12:19 PM)
 Ted Hurst Receiving Yards 31.5 | O -121 / U -109 | NV over 51.2% | open 31.5 | move 0
 Ted Hurst Receptions 2.5 | O -150 / U +113 | NV over 56.1% | open 2.5 | move 0
@@ -424,7 +424,7 @@ Tre Tucker Receiving Yards 28.5 | O -114 / U -114 | NV over 50.0% | open 28.5 | 
 Tre Tucker Receptions 2.5 | O +123 / U -164 | NV over 41.9% | open 2.5 | move 0
 Trey McBride Receiving Yards 59.5 | O -114 / U -114 | NV over 50.0% | open 59.5 | move 0
 Trey McBride Receptions 6.5 | O +102 / U -136 | NV over 46.2% | open 6.5 | move 0
-Tyler Allgeier Rush Attempts 8.5 | O -113 / U -117 | NV over 49.6% | open 8.5 | move 0
+Tyler Allgeier Rush Attempts 8.5 | O -103 / U -129 | NV over 47.4% | open 8.5 | move 0
 Tyler Allgeier Rushing Yards 36.5 | O -113 / U -117 | NV over 49.6% | open 36.5 | move 0
 
 == Sun 01/03 03:25 PM | Detroit Lions @ Chicago Bears ==
@@ -439,7 +439,7 @@ Caleb Williams Touchdown Passes 1.5 | O -182 / U +136 | NV over 60.4% | open 1.5
 Colston Loveland Receiving Yards 47.5 | O -120 / U -110 | NV over 51.0% | open 47.5 | move 0
 Colston Loveland Receptions 4.5 | O +103 / U -136 | NV over 46.1% | open 4.5 | move 0
 D'Andre Swift Receiving Yards 21.5 | O -114 / U -114 | NV over 50.0% | open 21.5 | move 0
-D'Andre Swift Receptions 3.5 | O +120 / U -160 | NV over 42.5% | open 3.5 | move 0
+D'Andre Swift Receptions 3.5 | O +136 / U -183 | NV over 39.6% | open 3.5 | move 0
 D'Andre Swift Rush Attempts 17.5 | O -128 / U -104 | NV over 52.4% | open 17.5 | move 0
 D'Andre Swift Rushing Yards 71.5 | O -115 / U -115 | NV over 50.0% | open 71.5 | move 0
 Isaac TeSlaa Receiving Yards 10.5 | O -108 / U -120 | NV over 48.8% | open 10.5 | move 0
