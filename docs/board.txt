@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Jan 02, 03:39 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 03:47 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -260,10 +260,10 @@ Sat 01/02 12:00 PM | Georgia @ Mississippi
   TOTAL: 150 O -120 / U -101 | open 150 | move 0
   ALT TOTALS (O/U): 148 -151/+121, 148.5 -143/+115, 149 -136/+110, 149.5 -128/+104, 150.5 -114/-108, 151 -108/-114, 151.5 -102/-121, 152 +103/-127
 Sat 01/02 12:00 PM | Clemson @ NC State
-  SPREAD: Clemson +8 (-106) / NC State -8 (-110) | open NC State -7.5 | move -0.5 | last line move 09:12 PM
-  ALT SPREADS (NC State): -10 +129/-155, -9.5 +119/-143, -9 +110/-131, -8.5 -100/-119, -7.5 -123/+104, -7 -136/+114, -6.5 -148/+124, -6 -161/+134
+  SPREAD: Clemson +8 (-112) / NC State -8 (-104) | open NC State -7.5 | move -0.5 | last line move 09:12 PM
+  ALT SPREADS (NC State): -10 +136/-164, -9.5 +126/-151, -9 +116/-139, -8.5 +106/-126, -7.5 -116/-102, -7 -128/+107, -6.5 -140/+117, -6 -151/+126
   TOTAL: 139 O -102 / U -119 | open 139 | move 0
-  ALT TOTALS (O/U): 137 -130/+105, 137.5 -123/-100, 138 -116/-106, 138.5 -110/-112, 139.5 +103/-127, 140 +109/-135, 140.5 +115/-142, 141 +121/-150
+  ALT TOTALS (O/U): 137 -129/+105, 137.5 -122/-101, 138 -116/-106, 138.5 -109/-113, 139.5 +103/-128, 140 +110/-136, 140.5 +115/-143, 141 +121/-151
 Sat 01/02 12:00 PM | Chattanooga @ The Citadel
   SPREAD: Chattanooga -7 (-100) / The Citadel +7 (-116) | open The Citadel +7 | move 0 | last line move 10:33 PM
   ALT SPREADS (The Citadel): +5 +122/-146, +5.5 +113/-135, +6 +104/-124, +6.5 -106/-112, +7.5 -130/+109, +8 -144/+120, +8.5 -157/+131, +9 -171/+141
@@ -386,9 +386,9 @@ Sat 01/02 01:30 PM | Dayton @ Davidson
   ALT TOTALS (O/U): 137 -131/+106, 137.5 -124/+100, 138 -118/-105, 138.5 -112/-110, 139.5 -101/-123, 140 +105/-129, 140.5 +109/-135, 141 +115/-143
 Sat 01/02 02:00 PM | Toledo @ Central Michigan
   SPREAD: Toledo -3.5 (-113) / Central Michigan +3.5 (-103) | open Central Michigan +3.5 | move 0
-  ALT SPREADS (Central Michigan): +1.5 +137/-166, +2 +127/-153, +2.5 +117/-140, +3 +107/-127, +4 -116/-103, +4.5 -127/+107, +5 -139/+116, +5.5 -150/+125
-  TOTAL: 156 O -110 / U -110 | open 155 | move +1 | last line move 07:44 PM
-  ALT TOTALS (O/U): 154 -141/+114, 154.5 -133/+108, 155 -126/+102, 155.5 -118/-104, 156.5 -105/-117, 157 +100/-124, 157.5 +105/-130, 158 +111/-137
+  ALT SPREADS (Central Michigan): +1.5 +137/-166, +2 +127/-153, +2.5 +117/-140, +3 +107/-127, +4 -115/-103, +4.5 -127/+107, +5 -138/+116, +5.5 -150/+125
+  TOTAL: 157 O -102 / U -119 | open 155 | move +2 | last line move 03:47 AM
+  ALT TOTALS (O/U): 155 -130/+105, 155.5 -122/-101, 156 -115/-107, 156.5 -109/-114, 157.5 +102/-126, 158 +108/-133, 158.5 +112/-139, 159 +118/-146
 Sat 01/02 02:00 PM | Southern Miss @ Georgia Southern
   SPREAD: Southern Miss +3 (-106) / Georgia Southern -3 (-110) | open Georgia Southern -3 | move 0
   ALT SPREADS (Georgia Southern): -5 +129/-155, -4.5 +120/-143, -4 +110/-131, -3.5 +100/-119, -2.5 -123/+103, -2 -135/+114, -1.5 -148/+123, -1 -156/+130
@@ -512,8 +512,8 @@ Sat 01/02 04:00 PM | Western Kentucky @ Jacksonville State
 Sat 01/02 04:00 PM | East Tenn State @ Samford
   SPREAD: East Tenn State +1 (-104) / Samford -1 (-112) | open Samford -1 | move 0
   ALT SPREADS (Samford): -3 +123/-147, -2.5 +114/-136, -2 +104/-124, -1.5 -106/-112, +1 -129/+108, +1.5 -137/+115, +2 -150/+125
-  TOTAL: 147 O -109 / U -111 | open 147 | move 0
-  ALT TOTALS (O/U): 145 -137/+111, 145.5 -130/+105, 146 -123/+100, 146.5 -117/-106, 147.5 -104/-119, 148 +102/-126, 148.5 +107/-132, 149 +113/-140
+  TOTAL: 148 O -110 / U -110 | open 147 | move +1 | last line move 03:47 AM
+  ALT TOTALS (O/U): 146 -138/+112, 146.5 -130/+106, 147 -124/+100, 147.5 -117/-106, 148.5 -106/-117, 149 -100/-123, 149.5 +105/-129, 150 +110/-136
 Sat 01/02 04:00 PM | Hawaii @ San Jose State
   SPREAD: Hawaii +2 (-103) / San Jose State -2 (-113) | open San Jose State -2 | move 0
   ALT SPREADS (San Jose State): -4 +125/-150, -3.5 +116/-138, -3 +106/-127, -2.5 -103/-115, -1.5 -127/+107, -1 -135/+113, +1 -152/+127
