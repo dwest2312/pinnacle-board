@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 11:45 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 11:53 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -25,7 +25,7 @@ Chig Okonkwo Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 28.5 
 Chig Okonkwo Receptions 3.5 | O +113 / U -142 | NV over 44.4% | open 3.5 | move 0
 Chig Okonkwo Touchdowns 0.5 | O +376 / U -551 | NV over 19.9% | open 0.5 | move 0
 J.K. Dobbins Rush Attempts 9.5 | O +103 / U -129 | NV over 46.7% | open 9.5 | move 0
-J.K. Dobbins Rushing Yards 36.5 | O -122 / U -103 | NV over 52.0% | open 36.5 | move 0
+J.K. Dobbins Rushing Yards 36.5 | O -124 / U -102 | NV over 52.3% | open 36.5 | move 0
 J.K. Dobbins Touchdowns 0.5 | O +275 / U -375 | NV over 25.2% | open 0.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
 Jacory Croskey-Merritt Receptions 0.5 | O -164 / U +130 | NV over 58.8% | open 0.5 | move 0
@@ -245,7 +245,7 @@ Quinshon Judkins Rushing Yards 52.5 | O -114 / U -114 | NV over 50.0% | open 49.
 Seth McGowan Rush Attempts 5.5 | O -134 / U +101 | NV over 53.5% | open 5.5 | move 0
 Seth McGowan Rushing Yards 20.5 | O -116 / U -114 | NV over 50.2% | open 20.5 | move 0
 Shedeur Sanders Pass Attempts 28.5 | O -100 / U -132 | NV over 46.8% | open 29.5 | move -1 (last 08:10 AM)
-Shedeur Sanders Pass Completions 19.5 | O -102 / U -130 | NV over 47.2% | open 19.5 | move 0
+Shedeur Sanders Pass Completions 19.5 | O +110 / U -147 | NV over 44.4% | open 19.5 | move 0
 Shedeur Sanders Passing Yards 215.5 | O -114 / U -114 | NV over 50.0% | open 219.5 | move -4 (last 08:10 AM)
 Shedeur Sanders Rushing Yards 22.5 | O -113 / U -117 | NV over 49.6% | open 22.5 | move 0
 Shedeur Sanders Touchdown Passes 1.5 | O +118 / U -158 | NV over 42.8% | open 1.5 | move 0
@@ -523,7 +523,7 @@ Zavion Thomas Receiving Yards 6.5 | O -114 / U -114 | NV over 50.0% | open 6.5 |
 Zavion Thomas Receptions 0.5 | O -158 / U +118 | NV over 57.2% | open 0.5 | move 0
 
 == Sun 01/03 03:25 PM | Philadelphia Eagles @ San Francisco 49ers ==
-A.J. Dillon Rushing Yards 20.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move -2 (last 06:31 PM)
+A.J. Dillon Rushing Yards 20.5 | O +105 / U -139 | NV over 45.6% | open 22.5 | move -2 (last 06:31 PM)
 Brock Purdy Pass Attempts 31.5 | O +123 / U -164 | NV over 41.9% | open 31.5 | move 0
 Brock Purdy Pass Completions 19.5 | O -132 / U +100 | NV over 53.2% | open 20.5 | move -1 (last 06:47 PM)
 Brock Purdy Passing Yards 247.5 | O -114 / U -114 | NV over 50.0% | open 249.5 | move -2 (last 06:47 PM)
@@ -597,7 +597,7 @@ Tommy DeVito Rush Attempts 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | mo
 Tommy DeVito Rushing Yards 10.5 | O -120 / U -108 | NV over 51.2% | open 10.5 | move 0
 Tommy DeVito Touchdown Passes 0.5 | O -184 / U +137 | NV over 60.6% | open 0.5 | move 0
 Troy Franklin Receiving Yards 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move 0
-Troy Franklin Receptions 1.5 | O +114 / U -152 | NV over 43.7% | open 1.5 | move 0
+Troy Franklin Receptions 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
 
 == Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers ==
 C.J. Stroud Pass Attempts 35.5 | O -116 / U -114 | NV over 50.2% | open 35.5 | move 0

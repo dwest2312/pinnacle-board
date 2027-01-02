@@ -5888,5 +5888,24 @@
 59.5,
 -116
 ]
+},
+"1642800886|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Philadelphia Eagles",
+"h": "San Francisco 49ers",
+"t": "2027-01-03T21:25:00Z",
+"what": "Rushing Yards",
+"p": "A.J. Dillon",
+"side": "under",
+"line": 20.5,
+"price": -139,
+"f": 0.5438,
+"open": 22.5,
+"at": "2027-01-02T05:53:48+00:00",
+"last": [
+20.5,
+-139
+]
 }
 }
