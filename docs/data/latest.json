@@ -1,11 +1,9 @@
 {
- "updated_utc": "2027-01-02T09:15:27+00:00",
- "updated_ct": "Sat Jan 02, 03:15 AM CT",
+ "updated_utc": "2027-01-02T09:23:30+00:00",
+ "updated_ct": "Sat Jan 02, 03:23 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = the one Pinnacle shows as main; 'open' = first number this board recorded; alts within 3 points of main",
- "errors": [
-  "CFB: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "games": [
   {
    "id": "1642675776",

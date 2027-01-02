@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Jan 02, 03:15 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 03:23 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -478,5 +478,3 @@ Sat 01/02 09:00 PM | Loyola Marymount @ Seattle U
   ALT SPREADS (Seattle U): -12.5 +121/-145, -12 +112/-134, -11.5 +103/-123, -11 -106/-112, -10 -131/+110, -9.5 -145/+121, -9 -158/+132, -8.5 -172/+142
   TOTAL: 143.5 O -105 / U -116 | open 143.5 | move 0
   ALT TOTALS (O/U): 141.5 -131/+106, 142 -124/+101, 142.5 -118/-105, 143 -111/-111, 144 +100/-124, 144.5 +106/-131, 145 +111/-138, 145.5 +116/-144
-
-ERRORS: CFB: HTTP Error 403: Forbidden
