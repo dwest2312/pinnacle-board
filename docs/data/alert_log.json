@@ -1022,7 +1022,7 @@
 "title": "Mavericks +13.5, Mavericks at Rockets",
 "last": [
 13.5,
--105
+-101
 ]
 },
 "1642575041|total|move|True": {
@@ -1040,7 +1040,7 @@
 "title": "Over 228, 76ers at Bucks",
 "last": [
 229.0,
--110
+-111
 ]
 },
 "1642575043|total|move|True": {
@@ -1057,8 +1057,8 @@
 "sent": "2027-01-01T15:07:16+00:00",
 "title": "Over 219.5, Clippers at Raptors",
 "last": [
-218.0,
--115
+219.5,
+-104
 ]
 },
 "1642345103|spread|heavy|True": {
@@ -1112,7 +1112,7 @@
 "title": "76ers -13.5, 76ers at Bucks",
 "last": [
 -11.5,
--112
+-111
 ]
 },
 "1642575604|total|move|False": {
