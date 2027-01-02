@@ -204,3 +204,6 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-02T02:40:33+00:00,1642575540,Fri 01/01 08:40 PM,Boston Celtics,Utah Jazz,-9.5,-101,-109,224.0,-104,-108
 2027-01-02T02:40:33+00:00,1642575539,Sat 01/02 12:10 PM,Cleveland Cavaliers,Charlotte Hornets,-2.5,-107,-105,218.5,-104,-110
 2027-01-02T02:40:33+00:00,1642625094,Sat 01/02 07:10 PM,Los Angeles Lakers,Chicago Bulls,-7.0,-106,-106,233.0,-107,-107
+2027-01-02T02:56:43+00:00,1642625060,Sat 01/02 04:10 PM,New York Knicks,Denver Nuggets,5.0,-111,-102,226.0,-105,-109
+2027-01-02T03:12:48+00:00,1642575539,Sat 01/02 12:10 PM,Cleveland Cavaliers,Charlotte Hornets,-2.5,-114,101,218.5,-103,-112
+2027-01-02T03:12:48+00:00,1642623983,Sat 01/02 07:40 PM,Brooklyn Nets,Golden State Warriors,8.5,-109,-103,226.0,-107,-107

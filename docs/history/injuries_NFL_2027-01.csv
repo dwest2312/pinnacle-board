@@ -388,3 +388,24 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-02T02:41:13+00:00,SF,Isaac Guerendo,RB,Out,Pectoral,Surgery,2027-01-03,2027-01-02T02:08Z
 2027-01-02T02:41:13+00:00,SEA,DeMarcus Lawrence,LB,Out,Shoulder,Not Specified,2027-01-10,2027-01-02T02:15Z
 2027-01-02T02:41:13+00:00,SEA,Josh Jobe,CB,Out,Knee - MCL,Sprain,2027-01-10,2027-01-02T02:10Z
+2027-01-02T03:13:08+00:00,CHI,Jonah Jackson,G,Active,,,,2027-01-02T02:49Z
+2027-01-02T03:13:08+00:00,CHI,Clark Phillips III,CB,Active,,,,2027-01-02T02:48Z
+2027-01-02T03:13:08+00:00,CHI,Buddy Johnson,LB,Out,Hamstring,Not Specified,2027-01-10,2027-01-02T02:45Z
+2027-01-02T03:13:08+00:00,CLE,Mike Hall Jr.,DT,Active,,,,2027-01-02T02:40Z
+2027-01-02T03:13:08+00:00,DET,Giovanni Manu,OT,Out,Knee,Surgery,2027-01-10,2027-01-02T03:02Z
+2027-01-02T03:13:08+00:00,DET,Larry Borom,OT,Questionable,Ankle,Not Specified,2027-01-03,2027-01-02T03:00Z
+2027-01-02T03:13:08+00:00,DET,Kelvin Beachum,OT,Out,Triceps,Not Specified,2027-01-10,2027-01-02T02:56Z
+2027-01-02T03:13:08+00:00,DET,Thomas Harper,S,Injured Reserve,Ankle,Not Specified,2027-01-03,2027-01-02T02:54Z
+2027-01-02T03:13:08+00:00,DET,Jack Campbell,LB,Injured Reserve,Neck,Not Specified,2027-01-03,2027-01-02T02:48Z
+2027-01-02T03:13:08+00:00,GB,Kaleb Johnson,RB,Active,,,,2027-01-02T02:57Z
+2027-01-02T03:13:08+00:00,MIA,Jarrett Kingston,OT,Out,Knee,Not Specified,2027-01-10,2027-01-02T02:37Z
+2027-01-02T03:13:08+00:00,NE,Darius Muasau,LB,Out,Shoulder,Not Specified,2027-01-10,2027-01-02T02:32Z
+2027-01-02T03:13:08+00:00,NE,Eric Gregory,DT,Out,Ankle,,2027-01-10,2027-01-02T02:28Z
+2027-01-02T03:13:08+00:00,SF,Kaelon Black,RB,Active,,,,2027-01-02T02:42Z
+2027-01-02T03:13:08+00:00,SF,Mykel Williams,DE,Out,Concussion,Concussion,2027-01-10,2027-01-02T02:33Z
+2027-01-02T03:13:08+00:00,SF,Deommodore Lenoir,CB,Active,,,,2027-01-02T02:28Z
+2027-01-02T03:13:08+00:00,SF,Renardo Green,CB,Active,,,,2027-01-02T02:25Z
+2027-01-02T03:13:08+00:00,TB,Graham Barton,C,Out,Concussion,Concussion,2027-01-10,2027-01-02T02:43Z
+2027-01-02T03:13:08+00:00,DET,Isaac TeSlaa,WR,Off report,,,,
+2027-01-02T03:13:08+00:00,DET,Jameson Williams,WR,Off report,,,,
+2027-01-02T03:13:08+00:00,DET,Jared Goff,QB,Off report,,,,
