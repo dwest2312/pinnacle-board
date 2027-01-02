@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Jan 02, 05:40 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 05:48 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -185,15 +185,15 @@ Fri 01/01 06:00 PM | Fairfield @ Rider
   TOTAL: 138.5 O -103 / U -117 | open 140.5 | move -2 | last line move 11:16 AM
   ALT TOTALS (O/U): 136.5 -127/+103, 137 -121/-102, 137.5 -116/-107, 138 -110/-112, 139 +103/-127, 139.5 +109/-135, 140 +116/-144, 140.5 +121/-151
 Sat 01/02 11:00 AM | Kansas State @ Baylor
-  SPREAD: Kansas State +14.5 (-109) / Baylor -14.5 (-107) | open Baylor -15.5 | move +1 | last line move 09:44 PM
-  ALT SPREADS (Baylor): -16.5 +133/-160, -16 +123/-147, -15.5 +113/-135, -15 +103/-123, -14 -120/+101, -13.5 -131/+110, -13 -144/+120, -12.5 -156/+130
-  TOTAL: 155 O -108 / U -112 | open 154 | move +1 | last line move 07:44 PM
-  ALT TOTALS (O/U): 153 -138/+111, 153.5 -130/+106, 154 -123/-100, 154.5 -116/-106, 155.5 -103/-119, 156 +102/-126, 156.5 +107/-132, 157 +112/-139
+  SPREAD: Kansas State +14.5 (-110) / Baylor -14.5 (-106) | open Baylor -15.5 | move +1 | last line move 09:44 PM
+  ALT SPREADS (Baylor): -16.5 +133/-160, -16 +123/-148, -15.5 +113/-135, -15 +103/-123, -14 -119/+100, -13.5 -131/+110, -13 -143/+120, -12.5 -155/+129
+  TOTAL: 155 O -106 / U -114 | open 154 | move +1 | last line move 07:44 PM
+  ALT TOTALS (O/U): 153 -136/+110, 153.5 -128/+104, 154 -121/-102, 154.5 -114/-108, 155.5 -102/-121, 156 +104/-128, 156.5 +109/-134, 157 +114/-142
 Sat 01/02 11:00 AM | Towson @ Campbell
   SPREAD: Towson +2.5 (-107) / Campbell -2.5 (-109) | open Campbell -1.5 | move -1 | last line move 09:28 PM
-  ALT SPREADS (Campbell): -4.5 +130/-157, -4 +121/-145, -3.5 +111/-132, -3 +101/-120, -2 -122/+102, -1.5 -134/+112, -1 -142/+119
-  TOTAL: 140.5 O -108 / U -112 | open 139 | move +1.5 | last line move 09:44 PM
-  ALT TOTALS (O/U): 138.5 -139/+112, 139 -131/+106, 139.5 -123/-100, 140 -116/-106, 141 -104/-119, 141.5 +101/-125, 142 +107/-132, 142.5 +111/-138
+  ALT SPREADS (Campbell): -4.5 +130/-156, -4 +121/-144, -3.5 +111/-132, -3 +101/-120, -2 -122/+103, -1.5 -134/+113, -1 -142/+119
+  TOTAL: 141.5 O -106 / U -114 | open 139 | move +2.5 | last line move 05:48 AM
+  ALT TOTALS (O/U): 139.5 -136/+110, 140 -128/+104, 140.5 -120/-103, 141 -113/-109, 142 -102/-121, 142.5 +103/-127, 143 +108/-134, 143.5 +112/-139
 Sat 01/02 11:00 AM | Texas Tech @ Cincinnati
   SPREAD: Texas Tech +1.5 (-115) / Cincinnati -1.5 (-102) | open Cincinnati -1.5 | move 0
   ALT SPREADS (Cincinnati): -3.5 +139/-168, -3 +129/-155, -2.5 +119/-142, -2 +108/-129, -1 -110/-108, +1 -124/+104, +1.5 -131/+110
@@ -255,10 +255,10 @@ Sat 01/02 12:00 PM | Chattanooga @ The Citadel
   TOTAL: 145 O -110 / U -110 | open 145 | move 0
   ALT TOTALS (O/U): 143 -138/+111, 143.5 -131/+106, 144 -124/+101, 144.5 -117/-105, 145.5 -104/-118, 146 +101/-125, 146.5 +107/-132, 147 +112/-139
 Sat 01/02 12:00 PM | VMI @ Western Carolina
-  SPREAD: VMI +8.5 (-111) / Western Carolina -8.5 (-105) | open Western Carolina -7.5 | move -1 | last line move 09:44 PM
-  ALT SPREADS (Western Carolina): -10.5 +135/-162, -10 +125/-149, -9.5 +115/-137, -9 +104/-124, -8 -118/-101, -7.5 -130/+109, -7 -141/+118, -6.5 -153/+128
-  TOTAL: 148.5 O -109 / U -111 | open 148.5 | move 0
-  ALT TOTALS (O/U): 146.5 -138/+111, 147 -131/+106, 147.5 -124/+100, 148 -117/-106, 149 -104/-119, 149.5 +101/-125, 150 +107/-132, 150.5 +111/-138
+  SPREAD: VMI +8.5 (-110) / Western Carolina -8.5 (-106) | open Western Carolina -7.5 | move -1 | last line move 09:44 PM
+  ALT SPREADS (Western Carolina): -10.5 +134/-161, -10 +124/-149, -9.5 +114/-136, -9 +104/-124, -8 -119/-100, -7.5 -130/+109, -7 -142/+119, -6.5 -154/+128
+  TOTAL: 148.5 O -106 / U -114 | open 148.5 | move 0
+  ALT TOTALS (O/U): 146.5 -134/+108, 147 -128/+103, 147.5 -120/-102, 148 -114/-109, 149 -101/-122, 149.5 +104/-128, 150 +109/-135, 150.5 +114/-141
 Sat 01/02 12:30 PM | West Virginia @ Kansas
   SPREAD: West Virginia +8.5 (-106) / Kansas -8.5 (-110) | open Kansas -8 | move -0.5 | last line move 10:01 PM
   ALT SPREADS (Kansas): -10.5 +129/-154, -10 +119/-142, -9.5 +110/-131, -9 -100/-119, -8 -123/+104, -7.5 -136/+114, -7 -148/+124, -6.5 -161/+134
@@ -615,10 +615,10 @@ Sat 01/02 07:15 PM | Nevada @ Wyoming
   TOTAL: 149 O -107 / U -113 | open 148 | move +1 | last line move 09:12 PM
   ALT TOTALS (O/U): 147 -136/+110, 147.5 -129/+104, 148 -121/-102, 148.5 -114/-108, 149.5 -102/-121, 150 +103/-128, 150.5 +108/-134, 151 +114/-141
 Sat 01/02 07:30 PM | Auburn @ Texas A&M
-  SPREAD: Auburn +4.5 (-114) / Texas A&M -4.5 (-102) | open Texas A&M -4.5 | move 0
-  ALT SPREADS (Texas A&M): -6.5 +139/-167, -6 +128/-154, -5.5 +118/-141, -5 +108/-128, -4 -114/-104, -3.5 -126/+106, -3 -137/+115, -2.5 -149/+124
-  TOTAL: 164 O -106 / U -114 | open 164 | move 0 | last line move 08:48 PM
-  ALT TOTALS (O/U): 162 -132/+107, 162.5 -125/+102, 163 -119/-103, 163.5 -113/-109, 164.5 -101/-122, 165 +105/-129, 165.5 +110/-136, 166 +116/-143
+  SPREAD: Auburn +4.5 (-118) / Texas A&M -4.5 (+101) | open Texas A&M -4.5 | move 0
+  ALT SPREADS (Texas A&M): -6.5 +143/-173, -6 +132/-159, -5.5 +122/-146, -5 +111/-132, -4 -111/-107, -3.5 -122/+102, -3 -133/+111, -2.5 -144/+120
+  TOTAL: 164 O -106 / U -115 | open 164 | move 0 | last line move 08:48 PM
+  ALT TOTALS (O/U): 162 -132/+107, 162.5 -125/+102, 163 -119/-104, 163.5 -113/-109, 164.5 -101/-122, 165 +105/-129, 165.5 +110/-136, 166 +116/-144
 Sat 01/02 08:00 PM | UC San Diego @ Long Beach State
   SPREAD: UC San Diego -1.5 (-116) / Long Beach State +1.5 (-101) | open Long Beach State +1.5 | move 0
   ALT SPREADS (Long Beach State): -1.5 +125/-150, -1 +119/-142, +1 +105/-125, +2 -113/-105, +2.5 -124/+104, +3 -135/+113, +3.5 -147/+123
