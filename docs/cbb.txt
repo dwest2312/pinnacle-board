@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Fri Jan 01, 08:16 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 08:24 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== College Basketball (88 games) ==
+== College Basketball (100 games) ==
 Fri 01/01 01:00 PM | Merrimack @ Manhattan
   SPREAD: Merrimack -4.5 (-108) / Manhattan +4.5 (-108) | open Manhattan +3.5 | move +1 | last line move 12:28 PM
   ALT SPREADS (Manhattan): +2.5 +131/-157, +3 +121/-145, +3.5 +112/-133, +4 +102/-121, +5 -121/+102, +5.5 -133/+112, +6 -146/+122, +6.5 -158/+131
@@ -443,3 +443,63 @@ Sat 01/02 06:00 PM | Denver @ San Francisco
   ALT SPREADS (San Francisco): -11.5 +130/-159, -11 +120/-147, -10.5 +111/-135, -10 +101/-122, -9 -122/+101, -8.5 -134/+110, -8 -147/+120, -7.5 -159/+130
   TOTAL: 138 O -111 / U -111 | open 138 | move 0
   ALT TOTALS (O/U): 136 -140/+111, 136.5 -132/+105, 137 -126/+100, 137.5 -119/-106, 138.5 -106/-119, 139 +100/-126, 139.5 +105/-133, 140 +111/-140
+Sat 01/02 07:00 PM | Cal Poly SLO @ California Baptist
+  SPREAD: Cal Poly SLO -1.5 (-109) / California Baptist +1.5 (-109) | open California Baptist +1.5 | move 0
+  ALT SPREADS (California Baptist): -1.5 +116/-141, -1 +110/-133, +1 -103/-118, +2 -122/+101, +2.5 -135/+111, +3 -147/+120, +3.5 -159/+130
+  TOTAL: 155 O -112 / U -110 | open 155 | move 0
+  ALT TOTALS (O/U): 153 -139/+110, 153.5 -132/+105, 154 -126/+100, 154.5 -119/-105, 155.5 -106/-118, 156 -101/-125, 156.5 +104/-131, 157 +110/-139
+Sat 01/02 07:00 PM | TCU @ Houston
+  SPREAD: TCU +13.5 (-110) / Houston -13.5 (-108) | open Houston -13.5 | move 0
+  ALT SPREADS (Houston): -15.5 +131/-161, -15 +121/-148, -14.5 +112/-136, -14 +102/-123, -13 -121/-100, -12.5 -133/+110, -12 -145/+119, -11.5 -158/+129
+  TOTAL: 142.5 O -113 / U -109 | open 142.5 | move 0
+  ALT TOTALS (O/U): 140.5 -140/+111, 141 -134/+107, 141.5 -127/+101, 142 -121/-104, 143 -107/-117, 143.5 -101/-124, 144 +104/-131, 144.5 +110/-138
+Sat 01/02 07:00 PM | Colorado @ Oklahoma State
+  SPREAD: Colorado +12 (+100) / Oklahoma State -12 (-119) | open Oklahoma State -12 | move 0
+  ALT SPREADS (Oklahoma State): -14 +119/-145, -13.5 +110/-134, -13 +102/-123, -12.5 -108/-112, -11.5 -133/+110, -11 -147/+121, -10.5 -161/+131, -10 -175/+142
+  TOTAL: 155 O -109 / U -113 | open 155 | move 0
+  ALT TOTALS (O/U): 153 -138/+110, 153.5 -131/+104, 154 -124/-101, 154.5 -117/-107, 155.5 -104/-120, 156 +101/-127, 156.5 +106/-134, 157 +112/-141
+Sat 01/02 07:00 PM | Pepperdine @ Portland
+  SPREAD: Pepperdine -5 (-104) / Portland +5 (-114) | open Portland +5 | move 0
+  ALT SPREADS (Portland): +3 +124/-152, +3.5 +115/-140, +4 +106/-128, +4.5 -104/-117, +5.5 -128/+105, +6 -141/+116, +6.5 -154/+126, +7 -167/+136
+  TOTAL: 154 O -108 / U -114 | open 154 | move 0
+  ALT TOTALS (O/U): 152 -136/+108, 152.5 -129/+103, 153 -122/-103, 153.5 -115/-109, 154.5 -103/-122, 155 +103/-129, 155.5 +108/-136, 156 +113/-143
+Sat 01/02 07:00 PM | Vanderbilt @ Tennessee
+  SPREAD: Vanderbilt -3 (-104) / Tennessee +3 (-115) | open Tennessee +3 | move 0
+  ALT SPREADS (Tennessee): +1 +120/-147, +1.5 +115/-139, +2 +105/-128, +2.5 -104/-116, +3.5 -128/+106, +4 -141/+116, +4.5 -155/+126, +5 -168/+136
+  TOTAL: 146.5 O -111 / U -111 | open 146.5 | move 0
+  ALT TOTALS (O/U): 144.5 -139/+110, 145 -133/+105, 145.5 -125/-100, 146 -119/-106, 147 -106/-119, 147.5 -100/-126, 148 +106/-133, 148.5 +110/-139
+Sat 01/02 07:00 PM | Grand Canyon @ UC Davis
+  SPREAD: Grand Canyon -13 (-111) / UC Davis +13 (-107) | open UC Davis +13 | move 0
+  ALT SPREADS (UC Davis): +11 +132/-163, +11.5 +123/-150, +12 +113/-137, +12.5 +103/-125, +13.5 -120/-101, +14 -132/+109, +14.5 -144/+118, +15 -156/+127
+  TOTAL: 153 O -113 / U -109 | open 153 | move 0
+  ALT TOTALS (O/U): 151 -142/+113, 151.5 -135/+107, 152 -128/+102, 152.5 -121/-104, 153.5 -108/-116, 154 -102/-123, 154.5 +103/-130, 155 +109/-137
+Sat 01/02 07:00 PM | North Dakota @ UNLV
+  SPREAD: North Dakota +15.5 (-107) / UNLV -15.5 (-112) | open UNLV -15.5 | move 0
+  ALT SPREADS (UNLV): -17.5 +127/-155, -17 +118/-143, -16.5 +108/-131, -16 -101/-119, -15 -125/+103, -14.5 -138/+113, -14 -150/+123, -13.5 -163/+133
+  TOTAL: 157.5 O -111 / U -111 | open 157.5 | move 0
+  ALT TOTALS (O/U): 155.5 -139/+110, 156 -133/+105, 156.5 -125/-100, 157 -119/-106, 158 -106/-119, 158.5 -100/-126, 159 +105/-133, 159.5 +110/-139
+Sat 01/02 07:00 PM | New Mexico @ UTEP
+  SPREAD: New Mexico -11.5 (-104) / UTEP +11.5 (-114) | open UTEP +11.5 | move 0
+  ALT SPREADS (UTEP): +9.5 +125/-152, +10 +115/-140, +10.5 +106/-129, +11 -103/-117, +12 -128/+105, +12.5 -140/+115, +13 -153/+125, +13.5 -167/+135
+  TOTAL: 147 O -108 / U -114 | open 147 | move 0
+  ALT TOTALS (O/U): 145 -136/+108, 145.5 -129/+103, 146 -122/-103, 146.5 -116/-109, 147.5 -103/-122, 148 +103/-129, 148.5 +108/-136, 149 +113/-143
+Sat 01/02 07:00 PM | Illinois @ Wisconsin
+  SPREAD: Illinois -13.5 (-111) / Wisconsin +13.5 (-107) | open Wisconsin +13.5 | move 0
+  ALT SPREADS (Wisconsin): +11.5 +133/-163, +12 +123/-150, +12.5 +113/-137, +13 +103/-125, +14 -120/-101, +14.5 -131/+108, +15 -144/+118, +15.5 -156/+127
+  TOTAL: 167 O -103 / U -119 | open 167 | move 0
+  ALT TOTALS (O/U): 165 -129/+103, 165.5 -123/-102, 166 -116/-108, 166.5 -110/-114, 167.5 +101/-127, 168 +107/-135, 168.5 +112/-141, 169 +118/-149
+Sat 01/02 07:15 PM | Nevada @ Wyoming
+  SPREAD: Nevada -1 (-102) / Wyoming +1 (-117) | open Wyoming +1 | move 0
+  ALT SPREADS (Wyoming): -2 +112/-136, -1.5 +103/-125, -1 -103/-117, +1.5 -126/+104, +2 -139/+114, +2.5 -153/+125, +3 -166/+135
+  TOTAL: 148 O -111 / U -111 | open 148 | move 0
+  ALT TOTALS (O/U): 146 -140/+111, 146.5 -132/+105, 147 -126/-100, 147.5 -119/-106, 148.5 -106/-119, 149 +100/-126, 149.5 +105/-132, 150 +111/-140
+Sat 01/02 07:30 PM | Auburn @ Texas A&M
+  SPREAD: Auburn +4.5 (-111) / Texas A&M -4.5 (-107) | open Texas A&M -4.5 | move 0
+  ALT SPREADS (Texas A&M): -6.5 +132/-162, -6 +122/-149, -5.5 +112/-136, -5 +102/-124, -4 -120/-101, -3.5 -132/+109, -3 -145/+119, -2.5 -157/+128
+  TOTAL: 164 O -113 / U -109 | open 164 | move 0
+  ALT TOTALS (O/U): 162 -141/+112, 162.5 -134/+107, 163 -128/+102, 163.5 -121/-104, 164.5 -108/-116, 165 -102/-123, 165.5 +104/-131, 166 +110/-138
+Sat 01/02 08:00 PM | UC San Diego @ Long Beach State
+  SPREAD: UC San Diego -1.5 (-113) / Long Beach State +1.5 (-105) | open Long Beach State +1.5 | move 0
+  ALT SPREADS (Long Beach State): -1.5 +121/-147, -1 +114/-139, +1 +101/-122, +2 -117/-103, +2.5 -129/+106, +3 -141/+116, +3.5 -153/+125
+  TOTAL: 144 O -116 / U -106 | open 144 | move 0
+  ALT TOTALS (O/U): 142 -146/+115, 142.5 -138/+109, 143 -131/+104, 143.5 -124/-101, 144.5 -110/-114, 145 -105/-120, 145.5 +101/-126, 146 +106/-134
