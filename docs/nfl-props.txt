@@ -1,9 +1,9 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 08:24 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 08:32 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Sat 01/02 03:30 PM | Washington Commanders @ Jacksonville Jaguars ==
-Antonio Williams Receiving Yards 54.5 | O -103 / U -122 | NV over 48.0% | open 49.5 | move +5 (last 08:10 AM)
+Antonio Williams Receiving Yards 54.5 | O -103 / U -121 | NV over 48.1% | open 49.5 | move +5 (last 08:10 AM)
 Antonio Williams Receptions 4.5 | O +102 / U -128 | NV over 46.9% | open 4.5 | move 0
 Antonio Williams Touchdowns 0.5 | O +244 / U -328 | NV over 27.5% | open 0.5 | move 0
 Austin Ekeler Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
@@ -70,7 +70,7 @@ David Njoku Receiving Yards 25.5 | O -112 / U -112 | NV over 50.0% | open 25.5 |
 David Njoku Receptions 2.5 | O -156 / U +124 | NV over 57.7% | open 2.5 | move 0
 Emmett Johnson Receiving Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 11.5 | move 0
 Emmett Johnson Receptions 1.5 | O +105 / U -132 | NV over 46.2% | open 1.5 | move 0
-Emmett Johnson Rush Attempts 4.5 | O +123 / U -155 | NV over 42.5% | open 4.5 | move 0
+Emmett Johnson Rush Attempts 4.5 | O +127 / U -160 | NV over 41.7% | open 4.5 | move 0
 Emmett Johnson Rushing Yards 15.5 | O -113 / U -111 | NV over 50.2% | open 16.5 | move -1 (last 08:10 AM)
 Josh Downs Receiving Yards 38.5 | O -114 / U +103 | NV over 52.0% | open 35.5 | move +3 (last 08:10 AM)
 Josh Downs Receptions 3.5 | O +115 / U -144 | NV over 44.1% | open 3.5 | move 0
@@ -148,7 +148,7 @@ Jahan Dotson Receptions 1.5 | O -160 / U +120 | NV over 57.5% | open 1.5 | move 
 Jordyn Tyson Receiving Yards 40.5 | O -116 / U -114 | NV over 50.2% | open 40.5 | move 0
 Jordyn Tyson Receptions 4.5 | O +120 / U -160 | NV over 42.5% | open 4.5 | move 0
 Juwan Johnson Receiving Yards 25.5 | O -114 / U -114 | NV over 50.0% | open 29.5 | move -4 (last 06:31 PM)
-Juwan Johnson Receptions 2.5 | O -120 / U -110 | NV over 51.0% | open 2.5 | move 0
+Juwan Johnson Receptions 2.5 | O -130 / U -102 | NV over 52.8% | open 2.5 | move 0
 Kyle Pitts Receiving Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 31.5 | move 0
 Kyle Pitts Receptions 3.5 | O -114 / U -114 | NV over 50.0% | open 3.5 | move 0
 Spencer Rattler Pass Attempts 32.5 | O -122 / U -108 | NV over 51.4% | open 32.5 | move 0
@@ -442,7 +442,7 @@ Xavier Restrepo Receptions 4.5 | O -172 / U +128 | NV over 59.0% | open 4.5 | mo
 
 == Sun 01/03 03:05 PM | Las Vegas Raiders @ Arizona Cardinals ==
 Ashton Jeanty Receiving Yards 41.5 | O -114 / U -114 | NV over 50.0% | open 38.5 | move +3 (last 08:10 AM)
-Ashton Jeanty Receptions 4.5 | O +113 / U -151 | NV over 43.8% | open 4.5 | move 0
+Ashton Jeanty Receptions 4.5 | O +113 / U -150 | NV over 43.9% | open 4.5 | move 0
 Ashton Jeanty Rush Attempts 20.5 | O +106 / U -140 | NV over 45.4% | open 20.5 | move 0
 Ashton Jeanty Rushing Yards 82.5 | O -114 / U -114 | NV over 50.0% | open 82.5 | move 0
 Brock Bowers Receiving Yards 83.5 | O -127 / U -104 | NV over 52.3% | open 87.5 | move -4 (last 08:10 AM)
@@ -578,7 +578,7 @@ Jonah Coleman Rush Attempts 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 |
 Jonah Coleman Rushing Yards 45.5 | O -104 / U -128 | NV over 47.6% | open 46.5 | move -1 (last 08:10 AM)
 Kyle Williams Receiving Yards 5.5 | O +126 / U -168 | NV over 41.4% | open 5.5 | move 0
 Mack Hollins Receiving Yards 31.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move +1 (last 06:31 PM)
-Mack Hollins Receptions 3.5 | O +117 / U -156 | NV over 43.1% | open 3.5 | move 0
+Mack Hollins Receptions 3.5 | O +118 / U -157 | NV over 42.9% | open 3.5 | move 0
 Pat Bryant Receiving Yards 61.5 | O -114 / U -114 | NV over 50.0% | open 63.5 | move -2 (last 06:31 PM)
 Pat Bryant Receptions 5.5 | O +118 / U -157 | NV over 42.9% | open 5.5 | move 0
 RJ Harvey Receiving Yards 35.5 | O -114 / U -114 | NV over 50.0% | open 34.5 | move +1 (last 06:31 PM)
@@ -587,7 +587,7 @@ RJ Harvey Rush Attempts 6.5 | O -117 / U -113 | NV over 50.4% | open 6.5 | move 
 RJ Harvey Rushing Yards 24.5 | O -114 / U -114 | NV over 50.0% | open 22.5 | move +2 (last 06:31 PM)
 Rhamondre Stevenson Receiving Yards 20.5 | O -114 / U -114 | NV over 50.0% | open 21.5 | move -1 (last 06:31 PM)
 Rhamondre Stevenson Receptions 3.5 | O -102 / U -130 | NV over 47.2% | open 3.5 | move 0
-Rhamondre Stevenson Rush Attempts 15.5 | O -111 / U -119 | NV over 49.2% | open 16.5 | move -1 (last 08:10 AM)
+Rhamondre Stevenson Rush Attempts 15.5 | O -113 / U -117 | NV over 49.6% | open 16.5 | move -1 (last 08:10 AM)
 Rhamondre Stevenson Rushing Yards 56.5 | O -114 / U -114 | NV over 50.0% | open 60.5 | move -4 (last 06:31 PM)
 Romeo Doubs Receiving Yards 26.5 | O -114 / U -114 | NV over 50.0% | open 26.5 | move 0
 Romeo Doubs Receptions 2.5 | O +122 / U -162 | NV over 42.1% | open 2.5 | move 0
@@ -623,8 +623,8 @@ Josh Jacobs Rush Attempts 17.5 | O +106 / U -140 | NV over 45.4% | open 18.5 | m
 Josh Jacobs Rushing Yards 58.5 | O +102 / U -136 | NV over 46.2% | open 63.5 | move -5 (last 11:32 AM)
 Marvin Harrison Jr. Receiving Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 37.5 | move 0
 Marvin Harrison Jr. Receptions 3.5 | O +105 / U -140 | NV over 45.5% | open 3.5 | move 0
-Matthew Golden Receiving Yards 61.5 | O -114 / U -114 | NV over 50.0% | open 56.5 | move +5 (last 06:31 PM)
-Matthew Golden Receptions 4.5 | O +124 / U -166 | NV over 41.7% | open 3.5 | move +1 (last 06:31 PM)
+Matthew Golden Receiving Yards 61.5 | O -139 / U +105 | NV over 54.4% | open 56.5 | move +5 (last 06:31 PM)
+Matthew Golden Receptions 4.5 | O +102 / U -135 | NV over 46.3% | open 3.5 | move +1 (last 06:31 PM)
 Nico Collins Receiving Yards 53.5 | O -141 / U +106 | NV over 54.7% | open 53.5 | move 0
 Nico Collins Receptions 4.5 | O -121 / U -109 | NV over 51.2% | open 4.5 | move 0
 Savion Williams Receiving Yards 40.5 | O -114 / U -114 | NV over 50.0% | open 40.5 | move 0
