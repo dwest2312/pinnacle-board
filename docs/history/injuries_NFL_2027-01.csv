@@ -332,3 +332,9 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-01T23:49:35+00:00,MIN,James Pierre,CB,Active,,,,2027-01-01T23:33Z
 2027-01-01T23:49:35+00:00,SF,Keenan Allen,WR,Active,,,,2027-01-01T23:29Z
 2027-01-01T23:49:35+00:00,SF,Demarcus Robinson,WR,Off report,,,,
+2027-01-02T00:07:23+00:00,CHI,Kyler Gordon,CB,Out,Hamstring,Strain,2027-01-10,2027-01-01T23:58Z
+2027-01-02T00:07:23+00:00,CHI,Dillon Thieneman,S,Active,,,,2027-01-01T23:53Z
+2027-01-02T00:07:23+00:00,IND,Justin Walley,CB,Active,,,,2027-01-01T23:46Z
+2027-01-02T00:07:23+00:00,SF,Demarcus Robinson,WR,Active,,,,2027-01-01T23:33Z
+2027-01-02T00:07:23+00:00,TB,Jacob Parrish,CB,Out,Concussion,Concussion,2027-01-10,2027-01-01T23:50Z
+2027-01-02T00:07:23+00:00,SF,Eddy Pineiro,PK,Off report,,,,
