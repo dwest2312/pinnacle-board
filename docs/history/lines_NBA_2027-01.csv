@@ -182,3 +182,7 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-02T00:39:17+00:00,1642575041,Fri 01/01 07:10 PM,Philadelphia 76ers,Milwaukee Bucks,-11.5,-105,-107,229.0,-111,-101
 2027-01-02T00:39:17+00:00,1642575604,Fri 01/01 07:40 PM,Dallas Mavericks,Houston Rockets,13.5,102,-112,219.0,-108,-104
 2027-01-02T00:39:17+00:00,1642575540,Fri 01/01 08:40 PM,Boston Celtics,Utah Jazz,-8.5,-105,-105,224.0,103,-116
+2027-01-02T00:55:24+00:00,1642575041,Fri 01/01 07:10 PM,Philadelphia 76ers,Milwaukee Bucks,-11.5,-107,-105,229.0,-112,-100
+2027-01-02T00:55:24+00:00,1642575604,Fri 01/01 07:40 PM,Dallas Mavericks,Houston Rockets,13.5,102,-112,220.0,-106,-106
+2027-01-02T00:55:24+00:00,1642575540,Fri 01/01 08:40 PM,Boston Celtics,Utah Jazz,-8.5,-110,-100,223.0,-107,-105
+2027-01-02T01:11:29+00:00,1642575540,Fri 01/01 08:40 PM,Boston Celtics,Utah Jazz,-8.5,-110,-100,224.0,-106,-106
