@@ -1,9 +1,9 @@
-PINNACLE NBA PLAYER PROPS - updated Sat Jan 02, 06:20 AM CT
+PINNACLE NBA PLAYER PROPS - updated Sat Jan 02, 06:28 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
 == Sat 01/02 12:10 PM | Cleveland Cavaliers @ Charlotte Hornets ==
-Brandon Miller Points 21.5 | O -125 / U -106 | NV over 51.9% | open 21.5 | move 0
+Brandon Miller Points 21.5 | O -102 / U -130 | NV over 47.2% | open 21.5 | move 0
 Brandon Miller Rebounds 4.5 | O -146 / U +110 | NV over 55.5% | open 4.5 | move 0
 Brandon Miller Threes Made 2.5 | O -152 / U +114 | NV over 56.3% | open 2.5 | move 0
 Dennis Schroder Assists 5.5 | O +101 / U -134 | NV over 46.5% | open 5.5 | move 0
@@ -83,7 +83,7 @@ Pascal Siakam Points 20.5 | O -106 / U -125 | NV over 48.1% | open 20.5 | move 0
 Pascal Siakam Rebounds 5.5 | O +126 / U -168 | NV over 41.4% | open 5.5 | move 0
 Pascal Siakam Threes Made 1.5 | O -115 / U -115 | NV over 50.0% | open 1.5 | move 0
 Rudy Gobert Points 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move 0
-Rudy Gobert Rebounds 12.5 | O +101 / U -133 | NV over 46.6% | open 12.5 | move 0
+Rudy Gobert Rebounds 12.5 | O +102 / U -135 | NV over 46.3% | open 12.5 | move 0
 
 == Sat 01/02 06:10 PM | Miami Heat @ New Orleans Pelicans ==
 Bam Adebayo Points 19.5 | O -106 / U -125 | NV over 48.1% | open 19.5 | move 0
@@ -99,7 +99,7 @@ Giannis Antetokounmpo Threes Made 0.5 | O -132 / U +100 | NV over 53.2% | open 0
 Jalen Green Points 14.5 | O -113 / U -117 | NV over 49.6% | open 14.5 | move 0
 Jalen Green Threes Made 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
 Jeremiah Fears Assists 4.5 | O -108 / U -123 | NV over 48.5% | open 4.5 | move 0
-Jeremiah Fears Points 17.5 | O +106 / U -140 | NV over 45.4% | open 17.5 | move 0
+Jeremiah Fears Points 17.5 | O +129 / U -173 | NV over 40.8% | open 17.5 | move 0
 Klay Thompson Points 13.5 | O -102 / U -130 | NV over 47.2% | open 13.5 | move 0
 Klay Thompson Threes Made 3.5 | O +120 / U -160 | NV over 42.5% | open 3.5 | move 0
 Michael Porter Jr. Points 17.5 | O +102 / U -135 | NV over 46.3% | open 17.5 | move 0
@@ -117,7 +117,7 @@ Caleb Wilson Threes Made 1.5 | O +102 / U -136 | NV over 46.2% | open 1.5 | move
 Josh Giddey Assists 7.5 | O -156 / U +117 | NV over 56.9% | open 7.5 | move 0
 Josh Giddey Points 10.5 | O -128 / U -104 | NV over 52.4% | open 10.5 | move 0
 Josh Giddey Rebounds 6.5 | O -136 / U +103 | NV over 53.9% | open 6.5 | move 0
-Josh Giddey Threes Made 1.5 | O +124 / U -166 | NV over 41.7% | open 1.5 | move 0
+Josh Giddey Threes Made 1.5 | O +132 / U -177 | NV over 40.3% | open 1.5 | move 0
 Luka Doncic Assists 7.5 | O -118 / U -112 | NV over 50.6% | open 7.5 | move 0
 Luka Doncic Points 33.5 | O -137 / U +103 | NV over 54.0% | open 33.5 | move 0
 Luka Doncic Rebounds 6.5 | O -112 / U -118 | NV over 49.4% | open 6.5 | move 0
@@ -152,13 +152,13 @@ Julius Randle Rebounds 6.5 | O +109 / U -145 | NV over 44.7% | open 6.5 | move 0
 Julius Randle Threes Made 1.5 | O -132 / U +100 | NV over 53.2% | open 1.5 | move 0
 Mikel Brown Assists 4.5 | O +116 / U -154 | NV over 43.3% | open 4.5 | move 0
 Mikel Brown Points 16.5 | O -112 / U -118 | NV over 49.4% | open 16.5 | move 0
-Mikel Brown Threes Made 2.5 | O -144 / U +108 | NV over 55.1% | open 2.5 | move 0
+Mikel Brown Threes Made 2.5 | O -133 / U +101 | NV over 53.4% | open 2.5 | move 0
 Stephen Curry Assists 4.5 | O -150 / U +113 | NV over 56.1% | open 4.5 | move 0
 Stephen Curry Points 25.5 | O -109 / U -121 | NV over 48.8% | open 25.5 | move 0
-Stephen Curry Threes Made 4.5 | O -101 / U -131 | NV over 47.0% | open 4.5 | move 0
+Stephen Curry Threes Made 4.5 | O -100 / U -132 | NV over 46.8% | open 4.5 | move 0
 Trey Murphy III Points 16.5 | O -104 / U -128 | NV over 47.6% | open 16.5 | move 0
 Trey Murphy III Rebounds 4.5 | O -110 / U -120 | NV over 49.0% | open 4.5 | move 0
-Trey Murphy III Threes Made 2.5 | O -138 / U +104 | NV over 54.2% | open 2.5 | move 0
+Trey Murphy III Threes Made 2.5 | O -136 / U +103 | NV over 53.9% | open 2.5 | move 0
 Yaxel Lendeborg Assists 4.5 | O -122 / U -108 | NV over 51.4% | open 4.5 | move 0
 Yaxel Lendeborg Points 15.5 | O -125 / U -106 | NV over 51.9% | open 15.5 | move 0
 Yaxel Lendeborg Rebounds 6.5 | O +110 / U -146 | NV over 44.5% | open 6.5 | move 0
@@ -166,8 +166,8 @@ Yaxel Lendeborg Threes Made 1.5 | O -115 / U -115 | NV over 50.0% | open 1.5 | m
 
 == Sat 01/02 08:10 PM | Sacramento Kings @ Phoenix Suns ==
 Collin Gillespie Points 11.5 | O -120 / U -110 | NV over 51.0% | open 11.5 | move 0
-Collin Gillespie Threes Made 2.5 | O -136 / U +102 | NV over 53.8% | open 2.5 | move 0
-Darius Acuff Assists 6.5 | O -122 / U -108 | NV over 51.4% | open 6.5 | move 0
+Collin Gillespie Threes Made 2.5 | O -127 / U -104 | NV over 52.3% | open 2.5 | move 0
+Darius Acuff Assists 6.5 | O -118 / U -112 | NV over 50.6% | open 6.5 | move 0
 Darius Acuff Points 24.5 | O -106 / U -125 | NV over 48.1% | open 24.5 | move 0
 Darius Acuff Threes Made 2.5 | O -118 / U -112 | NV over 50.6% | open 2.5 | move 0
 De'Andre Hunter Points 12.5 | O -112 / U -118 | NV over 49.4% | open 12.5 | move 0
