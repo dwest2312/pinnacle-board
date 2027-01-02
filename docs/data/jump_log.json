@@ -5812,5 +5812,24 @@
 13.5,
 -130
 ]
+},
+"1642781805|jump|under": {
+"kind": "prop",
+"l": "NBA",
+"a": "Dallas Mavericks",
+"h": "Houston Rockets",
+"t": "2027-01-02T01:40:00Z",
+"what": "Rebounds",
+"p": "Santi Aldama",
+"side": "under",
+"line": 5.5,
+"price": -133,
+"f": 0.5331,
+"open": 6.5,
+"at": "2027-01-02T01:27:37+00:00",
+"last": [
+5.5,
+-133
+]
 }
 }
