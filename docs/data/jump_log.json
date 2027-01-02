@@ -5334,8 +5334,8 @@
 "open": 28.5,
 "at": "2027-01-01T17:48:28+00:00",
 "last": [
-26.5,
--131
+25.5,
+-114
 ]
 },
 "1642781685|jump|over": {
@@ -5773,6 +5773,25 @@
 "last": [
 29.5,
 -123
+]
+},
+"1642748100|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Kansas City Chiefs",
+"h": "Los Angeles Chargers",
+"t": "2027-01-03T01:00:00Z",
+"what": "Receiving Yards",
+"p": "Josh Downs",
+"side": "over",
+"line": 38.5,
+"price": -114,
+"f": 0.5196,
+"open": 35.5,
+"at": "2027-01-02T00:47:21+00:00",
+"last": [
+38.5,
+-114
 ]
 }
 }
