@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Jan 02, 08:21 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 08:29 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -9,10 +9,10 @@ Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
   TOTAL: 224 O -104 / U -108 | open 224 | move 0 | last line move 07:11 PM
   ALT TOTALS (O/U): 221.5 -133/+116, 222 -128/+111, 222.5 -121/+106, 223 -116/+101, 223.5 -110/-104, 224.5 +100/-115, 225 +105/-121, 225.5 +110/-126, 226 +116/-133, 226.5 +120/-138
 Sat 01/02 12:10 PM | Cleveland Cavaliers @ Charlotte Hornets
-  SPREAD: Cleveland Cavaliers -2.5 (-103) / Charlotte Hornets +2.5 (-107) | open Charlotte Hornets +2 | move +0.5 | last line move 08:08 PM
-  ALT SPREADS (Charlotte Hornets): +1 +115/-129, +1.5 +109/-123, +2 +101/-113, +3 -118/+105, +3.5 -128/+113, +4 -137/+122, +4.5 -147/+130, +5 -158/+140
-  TOTAL: 217 O -110 / U -102 | open 219.5 | move -2.5 | last line move 10:01 PM
-  ALT TOTALS (O/U): 214.5 -141/+122, 215 -135/+117, 215.5 -128/+111, 216 -122/+107, 216.5 -116/+101, 217.5 -105/-109, 218 -101/-114, 218.5 +104/-119, 219 +109/-125, 219.5 +114/-131
+  SPREAD: Cleveland Cavaliers -2.5 (-101) / Charlotte Hornets +2.5 (-110) | open Charlotte Hornets +2 | move +0.5 | last line move 08:08 PM
+  ALT SPREADS (Charlotte Hornets): +1 +112/-126, +1.5 +107/-120, +2 -101/-111, +3 -121/+107, +3.5 -131/+116, +4 -141/+125, +4.5 -151/+133, +5 -162/+143
+  TOTAL: 217 O +101 / U -113 | open 219.5 | move -2.5 | last line move 10:01 PM
+  ALT TOTALS (O/U): 214.5 -128/+112, 215 -123/+107, 215.5 -117/+102, 216 -111/-103, 216.5 -106/-108, 217.5 +104/-120, 218 +110/-126, 218.5 +114/-131, 219 +120/-138, 219.5 +125/-144
 Sat 01/02 04:10 PM | New York Knicks @ Denver Nuggets
   SPREAD: New York Knicks +4.5 (-111) / Denver Nuggets -4.5 (+101) | open Denver Nuggets -5 | move +0.5 | last line move 07:33 AM
   ALT SPREADS (Denver Nuggets): -7 +145/-165, -6.5 +135/-153, -6 +126/-143, -5.5 +118/-133, -5 +109/-122, -4 -109/-103, -3.5 -118/+105, -3 -127/+113, -2.5 -136/+121, -2 -145/+129
@@ -25,9 +25,9 @@ Sat 01/02 06:10 PM | Minnesota Timberwolves @ Indiana Pacers
   ALT TOTALS (O/U): 224 -147/+128, 224.5 -140/+121, 225 -134/+117, 225.5 -128/+111, 226 -122/+107, 227 -112/-103, 227.5 -107/-107, 228 -102/-113, 228.5 +103/-118, 229 +108/-124
 Sat 01/02 06:10 PM | Miami Heat @ New Orleans Pelicans
   SPREAD: Miami Heat -6.5 (-109) / New Orleans Pelicans +6.5 (-101) | open New Orleans Pelicans +6 | move +0.5 | last line move 02:43 AM
-  ALT SPREADS (New Orleans Pelicans): +4 +142/-162, +4.5 +133/-150, +5 +124/-140, +5.5 +115/-130, +6 +107/-120, +7 -111/-101, +7.5 -120/+107, +8 -130/+115, +8.5 -139/+123, +9 -149/+132
-  TOTAL: 230.5 O -111 / U -102 | open 231.5 | move -1 | last line move 09:44 PM
-  ALT TOTALS (O/U): 228 -142/+124, 228.5 -135/+117, 229 -129/+113, 229.5 -123/+107, 230 -117/+102, 231 -106/-108, 231.5 -101/-113, 232 +103/-118, 232.5 +108/-124, 233 +113/-130
+  ALT SPREADS (New Orleans Pelicans): +4 +143/-162, +4.5 +133/-151, +5 +124/-141, +5.5 +116/-130, +6 +107/-120, +7 -111/-101, +7.5 -120/+107, +8 -129/+115, +8.5 -139/+123, +9 -149/+132
+  TOTAL: 230.5 O -111 / U -101 | open 231.5 | move -1 | last line move 09:44 PM
+  ALT TOTALS (O/U): 228 -143/+124, 228.5 -135/+118, 229 -129/+113, 229.5 -123/+107, 230 -117/+103, 231 -107/-107, 231.5 -102/-113, 232 +103/-118, 232.5 +108/-124, 233 +113/-130
 Sat 01/02 06:40 PM | Dallas Mavericks @ Atlanta Hawks
   SPREAD: Dallas Mavericks +6.5 (+101) / Atlanta Hawks -6.5 (-113) | open Atlanta Hawks -6.5 | move 0
   ALT SPREADS (Atlanta Hawks): -9 +127/-146, -8.5 +118/-136, -8 +111/-127, -7.5 +103/-118, -7 -105/-109, -6 -125/+109, -5.5 -135/+118, -5 -146/+127, -4.5 -157/+135, -4 -169/+145
@@ -45,9 +45,9 @@ Sat 01/02 07:10 PM | Utah Jazz @ Oklahoma City Thunder
   ALT TOTALS (O/U): 226 -144/+125, 226.5 -137/+119, 227 -131/+114, 227.5 -124/+108, 228 -119/+104, 229 -108/-106, 229.5 -103/-111, 230 +102/-116, 230.5 +106/-122, 231 +111/-128
 Sat 01/02 07:40 PM | Brooklyn Nets @ Golden State Warriors
   SPREAD: Brooklyn Nets +8 (-110) / Golden State Warriors -8 (-100) | open Golden State Warriors -8.5 | move +0.5 | last line move 03:15 AM
-  ALT SPREADS (Golden State Warriors): -10.5 +144/-163, -10 +134/-152, -9.5 +125/-141, -9 +117/-131, -8.5 +108/-121, -7.5 -110/-102, -7 -119/+106, -6.5 -128/+114, -6 -138/+122, -5.5 -148/+131
-  TOTAL: 226 O -102 / U -110 | open 226 | move 0
-  ALT TOTALS (O/U): 223.5 -130/+113, 224 -124/+108, 224.5 -118/+103, 225 -113/-101, 225.5 -108/-106, 226.5 +102/-116, 227 +107/-122, 227.5 +111/-128, 228 +117/-134, 228.5 +122/-140
+  ALT SPREADS (Golden State Warriors): -10.5 +144/-163, -10 +134/-152, -9.5 +125/-141, -9 +116/-131, -8.5 +108/-121, -7.5 -110/-102, -7 -119/+106, -6.5 -129/+114, -6 -138/+122, -5.5 -148/+131
+  TOTAL: 226 O +102 / U -115 | open 226 | move 0
+  ALT TOTALS (O/U): 223.5 -125/+109, 224 -119/+104, 224.5 -114/-101, 225 -109/-105, 225.5 -104/-111, 226.5 +106/-121, 227 +111/-127, 227.5 +116/-133, 228 +122/-140, 228.5 +126/-146
 Sat 01/02 08:10 PM | Sacramento Kings @ Phoenix Suns
   SPREAD: Sacramento Kings +13 (-105) / Phoenix Suns -13 (-105) | open Phoenix Suns -13 | move 0
   ALT SPREADS (Phoenix Suns): -15.5 +137/-155, -15 +128/-144, -14.5 +120/-135, -14 +111/-125, -13.5 +103/-116, -12.5 -116/+103, -12 -125/+111, -11.5 -135/+120, -11 -144/+128, -10.5 -155/+137

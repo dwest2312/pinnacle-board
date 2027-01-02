@@ -5983,5 +5983,24 @@
 66.5,
 -116
 ]
+},
+"1642817068|jump|over": {
+"kind": "prop",
+"l": "NBA",
+"a": "Miami Heat",
+"h": "New Orleans Pelicans",
+"t": "2027-01-03T00:10:00Z",
+"what": "Points",
+"p": "Giannis Antetokounmpo",
+"side": "over",
+"line": 28.5,
+"price": -120,
+"f": 0.5101,
+"open": 27.5,
+"at": "2027-01-02T14:29:58+00:00",
+"last": [
+28.5,
+-120
+]
 }
 }
