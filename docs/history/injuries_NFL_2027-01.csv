@@ -338,3 +338,15 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-02T00:07:23+00:00,SF,Demarcus Robinson,WR,Active,,,,2027-01-01T23:33Z
 2027-01-02T00:07:23+00:00,TB,Jacob Parrish,CB,Out,Concussion,Concussion,2027-01-10,2027-01-01T23:50Z
 2027-01-02T00:07:23+00:00,SF,Eddy Pineiro,PK,Off report,,,,
+2027-01-02T00:39:39+00:00,CHI,Zavier Scott,RB,Injured Reserve,Thumb,Not Specified,2027-01-03,2027-01-02T00:08Z
+2027-01-02T00:39:39+00:00,CHI,Coby Bryant,S,Injured Reserve,Knee,Surgery,2027-01-03,2027-01-02T00:03Z
+2027-01-02T00:39:39+00:00,LV,Taron Johnson,CB,Injured Reserve,Concussion,Concussion,2027-02-15,2027-01-02T00:35Z
+2027-01-02T00:39:39+00:00,LV,Jeremy Chinn,S,Questionable,Back,Not Specified,2027-01-03,2027-01-02T00:28Z
+2027-01-02T00:39:39+00:00,LV,Adam Butler,DT,Questionable,Back,,2027-01-03,2027-01-02T00:24Z
+2027-01-02T00:39:39+00:00,LAR,Emmanuel Forbes Jr.,CB,Active,,,,2027-01-02T00:14Z
+2027-01-02T00:39:39+00:00,LAR,Omar Speights,LB,Out,Knee - MCL,Sprain,2027-01-10,2027-01-02T00:11Z
+2027-01-02T00:39:39+00:00,NO,Barion Brown,WR,Active,,,,2027-01-02T00:13Z
+2027-01-02T00:39:39+00:00,TEN,Solomon Thomas,DT,Questionable,Knee,Not Specified,2027-01-03,2027-01-02T00:21Z
+2027-01-02T00:39:39+00:00,TEN,John Franklin-Myers,DE,Active,,,,2027-01-02T00:18Z
+2027-01-02T00:39:39+00:00,TEN,Cor'Dale Flott,CB,Out,Concussion,Concussion,2027-01-10,2027-01-02T00:17Z
+2027-01-02T00:39:39+00:00,CHI,Caleb Williams,QB,Off report,,,,
