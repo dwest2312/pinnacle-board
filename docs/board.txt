@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 07:27 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 07:36 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -158,7 +158,7 @@ Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
   TOTAL: 224 O -106 / U -106 | open 224 | move 0 | last line move 07:11 PM
   ALT TOTALS (O/U): 221.5 -135/+118, 222 -130/+113, 222.5 -123/+108, 223 -118/+103, 223.5 -112/-102, 224.5 -102/-112, 225 +103/-118, 225.5 +108/-124, 226 +114/-131, 226.5 +118/-136
 
-== College Basketball (66 games) ==
+== College Basketball (88 games) ==
 Fri 01/01 01:00 PM | Merrimack @ Manhattan
   SPREAD: Merrimack -4.5 (-108) / Manhattan +4.5 (-108) | open Manhattan +3.5 | move +1 | last line move 12:28 PM
   ALT SPREADS (Manhattan): +2.5 +131/-157, +3 +121/-145, +3.5 +112/-133, +4 +102/-121, +5 -121/+102, +5.5 -133/+112, +6 -146/+122, +6.5 -158/+131
@@ -489,3 +489,113 @@ Sat 01/02 03:00 PM | St. Bonaventure @ Saint Louis
   ALT SPREADS (Saint Louis): -12 +124/-151, -11.5 +115/-139, -11 +105/-128, -10.5 -104/-116, -9.5 -128/+106, -9 -142/+116, -8.5 -155/+126, -8 -168/+136
   TOTAL: 152.5 O -111 / U -111 | open 152.5 | move 0
   ALT TOTALS (O/U): 150.5 -139/+110, 151 -133/+105, 151.5 -126/-100, 152 -119/-106, 153 -106/-119, 153.5 -100/-126, 154 +105/-133, 154.5 +110/-139
+Sat 01/02 03:30 PM | Tennessee State @ Eastern Illinois
+  SPREAD: Tennessee State -12 (-109) / Eastern Illinois +12 (-109) | open Eastern Illinois +12 | move 0
+  ALT SPREADS (Eastern Illinois): +10 +130/-159, +10.5 +120/-147, +11 +110/-134, +11.5 +101/-122, +12.5 -122/+101, +13 -135/+111, +13.5 -147/+121, +14 -160/+130
+  TOTAL: 146 O -115 / U -107 | open 146 | move 0
+  ALT TOTALS (O/U): 144 -144/+114, 144.5 -136/+108, 145 -130/+103, 145.5 -123/-102, 146.5 -109/-115, 147 -103/-122, 147.5 +102/-128, 148 +108/-136
+Sat 01/02 03:30 PM | George Mason @ Rhode Island
+  SPREAD: George Mason -4 (-114) / Rhode Island +4 (-104) | open Rhode Island +4 | move 0
+  ALT SPREADS (Rhode Island): +2 +136/-167, +2.5 +126/-154, +3 +116/-141, +3.5 +106/-128, +4.5 -117/-104, +5 -128/+106, +5.5 -140/+115, +6 -152/+124
+  TOTAL: 139 O -107 / U -115 | open 139 | move 0
+  ALT TOTALS (O/U): 137 -135/+108, 137.5 -128/+102, 138 -121/-103, 138.5 -115/-109, 139.5 -102/-123, 140 +103/-130, 140.5 +108/-137, 141 +114/-144
+Sat 01/02 03:30 PM | Southern Indiana @ SE Missouri State
+  SPREAD: Southern Indiana +8.5 (-112) / SE Missouri State -8.5 (-106) | open SE Missouri State -8.5 | move 0
+  ALT SPREADS (SE Missouri State): -10.5 +134/-164, -10 +124/-151, -9.5 +114/-139, -9 +104/-126, -8 -119/-102, -7.5 -130/+107, -7 -142/+117, -6.5 -154/+126
+  TOTAL: 147 O -102 / U -121 | open 147 | move 0
+  ALT TOTALS (O/U): 145 -129/+103, 145.5 -122/-103, 146 -116/-108, 146.5 -109/-115, 147.5 +103/-129, 148 +109/-137, 148.5 +114/-143, 149 +120/-152
+Sat 01/02 03:30 PM | SIU Edwardsville @ Western Illinois
+  SPREAD: SIU Edwardsville -5 (-116) / Western Illinois +5 (-102) | open Western Illinois +5 | move 0
+  ALT SPREADS (Western Illinois): +3 +138/-170, +3.5 +128/-157, +4 +118/-143, +4.5 +107/-130, +5.5 -115/-106, +6 -126/+104, +6.5 -138/+113, +7 -149/+122
+  TOTAL: 133 O -103 / U -120 | open 133 | move 0
+  ALT TOTALS (O/U): 131 -130/+103, 131.5 -123/-102, 132 -117/-108, 132.5 -110/-114, 133.5 +102/-128, 134 +108/-136, 134.5 +113/-142, 135 +119/-150
+Sat 01/02 04:00 PM | Utah Tech @ Eastern Washington
+  SPREAD: Utah Tech +4.5 (-109) / Eastern Washington -4.5 (-109) | open Eastern Washington -4.5 | move 0
+  ALT SPREADS (Eastern Washington): -6.5 +130/-160, -6 +121/-147, -5.5 +111/-135, -5 +101/-123, -4 -122/+100, -3.5 -134/+110, -3 -146/+120, -2.5 -159/+129
+  TOTAL: 161 O -103 / U -120 | open 161 | move 0
+  ALT TOTALS (O/U): 159 -130/+103, 159.5 -123/-102, 160 -116/-108, 160.5 -110/-114, 161.5 +102/-128, 162 +108/-136, 162.5 +113/-143, 163 +119/-151
+Sat 01/02 04:00 PM | Southern Utah @ Idaho
+  SPREAD: Southern Utah +8.5 (-108) / Idaho -8.5 (-110) | open Idaho -8.5 | move 0
+  ALT SPREADS (Idaho): -10.5 +129/-158, -10 +120/-146, -9.5 +110/-134, -9 +100/-122, -8 -123/+101, -7.5 -135/+111, -7 -148/+121, -6.5 -160/+130
+  TOTAL: 151 O -110 / U -112 | open 151 | move 0
+  ALT TOTALS (O/U): 149 -139/+110, 149.5 -131/+104, 150 -125/-101, 150.5 -118/-107, 151.5 -105/-120, 152 +101/-127, 152.5 +106/-133, 153 +112/-141
+Sat 01/02 04:00 PM | Indiana State @ Illinois State
+  SPREAD: Indiana State +12.5 (-105) / Illinois State -12.5 (-113) | open Illinois State -12.5 | move 0
+  ALT SPREADS (Illinois State): -14.5 +125/-153, -14 +116/-141, -13.5 +106/-129, -13 -103/-117, -12 -127/+105, -11.5 -140/+115, -11 -153/+125, -10.5 -166/+135
+  TOTAL: 144 O -111 / U -111 | open 144 | move 0
+  ALT TOTALS (O/U): 142 -140/+111, 142.5 -132/+105, 143 -126/+100, 143.5 -119/-106, 144.5 -106/-119, 145 +100/-126, 145.5 +105/-132, 146 +111/-140
+Sat 01/02 04:00 PM | Western Kentucky @ Jacksonville State
+  SPREAD: Western Kentucky -7 (-101) / Jacksonville State +7 (-118) | open Jacksonville State +7 | move 0
+  ALT SPREADS (Jacksonville State): +5 +120/-146, +5.5 +111/-135, +6 +102/-124, +6.5 -107/-113, +7.5 -133/+109, +8 -146/+120, +8.5 -160/+130, +9 -174/+141
+  TOTAL: 145.5 O -112 / U -110 | open 145.5 | move 0
+  ALT TOTALS (O/U): 143.5 -140/+111, 144 -134/+106, 144.5 -127/+101, 145 -120/-104, 146 -107/-117, 146.5 -101/-124, 147 +104/-131, 147.5 +109/-138
+Sat 01/02 04:00 PM | East Tenn State @ Samford
+  SPREAD: East Tenn State +1 (-105) / Samford -1 (-113) | open Samford -1 | move 0
+  ALT SPREADS (Samford): -3 +122/-149, -2.5 +113/-137, -2 +103/-125, -1.5 -107/-113, +1 -130/+107, +1.5 -139/+114, +2 -151/+124
+  TOTAL: 147 O -110 / U -112 | open 147 | move 0
+  ALT TOTALS (O/U): 145 -139/+110, 145.5 -131/+104, 146 -125/-101, 146.5 -118/-107, 147.5 -105/-120, 148 +101/-127, 148.5 +106/-133, 149 +112/-141
+Sat 01/02 04:00 PM | Hawaii @ San Jose State
+  SPREAD: Hawaii +2 (-104) / San Jose State -2 (-114) | open San Jose State -2 | move 0
+  ALT SPREADS (San Jose State): -4 +124/-151, -3.5 +115/-139, -3 +105/-128, -2.5 -104/-116, -1.5 -128/+106, -1 -137/+112, +1 -153/+125
+  TOTAL: 146 O -110 / U -112 | open 146 | move 0
+  ALT TOTALS (O/U): 144 -139/+110, 144.5 -131/+104, 145 -125/-101, 145.5 -118/-107, 146.5 -105/-120, 147 +101/-127, 147.5 +106/-133, 148 +112/-141
+Sat 01/02 05:00 PM | Northern Arizona @ Idaho State
+  SPREAD: Northern Arizona -2 (-103) / Idaho State +2 (-115) | open Idaho State +2 | move 0
+  ALT SPREADS (Idaho State): -1 +113/-137, +1 +101/-123, +1.5 -105/-115, +2.5 -129/+107, +3 -143/+117, +3.5 -156/+127, +4 -169/+137
+  TOTAL: 143 O -115 / U -107 | open 143 | move 0
+  ALT TOTALS (O/U): 141 -144/+114, 141.5 -136/+108, 142 -130/+103, 142.5 -123/-102, 143.5 -109/-115, 144 -103/-122, 144.5 +102/-128, 145 +108/-136
+Sat 01/02 05:00 PM | Delaware @ Liberty
+  SPREAD: Delaware +10 (-107) / Liberty -10 (-111) | open Liberty -10 | move 0
+  ALT SPREADS (Liberty): -12 +128/-156, -11.5 +118/-144, -11 +109/-132, -10.5 -101/-120, -9.5 -124/+103, -9 -137/+113, -8.5 -150/+122, -8 -162/+132
+  TOTAL: 143 O -109 / U -113 | open 143 | move 0
+  ALT TOTALS (O/U): 141 -137/+109, 141.5 -130/+103, 142 -123/-102, 142.5 -116/-108, 143.5 -104/-121, 144 +102/-128, 144.5 +107/-135, 145 +113/-142
+Sat 01/02 05:00 PM | Stanford @ Louisville
+  SPREAD: Stanford +12 (-104) / Louisville -12 (-115) | open Louisville -12 | move 0
+  ALT SPREADS (Louisville): -14 +123/-151, -13.5 +114/-139, -13 +105/-127, -12.5 -104/-116, -11.5 -129/+106, -11 -142/+116, -10.5 -155/+127, -10 -168/+137
+  TOTAL: 141 O -110 / U -112 | open 141 | move 0
+  ALT TOTALS (O/U): 139 -139/+110, 139.5 -131/+104, 140 -125/-101, 140.5 -118/-107, 141.5 -105/-120, 142 +101/-127, 142.5 +106/-133, 143 +112/-141
+Sat 01/02 05:00 PM | UCLA @ Maryland
+  SPREAD: UCLA -5 (-106) / Maryland +5 (-112) | open Maryland +5 | move 0
+  ALT SPREADS (Maryland): +3 +126/-154, +3.5 +117/-142, +4 +107/-130, +4.5 -102/-119, +5.5 -126/+104, +6 -139/+114, +6.5 -151/+124, +7 -164/+134
+  TOTAL: 147 O -111 / U -111 | open 147 | move 0
+  ALT TOTALS (O/U): 145 -140/+111, 145.5 -132/+105, 146 -126/+100, 146.5 -119/-106, 147.5 -106/-119, 148 +100/-126, 148.5 +105/-132, 149 +111/-140
+Sat 01/02 05:00 PM | Alabama @ Mississippi State
+  SPREAD: Alabama -2 (-107) / Mississippi State +2 (-111) | open Mississippi State +2 | move 0
+  ALT SPREADS (Mississippi State): -1 +117/-143, +1 +105/-127, +1.5 -101/-120, +2.5 -124/+103, +3 -137/+113, +3.5 -150/+123, +4 -162/+132
+  TOTAL: 168 O -109 / U -113 | open 168 | move 0
+  ALT TOTALS (O/U): 166 -137/+109, 166.5 -130/+103, 167 -123/-102, 167.5 -117/-108, 168.5 -104/-120, 169 +101/-128, 169.5 +107/-134, 170 +112/-142
+Sat 01/02 05:00 PM | Loyola Chicago @ Richmond
+  SPREAD: Loyola Chicago -1.5 (-104) / Richmond +1.5 (-114) | open Richmond +1.5 | move 0
+  ALT SPREADS (Richmond): -1.5 +111/-135, -1 +105/-128, +1 -107/-113, +2 -128/+105, +2.5 -140/+115, +3 -153/+125, +3.5 -167/+135
+  TOTAL: 148 O -108 / U -114 | open 148 | move 0
+  ALT TOTALS (O/U): 146 -137/+108, 146.5 -129/+103, 147 -122/-103, 147.5 -116/-109, 148.5 -103/-122, 149 +103/-129, 149.5 +108/-136, 150 +113/-143
+Sat 01/02 05:00 PM | Florida @ Texas
+  SPREAD: Florida +1.5 (-113) / Texas -1.5 (-105) | open Texas -1.5 | move 0
+  ALT SPREADS (Texas): -3.5 +135/-166, -3 +125/-153, -2.5 +115/-140, -2 +105/-127, -1 -113/-107, +1 -128/+106, +1.5 -136/+112
+  TOTAL: 154 O -103 / U -120 | open 154 | move 0
+  ALT TOTALS (O/U): 152 -130/+103, 152.5 -123/-102, 153 -116/-108, 153.5 -110/-114, 154.5 +102/-128, 155 +108/-136, 155.5 +113/-143, 156 +119/-151
+Sat 01/02 05:00 PM | SMU @ Virginia
+  SPREAD: SMU +13 (+100) / Virginia -13 (-119) | open Virginia -13 | move 0
+  ALT SPREADS (Virginia): -15 +119/-145, -14.5 +110/-134, -14 +101/-123, -13.5 -108/-112, -12.5 -134/+110, -12 -147/+121, -11.5 -161/+131, -11 -175/+142
+  TOTAL: 150 O -104 / U -119 | open 150 | move 0
+  ALT TOTALS (O/U): 148 -133/+106, 148.5 -126/-100, 149 -118/-106, 149.5 -111/-113, 150.5 +101/-127, 151 +106/-134, 151.5 +111/-140, 152 +117/-147
+Sat 01/02 06:00 PM | Cal Irvine @ CS Fullerton
+  SPREAD: Cal Irvine -3.5 (-107) / CS Fullerton +3.5 (-111) | open CS Fullerton +3.5 | move 0
+  ALT SPREADS (CS Fullerton): +1.5 +127/-156, +2 +118/-144, +2.5 +108/-132, +3 -101/-120, +4 -125/+103, +4.5 -137/+113, +5 -150/+123, +5.5 -163/+133
+  TOTAL: 158.5 O -104 / U -118 | open 158.5 | move 0
+  ALT TOTALS (O/U): 156.5 -130/+104, 157 -124/-101, 157.5 -117/-107, 158 -111/-113, 159 +101/-127, 159.5 +106/-134, 160 +112/-141, 160.5 +117/-148
+Sat 01/02 06:00 PM | Northeastern @ NC Wilmington
+  SPREAD: Northeastern +12 (-110) / NC Wilmington -12 (-108) | open NC Wilmington -12 | move 0
+  ALT SPREADS (NC Wilmington): -14 +131/-161, -13.5 +121/-148, -13 +112/-136, -12.5 +102/-123, -11.5 -121/-100, -11 -133/+110, -10.5 -145/+119, -10 -158/+129
+  TOTAL: 155 O -120 / U -103 | open 155 | move 0
+  ALT TOTALS (O/U): 153 -150/+118, 153.5 -142/+112, 154 -135/+107, 154.5 -128/+102, 155.5 -114/-110, 156 -107/-117, 156.5 -102/-124, 157 +104/-130
+Sat 01/02 06:00 PM | Santa Clara @ Pacific
+  SPREAD: Santa Clara -7 (-103) / Pacific +7 (-115) | open Pacific +7 | move 0
+  ALT SPREADS (Pacific): +5 +123/-151, +5.5 +114/-139, +6 +105/-127, +6.5 -105/-116, +7.5 -129/+106, +8 -142/+117, +8.5 -155/+127, +9 -169/+137
+  TOTAL: 153 O -103 / U -120 | open 153 | move 0
+  ALT TOTALS (O/U): 151 -130/+103, 151.5 -123/-102, 152 -116/-108, 152.5 -110/-114, 153.5 +102/-128, 154 +108/-136, 154.5 +113/-143, 155 +119/-151
+Sat 01/02 06:00 PM | Denver @ San Francisco
+  SPREAD: Denver +9.5 (-109) / San Francisco -9.5 (-109) | open San Francisco -9.5 | move 0
+  ALT SPREADS (San Francisco): -11.5 +129/-159, -11 +120/-146, -10.5 +110/-134, -10 +101/-122, -9 -123/+101, -8.5 -135/+111, -8 -147/+121, -7.5 -160/+130
+  TOTAL: 138 O -115 / U -107 | open 138 | move 0
+  ALT TOTALS (O/U): 136 -144/+114, 136.5 -136/+108, 137 -130/+103, 137.5 -123/-102, 138.5 -109/-115, 139 -103/-122, 139.5 +102/-128, 140 +108/-136

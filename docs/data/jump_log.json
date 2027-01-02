@@ -5831,5 +5831,24 @@
 5.5,
 -133
 ]
+},
+"1642800931|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Philadelphia Eagles",
+"h": "San Francisco 49ers",
+"t": "2027-01-03T21:25:00Z",
+"what": "Rushing Yards",
+"p": "Kaelon Black",
+"side": "over",
+"line": 73.5,
+"price": -121,
+"f": 0.5111,
+"open": 72.5,
+"at": "2027-01-02T01:36:08+00:00",
+"last": [
+73.5,
+-121
+]
 }
 }
