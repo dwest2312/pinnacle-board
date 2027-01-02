@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-02T13:17:29+00:00",
- "updated_ct": "Sat Jan 02, 07:17 AM CT",
+ "updated_utc": "2027-01-02T13:25:33+00:00",
+ "updated_ct": "Sat Jan 02, 07:25 AM CT",
  "source": "Pinnacle (full game)",
  "notes": "home_spread is the home team's line; main line = the one Pinnacle shows as main; 'open' = first number this board recorded; alts within 3 points of main",
  "errors": [],
@@ -15736,7 +15736,7 @@
     {
      "total": 35.5,
      "over_price": -153,
-     "under_price": 128
+     "under_price": 127
     },
     {
      "total": 36.0,
@@ -15756,7 +15756,7 @@
     {
      "total": 37.5,
      "over_price": -116,
-     "under_price": -102
+     "under_price": -103
     },
     {
      "total": 38.5,
@@ -15766,12 +15766,12 @@
     {
      "total": 39.0,
      "over_price": 108,
-     "under_price": -128
+     "under_price": -129
     },
     {
      "total": 39.5,
      "over_price": 115,
-     "under_price": -137
+     "under_price": -138
     },
     {
      "total": 40.0,
