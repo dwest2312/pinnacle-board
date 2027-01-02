@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Sat Jan 02, 06:53 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 07:01 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (10 games) ==
+== NBA (13 games) ==
 Fri 01/01 07:10 PM | Philadelphia 76ers @ Milwaukee Bucks
   SPREAD: Philadelphia 76ers -11.5 (-107) / Milwaukee Bucks +11.5 (-105) | open Milwaukee Bucks +11.5 | move 0 | last line move 03:58 PM
   ALT SPREADS (Milwaukee Bucks): +9 +135/-159, +9.5 +126/-148, +10 +118/-138, +10.5 +110/-128, +11 +101/-118, +12 -117/+100, +12.5 -127/+109, +13 -137/+117, +13.5 -147/+125, +14 -158/+134
@@ -38,11 +38,21 @@ Sat 01/02 06:10 PM | Miami Heat @ New Orleans Pelicans
   ALT SPREADS (New Orleans Pelicans): +4 +141/-163, +4.5 +131/-152, +5 +123/-141, +5.5 +114/-131, +6 +106/-121, +7 -112/-102, +7.5 -122/+106, +8 -131/+114, +8.5 -140/+122, +9 -151/+131
   TOTAL: 230.5 O -112 / U -102 | open 231.5 | move -1 | last line move 09:44 PM
   ALT TOTALS (O/U): 228 -144/+123, 228.5 -137/+117, 229 -131/+112, 229.5 -124/+107, 230 -119/+102, 231 -108/-108, 231.5 -103/-113, 232 +102/-119, 232.5 +106/-124, 233 +112/-131
+Sat 01/02 06:40 PM | Dallas Mavericks @ Atlanta Hawks
+  SPREAD: Dallas Mavericks +6.5 (-106) / Atlanta Hawks -6.5 (-106) | open Atlanta Hawks -6.5 | move 0
+  ALT SPREADS (Atlanta Hawks): -9 +136/-158, -8.5 +127/-147, -8 +119/-137, -7.5 +111/-127, -7 +102/-117, -6 -116/+101, -5.5 -126/+110, -5 -135/+118, -4.5 -145/+126, -4 -156/+135
+  TOTAL: 224.5 O -107 / U -107 | open 224.5 | move 0
+  ALT TOTALS (O/U): 222 -137/+117, 222.5 -130/+111, 223 -124/+106, 223.5 -118/+101, 224 -113/-103, 225 -103/-113, 225.5 +101/-118, 226 +107/-124, 226.5 +111/-130, 227 +117/-137
 Sat 01/02 07:10 PM | Los Angeles Lakers @ Chicago Bulls
   SPREAD: Los Angeles Lakers -7 (-106) / Chicago Bulls +7 (-106) | open Chicago Bulls +7 | move 0
   ALT SPREADS (Chicago Bulls): +4.5 +135/-157, +5 +126/-146, +5.5 +118/-136, +6 +110/-126, +6.5 +102/-117, +7.5 -117/+102, +8 -127/+110, +8.5 -136/+119, +9 -146/+127, +9.5 -157/+136
   TOTAL: 233 O -109 / U -105 | open 233 | move 0
   ALT TOTALS (O/U): 230.5 -139/+119, 231 -134/+114, 231.5 -127/+108, 232 -121/+104, 232.5 -115/-101, 233.5 -105/-111, 234 -100/-116, 234.5 +104/-122, 235 +110/-128, 235.5 +114/-134
+Sat 01/02 07:10 PM | Utah Jazz @ Oklahoma City Thunder
+  SPREAD: Utah Jazz +12 (-103) / Oklahoma City Thunder -12 (-109) | open Oklahoma City Thunder -12 | move 0
+  ALT SPREADS (Oklahoma City Thunder): -14.5 +132/-152, -14 +123/-142, -13.5 +115/-132, -13 +107/-123, -12.5 -101/-113, -11.5 -120/+105, -11 -130/+113, -10.5 -140/+122, -10 -150/+130, -9.5 -162/+140
+  TOTAL: 230 O -107 / U -107 | open 230 | move 0
+  ALT TOTALS (O/U): 227.5 -136/+116, 228 -130/+111, 228.5 -124/+106, 229 -118/+102, 229.5 -113/-103, 230.5 -103/-113, 231 +102/-119, 231.5 +106/-124, 232 +112/-131, 232.5 +116/-136
 Sat 01/02 07:40 PM | Brooklyn Nets @ Golden State Warriors
   SPREAD: Brooklyn Nets +8 (-111) / Golden State Warriors -8 (-102) | open Golden State Warriors -8.5 | move +0.5 | last line move 03:15 AM
   ALT SPREADS (Golden State Warriors): -10.5 +142/-164, -10 +132/-153, -9.5 +124/-142, -9 +115/-132, -8.5 +106/-122, -7.5 -112/-102, -7 -121/+106, -6.5 -130/+114, -6 -140/+121, -5.5 -150/+130
@@ -53,3 +63,8 @@ Sat 01/02 08:10 PM | Sacramento Kings @ Phoenix Suns
   ALT SPREADS (Phoenix Suns): -15.5 +136/-157, -15 +127/-146, -14.5 +119/-136, -14 +110/-127, -13.5 +102/-117, -12.5 -116/+102, -12 -126/+110, -11.5 -136/+118, -11 -146/+126, -10.5 -156/+135
   TOTAL: 225.5 O -107 / U -107 | open 224.5 | move +1 | last line move 04:28 AM
   ALT TOTALS (O/U): 223 -138/+117, 223.5 -130/+112, 224 -125/+107, 224.5 -119/+102, 225 -113/-103, 226 -103/-114, 226.5 +102/-119, 227 +107/-125, 227.5 +112/-131, 228 +118/-139
+Sat 01/02 09:10 PM | Boston Celtics @ Portland Trail Blazers
+  SPREAD: Boston Celtics -1.5 (-112) / Portland Trail Blazers +1.5 (-100) | open Portland Trail Blazers +1.5 | move 0
+  ALT SPREADS (Portland Trail Blazers): -1.5 +122/-141, -1 +116/-134, +1 +105/-120, +2 -110/-104, +2.5 -120/+104, +3 -129/+112, +3.5 -138/+120, +4 -148/+128
+  TOTAL: 221.5 O -107 / U -107 | open 221.5 | move 0
+  ALT TOTALS (O/U): 219 -137/+117, 219.5 -130/+111, 220 -124/+106, 220.5 -118/+101, 221 -113/-103, 222 -103/-113, 222.5 +102/-119, 223 +106/-124, 223.5 +111/-130, 224 +117/-137
