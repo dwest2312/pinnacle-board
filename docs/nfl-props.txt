@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Jan 02, 12:42 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Jan 02, 12:50 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -17,7 +17,7 @@ Bhayshul Tuten Receptions 1.5 | O +105 / U -131 | NV over 46.2% | open 1.5 | mov
 Bhayshul Tuten Rush Attempts 13.5 | O +104 / U -130 | NV over 46.4% | open 14.5 | move -1 (last 09:38 AM)
 Bhayshul Tuten Rushing Yards 50.5 | O +106 / U -133 | NV over 46.0% | open 49.5 | move +1 (last 08:10 AM)
 Bhayshul Tuten Touchdowns 0.5 | O -116 / U -108 | NV over 50.8% | open 0.5 | move 0
-Brenton Strange Receiving Yards 34.5 | O -121 / U -104 | NV over 51.8% | open 34.5 | move 0
+Brenton Strange Receiving Yards 34.5 | O -129 / U +102 | NV over 53.2% | open 34.5 | move 0
 Brenton Strange Receptions 3.5 | O +131 / U -165 | NV over 41.0% | open 3.5 | move 0
 Brenton Strange Touchdowns 0.5 | O +280 / U -384 | NV over 24.9% | open 0.5 | move 0
 Cam Little Field Goals 1.5 | O -179 / U +141 | NV over 60.7% | open 1.5 | move 0
@@ -115,7 +115,7 @@ Quentin Johnston Touchdowns 0.5 | O +335 / U -478 | NV over 21.8% | open 0.5 | m
 Rashee Rice Receiving Yards 48.5 | O -116 / U -108 | NV over 50.8% | open 46.5 | move +2 (last 02:52 PM)
 Rashee Rice Receptions 4.5 | O -103 / U -122 | NV over 48.0% | open 4.5 | move 0
 Rashee Rice Touchdowns 0.5 | O +214 / U -282 | NV over 30.1% | open 0.5 | move 0
-Travis Kelce Receiving Yards 59.5 | O -116 / U -108 | NV over 50.8% | open 57.5 | move +2 (last 08:10 AM)
+Travis Kelce Receiving Yards 59.5 | O -117 / U -107 | NV over 51.1% | open 57.5 | move +2 (last 08:10 AM)
 Travis Kelce Receptions 4.5 | O -117 / U -107 | NV over 51.1% | open 4.5 | move 0
 Travis Kelce Touchdowns 0.5 | O +128 / U -162 | NV over 41.5% | open 0.5 | move 0
 
@@ -207,7 +207,7 @@ Tommy Tremble Receiving Yards 39.5 | O -115 / U -115 | NV over 50.0% | open 39.5
 Tommy Tremble Receptions 4.5 | O +120 / U -160 | NV over 42.5% | open 4.5 | move 0
 Zach Charbonnet Receiving Yards 12.5 | O -114 / U -114 | NV over 50.0% | open 12.5 | move 0
 Zach Charbonnet Receptions 2.5 | O +120 / U -160 | NV over 42.5% | open 2.5 | move 0
-Zach Charbonnet Rush Attempts 17.5 | O -114 / U -114 | NV over 50.0% | open 15.5 | move +2 (last 06:31 PM)
+Zach Charbonnet Rush Attempts 17.5 | O -114 / U -116 | NV over 49.8% | open 15.5 | move +2 (last 06:31 PM)
 Zach Charbonnet Rushing Yards 70.5 | O -114 / U -114 | NV over 50.0% | open 67.5 | move +3 (last 06:31 PM)
 
 == Sun 01/03 12:00 PM | Indianapolis Colts @ Cleveland Browns ==
@@ -245,7 +245,7 @@ Quinshon Judkins Rushing Yards 52.5 | O -114 / U -114 | NV over 50.0% | open 49.
 Seth McGowan Rush Attempts 5.5 | O -134 / U +101 | NV over 53.5% | open 5.5 | move 0
 Seth McGowan Rushing Yards 20.5 | O -116 / U -114 | NV over 50.2% | open 20.5 | move 0
 Shedeur Sanders Pass Attempts 28.5 | O -100 / U -132 | NV over 46.8% | open 29.5 | move -1 (last 08:10 AM)
-Shedeur Sanders Pass Completions 19.5 | O +110 / U -146 | NV over 44.5% | open 19.5 | move 0
+Shedeur Sanders Pass Completions 19.5 | O +110 / U -145 | NV over 44.6% | open 19.5 | move 0
 Shedeur Sanders Passing Yards 215.5 | O -114 / U -114 | NV over 50.0% | open 219.5 | move -4 (last 08:10 AM)
 Shedeur Sanders Rushing Yards 22.5 | O -113 / U -117 | NV over 49.6% | open 22.5 | move 0
 Shedeur Sanders Touchdown Passes 1.5 | O +118 / U -158 | NV over 42.8% | open 1.5 | move 0

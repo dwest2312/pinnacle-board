@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Jan 02, 12:42 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 12:50 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -370,10 +370,10 @@ Sat 01/02 01:00 PM | Buffalo @ Kent State
   TOTAL: 143 O -109 / U -111 | open 143 | move 0
   ALT TOTALS (O/U): 141 -137/+111, 141.5 -130/+105, 142 -123/-100, 142.5 -116/-106, 143.5 -104/-119, 144 +102/-126, 144.5 +107/-132, 145 +113/-140
 Sat 01/02 01:00 PM | Ball State @ Massachusetts
-  SPREAD: Ball State +9 (-111) / Massachusetts -9 (-105) | open Massachusetts -9 | move 0
-  ALT SPREADS (Massachusetts): -11 +134/-162, -10.5 +124/-149, -10 +114/-136, -9.5 +104/-124, -8.5 -118/-101, -8 -130/+109, -7.5 -142/+119, -7 -154/+128
-  TOTAL: 143.5 O -117 / U -104 | open 144.5 | move -1 | last line move 08:32 PM
-  ALT TOTALS (O/U): 141.5 -143/+116, 142 -137/+111, 142.5 -130/+105, 143 -124/+101, 144 -112/-110, 144.5 -106/-117, 145 +100/-123, 145.5 +105/-130
+  SPREAD: Ball State +9 (-112) / Massachusetts -9 (-104) | open Massachusetts -9 | move 0
+  ALT SPREADS (Massachusetts): -11 +137/-165, -10.5 +126/-152, -10 +116/-139, -9.5 +106/-126, -8.5 -116/-102, -8 -128/+107, -7.5 -139/+117, -7 -151/+126
+  TOTAL: 143.5 O -111 / U -109 | open 144.5 | move -1 | last line move 08:32 PM
+  ALT TOTALS (O/U): 141.5 -136/+110, 142 -130/+106, 142.5 -124/+100, 143 -118/-105, 144 -106/-116, 144.5 -101/-123, 145 +105/-130, 145.5 +110/-137
 Sat 01/02 01:00 PM | Eastern Michigan @ Miami Ohio
   SPREAD: Eastern Michigan +8 (-108) / Miami Ohio -8 (-108) | open Miami Ohio -8 | move 0
   ALT SPREADS (Miami Ohio): -10 +131/-157, -9.5 +121/-145, -9 +111/-133, -8.5 +101/-121, -7.5 -122/+102, -7 -134/+112, -6.5 -146/+122, -6 -158/+132
@@ -405,10 +405,10 @@ Sat 01/02 01:00 PM | Oregon @ Penn State
   TOTAL: 155 O -109 / U -111 | open 155 | move 0
   ALT TOTALS (O/U): 153 -137/+111, 153.5 -130/+105, 154 -123/+100, 154.5 -117/-106, 155.5 -104/-119, 156 +102/-126, 156.5 +107/-132, 157 +113/-140
 Sat 01/02 01:00 PM | Miami Florida @ Pittsburgh
-  SPREAD: Miami Florida -6 (-106) / Pittsburgh +6 (-110) | open Pittsburgh +6 | move 0
-  ALT SPREADS (Pittsburgh): +4 +128/-154, +4.5 +119/-142, +5 +109/-130, +5.5 -100/-118, +6.5 -124/+104, +7 -136/+114, +7.5 -149/+124, +8 -161/+134
+  SPREAD: Miami Florida -6 (-103) / Pittsburgh +6 (-114) | open Pittsburgh +6 | move 0
+  ALT SPREADS (Pittsburgh): +4 +125/-149, +4.5 +116/-138, +5 +106/-126, +5.5 -103/-115, +6.5 -127/+107, +7 -140/+117, +7.5 -153/+128, +8 -167/+138
   TOTAL: 151 O -116 / U -104 | open 151 | move 0
-  ALT TOTALS (O/U): 149 -145/+117, 149.5 -138/+111, 150 -131/+106, 150.5 -124/+101, 151.5 -111/-111, 152 -104/-118, 152.5 +102/-125, 153 +107/-133
+  ALT TOTALS (O/U): 149 -145/+117, 149.5 -137/+111, 150 -131/+106, 150.5 -124/+101, 151.5 -111/-111, 152 -104/-118, 152.5 +102/-126, 153 +107/-133
 Sat 01/02 01:00 PM | Texas San Antonio @ Temple
   SPREAD: Texas San Antonio +11 (+100) / Temple -11 (-117) | open Temple -11 | move 0
   ALT SPREADS (Temple): -13 +121/-145, -12.5 +113/-134, -12 +103/-123, -11.5 -106/-112, -10.5 -131/+110, -10 -144/+121, -9.5 -158/+131, -9 -171/+142
@@ -420,10 +420,10 @@ Sat 01/02 01:00 PM | East Carolina @ UAB
   TOTAL: 150 O -103 / U -118 | open 150 | move 0 | last line move 11:29 PM
   ALT TOTALS (O/U): 148 -129/+105, 148.5 -122/-101, 149 -116/-106, 149.5 -109/-113, 150.5 +102/-125, 151 +107/-133, 151.5 +112/-139, 152 +118/-147
 Sat 01/02 01:00 PM | Elon @ William & Mary
-  SPREAD: Elon +9.5 (-106) / William & Mary -9.5 (-110) | open William & Mary -9 | move -0.5 | last line move 10:49 PM
-  ALT SPREADS (William & Mary): -11.5 +128/-154, -11 +119/-142, -10.5 +109/-130, -10 -100/-119, -9 -124/+104, -8.5 -136/+114, -8 -149/+124, -7.5 -161/+134
-  TOTAL: 161 O -106 / U -115 | open 161 | move 0
-  ALT TOTALS (O/U): 159 -133/+108, 159.5 -126/+102, 160 -120/-103, 160.5 -113/-109, 161.5 -101/-122, 162 +105/-130, 162.5 +110/-136, 163 +116/-144
+  SPREAD: Elon +9.5 (-115) / William & Mary -9.5 (-102) | open William & Mary -9 | move -0.5 | last line move 10:49 PM
+  ALT SPREADS (William & Mary): -11.5 +139/-168, -11 +129/-155, -10.5 +118/-142, -10 +108/-129, -9 -114/-104, -8.5 -125/+105, -8 -137/+115, -7.5 -148/+124
+  TOTAL: 161 O -105 / U -115 | open 161 | move 0
+  ALT TOTALS (O/U): 159 -132/+107, 159.5 -125/+102, 160 -119/-104, 160.5 -112/-110, 161.5 -100/-123, 162 +106/-131, 162.5 +111/-137, 163 +117/-145
 Sat 01/02 01:15 PM | California @ Duke
   SPREAD: California +17 (-105) / Duke -17 (-111) | open Duke -16.5 | move -0.5 | last line move 08:48 PM
   ALT SPREADS (Duke): -19 +127/-153, -18.5 +118/-141, -18 +108/-129, -17.5 -101/-117, -16.5 -125/+105, -16 -137/+115, -15.5 -150/+125, -15 -163/+135
@@ -505,10 +505,10 @@ Sat 01/02 03:00 PM | Portland State @ Montana
   TOTAL: 148 O -103 / U -118 | open 145.5 | move +2.5 | last line move 09:04 PM
   ALT TOTALS (O/U): 146 -132/+107, 146.5 -124/+100, 147 -117/-106, 147.5 -110/-112, 148.5 +101/-125, 149 +107/-132, 149.5 +112/-138, 150 +117/-145
 Sat 01/02 03:00 PM | Missouri State @ New Mexico State
-  SPREAD: Missouri State +10 (-101) / New Mexico State -10 (-115) | open New Mexico State -10 | move 0
-  ALT SPREADS (New Mexico State): -12 +123/-148, -11.5 +114/-136, -11 +105/-125, -10.5 -105/-114, -9.5 -129/+108, -9 -142/+119, -8.5 -155/+129, -8 -169/+140
-  TOTAL: 136.5 O -116 / U -104 | open 136.5 | move 0
-  ALT TOTALS (O/U): 134.5 -145/+117, 135 -139/+112, 135.5 -131/+106, 136 -125/+101, 137 -110/-112, 137.5 -103/-119, 138 +102/-126, 138.5 +107/-132
+  SPREAD: Missouri State +10 (-100) / New Mexico State -10 (-116) | open New Mexico State -10 | move 0
+  ALT SPREADS (New Mexico State): -12 +122/-146, -11.5 +113/-135, -11 +104/-123, -10.5 -106/-112, -9.5 -131/+110, -9 -144/+120, -8.5 -157/+131, -8 -171/+141
+  TOTAL: 136.5 O -117 / U -104 | open 136.5 | move 0
+  ALT TOTALS (O/U): 134.5 -146/+117, 135 -139/+112, 135.5 -131/+106, 136 -125/+101, 137 -110/-112, 137.5 -104/-119, 138 +102/-126, 138.5 +107/-132
 Sat 01/02 03:00 PM | Kentucky @ Oklahoma
   SPREAD: Kentucky -1.5 (-103) / Oklahoma +1.5 (-114) | open Oklahoma +1.5 | move 0
   ALT SPREADS (Oklahoma): -1.5 +111/-133, -1 +105/-125, +1 -107/-111, +2 -127/+107, +2.5 -140/+117, +3 -153/+128, +3.5 -167/+138
@@ -575,10 +575,10 @@ Sat 01/02 05:00 PM | Northern Arizona @ Idaho State
   TOTAL: 143 O -118 / U -103 | open 143 | move 0
   ALT TOTALS (O/U): 141 -148/+119, 141.5 -140/+113, 142 -133/+108, 142.5 -126/+102, 143.5 -112/-110, 144 -106/-116, 144.5 -100/-123, 145 +105/-130
 Sat 01/02 05:00 PM | Delaware @ Liberty
-  SPREAD: Delaware +10.5 (-115) / Liberty -10.5 (-101) | open Liberty -10 | move -0.5 | last line move 07:44 PM
-  ALT SPREADS (Liberty): -12.5 +140/-169, -12 +129/-155, -11.5 +119/-142, -11 +108/-129, -10 -114/-105, -9.5 -125/+105, -9 -136/+114, -8.5 -148/+123
+  SPREAD: Delaware +10.5 (-116) / Liberty -10.5 (-101) | open Liberty -10 | move -0.5 | last line move 07:44 PM
+  ALT SPREADS (Liberty): -12.5 +141/-170, -12 +130/-156, -11.5 +120/-143, -11 +109/-130, -10 -113/-105, -9.5 -124/+104, -9 -135/+113, -8.5 -147/+122
   TOTAL: 143 O -108 / U -112 | open 143 | move 0
-  ALT TOTALS (O/U): 141 -136/+110, 141.5 -129/+105, 142 -123/-101, 142.5 -116/-107, 143.5 -103/-120, 144 +103/-127, 144.5 +108/-133, 145 +114/-141
+  ALT TOTALS (O/U): 141 -136/+110, 141.5 -129/+104, 142 -122/-101, 142.5 -116/-107, 143.5 -103/-120, 144 +103/-127, 144.5 +108/-133, 145 +114/-141
 Sat 01/02 05:00 PM | Stanford @ Louisville
   SPREAD: Stanford +12.5 (-102) / Louisville -12.5 (-114) | open Louisville -12 | move -0.5 | last line move 09:28 PM
   ALT SPREADS (Louisville): -14.5 +124/-149, -14 +115/-137, -13.5 +106/-126, -13 -104/-114, -12 -128/+108, -11.5 -141/+118, -11 -154/+128, -10.5 -167/+139
