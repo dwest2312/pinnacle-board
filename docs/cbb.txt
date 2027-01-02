@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Jan 02, 02:10 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 02:18 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -104,10 +104,10 @@ Sat 01/02 12:00 PM | VMI @ Western Carolina
   TOTAL: 148.5 O -109 / U -111 | open 148.5 | move 0
   ALT TOTALS (O/U): 146.5 -138/+111, 147 -131/+106, 147.5 -124/+100, 148 -117/-106, 149 -104/-119, 149.5 +101/-125, 150 +107/-132, 150.5 +111/-138
 Sat 01/02 12:30 PM | West Virginia @ Kansas
-  SPREAD: West Virginia +8.5 (-106) / Kansas -8.5 (-110) | open Kansas -8 | move -0.5 | last line move 10:01 PM
-  ALT SPREADS (Kansas): -10.5 +129/-155, -10 +119/-143, -9.5 +110/-131, -9 -100/-119, -8 -123/+104, -7.5 -136/+114, -7 -148/+124, -6.5 -161/+134
-  TOTAL: 146.5 O -120 / U -101 | open 148 | move -1.5 | last line move 10:33 PM
-  ALT TOTALS (O/U): 144.5 -148/+119, 145 -142/+114, 145.5 -135/+109, 146 -128/+104, 147 -114/-108, 147.5 -108/-115, 148 -101/-122, 148.5 +105/-130
+  SPREAD: West Virginia +8.5 (-106) / Kansas -8.5 (-111) | open Kansas -8 | move -0.5 | last line move 10:01 PM
+  ALT SPREADS (Kansas): -10.5 +128/-154, -10 +119/-142, -9.5 +109/-130, -9 -101/-118, -8 -124/+104, -7.5 -136/+114, -7 -149/+124, -6.5 -162/+134
+  TOTAL: 147.5 O -112 / U -108 | open 148 | move -0.5 | last line move 02:18 AM
+  ALT TOTALS (O/U): 145.5 -141/+114, 146 -135/+109, 146.5 -127/+103, 147 -120/-102, 148 -106/-116, 148.5 +100/-124, 149 +106/-131, 149.5 +111/-137
 Sat 01/02 01:00 PM | Western Michigan @ Akron
   SPREAD: Western Michigan +9 (-110) / Akron -9 (-106) | open Akron -9 | move 0
   ALT SPREADS (Akron): -11 +134/-161, -10.5 +124/-148, -10 +114/-136, -9.5 +104/-123, -8.5 -119/-100, -8 -131/+110, -7.5 -143/+119, -7 -155/+129
@@ -304,10 +304,10 @@ Sat 01/02 03:30 PM | Tennessee State @ Eastern Illinois
   TOTAL: 146 O -114 / U -106 | open 146 | move 0
   ALT TOTALS (O/U): 144 -143/+115, 144.5 -135/+109, 145 -129/+104, 145.5 -122/-101, 146.5 -108/-114, 147 -102/-120, 147.5 +103/-127, 148 +109/-134
 Sat 01/02 03:30 PM | George Mason @ Rhode Island
-  SPREAD: George Mason -5.5 (-105) / Rhode Island +5.5 (-111) | open Rhode Island +4 | move +1.5 | last line move 01:46 AM
-  ALT SPREADS (Rhode Island): +3.5 +128/-154, +4 +119/-142, +4.5 +109/-130, +5 -101/-118, +6 -124/+104, +6.5 -136/+114, +7 -149/+124, +7.5 -162/+134
+  SPREAD: George Mason -5.5 (-104) / Rhode Island +5.5 (-112) | open Rhode Island +4 | move +1.5 | last line move 01:46 AM
+  ALT SPREADS (Rhode Island): +3.5 +127/-152, +4 +117/-140, +4.5 +108/-128, +5 -102/-117, +6 -126/+106, +6.5 -138/+116, +7 -151/+126, +7.5 -164/+136
   TOTAL: 139 O -107 / U -113 | open 139 | move 0
-  ALT TOTALS (O/U): 137 -136/+110, 137.5 -128/+104, 138 -122/-101, 138.5 -115/-108, 139.5 -102/-121, 140 +103/-128, 140.5 +108/-134, 141 +114/-141
+  ALT TOTALS (O/U): 137 -135/+109, 137.5 -128/+104, 138 -121/-102, 138.5 -115/-108, 139.5 -102/-121, 140 +103/-128, 140.5 +108/-134, 141 +114/-141
 Sat 01/02 03:30 PM | Southern Indiana @ SE Missouri State
   SPREAD: Southern Indiana +8 (-104) / SE Missouri State -8 (-113) | open SE Missouri State -8.5 | move +0.5 | last line move 01:46 AM
   ALT SPREADS (SE Missouri State): -10 +126/-151, -9.5 +117/-139, -9 +107/-128, -8.5 -102/-116, -7.5 -126/+106, -7 -139/+116, -6.5 -152/+126, -6 -165/+137
@@ -444,10 +444,10 @@ Sat 01/02 07:00 PM | North Dakota @ UNLV
   TOTAL: 157.5 O -111 / U -109 | open 157.5 | move 0
   ALT TOTALS (O/U): 155.5 -139/+112, 156 -133/+107, 156.5 -126/+102, 157 -119/-104, 158 -106/-117, 158.5 -100/-123, 159 +105/-130, 159.5 +110/-137
 Sat 01/02 07:00 PM | New Mexico @ UTEP
-  SPREAD: New Mexico -11.5 (-103) / UTEP +11.5 (-114) | open UTEP +11.5 | move 0
-  ALT SPREADS (UTEP): +9.5 +125/-149, +10 +115/-138, +10.5 +106/-126, +11 -103/-115, +12 -128/+107, +12.5 -140/+118, +13 -153/+128, +13.5 -167/+138
+  SPREAD: New Mexico -11.5 (-101) / UTEP +11.5 (-115) | open UTEP +11.5 | move 0
+  ALT SPREADS (UTEP): +9.5 +123/-147, +10 +114/-136, +10.5 +105/-125, +11 -105/-113, +12 -129/+109, +12.5 -143/+119, +13 -156/+130, +13.5 -169/+140
   TOTAL: 147 O -103 / U -117 | open 147 | move 0
-  ALT TOTALS (O/U): 145 -131/+106, 145.5 -124/+100, 146 -117/-105, 146.5 -111/-111, 147.5 +101/-125, 148 +107/-132, 148.5 +112/-139, 149 +118/-146
+  ALT TOTALS (O/U): 145 -131/+106, 145.5 -124/+100, 146 -117/-105, 146.5 -111/-111, 147.5 +101/-125, 148 +107/-132, 148.5 +112/-139, 149 +118/-147
 Sat 01/02 07:00 PM | Illinois @ Wisconsin
   SPREAD: Illinois -14 (-102) / Wisconsin +14 (-115) | open Wisconsin +13.5 | move +0.5 | last line move 08:48 PM
   ALT SPREADS (Wisconsin): +12 +124/-148, +12.5 +115/-137, +13 +105/-125, +13.5 -104/-114, +14.5 -129/+108, +15 -142/+118, +15.5 -155/+129, +16 -168/+139
@@ -475,9 +475,9 @@ Sat 01/02 09:00 PM | BYU @ Arizona State
   ALT TOTALS (O/U): 150 -135/+109, 150.5 -128/+104, 151 -121/-102, 151.5 -115/-108, 152.5 -102/-121, 153 +104/-128, 153.5 +109/-134, 154 +114/-142
 Sat 01/02 09:00 PM | Cal State Bakersfield @ Sacramento State
   SPREAD: Cal State Bakersfield +2 (-106) / Sacramento State -2 (-110) | open Sacramento State -2 | move 0
-  ALT SPREADS (Sacramento State): -4 +128/-154, -3.5 +119/-142, -3 +109/-130, -2.5 -100/-118, -1.5 -124/+104, -1 -132/+110, +1 -148/+123
-  TOTAL: 155 O -116 / U -104 | open 157 | move -2 | last line move 01:30 AM
-  ALT TOTALS (O/U): 153 -143/+115, 153.5 -136/+110, 154 -130/+105, 154.5 -123/+100, 155.5 -111/-111, 156 -105/-117, 156.5 -100/-123, 157 +106/-131
+  ALT SPREADS (Sacramento State): -4 +129/-154, -3.5 +119/-142, -3 +109/-130, -2.5 -100/-119, -1.5 -124/+104, -1 -131/+110, +1 -147/+123
+  TOTAL: 155 O -105 / U -116 | open 157 | move -2 | last line move 01:30 AM
+  ALT TOTALS (O/U): 153 -129/+104, 153.5 -123/-100, 154 -117/-105, 154.5 -111/-111, 155.5 -100/-123, 156 +105/-130, 156.5 +110/-136, 157 +116/-144
 Sat 01/02 09:00 PM | San Diego @ Saint Marys CA
   SPREAD: San Diego +13 (-104) / Saint Marys CA -13 (-112) | open Saint Marys CA -12 | move -1 | last line move 09:28 PM
   ALT SPREADS (Saint Marys CA): -15 +126/-152, -14.5 +117/-140, -14 +108/-128, -13.5 -102/-117, -12.5 -126/+106, -12 -138/+116, -11.5 -151/+126, -11 -164/+136
