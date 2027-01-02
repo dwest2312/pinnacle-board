@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 11:13 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 11:21 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -13,7 +13,7 @@ Austin Ekeler Rushing Yards 13.5 | O -112 / U -112 | NV over 50.0% | open 14.5 |
 Ben Sinnott Receiving Yards 7.5 | O -115 / U -109 | NV over 50.6% | open 7.5 | move 0
 Ben Sinnott Receptions 1.5 | O +181 / U -234 | NV over 33.7% | open 1.5 | move 0
 Bhayshul Tuten Receiving Yards 9.5 | O +105 / U -132 | NV over 46.2% | open 9.5 | move 0
-Bhayshul Tuten Receptions 1.5 | O +104 / U -131 | NV over 46.4% | open 1.5 | move 0
+Bhayshul Tuten Receptions 1.5 | O +105 / U -131 | NV over 46.2% | open 1.5 | move 0
 Bhayshul Tuten Rush Attempts 13.5 | O +104 / U -130 | NV over 46.4% | open 14.5 | move -1 (last 09:38 AM)
 Bhayshul Tuten Rushing Yards 50.5 | O +107 / U -135 | NV over 45.7% | open 49.5 | move +1 (last 08:10 AM)
 Bhayshul Tuten Touchdowns 0.5 | O -116 / U -108 | NV over 50.8% | open 0.5 | move 0
@@ -25,7 +25,7 @@ Chig Okonkwo Receiving Yards 29.5 | O -112 / U -112 | NV over 50.0% | open 28.5 
 Chig Okonkwo Receptions 3.5 | O +113 / U -142 | NV over 44.4% | open 3.5 | move 0
 Chig Okonkwo Touchdowns 0.5 | O +376 / U -551 | NV over 19.9% | open 0.5 | move 0
 J.K. Dobbins Rush Attempts 9.5 | O +103 / U -129 | NV over 46.7% | open 9.5 | move 0
-J.K. Dobbins Rushing Yards 36.5 | O -121 / U -104 | NV over 51.8% | open 36.5 | move 0
+J.K. Dobbins Rushing Yards 36.5 | O -122 / U -103 | NV over 52.0% | open 36.5 | move 0
 J.K. Dobbins Touchdowns 0.5 | O +275 / U -375 | NV over 25.2% | open 0.5 | move 0
 Jacory Croskey-Merritt Receiving Yards 2.5 | O -112 / U -112 | NV over 50.0% | open 2.5 | move 0
 Jacory Croskey-Merritt Receptions 0.5 | O -164 / U +130 | NV over 58.8% | open 0.5 | move 0
@@ -97,7 +97,7 @@ Noah Gray Receiving Yards 14.5 | O -116 / U -108 | NV over 50.8% | open 14.5 | m
 Noah Gray Receptions 1.5 | O -129 / U +103 | NV over 53.3% | open 1.5 | move 0
 Omarion Hampton Receiving Yards 9.5 | O -111 / U -113 | NV over 49.8% | open 9.5 | move 0
 Omarion Hampton Receptions 1.5 | O -144 / U +114 | NV over 55.8% | open 1.5 | move 0
-Omarion Hampton Rush Attempts 15.5 | O +104 / U -131 | NV over 46.4% | open 15.5 | move 0
+Omarion Hampton Rush Attempts 15.5 | O +105 / U -131 | NV over 46.2% | open 15.5 | move 0
 Omarion Hampton Rushing Yards 54.5 | O +107 / U -134 | NV over 45.8% | open 60.5 | move -6 (last 04:12 PM)
 Omarion Hampton Touchdowns 0.5 | O +143 / U -182 | NV over 38.9% | open 0.5 | move 0
 Oronde Gadsden II Receiving Yards 8.5 | O -113 / U -111 | NV over 50.2% | open 8.5 | move 0
@@ -131,8 +131,8 @@ Bijan Robinson Receptions 3.5 | O -101 / U -131 | NV over 47.0% | open 3.5 | mov
 Bijan Robinson Rush Attempts 16.5 | O -122 / U -108 | NV over 51.4% | open 16.5 | move 0
 Bijan Robinson Rushing Yards 72.5 | O -114 / U -114 | NV over 50.0% | open 72.5 | move 0
 Brian Robinson Jr. Receiving Yards 3.5 | O +101 / U -133 | NV over 46.6% | open 3.5 | move 0
-Brian Robinson Jr. Rush Attempts 8.5 | O +110 / U -146 | NV over 44.5% | open 8.5 | move 0
-Brian Robinson Jr. Rushing Yards 30.5 | O -114 / U -114 | NV over 50.0% | open 30.5 | move 0
+Brian Robinson Jr. Rush Attempts 8.5 | O +114 / U -152 | NV over 43.7% | open 8.5 | move 0
+Brian Robinson Jr. Rushing Yards 30.5 | O -108 / U -122 | NV over 48.6% | open 30.5 | move 0
 Chris Olave Receiving Yards 70.5 | O -114 / U -116 | NV over 49.8% | open 70.5 | move 0
 Chris Olave Receptions 5.5 | O -102 / U -129 | NV over 47.3% | open 5.5 | move 0
 Daniel Jones Pass Attempts 30.5 | O -110 / U -120 | NV over 49.0% | open 31.5 | move -1 (last 08:10 AM)
@@ -540,7 +540,7 @@ Kaelon Black Rushing Yards 73.5 | O -134 / U +101 | NV over 53.5% | open 72.5 | 
 Keenan Allen Receiving Yards 50.5 | O -122 / U -108 | NV over 51.4% | open 50.5 | move 0
 Keenan Allen Receptions 4.5 | O -156 / U +117 | NV over 56.9% | open 4.5 | move 0
 Makai Lemon Receiving Yards 35.5 | O -114 / U -114 | NV over 50.0% | open 32.5 | move +3 (last 06:31 PM)
-Makai Lemon Receptions 3.5 | O -155 / U +117 | NV over 56.9% | open 3.5 | move 0
+Makai Lemon Receptions 3.5 | O -173 / U +129 | NV over 59.2% | open 3.5 | move 0
 Tank Bigsby Rush Attempts 10.5 | O -115 / U -115 | NV over 50.0% | open 10.5 | move 0
 Tank Bigsby Rushing Yards 35.5 | O -114 / U -114 | NV over 50.0% | open 34.5 | move +1 (last 06:31 PM)
 Tanner McKee Pass Attempts 28.5 | O +106 / U -140 | NV over 45.4% | open 28.5 | move 0
