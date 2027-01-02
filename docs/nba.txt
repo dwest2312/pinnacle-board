@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Fri Jan 01, 08:08 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 08:16 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (11 games) ==
+== NBA (12 games) ==
 Fri 01/01 04:10 PM | San Antonio Spurs @ Washington Wizards
   SPREAD: San Antonio Spurs -12 (-104) / Washington Wizards +12 (-106) | open Washington Wizards +13 | move -1 | last line move 12:36 PM
   ALT SPREADS (Washington Wizards): +9.5 +136/-154, +10 +127/-144, +10.5 +119/-134, +11 +111/-124, +11.5 +102/-115, +12.5 -116/+103, +13 -126/+112, +13.5 -136/+120, +14 -145/+129, +14.5 -156/+138
@@ -58,3 +58,8 @@ Sat 01/02 07:10 PM | Los Angeles Lakers @ Chicago Bulls
   ALT SPREADS (Chicago Bulls): +4.5 +133/-153, +5 +124/-143, +5.5 +116/-133, +6 +108/-124, +6.5 -100/-114, +7.5 -119/+104, +8 -129/+113, +8.5 -139/+121, +9 -149/+129, +9.5 -161/+139
   TOTAL: 233 O -107 / U -107 | open 233 | move 0
   ALT TOTALS (O/U): 230.5 -136/+116, 231 -131/+112, 231.5 -124/+106, 232 -119/+102, 232.5 -113/-103, 233.5 -103/-113, 234 +102/-119, 234.5 +106/-124, 235 +112/-131, 235.5 +117/-137
+Sat 01/02 08:10 PM | Sacramento Kings @ Phoenix Suns
+  SPREAD: Sacramento Kings +13 (-106) / Phoenix Suns -13 (-106) | open Phoenix Suns -13 | move 0
+  ALT SPREADS (Phoenix Suns): -15.5 +136/-157, -15 +127/-146, -14.5 +119/-137, -14 +110/-127, -13.5 +102/-117, -12.5 -116/+102, -12 -126/+110, -11.5 -136/+118, -11 -145/+126, -10.5 -156/+135
+  TOTAL: 224.5 O -106 / U -108 | open 224.5 | move 0
+  ALT TOTALS (O/U): 222 -136/+116, 222.5 -129/+110, 223 -123/+106, 223.5 -117/+100, 224 -112/-104, 225 -102/-115, 225.5 +103/-120, 226 +108/-127, 226.5 +113/-132, 227 +119/-140
