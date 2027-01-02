@@ -5907,5 +5907,24 @@
 20.5,
 -139
 ]
+},
+"1642800958|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Philadelphia Eagles",
+"h": "San Francisco 49ers",
+"t": "2027-01-03T21:25:00Z",
+"what": "Rushing Yards",
+"p": "Tank Bigsby",
+"side": "over",
+"line": 35.5,
+"price": -116,
+"f": 0.502,
+"open": 34.5,
+"at": "2027-01-02T10:52:13+00:00",
+"last": [
+35.5,
+-116
+]
 }
 }
