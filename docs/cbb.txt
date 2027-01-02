@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Fri Jan 01, 07:52 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 08:00 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -134,10 +134,10 @@ Sat 01/02 12:00 PM | Chattanooga @ The Citadel
   TOTAL: 145 O -111 / U -111 | open 145 | move 0
   ALT TOTALS (O/U): 143 -140/+111, 143.5 -132/+105, 144 -126/+100, 144.5 -119/-106, 145.5 -106/-119, 146 +100/-126, 146.5 +105/-132, 147 +111/-140
 Sat 01/02 12:00 PM | VMI @ Western Carolina
-  SPREAD: VMI +7.5 (+101) / Western Carolina -7.5 (-120) | open Western Carolina -7.5 | move 0
-  ALT SPREADS (Western Carolina): -9.5 +119/-145, -9 +110/-133, -8.5 +101/-122, -8 -109/-111, -7 -134/+110, -6.5 -148/+121, -6 -162/+132, -5.5 -176/+142
-  TOTAL: 148.5 O -109 / U -113 | open 148.5 | move 0
-  ALT TOTALS (O/U): 146.5 -138/+109, 147 -131/+104, 147.5 -124/-102, 148 -117/-108, 149 -104/-121, 149.5 +101/-127, 150 +107/-134, 150.5 +111/-141
+  SPREAD: VMI +7.5 (-103) / Western Carolina -7.5 (-116) | open Western Carolina -7.5 | move 0
+  ALT SPREADS (Western Carolina): -9.5 +122/-150, -9 +113/-138, -8.5 +104/-127, -8 -105/-115, -7 -130/+107, -6.5 -143/+117, -6 -156/+128, -5.5 -170/+138
+  TOTAL: 148.5 O -108 / U -114 | open 148.5 | move 0
+  ALT TOTALS (O/U): 146.5 -138/+109, 147 -131/+104, 147.5 -123/-102, 148 -116/-108, 149 -104/-121, 149.5 +102/-128, 150 +107/-135, 150.5 +112/-141
 Sat 01/02 12:30 PM | West Virginia @ Kansas
   SPREAD: West Virginia +8 (-108) / Kansas -8 (-110) | open Kansas -8 | move 0
   ALT SPREADS (Kansas): -10 +128/-157, -9.5 +119/-145, -9 +109/-133, -8.5 -100/-121, -7.5 -124/+102, -7 -136/+112, -6.5 -148/+122, -6 -161/+131
@@ -255,9 +255,9 @@ Sat 01/02 02:00 PM | Toledo @ Central Michigan
   ALT TOTALS (O/U): 154 -138/+109, 154.5 -130/+104, 155 -123/-102, 155.5 -116/-108, 156.5 -104/-121, 157 +101/-127, 157.5 +106/-134, 158 +112/-141
 Sat 01/02 02:00 PM | Southern Miss @ Georgia Southern
   SPREAD: Southern Miss +3 (-107) / Georgia Southern -3 (-111) | open Georgia Southern -3 | move 0
-  ALT SPREADS (Georgia Southern): -5 +127/-156, -4.5 +118/-144, -4 +109/-132, -3.5 -101/-120, -2.5 -125/+103, -2 -137/+113, -1.5 -150/+123, -1 -158/+129
-  TOTAL: 159.5 O -115 / U -107 | open 159.5 | move 0
-  ALT TOTALS (O/U): 157.5 -144/+114, 158 -137/+109, 158.5 -130/+103, 159 -123/-102, 160 -110/-115, 160.5 -104/-121, 161 +102/-128, 161.5 +107/-135
+  ALT SPREADS (Georgia Southern): -5 +128/-156, -4.5 +118/-144, -4 +109/-132, -3.5 -101/-120, -2.5 -124/+103, -2 -137/+112, -1.5 -149/+122, -1 -157/+128
+  TOTAL: 159.5 O -103 / U -120 | open 159.5 | move 0
+  ALT TOTALS (O/U): 157.5 -127/+101, 158 -121/-103, 158.5 -115/-109, 159 -109/-115, 160 +102/-128, 160.5 +107/-135, 161 +113/-143, 161.5 +118/-149
 Sat 01/02 02:00 PM | Southern Illinois @ Valparaiso
   SPREAD: Southern Illinois +6 (-117) / Valparaiso -6 (-102) | open Valparaiso -6 | move 0
   ALT SPREADS (Valparaiso): -8 +139/-171, -7.5 +129/-158, -7 +118/-144, -6.5 +108/-131, -5.5 -114/-106, -5 -125/+103, -4.5 -137/+113, -4 -148/+121
@@ -384,10 +384,10 @@ Sat 01/02 04:00 PM | Hawaii @ San Jose State
   TOTAL: 146 O -110 / U -112 | open 146 | move 0
   ALT TOTALS (O/U): 144 -139/+110, 144.5 -131/+104, 145 -125/-101, 145.5 -118/-107, 146.5 -105/-120, 147 +101/-127, 147.5 +106/-133, 148 +112/-141
 Sat 01/02 05:00 PM | Northern Arizona @ Idaho State
-  SPREAD: Northern Arizona -2 (+101) / Idaho State +2 (-119) | open Idaho State +2 | move 0
-  ALT SPREADS (Idaho State): -1 +109/-133, +1 -102/-118, +1.5 -109/-111, +2.5 -134/+110, +3 -148/+121, +3.5 -162/+132, +4 -176/+142
-  TOTAL: 143 O -115 / U -107 | open 143 | move 0
-  ALT TOTALS (O/U): 141 -144/+114, 141.5 -136/+108, 142 -130/+103, 142.5 -123/-102, 143.5 -109/-115, 144 -103/-122, 144.5 +102/-128, 145 +108/-136
+  SPREAD: Northern Arizona -2 (+100) / Idaho State +2 (-119) | open Idaho State +2 | move 0
+  ALT SPREADS (Idaho State): -1 +109/-133, +1 -102/-119, +1.5 -109/-111, +2.5 -134/+110, +3 -148/+121, +3.5 -162/+132, +4 -176/+142
+  TOTAL: 143 O -119 / U -104 | open 143 | move 0
+  ALT TOTALS (O/U): 141 -149/+118, 141.5 -141/+112, 142 -135/+107, 142.5 -127/+101, 143.5 -113/-111, 144 -107/-117, 144.5 -101/-124, 145 +104/-131
 Sat 01/02 05:00 PM | Delaware @ Liberty
   SPREAD: Delaware +10.5 (-107) / Liberty -10.5 (-111) | open Liberty -10 | move -0.5 | last line move 07:44 PM
   ALT SPREADS (Liberty): -12.5 +128/-157, -12 +118/-144, -11.5 +109/-132, -11 -101/-120, -10 -124/+102, -9.5 -137/+112, -9 -149/+122, -8.5 -162/+132
@@ -399,10 +399,10 @@ Sat 01/02 05:00 PM | Stanford @ Louisville
   TOTAL: 141 O -110 / U -112 | open 141 | move 0
   ALT TOTALS (O/U): 139 -139/+110, 139.5 -131/+104, 140 -125/-101, 140.5 -118/-107, 141.5 -105/-120, 142 +101/-127, 142.5 +106/-133, 143 +112/-141
 Sat 01/02 05:00 PM | UCLA @ Maryland
-  SPREAD: UCLA -5 (-106) / Maryland +5 (-112) | open Maryland +5 | move 0
-  ALT SPREADS (Maryland): +3 +126/-154, +3.5 +117/-142, +4 +107/-130, +4.5 -102/-119, +5.5 -126/+104, +6 -139/+114, +6.5 -151/+124, +7 -164/+134
+  SPREAD: UCLA -5 (-110) / Maryland +5 (-108) | open Maryland +5 | move 0
+  ALT SPREADS (Maryland): +3 +131/-161, +3.5 +122/-149, +4 +112/-136, +4.5 +102/-124, +5.5 -121/-100, +6 -133/+109, +6.5 -145/+119, +7 -157/+128
   TOTAL: 147 O -111 / U -111 | open 147 | move 0
-  ALT TOTALS (O/U): 145 -140/+111, 145.5 -132/+105, 146 -126/+100, 146.5 -119/-106, 147.5 -106/-119, 148 +100/-126, 148.5 +105/-132, 149 +111/-140
+  ALT TOTALS (O/U): 145 -140/+111, 145.5 -133/+105, 146 -126/+100, 146.5 -119/-105, 147.5 -106/-119, 148 -100/-125, 148.5 +105/-132, 149 +111/-140
 Sat 01/02 05:00 PM | Alabama @ Mississippi State
   SPREAD: Alabama -2 (-102) / Mississippi State +2 (-116) | open Mississippi State +2 | move 0
   ALT SPREADS (Mississippi State): -1 +112/-136, +1 +101/-122, +1.5 -106/-115, +2.5 -130/+107, +3 -143/+118, +3.5 -157/+128, +4 -170/+138
