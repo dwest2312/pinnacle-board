@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Sat Jan 02, 06:28 AM CT
+PINNACLE NFL PLAYER PROPS - updated Sat Jan 02, 06:36 AM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -321,7 +321,7 @@ Braelon Allen Rush Attempts 12.5 | O -129 / U -103 | NV over 52.6% | open 12.5 |
 Braelon Allen Rushing Yards 55.5 | O -118 / U -112 | NV over 50.6% | open 54.5 | move +1 (last 08:10 AM)
 Breece Hall Receiving Yards 13.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move -1 (last 06:31 PM)
 Breece Hall Receptions 2.5 | O +141 / U -189 | NV over 38.8% | open 2.5 | move 0
-Breece Hall Rush Attempts 11.5 | O +106 / U -141 | NV over 45.3% | open 11.5 | move 0
+Breece Hall Rush Attempts 11.5 | O +116 / U -154 | NV over 43.3% | open 11.5 | move 0
 Breece Hall Rushing Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 40.5 | move -3 (last 06:31 PM)
 Garrett Wilson Receiving Yards 54.5 | O -114 / U -114 | NV over 50.0% | open 53.5 | move +1 (last 06:31 PM)
 Garrett Wilson Receptions 4.5 | O -130 / U -102 | NV over 52.8% | open 4.5 | move 0
@@ -338,7 +338,7 @@ Kenyon Sadiq Receptions 2.5 | O +108 / U -144 | NV over 44.9% | open 2.5 | move 
 Kirk Cousins Pass Attempts 32.5 | O -125 / U -106 | NV over 51.9% | open 34.5 | move -2 (last 08:10 AM)
 Kirk Cousins Pass Completions 22.5 | O -106 / U -125 | NV over 48.1% | open 23.5 | move -1 (last 08:10 AM)
 Kirk Cousins Passing Yards 229.5 | O -114 / U -114 | NV over 50.0% | open 232.5 | move -3 (last 08:10 AM)
-Kirk Cousins Rushing Yards 0.5 | O +107 / U -143 | NV over 45.1% | open 0.5 | move 0
+Kirk Cousins Rushing Yards 0.5 | O +113 / U -150 | NV over 43.9% | open 0.5 | move 0
 Kirk Cousins Touchdown Passes 1.5 | O +130 / U -174 | NV over 40.6% | open 1.5 | move 0
 Mason Taylor Receiving Yards 18.5 | O -114 / U -114 | NV over 50.0% | open 16.5 | move +2 (last 06:31 PM)
 Mason Taylor Receptions 2.5 | O +113 / U -150 | NV over 43.9% | open 2.5 | move 0
@@ -596,7 +596,7 @@ Tommy DeVito Passing Yards 180.5 | O -114 / U -114 | NV over 50.0% | open 175.5 
 Tommy DeVito Rush Attempts 2.5 | O -122 / U -108 | NV over 51.4% | open 2.5 | move 0
 Tommy DeVito Rushing Yards 10.5 | O -120 / U -108 | NV over 51.2% | open 10.5 | move 0
 Tommy DeVito Touchdown Passes 0.5 | O -184 / U +137 | NV over 60.6% | open 0.5 | move 0
-Troy Franklin Receiving Yards 12.5 | O -133 / U +101 | NV over 53.4% | open 12.5 | move 0
+Troy Franklin Receiving Yards 12.5 | O -109 / U -121 | NV over 48.8% | open 12.5 | move 0
 Troy Franklin Receptions 1.5 | O +116 / U -154 | NV over 43.3% | open 1.5 | move 0
 
 == Mon 01/04 07:15 PM | Houston Texans @ Green Bay Packers ==
@@ -622,7 +622,7 @@ Josh Jacobs Rush Attempts 17.5 | O +106 / U -140 | NV over 45.4% | open 18.5 | m
 Josh Jacobs Rushing Yards 58.5 | O +102 / U -136 | NV over 46.2% | open 63.5 | move -5 (last 11:32 AM)
 Marvin Harrison Jr. Receiving Yards 37.5 | O -114 / U -114 | NV over 50.0% | open 37.5 | move 0
 Marvin Harrison Jr. Receptions 3.5 | O +105 / U -140 | NV over 45.5% | open 3.5 | move 0
-Matthew Golden Receiving Yards 61.5 | O -139 / U +105 | NV over 54.4% | open 56.5 | move +5 (last 06:31 PM)
+Matthew Golden Receiving Yards 61.5 | O -140 / U +105 | NV over 54.5% | open 56.5 | move +5 (last 06:31 PM)
 Matthew Golden Receptions 4.5 | O +102 / U -135 | NV over 46.3% | open 3.5 | move +1 (last 06:31 PM)
 Nico Collins Receiving Yards 53.5 | O -141 / U +106 | NV over 54.7% | open 53.5 | move 0
 Nico Collins Receptions 4.5 | O -121 / U -109 | NV over 51.2% | open 4.5 | move 0

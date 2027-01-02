@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Jan 02, 06:28 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 06:36 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -34,10 +34,10 @@ Sun 01/03 12:00 PM | New York Giants @ Dallas Cowboys
   TOTAL: 53.5 O -105 / U -111 | open 53.5 | move 0
   ALT TOTALS (O/U): 51 -151/+126, 51.5 -141/+118, 52 -132/+110, 52.5 -123/+103, 53 -114/-104, 54 +102/-121, 54.5 +109/-130, 55 +117/-139, 55.5 +125/-150, 56 +133/-160
 Sun 01/03 12:00 PM | Buffalo Bills @ Miami Dolphins
-  SPREAD: Buffalo Bills -17 (+112) / Miami Dolphins +17 (-126) | open Miami Dolphins +15.5 | move +1.5 | last line move 04:11 PM
-  ALT SPREADS (Miami Dolphins): +14.5 +104/-120, +15 -100/-115, +15.5 -105/-110, +16 -109/-105, +16.5 -114/+101, +17.5 -137/+120, +18 -146/+127, +18.5 -154/+132, +19 -161/+137, +19.5 -166/+142
-  TOTAL: 44 O -120 / U +103 | open 46.5 | move -2.5 | last line move 04:11 PM
-  ALT TOTALS (O/U): 41.5 -174/+144, 42 -162/+135, 42.5 -151/+126, 43 -141/+118, 43.5 -131/+110, 44.5 -112/-106, 45 -104/-114, 45.5 +102/-122, 46 +110/-131, 46.5 +117/-139
+  SPREAD: Buffalo Bills -17 (+111) / Miami Dolphins +17 (-125) | open Miami Dolphins +15.5 | move +1.5 | last line move 04:11 PM
+  ALT SPREADS (Miami Dolphins): +14.5 +105/-121, +15 +101/-116, +15.5 -104/-111, +16 -109/-105, +16.5 -113/-100, +17.5 -136/+119, +18 -145/+126, +18.5 -153/+131, +19 -160/+136, +19.5 -165/+141
+  TOTAL: 44 O -119 / U +102 | open 46.5 | move -2.5 | last line move 04:11 PM
+  ALT TOTALS (O/U): 41.5 -173/+143, 42 -161/+134, 42.5 -150/+125, 43 -140/+117, 43.5 -130/+109, 44.5 -111/-107, 45 -104/-115, 45.5 +103/-123, 46 +110/-131, 46.5 +118/-140
 Sun 01/03 12:00 PM | Minnesota Vikings @ New York Jets
   SPREAD: Minnesota Vikings -4 (+102) / New York Jets +4 (-115) | open New York Jets +3.5 | move +0.5 | last line move 01:00 PM
   ALT SPREADS (New York Jets): +1.5 +146/-171, +2 +139/-163, +2.5 +133/-155, +3 +113/-130, +3.5 -106/-107, +4.5 -125/+110, +5 -133/+116, +5.5 -140/+120, +6 -151/+130, +6.5 -162/+139
@@ -190,10 +190,10 @@ Sat 01/02 11:00 AM | Towson @ Campbell
   TOTAL: 141.5 O -106 / U -114 | open 139 | move +2.5 | last line move 05:48 AM
   ALT TOTALS (O/U): 139.5 -136/+110, 140 -128/+104, 140.5 -120/-103, 141 -113/-109, 142 -102/-121, 142.5 +103/-127, 143 +108/-134, 143.5 +112/-139
 Sat 01/02 11:00 AM | Texas Tech @ Cincinnati
-  SPREAD: Texas Tech +1.5 (-115) / Cincinnati -1.5 (-102) | open Cincinnati -1.5 | move 0
-  ALT SPREADS (Cincinnati): -3.5 +139/-168, -3 +129/-155, -2.5 +119/-142, -2 +108/-129, -1 -110/-108, +1 -124/+104, +1.5 -131/+110
+  SPREAD: Texas Tech +1.5 (-113) / Cincinnati -1.5 (-103) | open Cincinnati -1.5 | move 0
+  ALT SPREADS (Cincinnati): -3.5 +138/-166, -3 +127/-153, -2.5 +117/-140, -2 +107/-127, -1 -111/-107, +1 -126/+106, +1.5 -133/+112
   TOTAL: 138 O -118 / U -103 | open 138 | move 0
-  ALT TOTALS (O/U): 136 -148/+119, 136.5 -140/+113, 137 -133/+108, 137.5 -126/+102, 138.5 -112/-110, 139 -106/-116, 139.5 -100/-123, 140 +105/-130
+  ALT TOTALS (O/U): 136 -148/+119, 136.5 -140/+113, 137 -133/+108, 137.5 -126/+102, 138.5 -112/-110, 139 -106/-116, 139.5 -101/-123, 140 +105/-129
 Sat 01/02 11:00 AM | Ohio State @ Iowa
   SPREAD: Ohio State +3.5 (-112) / Iowa -3.5 (-104) | open Iowa -3.5 | move 0
   ALT SPREADS (Iowa): -5.5 +136/-164, -5 +126/-151, -4.5 +116/-138, -4 +105/-125, -3 -117/-102, -2.5 -129/+108, -2 -140/+117, -1.5 -152/+127
@@ -210,10 +210,10 @@ Sat 01/02 11:00 AM | Rutgers @ Purdue
   TOTAL: 149.5 O -114 / U -106 | open 151 | move -1.5 | last line move 10:49 PM
   ALT TOTALS (O/U): 147.5 -140/+113, 148 -134/+108, 148.5 -127/+103, 149 -121/-102, 150 -109/-113, 150.5 -103/-119, 151 +103/-127, 151.5 +108/-134
 Sat 01/02 11:00 AM | Georgia Tech @ Syracuse
-  SPREAD: Georgia Tech +16.5 (-117) / Syracuse -16.5 (-100) | open Syracuse -16.5 | move 0
-  ALT SPREADS (Syracuse): -18.5 +142/-171, -18 +131/-158, -17.5 +120/-144, -17 +110/-131, -16 -112/-106, -15.5 -123/+104, -15 -134/+113, -14.5 -145/+122
+  SPREAD: Georgia Tech +16.5 (-114) / Syracuse -16.5 (-102) | open Syracuse -16.5 | move 0
+  ALT SPREADS (Syracuse): -18.5 +138/-167, -18 +128/-154, -17.5 +118/-141, -17 +107/-128, -16 -115/-104, -15.5 -126/+106, -15 -138/+115, -14.5 -149/+125
   TOTAL: 148 O -110 / U -110 | open 149.5 | move -1.5 | last line move 04:03 AM
-  ALT TOTALS (O/U): 146 -136/+110, 146.5 -129/+105, 147 -123/-100, 147.5 -117/-105, 148.5 -105/-117, 149 +101/-124, 149.5 +106/-131, 150 +112/-138
+  ALT TOTALS (O/U): 146 -137/+110, 146.5 -130/+105, 147 -124/+101, 147.5 -118/-105, 148.5 -106/-117, 149 +100/-123, 149.5 +105/-130, 150 +111/-137
 Sat 01/02 11:00 AM | Seton Hall @ Xavier
   SPREAD: Seton Hall +7.5 (-110) / Xavier -7.5 (-106) | open Xavier -7.5 | move 0
   ALT SPREADS (Xavier): -9.5 +133/-161, -9 +124/-148, -8.5 +114/-136, -8 +104/-123, -7 -119/+100, -6.5 -131/+110, -6 -143/+119, -5.5 -155/+129
@@ -390,10 +390,10 @@ Sat 01/02 02:30 PM | Virginia Tech @ Wake Forest
   TOTAL: 150 O -109 / U -111 | open 150 | move 0
   ALT TOTALS (O/U): 148 -137/+111, 148.5 -130/+105, 149 -123/+100, 149.5 -117/-106, 150.5 -104/-119, 151 +102/-126, 151.5 +108/-133, 152 +114/-141
 Sat 01/02 02:45 PM | Michigan State @ Nebraska
-  SPREAD: Michigan State +4 (-101) / Nebraska -4 (-115) | open Nebraska -4 | move 0
-  ALT SPREADS (Nebraska): -6 +123/-148, -5.5 +114/-136, -5 +105/-125, -4.5 -105/-114, -3.5 -129/+108, -3 -142/+119, -2.5 -155/+129, -2 -169/+140
-  TOTAL: 150 O -104 / U -116 | open 150 | move 0
-  ALT TOTALS (O/U): 148 -132/+107, 148.5 -125/+101, 149 -118/-104, 149.5 -112/-110, 150.5 +100/-124, 151 +106/-131, 151.5 +111/-137, 152 +117/-145
+  SPREAD: Michigan State +4 (+100) / Nebraska -4 (-117) | open Nebraska -4 | move 0
+  ALT SPREADS (Nebraska): -6 +121/-145, -5.5 +112/-134, -5 +103/-123, -4.5 -107/-111, -3.5 -132/+110, -3 -145/+121, -2.5 -158/+132, -2 -172/+142
+  TOTAL: 150 O -105 / U -116 | open 150 | move 0
+  ALT TOTALS (O/U): 148 -132/+107, 148.5 -125/+101, 149 -119/-104, 149.5 -112/-110, 150.5 +100/-123, 151 +106/-131, 151.5 +111/-137, 152 +117/-145
 Sat 01/02 03:00 PM | Missouri @ Arkansas
   SPREAD: Missouri +7.5 (-108) / Arkansas -7.5 (-108) | open Arkansas -7.5 | move 0
   ALT SPREADS (Arkansas): -9.5 +132/-158, -9 +122/-146, -8.5 +112/-134, -8 +102/-121, -7 -121/+101, -6.5 -133/+111, -6 -145/+121, -5.5 -157/+131
@@ -500,10 +500,10 @@ Sat 01/02 04:00 PM | Hawaii @ San Jose State
   TOTAL: 146 O -114 / U -107 | open 146 | move 0
   ALT TOTALS (O/U): 144 -143/+115, 144.5 -135/+109, 145 -129/+104, 145.5 -121/-102, 146.5 -108/-114, 147 -102/-121, 147.5 +103/-127, 148 +109/-134
 Sat 01/02 05:00 PM | Northern Arizona @ Idaho State
-  SPREAD: Northern Arizona -2 (+101) / Idaho State +2 (-118) | open Idaho State +2 | move 0
-  ALT SPREADS (Idaho State): -1 +110/-131, +1 -101/-117, +1.5 -108/-110, +2.5 -133/+111, +3 -146/+122, +3.5 -160/+133, +4 -174/+144
-  TOTAL: 143 O -118 / U -103 | open 143 | move 0
-  ALT TOTALS (O/U): 141 -148/+119, 141.5 -140/+113, 142 -133/+108, 142.5 -126/+102, 143.5 -112/-110, 144 -106/-116, 144.5 -100/-123, 145 +105/-130
+  SPREAD: Northern Arizona -1.5 (-108) / Idaho State +1.5 (-108) | open Idaho State +2 | move -0.5 | last line move 06:36 AM
+  ALT SPREADS (Idaho State): -1.5 +117/-140, -1 +111/-132, +1 -102/-117, +2 -121/+102, +2.5 -133/+112, +3 -145/+122, +3.5 -158/+131
+  TOTAL: 143 O -119 / U -102 | open 143 | move 0
+  ALT TOTALS (O/U): 141 -149/+120, 141.5 -141/+114, 142 -134/+109, 142.5 -127/+103, 143.5 -113/-109, 144 -107/-115, 144.5 -101/-122, 145 +104/-129
 Sat 01/02 05:00 PM | Delaware @ Liberty
   SPREAD: Delaware +9.5 (-101) / Liberty -9.5 (-115) | open Liberty -10 | move +0.5 | last line move 04:03 AM
   ALT SPREADS (Liberty): -11.5 +123/-148, -11 +114/-136, -10.5 +105/-125, -10 -105/-114, -9 -129/+108, -8.5 -142/+119, -8 -155/+129, -7.5 -169/+140
