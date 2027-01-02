@@ -1,8 +1,8 @@
-PINNACLE BOARD - updated Fri Jan 01, 07:36 PM CT
+PINNACLE BOARD - updated Fri Jan 01, 07:44 PM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
-== NBA (6 games) ==
+== NBA (7 games) ==
 Fri 01/01 04:10 PM | San Antonio Spurs @ Washington Wizards
   SPREAD: San Antonio Spurs -12 (-104) / Washington Wizards +12 (-106) | open Washington Wizards +13 | move -1 | last line move 12:36 PM
   ALT SPREADS (Washington Wizards): +9.5 +136/-154, +10 +127/-144, +10.5 +119/-134, +11 +111/-124, +11.5 +102/-115, +12.5 -116/+103, +13 -126/+112, +13.5 -136/+120, +14 -145/+129, +14.5 -156/+138
@@ -33,3 +33,8 @@ Fri 01/01 08:40 PM | Boston Celtics @ Utah Jazz
   ALT SPREADS (Utah Jazz): +6 +143/-163, +6.5 +134/-151, +7 +125/-141, +7.5 +116/-131, +8 +107/-121, +9 -111/-102, +9.5 -120/+106, +10 -129/+114, +10.5 -138/+122, +11 -148/+131
   TOTAL: 224 O -106 / U -106 | open 224 | move 0 | last line move 07:11 PM
   ALT TOTALS (O/U): 221.5 -135/+118, 222 -130/+113, 222.5 -123/+108, 223 -118/+103, 223.5 -112/-102, 224.5 -102/-112, 225 +103/-118, 225.5 +108/-124, 226 +114/-131, 226.5 +118/-136
+Sat 01/02 12:10 PM | Cleveland Cavaliers @ Charlotte Hornets
+  SPREAD: Cleveland Cavaliers -2 (-113) / Charlotte Hornets +2 (+100) | open Charlotte Hornets +2 | move 0
+  ALT SPREADS (Charlotte Hornets): -1 +126/-145, +1 +114/-131, +1.5 +108/-124, +2.5 -110/-105, +3 -119/+103, +3.5 -128/+111, +4 -137/+119, +4.5 -147/+127
+  TOTAL: 219.5 O -107 / U -107 | open 219.5 | move 0
+  ALT TOTALS (O/U): 217 -137/+117, 217.5 -130/+111, 218 -124/+106, 218.5 -118/+101, 219 -113/-103, 220 -103/-113, 220.5 +102/-119, 221 +107/-125, 221.5 +111/-130, 222 +117/-137
