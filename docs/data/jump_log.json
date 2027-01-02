@@ -5088,7 +5088,7 @@
 "at": "2026-12-31T22:20:49+00:00",
 "last": [
 54.5,
--103
+-104
 ]
 },
 "1642701694|jump|over": {
@@ -5924,6 +5924,44 @@
 "at": "2027-01-02T10:52:13+00:00",
 "last": [
 35.5,
+-116
+]
+},
+"1642769971|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Indianapolis Colts",
+"h": "Cleveland Browns",
+"t": "2027-01-03T18:00:00Z",
+"what": "Receiving Yards",
+"p": "KC Concepcion",
+"side": "over",
+"line": 42.5,
+"price": -116,
+"f": 0.502,
+"open": 39.5,
+"at": "2027-01-02T11:40:33+00:00",
+"last": [
+42.5,
+-116
+]
+},
+"1642769806|jump|under": {
+"kind": "prop",
+"l": "NFL",
+"a": "Seattle Seahawks",
+"h": "Carolina Panthers",
+"t": "2027-01-03T18:00:00Z",
+"what": "Passing Yards",
+"p": "Bryce Young",
+"side": "under",
+"line": 233.5,
+"price": -116,
+"f": 0.502,
+"open": 240.5,
+"at": "2027-01-02T11:40:33+00:00",
+"last": [
+233.5,
 -116
 ]
 }
