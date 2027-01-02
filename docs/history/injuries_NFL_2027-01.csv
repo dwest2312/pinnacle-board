@@ -360,3 +360,10 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-02T01:11:51+00:00,PHI,Jalen Carter,DT,Doubtful,Neck,Not Specified,2027-01-03,2027-01-02T01:04Z
 2027-01-02T01:11:51+00:00,TEN,Kevin Winston Jr.,S,Questionable,Hamstring,Not Specified,2027-01-03,2027-01-02T00:26Z
 2027-01-02T01:11:51+00:00,JAX,Bhayshul Tuten,RB,Off report,,,,
+2027-01-02T01:36:31+00:00,CIN,DJ Ivey,CB,Active,,,,2027-01-02T01:26Z
+2027-01-02T01:36:31+00:00,DEN,Jonathon Cooper,LB,Questionable,Ankle,Sprain,2027-01-03,2027-01-02T01:04Z
+2027-01-02T01:36:31+00:00,HOU,Tommy Togiai,DT,Injured Reserve,Hip,,2027-02-15,2027-01-02T01:13Z
+2027-01-02T01:36:31+00:00,HOU,Nikko Remigio,WR,Injured Reserve,Concussion,,2027-02-15,2027-01-02T01:11Z
+2027-01-02T01:36:31+00:00,NYG,Deonte Banks,CB,Questionable,Concussion,Concussion,2027-01-03,2027-01-02T01:25Z
+2027-01-02T01:36:31+00:00,PHI,Quinyon Mitchell,CB,Out,Shoulder,Not Specified,2027-01-10,2027-01-02T01:14Z
+2027-01-02T01:36:31+00:00,PHI,Nolan Smith Jr.,LB,Active,,,,2027-01-02T01:07Z
