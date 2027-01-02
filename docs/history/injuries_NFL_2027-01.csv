@@ -409,3 +409,16 @@ seen_utc,team,player,position,status,injury,detail,return_date,report_utc
 2027-01-02T03:13:08+00:00,DET,Isaac TeSlaa,WR,Off report,,,,
 2027-01-02T03:13:08+00:00,DET,Jameson Williams,WR,Off report,,,,
 2027-01-02T03:13:08+00:00,DET,Jared Goff,QB,Off report,,,,
+2027-01-02T03:45:22+00:00,ARI,Jedrick Wills Jr.,OT,Out,Foot,Not Specified,2027-01-10,2027-01-02T03:26Z
+2027-01-02T03:45:22+00:00,ARI,Karson Sharar,LB,Active,,,,2027-01-02T03:25Z
+2027-01-02T03:45:22+00:00,CAR,Torricelli Simpkins III,G,Out,Ankle,Not Specified,2027-01-10,2027-01-02T03:20Z
+2027-01-02T03:45:22+00:00,CAR,Damien Lewis,G,Out,Knee - MCL,Sprain,2027-01-10,2027-01-02T03:16Z
+2027-01-02T03:45:22+00:00,DAL,Tyler Guyton,OT,Questionable,Shoulder,Not Specified,2027-01-03,2027-01-02T03:24Z
+2027-01-02T03:45:22+00:00,DEN,Nick Gargiulo,G,Out,Knee - ACL,Surgery,2027-01-03,2027-01-02T03:08Z
+2027-01-02T03:45:22+00:00,DEN,Frank Crum,OT,Injured Reserve,Knee,Not Specified,2027-01-10,2027-01-02T03:06Z
+2027-01-02T03:45:22+00:00,NYG,Francis Mauigoa,OT,Out,Knee,Not Specified,2027-01-10,2027-01-02T03:18Z
+2027-01-02T03:45:22+00:00,NYG,Korie Black,CB,Out,Calf,Not Specified,2027-01-10,2027-01-02T03:14Z
+2027-01-02T03:45:22+00:00,PHI,Kenny Moore II,CB,Out,Foot,Not Specified,2027-01-10,2027-01-02T03:12Z
+2027-01-02T03:45:22+00:00,SF,Dominick Puni,G,Out,Knee,Not Specified,2027-01-10,2027-01-02T03:29Z
+2027-01-02T03:45:22+00:00,SEA,Julian Neal,CB,Injured Reserve,Hamstring,Not Specified,2027-01-10,2027-01-02T03:30Z
+2027-01-02T03:45:22+00:00,SEA,AJ Barner,TE,Off report,,,,
