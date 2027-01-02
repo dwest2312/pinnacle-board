@@ -1,4 +1,4 @@
-PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 10:01 PM CT
+PINNACLE NFL PLAYER PROPS - updated Fri Jan 01, 10:09 PM CT
 Format: player stat line | O price / U price | no-vig over % | open line | move
 
 
@@ -12,8 +12,8 @@ Austin Ekeler Rush Attempts 4.5 | O -129 / U +102 | NV over 53.2% | open 4.5 | m
 Austin Ekeler Rushing Yards 13.5 | O -112 / U -112 | NV over 50.0% | open 14.5 | move -1 (last 09:38 AM)
 Ben Sinnott Receiving Yards 7.5 | O -115 / U -109 | NV over 50.6% | open 7.5 | move 0
 Ben Sinnott Receptions 1.5 | O +181 / U -234 | NV over 33.7% | open 1.5 | move 0
-Bhayshul Tuten Receiving Yards 9.5 | O -112 / U -112 | NV over 50.0% | open 9.5 | move 0
-Bhayshul Tuten Receptions 1.5 | O +112 / U -141 | NV over 44.6% | open 1.5 | move 0
+Bhayshul Tuten Receiving Yards 9.5 | O +105 / U -132 | NV over 46.2% | open 9.5 | move 0
+Bhayshul Tuten Receptions 1.5 | O +110 / U -138 | NV over 45.1% | open 1.5 | move 0
 Bhayshul Tuten Rush Attempts 13.5 | O +104 / U -130 | NV over 46.4% | open 14.5 | move -1 (last 09:38 AM)
 Bhayshul Tuten Rushing Yards 50.5 | O +110 / U -138 | NV over 45.1% | open 49.5 | move +1 (last 08:10 AM)
 Bhayshul Tuten Touchdowns 0.5 | O -116 / U -108 | NV over 50.8% | open 0.5 | move 0
@@ -58,7 +58,7 @@ Trevor Lawrence Passing Yards 233.5 | O -107 / U -118 | NV over 48.8% | open 233
 Trevor Lawrence Rush Attempts 2.5 | O -171 / U +135 | NV over 59.7% | open 2.5 | move 0
 Trevor Lawrence Rushing Yards 11.5 | O -112 / U -112 | NV over 50.0% | open 12.5 | move -1 (last 08:10 AM)
 Trevor Lawrence Touchdown Passes 1.5 | O -101 / U -124 | NV over 47.6% | open 1.5 | move 0
-Trevor Lawrence Touchdowns 0.5 | O +655 / U -1217 | NV over 12.5% | open 0.5 | move 0
+Trevor Lawrence Touchdowns 0.5 | O +579 / U -1002 | NV over 13.9% | open 0.5 | move 0
 
 == Sat 01/02 07:00 PM | Kansas City Chiefs @ Los Angeles Chargers ==
 Cameron Dicker Field Goals 1.5 | O -102 / U -124 | NV over 47.7% | open 1.5 | move 0
@@ -114,9 +114,9 @@ Quentin Johnston Touchdowns 0.5 | O +335 / U -478 | NV over 21.8% | open 0.5 | m
 Rashee Rice Receiving Yards 48.5 | O -116 / U -108 | NV over 50.8% | open 46.5 | move +2 (last 02:52 PM)
 Rashee Rice Receptions 4.5 | O -103 / U -122 | NV over 48.0% | open 4.5 | move 0
 Rashee Rice Touchdowns 0.5 | O +214 / U -282 | NV over 30.1% | open 0.5 | move 0
-Travis Kelce Receiving Yards 59.5 | O -112 / U -112 | NV over 50.0% | open 57.5 | move +2 (last 08:10 AM)
+Travis Kelce Receiving Yards 59.5 | O -116 / U -108 | NV over 50.8% | open 57.5 | move +2 (last 08:10 AM)
 Travis Kelce Receptions 4.5 | O -117 / U -107 | NV over 51.1% | open 4.5 | move 0
-Travis Kelce Touchdowns 0.5 | O +133 / U -168 | NV over 40.6% | open 0.5 | move 0
+Travis Kelce Touchdowns 0.5 | O +128 / U -162 | NV over 41.5% | open 0.5 | move 0
 
 == Sun 01/03 12:00 PM | New Orleans Saints @ Atlanta Falcons ==
 Alvin Kamara Receiving Yards 5.5 | O -113 / U -117 | NV over 49.6% | open 5.5 | move 0
@@ -293,7 +293,7 @@ Kaytron Allen Rushing Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 |
 Kevin Coleman Receiving Yards 14.5 | O -114 / U -114 | NV over 50.0% | open 14.5 | move 0
 Kevin Coleman Receptions 1.5 | O -130 / U -102 | NV over 52.8% | open 1.5 | move 0
 Khalil Shakir Receiving Yards 64.5 | O -114 / U -114 | NV over 50.0% | open 64.5 | move 0
-Khalil Shakir Receptions 5.5 | O +106 / U -140 | NV over 45.4% | open 5.5 | move 0
+Khalil Shakir Receptions 5.5 | O +104 / U -138 | NV over 45.8% | open 5.5 | move 0
 Kyle McCord Pass Attempts 32.5 | O -122 / U -106 | NV over 51.6% | open 32.5 | move 0
 Kyle McCord Pass Completions 18.5 | O -111 / U -119 | NV over 49.2% | open 18.5 | move 0
 Kyle McCord Passing Yards 180.5 | O -114 / U -116 | NV over 49.8% | open 180.5 | move 0

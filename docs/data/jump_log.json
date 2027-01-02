@@ -5869,5 +5869,24 @@
 61.5,
 -139
 ]
+},
+"1642748253|jump|over": {
+"kind": "prop",
+"l": "NFL",
+"a": "Kansas City Chiefs",
+"h": "Los Angeles Chargers",
+"t": "2027-01-03T01:00:00Z",
+"what": "Receiving Yards",
+"p": "Travis Kelce",
+"side": "over",
+"line": 59.5,
+"price": -116,
+"f": 0.5084,
+"open": 57.5,
+"at": "2027-01-02T04:09:10+00:00",
+"last": [
+59.5,
+-116
+]
 }
 }
