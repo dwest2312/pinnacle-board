@@ -46,3 +46,5 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-02T13:09:25+00:00,1642345103,Sat 01/02 03:30 PM,Washington Commanders,Jacksonville Jaguars,7.0,-116,105,43.0,-110,-102
 2027-01-02T13:09:25+00:00,1642327016,Sat 01/02 07:00 PM,Kansas City Chiefs,Los Angeles Chargers,-7.5,102,-112,44.0,-104,-108
 2027-01-02T13:41:38+00:00,1642401351,Sun 01/03 03:25 PM,Detroit Lions,Chicago Bears,5.5,-101,-111,49.5,104,-121
+2027-01-02T13:57:45+00:00,1642401351,Sun 01/03 03:25 PM,Detroit Lions,Chicago Bears,5.5,-101,-111,49.0,-101,-115
+2027-01-02T13:57:45+00:00,1642401363,Sun 01/03 03:25 PM,Philadelphia Eagles,San Francisco 49ers,16.0,-109,-103,38.0,-106,-110

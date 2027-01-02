@@ -266,3 +266,19 @@ seen_utc,game_id,start_ct,away,home,away_spread,away_price,home_price,total,over
 2027-01-02T13:33:36+00:00,1642623981,Sat 01/02 07:10 PM,Utah Jazz,Oklahoma City Thunder,12.0,-102,-108,230.0,-100,-112
 2027-01-02T13:33:36+00:00,1642623983,Sat 01/02 07:40 PM,Brooklyn Nets,Golden State Warriors,8.0,-111,-101,226.0,-103,-111
 2027-01-02T13:33:36+00:00,1642623980,Sat 01/02 09:10 PM,Boston Celtics,Portland Trail Blazers,-1.5,-111,101,222.5,-106,-106
+2027-01-02T13:49:42+00:00,1642575539,Sat 01/02 12:10 PM,Cleveland Cavaliers,Charlotte Hornets,-2.5,-107,-103,217.0,-106,-106
+2027-01-02T13:49:42+00:00,1642625061,Sat 01/02 06:10 PM,Minnesota Timberwolves,Indiana Pacers,-3.0,-101,-110,226.5,-116,103
+2027-01-02T13:49:42+00:00,1642628586,Sat 01/02 06:10 PM,Miami Heat,New Orleans Pelicans,-6.5,-109,-101,230.5,-111,-101
+2027-01-02T13:49:42+00:00,1642628612,Sat 01/02 06:40 PM,Dallas Mavericks,Atlanta Hawks,6.5,100,-113,224.5,-108,-106
+2027-01-02T13:49:42+00:00,1642623983,Sat 01/02 07:40 PM,Brooklyn Nets,Golden State Warriors,8.0,-110,-101,226.0,-102,-110
+2027-01-02T13:49:42+00:00,1642628611,Sat 01/02 08:10 PM,Sacramento Kings,Phoenix Suns,13.0,-105,-105,225.5,-106,-106
+2027-01-02T13:57:45+00:00,1642575539,Sat 01/02 12:10 PM,Cleveland Cavaliers,Charlotte Hornets,-2.5,-103,-107,217.0,-110,-102
+2027-01-02T13:57:45+00:00,1642625060,Sat 01/02 04:10 PM,New York Knicks,Denver Nuggets,4.5,-111,101,226.0,-107,-105
+2027-01-02T13:57:45+00:00,1642623981,Sat 01/02 07:10 PM,Utah Jazz,Oklahoma City Thunder,12.0,-103,-108,228.5,-112,-100
+2027-01-02T13:57:45+00:00,1642623980,Sat 01/02 09:10 PM,Boston Celtics,Portland Trail Blazers,-1.5,-112,101,222.5,-105,-107
+2027-01-02T14:13:50+00:00,1642625061,Sat 01/02 06:10 PM,Minnesota Timberwolves,Indiana Pacers,-3.0,-100,-110,226.5,-116,103
+2027-01-02T14:13:50+00:00,1642628586,Sat 01/02 06:10 PM,Miami Heat,New Orleans Pelicans,-6.5,-109,-101,230.5,-111,-102
+2027-01-02T14:13:50+00:00,1642628612,Sat 01/02 06:40 PM,Dallas Mavericks,Atlanta Hawks,6.5,101,-113,224.5,-108,-106
+2027-01-02T14:13:50+00:00,1642623981,Sat 01/02 07:10 PM,Utah Jazz,Oklahoma City Thunder,12.0,-102,-108,228.5,-112,-100
+2027-01-02T14:13:50+00:00,1642623983,Sat 01/02 07:40 PM,Brooklyn Nets,Golden State Warriors,8.0,-110,-100,226.0,-102,-110
+2027-01-02T14:13:50+00:00,1642623980,Sat 01/02 09:10 PM,Boston Celtics,Portland Trail Blazers,-1.5,-112,102,222.5,-113,101
