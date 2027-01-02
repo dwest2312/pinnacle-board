@@ -1,5 +1,5 @@
 {
- "updated_ct": "Fri Jan 01, 09:20 PM CT",
+ "updated_ct": "Fri Jan 01, 09:28 PM CT",
  "league": "NFL",
  "notes": "nv_over_pct = no-vig over probability; open = first number this board recorded",
  "props": [
@@ -5107,27 +5107,6 @@
    "max_risk": 250
   },
   {
-   "id": "1642800649",
-   "league": "NFL",
-   "player": "Darnell Mooney",
-   "stat": "Receiving Yards",
-   "away": "New York Giants",
-   "home": "Dallas Cowboys",
-   "start": "2027-01-03T18:00:00Z",
-   "start_ct": "Sun 01/03 12:00 PM",
-   "line": 14.5,
-   "over_price": 106,
-   "under_price": -140,
-   "nv_over_pct": 45.4,
-   "open_line": 14.5,
-   "open_over_price": -114,
-   "open_under_price": -114,
-   "line_move": 0.0,
-   "changes": 1,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
    "id": "1642800646",
    "league": "NFL",
    "player": "Darnell Mooney",
@@ -5292,27 +5271,6 @@
    "open_under_price": -102,
    "line_move": 0.0,
    "changes": 1,
-   "last_line_move_ct": null,
-   "max_risk": 250
-  },
-  {
-   "id": "1642800673",
-   "league": "NFL",
-   "player": "Malachi Fields",
-   "stat": "Receiving Yards",
-   "away": "New York Giants",
-   "home": "Dallas Cowboys",
-   "start": "2027-01-03T18:00:00Z",
-   "start_ct": "Sun 01/03 12:00 PM",
-   "line": 24.5,
-   "over_price": -134,
-   "under_price": 101,
-   "nv_over_pct": 53.5,
-   "open_line": 24.5,
-   "open_over_price": -114,
-   "open_under_price": -114,
-   "line_move": 0.0,
-   "changes": 2,
    "last_line_move_ct": null,
    "max_risk": 250
   },
