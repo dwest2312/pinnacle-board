@@ -1,4 +1,4 @@
-PINNACLE BOARD - updated Sat Jan 02, 02:27 AM CT
+PINNACLE BOARD - updated Sat Jan 02, 02:35 AM CT
 Main line = the one Pinnacle shows as main. Open = first number recorded by this board. Move = current minus open.
 Alt spreads are from the home team's side: line home price/away price. Alt totals: line over/under.
 
@@ -159,10 +159,10 @@ Sat 01/02 01:00 PM | Eastern Michigan @ Miami Ohio
   TOTAL: 144 O -115 / U -105 | open 144 | move 0
   ALT TOTALS (O/U): 142 -145/+116, 142.5 -137/+111, 143 -130/+105, 143.5 -123/-100, 144.5 -109/-113, 145 -103/-119, 145.5 +102/-126, 146 +107/-133
 Sat 01/02 01:00 PM | Washington @ Michigan
-  SPREAD: Washington +12.5 (-110) / Michigan -12.5 (-106) | open Michigan -11.5 | move -1 | last line move 09:28 PM
-  ALT SPREADS (Michigan): -14.5 +134/-161, -14 +124/-148, -13.5 +114/-136, -13 +104/-123, -12 -119/-100, -11.5 -131/+110, -11 -142/+119, -10.5 -154/+129
-  TOTAL: 161 O -106 / U -114 | open 161 | move 0
-  ALT TOTALS (O/U): 159 -133/+108, 159.5 -126/+102, 160 -120/-103, 160.5 -113/-109, 161.5 -102/-121, 162 +104/-129, 162.5 +110/-136, 163 +116/-144
+  SPREAD: Washington +12.5 (-101) / Michigan -12.5 (-116) | open Michigan -11.5 | move -1 | last line move 09:28 PM
+  ALT SPREADS (Michigan): -14.5 +122/-146, -14 +113/-135, -13.5 +104/-124, -13 -105/-113, -12 -130/+109, -11.5 -143/+120, -11 -157/+130, -10.5 -170/+141
+  TOTAL: 161 O -107 / U -113 | open 161 | move 0
+  ALT TOTALS (O/U): 159 -134/+109, 159.5 -127/+103, 160 -121/-102, 160.5 -115/-108, 161.5 -103/-120, 162 +103/-128, 162.5 +109/-135, 163 +115/-143
 Sat 01/02 01:00 PM | Wofford @ NC Greensboro
   SPREAD: Wofford -1 (-109) / NC Greensboro +1 (-107) | open NC Greensboro +1 | move 0
   ALT SPREADS (NC Greensboro): -2 +122/-145, -1.5 +112/-133, -1 +105/-125, +1.5 -116/-103, +2 -128/+107, +2.5 -140/+117, +3 -152/+127
@@ -354,8 +354,8 @@ Sat 01/02 05:00 PM | Northern Arizona @ Idaho State
   TOTAL: 143 O -118 / U -103 | open 143 | move 0
   ALT TOTALS (O/U): 141 -148/+119, 141.5 -140/+113, 142 -133/+108, 142.5 -126/+102, 143.5 -112/-110, 144 -106/-116, 144.5 -100/-123, 145 +105/-130
 Sat 01/02 05:00 PM | Delaware @ Liberty
-  SPREAD: Delaware +10.5 (-116) / Liberty -10.5 (-100) | open Liberty -10 | move -0.5 | last line move 07:44 PM
-  ALT SPREADS (Liberty): -12.5 +141/-171, -12 +131/-157, -11.5 +120/-144, -11 +110/-131, -10 -112/-106, -9.5 -123/+104, -9 -134/+113, -8.5 -146/+122
+  SPREAD: Delaware +10.5 (-117) / Liberty -10.5 (+100) | open Liberty -10 | move -0.5 | last line move 07:44 PM
+  ALT SPREADS (Liberty): -12.5 +142/-172, -12 +132/-158, -11.5 +121/-145, -11 +110/-132, -10 -111/-107, -9.5 -123/+103, -9 -134/+112, -8.5 -145/+121
   TOTAL: 143 O -108 / U -112 | open 143 | move 0
   ALT TOTALS (O/U): 141 -136/+110, 141.5 -129/+104, 142 -122/-101, 142.5 -116/-107, 143.5 -103/-120, 144 +103/-127, 144.5 +108/-133, 145 +114/-141
 Sat 01/02 05:00 PM | Stanford @ Louisville
